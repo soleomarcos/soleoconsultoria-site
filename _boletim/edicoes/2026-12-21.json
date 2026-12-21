@@ -1,0 +1,98 @@
+{
+ "data": "2026-12-21",
+ "slug": "2026-12-21-cbs-ibs-1-janeiro-2027-stf-senado",
+ "tema": "Reforma Tributária",
+ "titulo": "CBS e IBS a partir de 1º de janeiro de 2027: o que a empresa precisa fazer nos próximos 10 dias",
+ "descricao": "O STF manteve a cobrança da CBS e do IBS em 1º/1/2027 e o Senado fixou a alíquota de referência da CBS em 10,5%. O que muda na nota, no preço e no contrato, e o checklist para fechar o ano.",
+ "assunto": "CBS e IBS em 1º/1: STF mantém, Senado fixa 10,5%",
+ "preheader": "O STF negou o adiamento e a CBS de 2027 terá referência de 10,5%. E mais: remuneração variável de diretor no lucro real e contribuição ao sindicato no TST.",
+ "artigo": {
+  "lead": "Em 18/12/2026, o Plenário do STF formou maioria para manter o início da cobrança da CBS e do IBS em 1º de janeiro de 2027. Nove dias antes, o Senado aprovou a alíquota de referência da CBS para 2027 em 10,5%. Com as duas definições, não há mais dúvida sobre a data nem sobre a alíquota: a empresa tem até o fim do ano para ajustar notas fiscais, preços e contratos.",
+  "secoes": [
+   {
+    "h2": "O que o STF decidiu",
+    "html": "<p>Nas ADIs 8.053 e 8.071, propostas pela CNA, CNC, CNT e CNS, as confederações pediam o adiamento da cobrança, a aplicação da noventena e um período de 2027 sem penalidades. O relator, ministro Dias Toffoli, negou a liminar em 16/12/2026. Em sessão virtual extraordinária de 17 e 18/12, a maioria do Plenário (com os ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia e Alexandre de Moraes acompanhando o relator) confirmou a decisão.</p><ul><li>A CBS e o IBS passam a ser cobrados em 1º/1/2027, como prevê a Lei Complementar nº 214/2025.</li><li>O mérito das ações ainda será julgado, mas sem efeito sobre o calendário de janeiro.</li></ul>"
+   },
+   {
+    "h2": "A alíquota de 2027",
+    "html": "<p>O Senado aprovou em 9/12/2026 o Projeto de Resolução nº 76/2026, relatado pelo senador Eduardo Braga, que segue para promulgação.</p><table><thead><tr><th>Item</th><th>Valor</th></tr></thead><tbody><tr><td>Alíquota de referência da CBS em 2027</td><td>10,5%</td></tr><tr><td>Alíquota padrão efetiva da CBS (2027–2028)</td><td>10,4% (10,5% menos 0,1 ponto do IBS de teste)</td></tr><tr><td>IBS em 2027 (teste)</td><td>0,1%</td></tr><tr><td>Proposta inicial do TCU</td><td>11,3%</td></tr></tbody></table><p>No mesmo movimento, o PIS e a Cofins deixam de existir em 2027 e o IPI vai a zero, salvo para produtos com industrialização incentivada na Zona Franca de Manaus.</p>"
+   },
+   {
+    "h2": "O que muda no dia a dia da empresa",
+    "html": "<ul><li><strong>Nota fiscal:</strong> os documentos fiscais eletrônicos passam a destacar CBS e IBS, com o código de classificação tributária (cClassTrib) e o CST corretos para cada item.</li><li><strong>Preço:</strong> a CBS substitui PIS e Cofins com outra base e outra lógica de crédito; a tabela de preços precisa ser recalculada, e não apenas mantida.</li><li><strong>Crédito:</strong> o crédito da CBS depende do imposto efetivamente destacado na nota do fornecedor; fornecedor com cadastro ou nota errada vira custo.</li><li><strong>Regimes diferenciados:</strong> quem tem redução de 30%, 60% ou alíquota zero (LC 214/2025, arts. 125 a 143) precisa confirmar o enquadramento de cada produto ou serviço.</li></ul>"
+   },
+   {
+    "h2": "Contratos que atravessam a virada",
+    "html": "<p>Contratos de longo prazo assinados antes da reforma, como locação, fornecimento contínuo e prestação de serviços, têm preço formado com PIS e Cofins. A LC 214/2025 prevê mecanismos de reequilíbrio, mas eles dependem de cláusula e de cálculo. Revise os contratos com valor relevante e registre, por escrito, como o preço será ajustado a partir de janeiro.</p>"
+   },
+   {
+    "h2": "Simples Nacional: a decisão de março",
+    "html": "<p>A empresa do Simples que vende para outras empresas poderá, entre 1º e 31 de março de 2027, optar por recolher CBS e IBS fora do DAS, o que permite ao cliente aproveitar crédito integral. A escolha depende de margem, perfil de cliente e custo de obrigações. Os números de janeiro e fevereiro serão a base dessa decisão, por isso vale organizá-los desde já.</p>"
+   },
+   {
+    "h2": "Checklist para os próximos 10 dias",
+    "html": "<ol><li>Confirmar com o emissor de notas fiscais que os campos de CBS e IBS estarão ativos em 1º/1.</li><li>Mapear cClassTrib e CST de cada produto e serviço.</li><li>Recalcular a tabela de preços com a CBS de 10,4% e o IBS de 0,1%.</li><li>Listar contratos de longo prazo e definir a regra de reajuste.</li><li>Conferir o cadastro tributário dos principais fornecedores.</li><li>No Simples, separar os dados de faturamento B2B para a decisão de março.</li></ol>"
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "tribunal": "STF",
+   "tema": "Reforma Tributária",
+   "data": "2026-12-18",
+   "titulo": "STF forma maioria para manter a cobrança de CBS e IBS em 2027",
+   "resumo": "Em sessão virtual extraordinária, o Plenário confirmou a decisão do ministro Dias Toffoli que negou o pedido das confederações patronais (CNA, CNC, CNT e CNS) nas ADIs 8.053 e 8.071. Os autores pediam o adiamento da cobrança, a aplicação da noventena e um ano de 2027 sem multas.",
+   "impacto": "A data de 1º/1/2027 está mantida. Não há período de tolerância garantido: a empresa deve emitir notas com CBS e IBS desde o primeiro dia.",
+   "fonte": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "Senado",
+   "tema": "Reforma Tributária",
+   "data": "2026-12-09",
+   "titulo": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027",
+   "resumo": "O Plenário aprovou o Projeto de Resolução nº 76/2026, relatado pelo senador Eduardo Braga. A alíquota padrão efetiva será de 10,4% em 2027 e 2028, já descontado o IBS de teste de 0,1%. O TCU havia proposto 11,3%. O texto segue para promulgação.",
+   "impacto": "É a alíquota que vai para a nota fiscal e para o cálculo de preço a partir de janeiro. Planilhas montadas com 11,3% precisam ser revistas.",
+   "fonte": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada",
+   "fonte_nome": "Agência Senado"
+  },
+  {
+   "tribunal": "STJ",
+   "tema": "IRPJ e CSLL",
+   "data": "2026-12-15",
+   "titulo": "Remuneração variável de administrador contratado pode ser deduzida do lucro real",
+   "resumo": "A 2ª Turma, por unanimidade e com relatoria do ministro Marco Aurélio Bellizze (REsp 2.258.514 e REsp 2.288.778), admitiu a dedução de 13º, férias, bônus e comissões pagos a diretores e conselheiros contratados, desde que previstos em contrato e registrados. O pró-labore de sócios continua dedutível apenas se fixo, e a PLR de diretores não é dedutível. A 1ª Turma tem entendimento diferente.",
+   "impacto": "Empresas no lucro real com diretores contratados podem rever a dedutibilidade desses pagamentos, com contrato e registro contábil em ordem. A divergência entre as Turmas ainda deve chegar à 1ª Seção.",
+   "fonte": "https://conjur.com.br/2026-dez-21/remuneracao-variavel-de-administrador-pode-ser-deduzida-do-lucro-real/",
+   "fonte_nome": "Conjur"
+  },
+  {
+   "tribunal": "STJ",
+   "tema": "IRPJ e CSLL",
+   "data": "2026-12-15",
+   "titulo": "STJ mantém tributação de benefícios de ICMS pelo IRPJ e pela CSLL após a Lei 14.789",
+   "resumo": "Em decisão do ministro Afrânio Vilela no REsp 2.298.379/RS, o STJ reafirmou que, desde 1º/1/2024, benefícios de ICMS diferentes do crédito presumido não podem mais ser excluídos da base do IRPJ e da CSLL. A regra é a da Lei nº 14.789/2023, que criou o crédito fiscal de subvenção para investimento.",
+   "impacto": "Quem ainda exclui reduções de base ou isenções de ICMS do lucro real deve rever o procedimento e avaliar a habilitação ao crédito fiscal da Lei 14.789.",
+   "fonte": "https://rotadajurisprudencia.com.br/2026/12/stj-reafirma-entendimento-sobre-tributacao-de-beneficios-fiscais-de-icms-pelo-irpj-e-pela-csll-apos-a-lei-14-789-2023/",
+   "fonte_nome": "Rota da Jurisprudência"
+  },
+  {
+   "tribunal": "TST",
+   "tema": "Relações de trabalho",
+   "data": "2026-11-25",
+   "titulo": "TST proíbe empresa de custear a manutenção do sindicato dos empregados",
+   "resumo": "O Pleno julgou o Tema 112 dos recursos repetitivos, com relatoria da ministra Liana Chaib: é inválida a cláusula que obriga o empregador a pagar ao sindicato dos trabalhadores para a sua manutenção. O custeio de benefícios assistenciais é válido se aplicado integralmente a eles, com quatro requisitos: definição prévia dos benefícios, conta segregada, gestão especializada ou paritária e prestação de contas anual auditada.",
+   "impacto": "Cláusulas de convenção ou acordo que preveem contribuição patronal ao sindicato laboral devem ser revistas. Os quatro requisitos valem para normas coletivas assinadas após a publicação do acórdão.",
+   "fonte": "https://www.fortes.adv.br/2026/12/11/nova-decisao-do-tst-o-que-a-sua-empresa-pode-e-nao-pode-ser-obrigada-a-pagar-ao-sindicato/",
+   "fonte_nome": "Fortes"
+  }
+ ],
+ "fontes": [
+  {"nome": "Migalhas · STF forma maioria para manter cobrança de IBS e CBS em 2027", "url": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027"},
+  {"nome": "Conjur · STF começa a analisar decisão que negou adiamento da reforma", "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"},
+  {"nome": "Portal DORI · Plenário confirma início da cobrança da CBS e do IBS", "url": "https://portaldori.com.br/2026/12/21/stf-plenario-confirma-inicio-da-cobranca-da-cbs-e-do-ibs-em-1o-de-janeiro-de-2027/"},
+  {"nome": "Agência Senado · Alíquota da CBS para 2027 aprovada", "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"},
+  {"nome": "Contábeis · CBS terá referência de 10,5% e alíquota padrão de 10,4%", "url": "https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/"},
+  {"nome": "Planalto · Lei Complementar nº 214/2025", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"}
+ ]
+}

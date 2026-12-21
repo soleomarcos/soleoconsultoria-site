@@ -918,7 +918,15 @@ def patch_perf_homes():
     for rel in ("index.html", "en/index.html", "es/index.html", "pt-pt/index.html"):
         p = ROOT / rel
         h = p.read_text(encoding="utf-8")
-        h = font_re.sub(
+        # idempotente: a <noscript> já contém o mesmo <link rel="stylesheet">; repetir aninhava blocos
+        h = re.sub(
+            r'(<link rel="preload" as="style" href="(https://fonts\.googleapis\.com/css2[^"]+)"[^>]*>)(?:<noscript>.*?</noscript>)+(?:</noscript>)*',
+            lambda m: m.group(1) + f'<noscript><link rel="stylesheet" href="{m.group(2)}"></noscript>',
+            h,
+            flags=re.S,
+        )
+        if 'rel="preload" as="style" href="https://fonts.googleapis' not in h:
+          h = font_re.sub(
             lambda m: f'<link rel="preload" as="style" href="{m.group(1)}" onload="this.onload=null;this.rel=\'stylesheet\'">'
             f'<noscript><link rel="stylesheet" href="{m.group(1)}"></noscript>',
             h,
@@ -969,6 +977,11 @@ def patch_ads():
             continue
         if "adsbygoogle.js" not in t:
             t = re.sub(r"(<meta name=\"google-adsense-account\"[^>]*>)", lambda m: m.group(1) + r5.ADS_LIB, t, count=1)
+        # uma única carga da biblioteca por página (boletim.py e round5 também a inserem)
+        lib_re = re.compile(r'<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>')
+        libs = list(lib_re.finditer(t))
+        for m in reversed(libs[1:]):
+            t = t[: m.start()] + t[m.end() :]
         t = re.sub(r'<style id="r6-ads">.*?</style>', "", t, flags=re.S)
         t = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + ADS_CSS, t, count=1)
         if rel in SLOT_EXTRA and "data-ad-slot" not in t:

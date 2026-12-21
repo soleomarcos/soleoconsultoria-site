@@ -1576,7 +1576,7 @@ o('event',function(e){if(e.interactionId&&e.duration>i)i=e.duration},{durationTh
 function f(){if(s)return;s=1;if(l)gtag('event','web_vitals',{metric_name:'LCP',metric_value:Math.round(l),page_path:p,non_interaction:true});gtag('event','web_vitals',{metric_name:'CLS',metric_value:Math.round(c*1000),page_path:p,non_interaction:true});if(i)gtag('event','web_vitals',{metric_name:'INP',metric_value:Math.round(i),page_path:p,non_interaction:true})}
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')f()});addEventListener('pagehide',f)})();
     </script>
-  </head>
+  <style id="r5-home">.r5bar{background:#0f5e5a;text-align:center;font-size:15px;line-height:1.4}.r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e6f4f1}.r5bar u{color:#fff;font-weight:700;margin-left:6px}.fmt .more{display:inline-block;margin-top:8px;padding:10px 0;font-weight:700;color:var(--gold-deep,#86662c)}</style></head>
   <body>
     <div class="langbar" role="navigation" aria-label="Idioma / Language"><a href="/" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)" class="on" aria-current="true"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#009b3a"/><path d="M15 2.5 27 10 15 17.5 3 10Z" fill="#fedf00"/><circle cx="15" cy="10" r="4.2" fill="#002776"/></svg><span>Brasil</span></a><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#e42518"/><rect width="12" height="20" fill="#046a38"/><circle cx="12" cy="10" r="3.6" fill="#ffcc00"/><circle cx="12" cy="10" r="2.1" fill="#fff"/></svg><span>Portugal</span></a><a href="/en/" hreflang="en" lang="en" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0 30 20M30 0 0 20" stroke="#fff" stroke-width="4"/><path d="M0 0 30 20M30 0 0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.6"/></svg><span>English</span></a><a href="/es/" hreflang="es" lang="es" title="Español"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></svg><span>Español</span></a></div>
     
@@ -1590,13 +1590,13 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
         <div class="hdr-right"><a class="btn small hdr-cta" href="#" data-form>Agendar atendimento</a><button class="menu-tog" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu" data-open="Abrir menu" data-close="Fechar menu"><span></span></button></div>
         <nav id="site-nav">
           <a class="lk" href="#atendimento">Atendimento</a>
-          <a class="lk" href="#solucoes">Soluções</a>
+          <a class="lk" href="/servicos/" data-r5>Serviços</a>
+          <a class="lk" href="/aulas/" data-r5>Aulas</a>
           <a class="lk" href="#contratos">Contratos</a>
           <a class="lk" href="#reforma">Calendário</a>
           <a class="lk" href="#guias">Artigos</a>
           <a class="lk" href="/boletim/" data-nl-nav>Boletim</a>
           <a class="lk" href="#sobre">Sobre</a>
-          <a class="lk" href="#indique">Indique</a>
           <a class="lk" href="#contato">Contato</a>
           <a class="btn small" href="#" data-form>Agendar atendimento</a>
         </nav></div>
@@ -1604,7 +1604,8 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
       <div class="progress" id="prog"></div>
     </header>
 
-    <main id="inicio">
+    <div class="r5bar" data-r5><a href="/aulas/#reforma-no-imovel-2027-01-13"><b>Aula gratuita · 13/01, 14h</b> <span>Reforma no imóvel: as decisões até 31 de março</span> <u>Inscreva-se</u></a></div>
+      <main id="inicio">
       <section class="hero">
         <div class="wrap">
           <div>
@@ -1716,14 +1717,14 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
               <p>
                 Reuniões sobre a situação concreta da empresa, com respostas
                 objetivas para decidir.
-              </p>
+              </p> <a class="more" href="/servicos/" data-r5>Ver serviços →</a>
             </div>
             <div class="fmt rv d1">
               <h3>Aulas e treinamentos</h3>
               <p>
                 Conteúdo da Reforma Tributária para sócios e equipe, no ritmo e
                 na linguagem do seu negócio.
-              </p>
+              </p> <a class="more" href="/aulas/" data-r5>Ver agenda de aulas →</a>
             </div>
             <div class="fmt rv d2">
               <h3>Pareceres e planos de ação</h3>

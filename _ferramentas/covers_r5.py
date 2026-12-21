@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Capas da rodada 5 (Serviços, Aulas, guia de imóveis), no mesmo estilo de covers.py.
+Usa o Chrome em modo headless pela linha de comando (não precisa de Playwright).
+Uso: python3 covers_r5.py <pasta-saida>
+"""
+
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+from PIL import Image
+
+AQUI = Path(__file__).resolve().parent
+OUT = Path(sys.argv[1]).resolve()
+OUT.mkdir(parents=True, exist_ok=True)
+
+# reaproveita frame(), coin(), doc() e as cores de covers.py, sem renderizar as capas antigas
+src = (
+    (AQUI / "covers.py")
+    .read_text(encoding="utf-8")
+    .replace("asyncio.run(render())", "")
+)
+ns = {"__name__": "covers", "__file__": str(AQUI / "covers.py")}
+argv, sys.argv = sys.argv, [sys.argv[0], str(OUT)]
+exec(compile(src, "covers.py", "exec"), ns)
+sys.argv = argv
+frame, coin, doc, arrow = ns["frame"], ns["coin"], ns["doc"], ns["arrow"]
+W, H, GOLD, CREAM, INK = ns["W"], ns["H"], ns["GOLD"], ns["CREAM"], ns["INK"]
+
+S = {}
+
+S["reforma-tributaria-aluguel-venda-imoveis"] = (
+    "preco",
+    "Casa com chave e selos de redutor de 50% e 70%",
+    f"""
+<g filter="url(#sh)"><polygon points="300,300 470,170 640,300" fill="url(#gold)"/>
+<rect x="330" y="295" width="280" height="220" rx="6" fill="url(#cream)"/>
+<rect x="440" y="400" width="60" height="115" rx="4" fill="{INK}" opacity=".85"/>
+<rect x="360" y="330" width="56" height="50" rx="4" fill="{INK}" opacity=".25"/><rect x="524" y="330" width="56" height="50" rx="4" fill="{INK}" opacity=".25"/></g>
+<g filter="url(#sh)"><circle cx="700" cy="470" r="34" fill="none" stroke="{GOLD}" stroke-width="14"/>
+<line x1="734" y1="470" x2="860" y2="470" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/>
+<line x1="830" y1="470" x2="830" y2="500" stroke="{GOLD}" stroke-width="12" stroke-linecap="round"/>
+<line x1="805" y1="470" x2="805" y2="495" stroke="{GOLD}" stroke-width="12" stroke-linecap="round"/></g>
+{coin(800, 235, 92, "50%")}
+{coin(960, 340, 92, "70%", fill="url(#cream)")}""",
+)
+
+S["aulas"] = (
+    "rt",
+    "Tela de aula online com calendário e marcador de data",
+    f"""
+<g filter="url(#sh)"><rect x="220" y="150" width="520" height="320" rx="16" fill="url(#cream)"/>
+<rect x="245" y="175" width="470" height="240" rx="8" fill="{INK}" opacity=".9"/>
+<polygon points="450,245 450,345 535,295" fill="{GOLD}"/>
+<rect x="420" y="470" width="120" height="30" fill="url(#cream)"/><rect x="360" y="498" width="240" height="18" rx="9" fill="url(#cream)"/></g>
+<g filter="url(#sh)"><rect x="790" y="210" width="230" height="250" rx="14" fill="#fff"/>
+<rect x="790" y="210" width="230" height="64" rx="14" fill="{GOLD}"/><rect x="790" y="250" width="230" height="24" fill="{GOLD}"/>
+{''.join(f'<rect x="{815 + (i % 4)*50}" y="{300 + (i // 4)*48}" width="32" height="30" rx="5" fill="{INK}" opacity="{0.85 if i == 6 else 0.14}"/>' for i in range(12))}
+<rect x="830" y="190" width="14" height="44" rx="7" fill="{INK}"/><rect x="966" y="190" width="14" height="44" rx="7" fill="{INK}"/></g>""",
+)
+
+S["servicos-pacotes"] = (
+    "consult",
+    "Três pastas de serviços empilhadas com selo de verificação",
+    f"""
+{doc(260, 170, 260, 330, 7)}
+{doc(420, 140, 260, 330, 7, fill="#fff")}
+{doc(580, 110, 260, 330, 7)}
+<g filter="url(#sh)"><circle cx="880" cy="420" r="96" fill="url(#gold)"/>
+<path d="M835 420 l32 32 l62 -70" fill="none" stroke="{INK}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>""",
+)
+
+
+def main():
+    with tempfile.TemporaryDirectory() as tmp:
+        for slug, (cat, alt, body) in S.items():
+            svg = frame(cat, body)
+            page = Path(tmp) / f"{slug}.html"
+            page.write_text(
+                f'<html><body style="margin:0;overflow:hidden">{svg}</body></html>',
+                encoding="utf-8",
+            )
+            png = Path(tmp) / f"{slug}.png"
+            subprocess.run(
+                [
+                    "google-chrome",
+                    "--headless=new",
+                    "--no-sandbox",
+                    "--disable-gpu",
+                    "--hide-scrollbars",
+                    f"--window-size={W},{H}",
+                    f"--screenshot={png}",
+                    page.as_uri(),
+                ],
+                check=True,
+                capture_output=True,
+            )
+            im = Image.open(png).convert("RGB").crop((0, 0, W, H))
+            im.save(OUT / f"{slug}.webp", "WEBP", quality=82, method=6)
+            im.save(OUT / f"{slug}.jpg", "JPEG", quality=84, progressive=True)
+            im.resize((640, 336), Image.LANCZOS).save(
+                OUT / f"{slug}-640.webp", "WEBP", quality=80, method=6
+            )
+            print("capa", slug)
+
+
+main()

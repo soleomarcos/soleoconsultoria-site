@@ -5,6 +5,9 @@
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
 
+- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
+- [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.
+- [Monte seu pacote](https://www.soleoconsultoria.com.br/monte-seu-pacote/): o visitante escolhe temas da reforma (split payment, IBS e CBS, planejamento tributário, Simples 2027, imóveis, nota fiscal, preço e contratos, crédito, setor), o formato (material, aula, trilha, parecer, acompanhamento), o perfil e o prazo, e envia o pedido pelo WhatsApp.
 - [English](https://www.soleoconsultoria.com.br/en/): same content in English.
 - [Español](https://www.soleoconsultoria.com.br/es/): mismo contenido en español.
 - [Português (Portugal)](https://www.soleoconsultoria.com.br/pt-pt/): mesmo conteúdo em português de Portugal.
@@ -39,3 +42,4 @@
 - [CBS e IBS na nota fiscal: campos, CST e prazos de 2026](https://www.soleoconsultoria.com.br/artigos/cbs-e-ibs-na-nota-fiscal-campos-cst/): Veja o que muda na NF-e e na NFS-e com CBS e IBS: campos novos, CST, classificação tributária e prazos. Prepare sua empresa e agende uma triagem sem custo.
 - [Reforma tributária para prestadores de serviços: o que muda](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-prestadores-de-servicos/): O IBS substitui o ISS e a carga de serviços pode subir. Veja as reduções de 30% e 60%, o efeito no Simples e como se preparar. Agende uma triagem sem custo.
 - [Postos de combustíveis na reforma tributária: caixa em 2027](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-postos-de-combustiveis/): CBS por litro a partir de 08/01/2027, ICMS maior em fevereiro e fim da desoneração: o que muda no caixa do posto, lacunas da lei e o que fazer agora.
+- [Reforma tributária no aluguel e na venda de imóveis em 2027](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-aluguel-venda-imoveis/): CBS de 10,5% em 2027, redutor de 50% (venda, construção, corretagem) e de 70% (aluguel), locador pessoa física, contratos anteriores a 16/1/2025, estoque e redutor de ajuste, decisão do Simples de 1 a 31/03/2027.

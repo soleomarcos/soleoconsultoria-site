@@ -1,0 +1,68 @@
+palavra,tema,volume_mes,cpc_brl,concorrencia_paga,dificuldade_seo,intencao
+reforma tributária,Fundamentos,90500,1.87,0.24,58,informacional
+reforma tributária 2026,Fundamentos,22200,2.55,0.56,29,informacional
+reforma tributária 2027,Fundamentos,3600,1.87,0.33,20,informacional
+reforma tributária 2026 o que muda,Fundamentos,2900,2.5,0.59,55,informacional
+nova reforma tributária,Fundamentos,2900,1.65,0.45,45,informacional
+lei da reforma tributária,Fundamentos,2900,4.31,0.08,53,informacional
+o que é reforma tributária,Fundamentos,2400,2.21,0.29,50,informacional
+portal da reforma tributária,Fundamentos,4400,1.93,0.17,47,navegacional
+ibs e cbs,"IBS, CBS e alíquotas",22200,1.93,0.44,20,informacional
+o que é ibs e cbs,"IBS, CBS e alíquotas",4400,1.7,0.45,26,informacional
+ibs e cbs 2026,"IBS, CBS e alíquotas",3600,2.27,0.46,30,informacional
+ibs e cbs o que é,"IBS, CBS e alíquotas",2900,1.7,0.41,18,informacional
+aliquota ibs e cbs,"IBS, CBS e alíquotas",2400,3.92,0.13,31,informacional; transacional
+alíquota cbs 2027,"IBS, CBS e alíquotas",210,0.97,0.05,18,informacional; comercial
+split payment,Split payment e caixa,40500,1.25,0.16,18,informacional
+o que é split payment,Split payment e caixa,6600,1.25,0.16,20,informacional
+split payment brasil,Split payment e caixa,6600,1.65,0.16,23,informacional
+split payment reforma tributária,Split payment e caixa,4400,2.5,0.2,26,informacional
+split payment o que é,Split payment e caixa,2400,0.74,0.13,27,informacional
+reforma tributária simples nacional,Simples Nacional e opção de 2027,1900,3.07,0.41,38,informacional
+prazo para opção do simples nacional 2027,Simples Nacional e opção de 2027,390,7.84,0.06,42,transacional
+simples nacional 2027,Simples Nacional e opção de 2027,260,3.75,0.07,25,transacional
+opção pelo simples nacional 2027,Simples Nacional e opção de 2027,260,8.86,0.03,28,transacional
+tabela simples nacional 2027,Simples Nacional e opção de 2027,260,9.37,0.02,11,informacional
+reforma tributária simples nacional 2026,Simples Nacional e opção de 2027,260,2.04,0.29,32,comercial; informacional
+opção simples nacional 2027,Simples Nacional e opção de 2027,170,0.85,0.07,32,transacional
+cst ibs cbs,"Nota fiscal, CST e cClassTrib",880,1.87,0.05,16,informacional
+tabela cst ibs cbs,"Nota fiscal, CST e cClassTrib",480,3.63,0.05,12,navegacional; informacional
+tabela cst ibs cbs excel,"Nota fiscal, CST e cClassTrib",170,3.86,0.13,13,navegacional
+cst ibs cbs e cclasstrib,"Nota fiscal, CST e cClassTrib",70,1.05,0.1,9,informacional
+reforma tributária aluguel,Imóveis e aluguel,1300,1.19,0.16,16,informacional
+reforma tributária aluguel pessoa física,Imóveis e aluguel,320,4.09,0.11,20,transacional
+reforma tributária aluguel de imóveis,Imóveis e aluguel,260,1.14,0.33,16,informacional
+reforma tributária aluguel pessoa jurídica,Imóveis e aluguel,210,4.26,0.27,17,comercial
+reforma tributária aluguel 2026,Imóveis e aluguel,170,2.16,0.2,13,comercial; informacional
+reforma tributária imobiliária,Imóveis e aluguel,90,2.92,0.29,22,sem dado
+reforma tributária holding,Imóveis e aluguel,40,1.19,0.19,19,sem dado
+reforma tributária construção civil,Construção civil,140,8.06,0.21,15,informacional
+curso reforma tributária,Cursos e aulas,4400,6.25,0.77,32,informacional
+curso reforma tributária receita federal,Cursos e aulas,1300,5.05,0.45,39,informacional; comercial
+curso reforma tributária gratuito,Cursos e aulas,720,2.16,0.44,22,informacional
+curso reforma tributária 2026,Cursos e aulas,720,5.85,0.8,20,comercial
+curso reforma tributária cfc,Cursos e aulas,480,4.71,0.17,26,comercial
+curso reforma tributária 2026 gratuito,Cursos e aulas,320,2.27,0.47,24,comercial
+curso reforma tributária presencial,Cursos e aulas,260,4.66,0.68,18,informacional
+curso reforma tributária online,Cursos e aulas,210,6.08,0.75,29,informacional
+curso reforma tributária para contadores,Cursos e aulas,70,3.92,0.86,31,sem dado
+webinar reforma tributária,Cursos e aulas,90,3.24,0.66,33,sem dado
+aula reforma tributária,Cursos e aulas,40,2.64,0.54,30,sem dado
+planejamento tributário,Planejamento tributário,2400,7.95,0.42,29,informacional
+o que planejamento tributário,Planejamento tributário,480,0.28,0.24,29,informacional; comercial
+planejamento tributário curso,Planejamento tributário,320,6.05,0.83,38,comercial; informacional
+curso planejamento tributário,Planejamento tributário,260,8.8,0.82,16,informacional
+planilha planejamento tributário,Planejamento tributário,140,5.11,1.0,14,comercial
+consultoria tributária,Consultoria (intenção de contratar),880,25.78,0.44,34,comercial
+consultoria tributária e fiscal,Consultoria (intenção de contratar),140,19.64,0.65,25,sem dado
+consultoria reforma tributária,Consultoria (intenção de contratar),90,13.85,0.69,34,comercial; navegacional
+empresa de consultoria tributária,Consultoria (intenção de contratar),50,7.75,0.99,35,sem dado
+cronograma reforma tributária,Cronograma e prazos,1000,4.43,0.1,29,informacional
+cronograma reforma tributária 2026,Cronograma e prazos,210,3.12,0.17,30,informacional
+reforma tributária contabilidade,Contadores e escritórios,110,7.44,0.08,16,sem dado
+reforma tributária agronegócio,Outros setores,140,2.67,1.0,19,informacional
+reforma tributária transporte de cargas,Outros setores,70,2.44,0.28,14,sem dado
+reforma tributária advogados,Outros setores,50,3.04,0.56,30,sem dado
+reforma tributária indústria,Outros setores,40,2.78,0.4,26,sem dado
+reforma tributária restaurantes,Outros setores,20,3.18,0.17,19,sem dado
+precificação reforma tributária,Preço e contratos,50,5.37,0.62,32,sem dado

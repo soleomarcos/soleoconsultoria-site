@@ -72,6 +72,17 @@ S["servicos-pacotes"] = (
 )
 
 
+S["reforma-tributaria-por-setor"] = (
+    "rt",
+    "Ranking em barras dos setores mais afetados, com selo de 100",
+    f"""
+<g filter="url(#sh)"><rect x="230" y="140" width="600" height="380" rx="16" fill="url(#cream)"/>
+{''.join(f'<rect x="270" y="{175 + i*48}" width="{500 - i*62}" height="30" rx="6" fill="{GOLD if i < 3 else INK}" opacity="{1 if i < 3 else 0.35}"/>' for i in range(7))}
+</g>
+{coin(930, 250, 110, "100")}""",
+)
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         for slug, (cat, alt, body) in S.items():

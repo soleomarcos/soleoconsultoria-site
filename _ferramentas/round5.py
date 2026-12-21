@@ -120,7 +120,7 @@ EXTRA_CSS = """<style id="r5">
 .ev h3{margin:0 0 4px;font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:23px;line-height:1.3}
 .ev .serie{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0f5e5a;margin:0 0 6px}
 .ev .quando{font-weight:600;margin:4px 0}.ev ul{padding-left:20px;margin:8px 0 14px}
-.ev.past{opacity:.85}.ev.past .dt{background:#4b5563}
+.ev.past{border-style:dashed}.ev.past .dt{background:#4b5563}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#dcf1ec;color:#0f3b3d;margin-left:6px;vertical-align:middle}
 @media(max-width:560px){.ev{grid-template-columns:1fr}.ev .dt{display:flex;gap:10px;align-items:baseline;justify-content:center}.ev .dt b{font-size:28px}}
 </style>"""
@@ -514,7 +514,7 @@ PACOTES = [
 
 def page_servicos():
     url = f"{SITE}/servicos/"
-    title = "Consultoria em Reforma Tributária: serviços e pacotes | Soléo"
+    title = "Consultoria em Reforma Tributária: serviços | Soléo"
     desc = "Serviços de consultoria em Reforma Tributária: projeto para imobiliárias e construtoras, retaguarda para contadores, aulas, pareceres e contratos. 100% online."
     faq = [
         (

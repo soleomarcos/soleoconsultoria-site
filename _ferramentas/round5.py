@@ -563,7 +563,7 @@ def page_servicos():
         {
             "@type": "ProfessionalService",
             "telephone": "+55-43-99156-0185",
-            "email": "marcos@soleoconsultoria.com.br",
+            "email": "atendimento@soleoconsultoria.com.br",
             "areaServed": "BR",
             "image": f"{SITE}/og-selo.jpg",
             "hasOfferCatalog": catalog,
@@ -1058,7 +1058,7 @@ def page_pacote():
         f'<a class="btn" id="enviar" href="{wa("Olá, Soléo! Quero montar um pacote de estudos sobre a Reforma Tributária.")}" target="_blank" rel="noopener">Enviar meu pacote pelo WhatsApp</a>'
         '<button type="button" class="btn2" id="copiar">Copiar resumo</button></div>'
         "</form>"
-        f'<p class="note">Prefere e-mail? Copie o resumo e envie para <a href="mailto:marcos@soleoconsultoria.com.br">marcos@soleoconsultoria.com.br</a>. Nada é gravado nesta página: o resumo só sai quando você envia.</p>'
+        f'<p class="note">Prefere e-mail? Copie o resumo e envie para <a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a>. Nada é gravado nesta página: o resumo só sai quando você envia.</p>'
         "<h2>Como funciona</h2><ol><li>Você monta o pacote e envia pelo WhatsApp.</li><li>Conversamos 30 minutos sobre a empresa e a equipe.</li>"
         "<li>Você recebe a proposta por escrito, com conteúdo, datas e valor.</li><li>O material ou a aula é feito com exemplos do seu setor.</li></ol>"
         + faq_html(faq)

@@ -14,7 +14,7 @@ var CFG = {
   FEED_URL: 'https://www.soleoconsultoria.com.br/boletim/feed.json',
   SITE: 'https://www.soleoconsultoria.com.br',
   NOME_REMETENTE: 'Soléo Consultoria Empresarial',
-  RESPONDER_PARA: 'marcos@soleoconsultoria.com.br',
+  RESPONDER_PARA: 'atendimento@soleoconsultoria.com.br',
   AVISAR: 'marcos@soleoconsultoria.com.br',
   TZ: 'America/Sao_Paulo',
   JANELA_INICIO: 6,

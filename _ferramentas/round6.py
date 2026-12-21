@@ -948,6 +948,39 @@ def patch_perf_homes():
     print("homes: desempenho ok")
 
 
+ADS_CSS = ('<style id="r6-ads">ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}'
+           '.ad:has(ins[data-ad-status="unfilled"]){display:none}</style>')
+SLOT_EXTRA = {  # páginas de conteúdo sem bloco manual: um bloco no fim do conteúdo
+    "glossario-reforma-tributaria/index.html", "simulador-cbs-ibs/index.html", "en/cbs-ibs-simulator/index.html",
+    "es/simulador-cbs-ibs/index.html", "artigos/index.html", "boletim/index.html", "exemplo-de-parecer/index.html",
+}
+
+
+def patch_ads():
+    """AdSense em todas as páginas de conteúdo: script da conta no <head> (anúncios automáticos e revisão do site),
+    bloco manual nas páginas de conteúdo que não tinham, e bloco vazio some quando não há anúncio."""
+    k = 0
+    for f in ROOT.rglob("*.html"):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel.startswith(("_", ".git", "boletim/email/")) or rel == "404.html":
+            continue
+        t = f.read_text(encoding="utf-8")
+        if "google-adsense-account" not in t:
+            continue
+        if "adsbygoogle.js" not in t:
+            t = re.sub(r"(<meta name=\"google-adsense-account\"[^>]*>)", lambda m: m.group(1) + r5.ADS_LIB, t, count=1)
+        t = re.sub(r'<style id="r6-ads">.*?</style>', "", t, flags=re.S)
+        t = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + ADS_CSS, t, count=1)
+        if rel in SLOT_EXTRA and "data-ad-slot" not in t:
+            i = t.find('<section class="autores"')
+            if i < 0:
+                i = t.rfind("<footer")
+            t = t[:i] + '<div class="wrap">' + r5.ad("6022356477") + "</div>" + t[i:]
+        f.write_text(t, encoding="utf-8")
+        k += 1
+    print("adsense em", k, "páginas")
+
+
 if __name__ == "__main__":
     for n in RANK:
         write(f"{HUB}/{n['slug']}/index.html", page_nicho(n))
@@ -958,4 +991,5 @@ if __name__ == "__main__":
     patch_sitemap()
     patch_llms()
     patch_perf_homes()
+    patch_ads()
     print("top 10:", [(n["pos"], n["nome"], n["indice"]) for n in RANK[:10]])

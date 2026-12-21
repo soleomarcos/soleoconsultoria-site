@@ -11,6 +11,9 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | 3 | `pages.py <repo> <pasta-capas>` | Capas e cards nos artigos e em /artigos/, og:image, cards na seção Guias das homes, contraste e toque nas internas | `<style id="cards-img">`, `<style id="gcards">` |
 | 4 | `round3.py <repo>` | Home compacta no celular (carrosséis, 4 guias), idioma dos cards EN/ES, capas no sitemap | `<style id="mob-compact">` |
 | 5 | `round4.py <repo>` | Auditoria SearchFit: titles das homes, h4→h3 no rodapé, links contextuais, links entre idiomas, ordem e lastmod do sitemap, dateModified, favicon (.ico + PNG 48/96/192, gerados de `brasao.png`) | `class="see"`, `favicon-192.png` |
+| 6 | `round5.py <repo>` | Páginas /servicos/, /aulas/ (agenda com Event), /monte-seu-pacote/ e o guia de imóveis; menu, faixa da próxima aula na home, sitemap e llms.txt. **A agenda fica na lista `AULAS`**: acrescente a aula e rode de novo | `data-r5`, `<style id="r5">` |
+| — | `covers_r5.py <pasta>` | Capas das páginas da rodada 5 (Chrome headless, sem Playwright) | — |
+| — | `aliquota_2027.py <repo>` | CBS 2027: troca a estimativa do TCU (11,3%) pela alíquota aprovada pelo Senado (10,5%, cobrada a 10,4%) em PT, EN e ES, inclusive no simulador | — |
 | — | `audit_local.py` | Auditoria de todas as páginas em 390px e 1440px: contraste AA, alvos de toque, erros de JS, imagens quebradas, rolagem lateral | — |
 
 Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
@@ -18,3 +21,6 @@ Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 ## Publicação
 - Uma sessão de publicação por vez. Antes de subir um arquivo, compare o remoto com a sua base: `git fetch origin main && git diff <base> origin/main -- <arquivo>`. Se mudou, refaça o patch em cima da versão nova.
 - Depois de publicar, confira o hash do site no ar contra o do repositório.
+
+## Base de temas
+`_dados/temas_build.py` gera `keywords.csv`, `temas.csv` e `temas.json` (Ubersuggest, Google Brasil). O ranking de oportunidade orienta a ordem dos temas em /monte-seu-pacote/ e os temas propostos em /aulas/.

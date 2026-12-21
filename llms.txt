@@ -5,6 +5,9 @@
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
 
+- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
+- [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.
+- [Monte seu pacote](https://www.soleoconsultoria.com.br/monte-seu-pacote/): o visitante escolhe temas da reforma (split payment, IBS e CBS, planejamento tributário, Simples 2027, imóveis, nota fiscal, preço e contratos, crédito, setor), o formato (material, aula, trilha, parecer, acompanhamento), o perfil e o prazo, e envia o pedido pelo WhatsApp.
 - [English](https://www.soleoconsultoria.com.br/en/): same content in English.
 - [Español](https://www.soleoconsultoria.com.br/es/): mismo contenido en español.
 - [Português (Portugal)](https://www.soleoconsultoria.com.br/pt-pt/): mesmo conteúdo em português de Portugal.
@@ -39,3 +42,107 @@
 - [CBS e IBS na nota fiscal: campos, CST e prazos de 2026](https://www.soleoconsultoria.com.br/artigos/cbs-e-ibs-na-nota-fiscal-campos-cst/): Veja o que muda na NF-e e na NFS-e com CBS e IBS: campos novos, CST, classificação tributária e prazos. Prepare sua empresa e agende uma triagem sem custo.
 - [Reforma tributária para prestadores de serviços: o que muda](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-prestadores-de-servicos/): O IBS substitui o ISS e a carga de serviços pode subir. Veja as reduções de 30% e 60%, o efeito no Simples e como se preparar. Agende uma triagem sem custo.
 - [Postos de combustíveis na reforma tributária: caixa em 2027](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-postos-de-combustiveis/): CBS por litro a partir de 08/01/2027, ICMS maior em fevereiro e fim da desoneração: o que muda no caixa do posto, lacunas da lei e o que fazer agora.
+- [Reforma tributária no aluguel e na venda de imóveis em 2027](https://www.soleoconsultoria.com.br/artigos/reforma-tributaria-aluguel-venda-imoveis/): CBS de 10,5% em 2027, redutor de 50% (venda, construção, corretagem) e de 70% (aluguel), locador pessoa física, contratos anteriores a 16/1/2025, estoque e redutor de ajuste, decisão do Simples de 1 a 31/03/2027.
+
+## Reforma Tributária por setor
+- [Os 100 negócios mais afetados pela Reforma Tributária](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/): ranking pelo Índice Soléo de impacto (carga 40%, exposição 20%, complexidade 20%, porte 20%), com dados da base CNPJ da Receita Federal (dezembro de 2026).
+- [1º Incorporadoras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/incorporadoras/): Regime específico de bens imóveis; 197.460 estabelecimentos ativos; 0% no Simples.
+- [2º Indústria de bebidas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-bebidas/): Alíquota padrão + Imposto Seletivo; 9.725 estabelecimentos ativos; 62% no Simples.
+- [3º Terceirização e fornecimento de mão de obra](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/terceirizacao-de-mao-de-obra/): Alíquota padrão; 15.315 estabelecimentos ativos; 34% no Simples.
+- [4º Compra e venda de imóveis e loteadoras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/compra-e-venda-de-imoveis-e-loteadoras/): Regime específico de bens imóveis; 102.284 estabelecimentos ativos; 7% no Simples.
+- [5º Construtoras de edifícios](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/construtoras/): Regime específico de bens imóveis; 184.398 estabelecimentos ativos; 40% no Simples.
+- [6º Vigilância e segurança privada](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/vigilancia-e-seguranca/): Alíquota padrão; 24.895 estabelecimentos ativos; 63% no Simples.
+- [7º Locação de imóveis próprios](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/locacao-de-imoveis-proprios/): Regime específico de bens imóveis; 90.088 estabelecimentos ativos; 0% no Simples.
+- [8º Limpeza, conservação e facilities](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/limpeza-e-conservacao/): Alíquota padrão; 70.488 estabelecimentos ativos; 74% no Simples.
+- [9º Holdings e participações](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/holdings/): Regime específico de bens imóveis; 304.289 estabelecimentos ativos; 0% no Simples.
+- [10º Empresas de software e SaaS](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/software-e-saas/): Alíquota padrão; 140.964 estabelecimentos ativos; 72% no Simples.
+- [11º Distribuidoras de bebidas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/distribuidoras-de-bebidas/): Alíquota padrão + Imposto Seletivo; 305.707 estabelecimentos ativos; 85% no Simples.
+- [12º Obras de infraestrutura](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/obras-de-infraestrutura/): Regime específico de bens imóveis; 39.567 estabelecimentos ativos; 39% no Simples.
+- [13º Consultorias de gestão](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/consultoria-empresarial/): Alíquota padrão; 179.621 estabelecimentos ativos; 59% no Simples.
+- [14º Consultoria e suporte em TI](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/consultoria-em-ti/): Alíquota padrão; 177.546 estabelecimentos ativos; 74% no Simples.
+- [15º Indústria automotiva e de autopeças](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-automotiva/): Alíquota padrão + Imposto Seletivo; 6.793 estabelecimentos ativos; 44% no Simples.
+- [16º Mineração e extração](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/mineracao/): Alíquota padrão + Imposto Seletivo; 16.495 estabelecimentos ativos; 52% no Simples.
+- [17º Escritórios de advocacia](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/escritorios-de-advocacia/): Redução de 30% (profissão regulamentada); 215.111 estabelecimentos ativos; 84% no Simples.
+- [18º Representantes comerciais](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/representantes-comerciais/): Alíquota padrão; 151.830 estabelecimentos ativos; 61% no Simples.
+- [19º Call center e teleatendimento](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/call-center/): Alíquota padrão; 5.618 estabelecimentos ativos; 56% no Simples.
+- [20º Escritórios de engenharia](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/engenharia/): Redução de 30% (profissão regulamentada); 181.726 estabelecimentos ativos; 69% no Simples.
+- [21º Escritórios de contabilidade](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/escritorios-de-contabilidade/): Redução de 30% (profissão regulamentada); 115.132 estabelecimentos ativos; 81% no Simples.
+- [22º Produtores rurais com CNPJ](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/produtores-rurais-pj/): Agro: redução de 60%, produtor não contribuinte e crédito presumido; 466.924 estabelecimentos ativos; 3% no Simples.
+- [23º Administradoras de imóveis e condomínios](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/administradoras-de-imoveis-e-condominios/): Regime específico de bens imóveis; 387.954 estabelecimentos ativos; 6% no Simples.
+- [24º Laudos, testes e certificações técnicas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/servicos-de-engenharia-ambiental-e-laudos/): Redução de 30% (profissão regulamentada); 100.132 estabelecimentos ativos; 63% no Simples.
+- [25º Cartórios e serventias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cartorios/): Alíquota padrão; 16.556 estabelecimentos ativos; 0% no Simples.
+- [26º Agências de marketing e publicidade](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/marketing-e-publicidade/): Alíquota padrão; 959.283 estabelecimentos ativos; 89% no Simples.
+- [27º Seguradoras e previdência](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/seguradoras/): Regime específico de serviços financeiros; 3.078 estabelecimentos ativos; 0% no Simples.
+- [28º Importadoras e trading companies](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/comercio-exterior/): Alíquota padrão; 23.232 estabelecimentos ativos; 50% no Simples.
+- [29º Factorings e securitizadoras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/factoring-e-securitizadoras/): Regime específico de serviços financeiros; 11.511 estabelecimentos ativos; 0% no Simples.
+- [30º Indústria química e de cosméticos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-quimica-e-cosmeticos/): Redução de 60% só para parte do mix; 9.873 estabelecimentos ativos; 45% no Simples.
+- [31º Revendas de veículos usados](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/comercio-de-veiculos-usados/): Alíquota padrão + Imposto Seletivo; 55.924 estabelecimentos ativos; 28% no Simples.
+- [32º Operadoras de planos de saúde](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/planos-de-saude/): Regime específico de planos de saúde; 2.861 estabelecimentos ativos; 16% no Simples.
+- [33º Transportadoras de cargas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/transporte-de-cargas/): Alíquota padrão; 1.067.859 estabelecimentos ativos; 85% no Simples.
+- [34º Cursos livres, treinamentos e cursos online](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cursos-livres-e-treinamentos/): Alíquota padrão; 795.670 estabelecimentos ativos; 91% no Simples.
+- [35º Hospitais](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/hospitais/): Redução de 60%; 80.236 estabelecimentos ativos; 47% no Simples.
+- [36º Cooperativas e cerealistas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cooperativas-agro/): Agro: redução de 60%, produtor não contribuinte e crédito presumido; 12.816 estabelecimentos ativos; 44% no Simples.
+- [37º Atacadistas e distribuidores em geral](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/atacado-em-geral/): Alíquota padrão; 49.575 estabelecimentos ativos; 51% no Simples.
+- [38º Correspondentes bancários e instituições de pagamento](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/correspondentes-e-fintechs/): Regime específico de serviços financeiros; 30.397 estabelecimentos ativos; 62% no Simples.
+- [39º Coworking e escritórios compartilhados](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/coworking-e-escritorios/): Regime específico de bens imóveis; 352.425 estabelecimentos ativos; 79% no Simples.
+- [40º Supermercados e hipermercados](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/supermercados/): Alíquota zero em parte do mix; 58.668 estabelecimentos ativos; 37% no Simples.
+- [41º Atacadistas e distribuidores de alimentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/atacado-de-alimentos/): Alíquota zero em parte do mix; 39.717 estabelecimentos ativos; 38% no Simples.
+- [42º Geração e comercialização de energia](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/energia-eletrica-e-gas/): Alíquota padrão; 19.698 estabelecimentos ativos; 0% no Simples.
+- [43º Imobiliárias e corretores](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/imobiliarias-e-corretores/): Regime específico de bens imóveis; 125.120 estabelecimentos ativos; 76% no Simples.
+- [44º Serviços administrativos, tradução e apoio](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/traducao-e-servicos-administrativos/): Alíquota padrão; 81.692 estabelecimentos ativos; 78% no Simples.
+- [45º Postos de combustíveis](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/postos-de-combustiveis/): Regime de combustíveis (monofásico); 60.933 estabelecimentos ativos; 3% no Simples.
+- [46º Locadoras de veículos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/locadoras-de-veiculos/): Alíquota padrão; 49.320 estabelecimentos ativos; 70% no Simples.
+- [47º Escritórios de arquitetura](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/arquitetura/): Redução de 30% (profissão regulamentada); 45.892 estabelecimentos ativos; 78% no Simples.
+- [48º Cozinhas industriais e fornecimento de refeições](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/fornecimento-de-refeicoes/): Regime específico com redução de 40%; 461.293 estabelecimentos ativos; 89% no Simples.
+- [49º Distribuidoras de medicamentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/distribuidoras-de-medicamentos/): Redução de 60% só para parte do mix; 7.496 estabelecimentos ativos; 33% no Simples.
+- [50º Saneamento, coleta e tratamento de resíduos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/saneamento-e-residuos/): Alíquota padrão; 40.376 estabelecimentos ativos; 72% no Simples.
+- [51º Indústria farmacêutica](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-farmaceutica/): Redução de 60% só para parte do mix; 750 estabelecimentos ativos; 17% no Simples.
+- [52º Clínicas médicas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/clinicas-medicas/): Redução de 60%; 304.010 estabelecimentos ativos; 57% no Simples.
+- [53º Concessionárias e revendas de veículos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/concessionarias-de-veiculos/): Alíquota padrão + Imposto Seletivo; 106.657 estabelecimentos ativos; 76% no Simples.
+- [54º Organização de eventos e feiras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/eventos-e-feiras/): Redução de 60% só para parte do mix; 289.086 estabelecimentos ativos; 87% no Simples.
+- [55º Bares e casas de bebidas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/bares/): Regime específico com redução de 40%; 200.785 estabelecimentos ativos; 86% no Simples.
+- [56º Clínicas de estética](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/clinicas-de-estetica/): Alíquota padrão; 383.822 estabelecimentos ativos; 90% no Simples.
+- [57º Restaurantes](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/restaurantes/): Regime específico com redução de 40%; 406.988 estabelecimentos ativos; 78% no Simples.
+- [58º Autopeças](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/autopecas/): Alíquota padrão; 248.566 estabelecimentos ativos; 76% no Simples.
+- [59º Corretoras de seguros](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/corretoras-de-seguros/): Regime específico de serviços financeiros; 74.707 estabelecimentos ativos; 77% no Simples.
+- [60º Hotéis](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/hoteis/): Regime específico com redução de 40%; 43.216 estabelecimentos ativos; 70% no Simples.
+- [61º Laboratórios e centros de diagnóstico](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/laboratorios-e-diagnostico/): Redução de 60%; 47.519 estabelecimentos ativos; 50% no Simples.
+- [62º Confecções](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/confeccoes/): Alíquota padrão; 316.269 estabelecimentos ativos; 86% no Simples.
+- [63º Agências de viagem](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/agencias-de-viagem/): Regime específico com redução de 40%; 99.378 estabelecimentos ativos; 87% no Simples.
+- [64º Logística e armazéns gerais](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/logistica-e-armazenagem/): Alíquota padrão; 85.349 estabelecimentos ativos; 84% no Simples.
+- [65º Escolas de idiomas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cursos-de-idiomas/): Alíquota padrão; 37.295 estabelecimentos ativos; 89% no Simples.
+- [66º Instalações elétricas e energia solar](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/energia-solar/): Alíquota padrão; 338.590 estabelecimentos ativos; 87% no Simples.
+- [67º Frigoríficos e abatedouros](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/frigorificos/): Alíquota zero em parte do mix; 12.868 estabelecimentos ativos; 57% no Simples.
+- [68º Escolas particulares (ensino fundamental e médio)](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/escolas-particulares/): Redução de 60%; 34.130 estabelecimentos ativos; 34% no Simples.
+- [69º Instalações hidráulicas, acabamentos e reformas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/instalacoes-e-reformas/): Regime específico de bens imóveis; 1.031.062 estabelecimentos ativos; 88% no Simples.
+- [70º Salões de beleza e barbearias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/saloes-de-beleza/): Alíquota padrão; 964.707 estabelecimentos ativos; 90% no Simples.
+- [71º Despachantes e serviços de documentação](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/despachantes/): Alíquota padrão; 717.586 estabelecimentos ativos; 93% no Simples.
+- [72º Lojas de material de construção](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/material-de-construcao/): Alíquota padrão; 375.361 estabelecimentos ativos; 77% no Simples.
+- [73º Fabricantes de máquinas e equipamentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/maquinas-e-equipamentos/): Alíquota padrão; 13.336 estabelecimentos ativos; 45% no Simples.
+- [74º Operadoras de telecomunicações e TV por assinatura](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/telecomunicacoes/): Alíquota padrão; 4.583 estabelecimentos ativos; 40% no Simples.
+- [75º Gráficas e editoras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/editoras-e-graficas/): Alíquota padrão; 129.403 estabelecimentos ativos; 86% no Simples.
+- [76º Clubes e associações esportivas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/clubes-e-associacoes-esportivas/): Redução de 60%; 46.192 estabelecimentos ativos; 24% no Simples.
+- [77º Fretamento e transporte escolar](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/fretamento-e-transporte-escolar/): Alíquota padrão; 105.403 estabelecimentos ativos; 83% no Simples.
+- [78º Provedores de internet](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/provedores-de-internet/): Alíquota padrão; 32.137 estabelecimentos ativos; 73% no Simples.
+- [79º Produtoras audiovisuais](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/produtoras-audiovisuais/): Redução de 60% só para parte do mix; 172.101 estabelecimentos ativos; 92% no Simples.
+- [80º Metalurgia e produtos de metal](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/metalurgia/): Alíquota padrão; 243.898 estabelecimentos ativos; 85% no Simples.
+- [81º Lojas virtuais e marketplaces](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/e-commerce/): Alíquota padrão; 247.437 estabelecimentos ativos; 83% no Simples.
+- [82º Faculdades e ensino superior](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/ensino-superior/): Redução de 60%; 13.130 estabelecimentos ativos; 39% no Simples.
+- [83º Oficinas mecânicas e funilarias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/oficinas-mecanicas/): Alíquota padrão; 597.986 estabelecimentos ativos; 87% no Simples.
+- [84º Indústria de alimentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-alimentos/): Redução de 60% só para parte do mix; 58.896 estabelecimentos ativos; 84% no Simples.
+- [85º Motofrete e entregas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/motofrete-e-entregas/): Alíquota padrão; 701.393 estabelecimentos ativos; 94% no Simples.
+- [86º Cerâmica, cimento e artefatos de concreto](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-cimento-e-ceramica/): Alíquota padrão; 24.295 estabelecimentos ativos; 72% no Simples.
+- [87º Comércio de artigos médicos e ortopédicos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/artigos-medicos-e-ortopedicos/): Redução de 60% só para parte do mix; 35.493 estabelecimentos ativos; 68% no Simples.
+- [88º Lavanderias e tinturarias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/lavanderias/): Alíquota padrão; 31.382 estabelecimentos ativos; 87% no Simples.
+- [89º Operadores turísticos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/operadores-turisticos/): Regime específico com redução de 40%; 17.579 estabelecimentos ativos; 90% no Simples.
+- [90º Academias e estúdios de atividade física](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/academias/): Alíquota padrão; 85.990 estabelecimentos ativos; 83% no Simples.
+- [91º Lanchonetes, cafés e sorveterias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/lanchonetes/): Regime específico com redução de 40%; 487.355 estabelecimentos ativos; 85% no Simples.
+- [92º Pesca e aquicultura](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/aquicultura-e-pesca/): Agro: redução de 60%, produtor não contribuinte e crédito presumido; 6.740 estabelecimentos ativos; 20% no Simples.
+- [93º Lojas de eletrodomésticos e eletrônicos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/eletroeletronicos/): Alíquota padrão; 232.802 estabelecimentos ativos; 83% no Simples.
+- [94º Farmácias e drogarias](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/farmacias/): Redução de 60% só para parte do mix; 121.439 estabelecimentos ativos; 67% no Simples.
+- [95º Indústria de plásticos e embalagens](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-plasticos/): Alíquota padrão; 35.564 estabelecimentos ativos; 75% no Simples.
+- [96º Autoescolas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/autoescolas/): Alíquota padrão; 14.473 estabelecimentos ativos; 71% no Simples.
+- [97º Laticínios](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/laticinios/): Alíquota zero em parte do mix; 15.742 estabelecimentos ativos; 66% no Simples.
+- [98º Indústria de calçados](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-calcados/): Alíquota padrão; 25.053 estabelecimentos ativos; 81% no Simples.
+- [99º Creches e educação infantil](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/educacao-infantil/): Redução de 60%; 41.744 estabelecimentos ativos; 51% no Simples.
+- [100º Estacionamentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/estacionamentos/): Alíquota padrão; 35.723 estabelecimentos ativos; 81% no Simples.

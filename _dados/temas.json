@@ -1,0 +1,778 @@
+{
+ "fonte": "Ubersuggest, Google Brasil, pt, consulta de 21/12/2026",
+ "temas": [
+  {
+   "tema": "Consultoria (intenção de contratar)",
+   "palavras": 4,
+   "volume_mes": 1160,
+   "cpc_medio_brl": 23.34,
+   "dificuldade_media": 33.0,
+   "pct_intencao_comercial": 84,
+   "valor_trafego_brl_mes": 27070,
+   "oportunidade": 22.7,
+   "cobertura_site": "novo nesta rodada",
+   "pagina": "/servicos/"
+  },
+  {
+   "tema": "Construção civil",
+   "palavras": 1,
+   "volume_mes": 140,
+   "cpc_medio_brl": 8.06,
+   "dificuldade_media": 15.0,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 1128,
+   "oportunidade": 13.1,
+   "cobertura_site": "novo nesta rodada",
+   "pagina": "/artigos/reforma-tributaria-aluguel-venda-imoveis/"
+  },
+  {
+   "tema": "Contadores e escritórios",
+   "palavras": 1,
+   "volume_mes": 110,
+   "cpc_medio_brl": 7.44,
+   "dificuldade_media": 16.0,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 818,
+   "oportunidade": 11.0,
+   "cobertura_site": "novo nesta rodada",
+   "pagina": "/servicos/#contadores"
+  },
+  {
+   "tema": "Planejamento tributário",
+   "palavras": 5,
+   "volume_mes": 3600,
+   "cpc_medio_brl": 6.71,
+   "dificuldade_media": 28.3,
+   "pct_intencao_comercial": 26,
+   "valor_trafego_brl_mes": 24154,
+   "oportunidade": 9.7,
+   "cobertura_site": "lacuna",
+   "pagina": ""
+  },
+  {
+   "tema": "Cursos e aulas",
+   "palavras": 11,
+   "volume_mes": 8610,
+   "cpc_medio_brl": 5.34,
+   "dificuldade_media": 30.1,
+   "pct_intencao_comercial": 33,
+   "valor_trafego_brl_mes": 45979,
+   "oportunidade": 8.3,
+   "cobertura_site": "novo nesta rodada",
+   "pagina": "/aulas/"
+  },
+  {
+   "tema": "Nota fiscal, CST e cClassTrib",
+   "palavras": 4,
+   "volume_mes": 1600,
+   "cpc_medio_brl": 2.57,
+   "dificuldade_media": 14.2,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 4118,
+   "oportunidade": 8.1,
+   "cobertura_site": "parcial",
+   "pagina": "/artigos/cbs-e-ibs-na-nota-fiscal-campos-cst/"
+  },
+  {
+   "tema": "IBS, CBS e alíquotas",
+   "palavras": 6,
+   "volume_mes": 35710,
+   "cpc_medio_brl": 2.05,
+   "dificuldade_media": 22.3,
+   "pct_intencao_comercial": 7,
+   "valor_trafego_brl_mes": 73040,
+   "oportunidade": 6.2,
+   "cobertura_site": "coberto",
+   "pagina": "/artigos/cbs-e-ibs-o-que-sao-e-diferencas/"
+  },
+  {
+   "tema": "Imóveis e aluguel",
+   "palavras": 7,
+   "volume_mes": 2390,
+   "cpc_medio_brl": 1.98,
+   "dificuldade_media": 16.7,
+   "pct_intencao_comercial": 29,
+   "valor_trafego_brl_mes": 4724,
+   "oportunidade": 6.0,
+   "cobertura_site": "novo nesta rodada",
+   "pagina": "/artigos/reforma-tributaria-aluguel-venda-imoveis/"
+  },
+  {
+   "tema": "Split payment e caixa",
+   "palavras": 5,
+   "volume_mes": 60500,
+   "cpc_medio_brl": 1.36,
+   "dificuldade_media": 19.7,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 82541,
+   "oportunidade": 5.7,
+   "cobertura_site": "coberto",
+   "pagina": "/artigos/split-payment-reforma-tributaria-quando-comeca/"
+  },
+  {
+   "tema": "Simples Nacional e opção de 2027",
+   "palavras": 7,
+   "volume_mes": 3500,
+   "cpc_medio_brl": 4.37,
+   "dificuldade_media": 34.0,
+   "pct_intencao_comercial": 38,
+   "valor_trafego_brl_mes": 15280,
+   "oportunidade": 5.6,
+   "cobertura_site": "parcial",
+   "pagina": "/artigos/reforma-tributaria-simples-nacional-o-que-muda/"
+  },
+  {
+   "tema": "Cronograma e prazos",
+   "palavras": 2,
+   "volume_mes": 1210,
+   "cpc_medio_brl": 4.2,
+   "dificuldade_media": 29.2,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 5085,
+   "oportunidade": 5.5,
+   "cobertura_site": "coberto",
+   "pagina": "/artigos/cronograma-reforma-tributaria-2026-2033/"
+  },
+  {
+   "tema": "Outros setores",
+   "palavras": 5,
+   "volume_mes": 320,
+   "cpc_medio_brl": 2.72,
+   "dificuldade_media": 20.5,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 871,
+   "oportunidade": 4.6,
+   "cobertura_site": "parcial",
+   "pagina": "/artigos/reforma-tributaria-postos-de-combustiveis/"
+  },
+  {
+   "tema": "Preço e contratos",
+   "palavras": 1,
+   "volume_mes": 50,
+   "cpc_medio_brl": 5.37,
+   "dificuldade_media": 32.0,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 268,
+   "oportunidade": 3.5,
+   "cobertura_site": "coberto",
+   "pagina": "/artigos/como-precificar-com-cbs-e-ibs/"
+  },
+  {
+   "tema": "Fundamentos",
+   "palavras": 8,
+   "volume_mes": 131800,
+   "cpc_medio_brl": 2.06,
+   "dificuldade_media": 51.1,
+   "pct_intencao_comercial": 0,
+   "valor_trafego_brl_mes": 270907,
+   "oportunidade": 3.1,
+   "cobertura_site": "parcial",
+   "pagina": "/artigos/cronograma-reforma-tributaria-2026-2033/"
+  }
+ ],
+ "palavras": [
+  {
+   "palavra": "reforma tributária",
+   "tema": "Fundamentos",
+   "volume_mes": 90500,
+   "cpc_brl": 1.87,
+   "concorrencia_paga": 0.24,
+   "dificuldade_seo": 58,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária 2026",
+   "tema": "Fundamentos",
+   "volume_mes": 22200,
+   "cpc_brl": 2.55,
+   "concorrencia_paga": 0.56,
+   "dificuldade_seo": 29,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária 2027",
+   "tema": "Fundamentos",
+   "volume_mes": 3600,
+   "cpc_brl": 1.87,
+   "concorrencia_paga": 0.33,
+   "dificuldade_seo": 20,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária 2026 o que muda",
+   "tema": "Fundamentos",
+   "volume_mes": 2900,
+   "cpc_brl": 2.5,
+   "concorrencia_paga": 0.59,
+   "dificuldade_seo": 55,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "nova reforma tributária",
+   "tema": "Fundamentos",
+   "volume_mes": 2900,
+   "cpc_brl": 1.65,
+   "concorrencia_paga": 0.45,
+   "dificuldade_seo": 45,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "lei da reforma tributária",
+   "tema": "Fundamentos",
+   "volume_mes": 2900,
+   "cpc_brl": 4.31,
+   "concorrencia_paga": 0.08,
+   "dificuldade_seo": 53,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "o que é reforma tributária",
+   "tema": "Fundamentos",
+   "volume_mes": 2400,
+   "cpc_brl": 2.21,
+   "concorrencia_paga": 0.29,
+   "dificuldade_seo": 50,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "portal da reforma tributária",
+   "tema": "Fundamentos",
+   "volume_mes": 4400,
+   "cpc_brl": 1.93,
+   "concorrencia_paga": 0.17,
+   "dificuldade_seo": 47,
+   "intencao": "navegacional"
+  },
+  {
+   "palavra": "ibs e cbs",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 22200,
+   "cpc_brl": 1.93,
+   "concorrencia_paga": 0.44,
+   "dificuldade_seo": 20,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "o que é ibs e cbs",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 4400,
+   "cpc_brl": 1.7,
+   "concorrencia_paga": 0.45,
+   "dificuldade_seo": 26,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "ibs e cbs 2026",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 3600,
+   "cpc_brl": 2.27,
+   "concorrencia_paga": 0.46,
+   "dificuldade_seo": 30,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "ibs e cbs o que é",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 2900,
+   "cpc_brl": 1.7,
+   "concorrencia_paga": 0.41,
+   "dificuldade_seo": 18,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "aliquota ibs e cbs",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 2400,
+   "cpc_brl": 3.92,
+   "concorrencia_paga": 0.13,
+   "dificuldade_seo": 31,
+   "intencao": "informacional; transacional"
+  },
+  {
+   "palavra": "alíquota cbs 2027",
+   "tema": "IBS, CBS e alíquotas",
+   "volume_mes": 210,
+   "cpc_brl": 0.97,
+   "concorrencia_paga": 0.05,
+   "dificuldade_seo": 18,
+   "intencao": "informacional; comercial"
+  },
+  {
+   "palavra": "split payment",
+   "tema": "Split payment e caixa",
+   "volume_mes": 40500,
+   "cpc_brl": 1.25,
+   "concorrencia_paga": 0.16,
+   "dificuldade_seo": 18,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "o que é split payment",
+   "tema": "Split payment e caixa",
+   "volume_mes": 6600,
+   "cpc_brl": 1.25,
+   "concorrencia_paga": 0.16,
+   "dificuldade_seo": 20,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "split payment brasil",
+   "tema": "Split payment e caixa",
+   "volume_mes": 6600,
+   "cpc_brl": 1.65,
+   "concorrencia_paga": 0.16,
+   "dificuldade_seo": 23,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "split payment reforma tributária",
+   "tema": "Split payment e caixa",
+   "volume_mes": 4400,
+   "cpc_brl": 2.5,
+   "concorrencia_paga": 0.2,
+   "dificuldade_seo": 26,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "split payment o que é",
+   "tema": "Split payment e caixa",
+   "volume_mes": 2400,
+   "cpc_brl": 0.74,
+   "concorrencia_paga": 0.13,
+   "dificuldade_seo": 27,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária simples nacional",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 1900,
+   "cpc_brl": 3.07,
+   "concorrencia_paga": 0.41,
+   "dificuldade_seo": 38,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "prazo para opção do simples nacional 2027",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 390,
+   "cpc_brl": 7.84,
+   "concorrencia_paga": 0.06,
+   "dificuldade_seo": 42,
+   "intencao": "transacional"
+  },
+  {
+   "palavra": "simples nacional 2027",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 260,
+   "cpc_brl": 3.75,
+   "concorrencia_paga": 0.07,
+   "dificuldade_seo": 25,
+   "intencao": "transacional"
+  },
+  {
+   "palavra": "opção pelo simples nacional 2027",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 260,
+   "cpc_brl": 8.86,
+   "concorrencia_paga": 0.03,
+   "dificuldade_seo": 28,
+   "intencao": "transacional"
+  },
+  {
+   "palavra": "tabela simples nacional 2027",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 260,
+   "cpc_brl": 9.37,
+   "concorrencia_paga": 0.02,
+   "dificuldade_seo": 11,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária simples nacional 2026",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 260,
+   "cpc_brl": 2.04,
+   "concorrencia_paga": 0.29,
+   "dificuldade_seo": 32,
+   "intencao": "comercial; informacional"
+  },
+  {
+   "palavra": "opção simples nacional 2027",
+   "tema": "Simples Nacional e opção de 2027",
+   "volume_mes": 170,
+   "cpc_brl": 0.85,
+   "concorrencia_paga": 0.07,
+   "dificuldade_seo": 32,
+   "intencao": "transacional"
+  },
+  {
+   "palavra": "cst ibs cbs",
+   "tema": "Nota fiscal, CST e cClassTrib",
+   "volume_mes": 880,
+   "cpc_brl": 1.87,
+   "concorrencia_paga": 0.05,
+   "dificuldade_seo": 16,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "tabela cst ibs cbs",
+   "tema": "Nota fiscal, CST e cClassTrib",
+   "volume_mes": 480,
+   "cpc_brl": 3.63,
+   "concorrencia_paga": 0.05,
+   "dificuldade_seo": 12,
+   "intencao": "navegacional; informacional"
+  },
+  {
+   "palavra": "tabela cst ibs cbs excel",
+   "tema": "Nota fiscal, CST e cClassTrib",
+   "volume_mes": 170,
+   "cpc_brl": 3.86,
+   "concorrencia_paga": 0.13,
+   "dificuldade_seo": 13,
+   "intencao": "navegacional"
+  },
+  {
+   "palavra": "cst ibs cbs e cclasstrib",
+   "tema": "Nota fiscal, CST e cClassTrib",
+   "volume_mes": 70,
+   "cpc_brl": 1.05,
+   "concorrencia_paga": 0.1,
+   "dificuldade_seo": 9,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária aluguel",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 1300,
+   "cpc_brl": 1.19,
+   "concorrencia_paga": 0.16,
+   "dificuldade_seo": 16,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária aluguel pessoa física",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 320,
+   "cpc_brl": 4.09,
+   "concorrencia_paga": 0.11,
+   "dificuldade_seo": 20,
+   "intencao": "transacional"
+  },
+  {
+   "palavra": "reforma tributária aluguel de imóveis",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 260,
+   "cpc_brl": 1.14,
+   "concorrencia_paga": 0.33,
+   "dificuldade_seo": 16,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária aluguel pessoa jurídica",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 210,
+   "cpc_brl": 4.26,
+   "concorrencia_paga": 0.27,
+   "dificuldade_seo": 17,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "reforma tributária aluguel 2026",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 170,
+   "cpc_brl": 2.16,
+   "concorrencia_paga": 0.2,
+   "dificuldade_seo": 13,
+   "intencao": "comercial; informacional"
+  },
+  {
+   "palavra": "reforma tributária imobiliária",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 90,
+   "cpc_brl": 2.92,
+   "concorrencia_paga": 0.29,
+   "dificuldade_seo": 22,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária holding",
+   "tema": "Imóveis e aluguel",
+   "volume_mes": 40,
+   "cpc_brl": 1.19,
+   "concorrencia_paga": 0.19,
+   "dificuldade_seo": 19,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária construção civil",
+   "tema": "Construção civil",
+   "volume_mes": 140,
+   "cpc_brl": 8.06,
+   "concorrencia_paga": 0.21,
+   "dificuldade_seo": 15,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "curso reforma tributária",
+   "tema": "Cursos e aulas",
+   "volume_mes": 4400,
+   "cpc_brl": 6.25,
+   "concorrencia_paga": 0.77,
+   "dificuldade_seo": 32,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "curso reforma tributária receita federal",
+   "tema": "Cursos e aulas",
+   "volume_mes": 1300,
+   "cpc_brl": 5.05,
+   "concorrencia_paga": 0.45,
+   "dificuldade_seo": 39,
+   "intencao": "informacional; comercial"
+  },
+  {
+   "palavra": "curso reforma tributária gratuito",
+   "tema": "Cursos e aulas",
+   "volume_mes": 720,
+   "cpc_brl": 2.16,
+   "concorrencia_paga": 0.44,
+   "dificuldade_seo": 22,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "curso reforma tributária 2026",
+   "tema": "Cursos e aulas",
+   "volume_mes": 720,
+   "cpc_brl": 5.85,
+   "concorrencia_paga": 0.8,
+   "dificuldade_seo": 20,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "curso reforma tributária cfc",
+   "tema": "Cursos e aulas",
+   "volume_mes": 480,
+   "cpc_brl": 4.71,
+   "concorrencia_paga": 0.17,
+   "dificuldade_seo": 26,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "curso reforma tributária 2026 gratuito",
+   "tema": "Cursos e aulas",
+   "volume_mes": 320,
+   "cpc_brl": 2.27,
+   "concorrencia_paga": 0.47,
+   "dificuldade_seo": 24,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "curso reforma tributária presencial",
+   "tema": "Cursos e aulas",
+   "volume_mes": 260,
+   "cpc_brl": 4.66,
+   "concorrencia_paga": 0.68,
+   "dificuldade_seo": 18,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "curso reforma tributária online",
+   "tema": "Cursos e aulas",
+   "volume_mes": 210,
+   "cpc_brl": 6.08,
+   "concorrencia_paga": 0.75,
+   "dificuldade_seo": 29,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "curso reforma tributária para contadores",
+   "tema": "Cursos e aulas",
+   "volume_mes": 70,
+   "cpc_brl": 3.92,
+   "concorrencia_paga": 0.86,
+   "dificuldade_seo": 31,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "webinar reforma tributária",
+   "tema": "Cursos e aulas",
+   "volume_mes": 90,
+   "cpc_brl": 3.24,
+   "concorrencia_paga": 0.66,
+   "dificuldade_seo": 33,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "aula reforma tributária",
+   "tema": "Cursos e aulas",
+   "volume_mes": 40,
+   "cpc_brl": 2.64,
+   "concorrencia_paga": 0.54,
+   "dificuldade_seo": 30,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "planejamento tributário",
+   "tema": "Planejamento tributário",
+   "volume_mes": 2400,
+   "cpc_brl": 7.95,
+   "concorrencia_paga": 0.42,
+   "dificuldade_seo": 29,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "o que planejamento tributário",
+   "tema": "Planejamento tributário",
+   "volume_mes": 480,
+   "cpc_brl": 0.28,
+   "concorrencia_paga": 0.24,
+   "dificuldade_seo": 29,
+   "intencao": "informacional; comercial"
+  },
+  {
+   "palavra": "planejamento tributário curso",
+   "tema": "Planejamento tributário",
+   "volume_mes": 320,
+   "cpc_brl": 6.05,
+   "concorrencia_paga": 0.83,
+   "dificuldade_seo": 38,
+   "intencao": "comercial; informacional"
+  },
+  {
+   "palavra": "curso planejamento tributário",
+   "tema": "Planejamento tributário",
+   "volume_mes": 260,
+   "cpc_brl": 8.8,
+   "concorrencia_paga": 0.82,
+   "dificuldade_seo": 16,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "planilha planejamento tributário",
+   "tema": "Planejamento tributário",
+   "volume_mes": 140,
+   "cpc_brl": 5.11,
+   "concorrencia_paga": 1.0,
+   "dificuldade_seo": 14,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "consultoria tributária",
+   "tema": "Consultoria (intenção de contratar)",
+   "volume_mes": 880,
+   "cpc_brl": 25.78,
+   "concorrencia_paga": 0.44,
+   "dificuldade_seo": 34,
+   "intencao": "comercial"
+  },
+  {
+   "palavra": "consultoria tributária e fiscal",
+   "tema": "Consultoria (intenção de contratar)",
+   "volume_mes": 140,
+   "cpc_brl": 19.64,
+   "concorrencia_paga": 0.65,
+   "dificuldade_seo": 25,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "consultoria reforma tributária",
+   "tema": "Consultoria (intenção de contratar)",
+   "volume_mes": 90,
+   "cpc_brl": 13.85,
+   "concorrencia_paga": 0.69,
+   "dificuldade_seo": 34,
+   "intencao": "comercial; navegacional"
+  },
+  {
+   "palavra": "empresa de consultoria tributária",
+   "tema": "Consultoria (intenção de contratar)",
+   "volume_mes": 50,
+   "cpc_brl": 7.75,
+   "concorrencia_paga": 0.99,
+   "dificuldade_seo": 35,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "cronograma reforma tributária",
+   "tema": "Cronograma e prazos",
+   "volume_mes": 1000,
+   "cpc_brl": 4.43,
+   "concorrencia_paga": 0.1,
+   "dificuldade_seo": 29,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "cronograma reforma tributária 2026",
+   "tema": "Cronograma e prazos",
+   "volume_mes": 210,
+   "cpc_brl": 3.12,
+   "concorrencia_paga": 0.17,
+   "dificuldade_seo": 30,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária contabilidade",
+   "tema": "Contadores e escritórios",
+   "volume_mes": 110,
+   "cpc_brl": 7.44,
+   "concorrencia_paga": 0.08,
+   "dificuldade_seo": 16,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária agronegócio",
+   "tema": "Outros setores",
+   "volume_mes": 140,
+   "cpc_brl": 2.67,
+   "concorrencia_paga": 1.0,
+   "dificuldade_seo": 19,
+   "intencao": "informacional"
+  },
+  {
+   "palavra": "reforma tributária transporte de cargas",
+   "tema": "Outros setores",
+   "volume_mes": 70,
+   "cpc_brl": 2.44,
+   "concorrencia_paga": 0.28,
+   "dificuldade_seo": 14,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária advogados",
+   "tema": "Outros setores",
+   "volume_mes": 50,
+   "cpc_brl": 3.04,
+   "concorrencia_paga": 0.56,
+   "dificuldade_seo": 30,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária indústria",
+   "tema": "Outros setores",
+   "volume_mes": 40,
+   "cpc_brl": 2.78,
+   "concorrencia_paga": 0.4,
+   "dificuldade_seo": 26,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "reforma tributária restaurantes",
+   "tema": "Outros setores",
+   "volume_mes": 20,
+   "cpc_brl": 3.18,
+   "concorrencia_paga": 0.17,
+   "dificuldade_seo": 19,
+   "intencao": "sem dado"
+  },
+  {
+   "palavra": "precificação reforma tributária",
+   "tema": "Preço e contratos",
+   "volume_mes": 50,
+   "cpc_brl": 5.37,
+   "concorrencia_paga": 0.62,
+   "dificuldade_seo": 32,
+   "intencao": "sem dado"
+  }
+ ]
+}

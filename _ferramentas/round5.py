@@ -89,6 +89,14 @@ def esc(s):
 # Peças comuns (CSS, GA e rodapé vêm do template de artigo já publicado)
 # --------------------------------------------------------------------------
 TPL = FONTE_TEMPLATE.read_text(encoding="utf-8")
+# a rodada 8 troca cabeçalho, rodapé e fontes das páginas internas; aqui voltamos ao molde original
+TPL = re.sub(
+    r'<link rel="preconnect"[^>]*data-r8>|<link rel="preload"[^>]*data-r8>(?:<noscript>.*?</noscript>)?|<style id="r8">.*?</style>|<script id="r8-js">.*?</script>',
+    "",
+    TPL,
+    flags=re.S,
+)
+TPL = re.sub(r'<footer class="ft8" data-r8>', "<footer>", TPL)
 FAVICONS = re.search(r'(<link rel="icon".*?apple-touch-icon"[^>]*>)', TPL, re.S).group(
     1
 )

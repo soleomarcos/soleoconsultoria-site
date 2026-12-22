@@ -12,6 +12,7 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | 4 | `round3.py <repo>` | Home compacta no celular (carrosséis, 4 guias), idioma dos cards EN/ES, capas no sitemap | `<style id="mob-compact">` |
 | 5 | `round4.py <repo>` | Auditoria SearchFit: titles das homes, h4→h3 no rodapé, links contextuais, links entre idiomas, ordem e lastmod do sitemap, dateModified, favicon (.ico + PNG 48/96/192, gerados de `brasao.png`) | `class="see"`, `favicon-192.png` |
 | 6 | `round5.py <repo>` | Páginas /servicos/, /aulas/ (agenda com Event), /monte-seu-pacote/ e o guia de imóveis; menu, faixa da próxima aula na home, sitemap e llms.txt. **A agenda fica na lista `AULAS`**: acrescente a aula e rode de novo | `data-r5`, `<style id="r5">` |
+| 9 | `round9.py <repo>` | Artigo dos 10 cursos gratuitos (lista `CURSOS`), card, sitemap e llms.txt. Rodar por último | `<style id="r9">` |
 | — | `covers_r5.py <pasta>` | Capas das páginas da rodada 5 (Chrome headless, sem Playwright) | — |
 | — | `aliquota_2027.py <repo>` | CBS 2027: troca a estimativa do TCU (11,3%) pela alíquota aprovada pelo Senado (10,5%, cobrada a 10,4%) em PT, EN e ES, inclusive no simulador | — |
 | — | `audit_local.py` | Auditoria de todas as páginas em 390px e 1440px: contraste AA, alvos de toque, erros de JS, imagens quebradas, rolagem lateral | — |

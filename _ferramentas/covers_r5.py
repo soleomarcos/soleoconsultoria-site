@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capas da rodada 5 (Serviços, Aulas, guia de imóveis), no mesmo estilo de covers.py.
 Usa o Chrome em modo headless pela linha de comando (não precisa de Playwright).
-Uso: python3 covers_r5.py <pasta-saida>
+Uso: python3 covers_r5.py <pasta-saida> [slug ...]
 """
 
 import subprocess
@@ -83,9 +83,23 @@ S["reforma-tributaria-por-setor"] = (
 )
 
 
+S["cursos-gratuitos-reforma-tributaria-gestao"] = (
+    "tool",
+    "Capelo de formatura sobre livros, com selo de 10 cursos gratuitos",
+    f"""
+<g filter="url(#sh)"><rect x="270" y="455" width="480" height="62" rx="8" fill="url(#gold)"/><rect x="300" y="393" width="430" height="62" rx="8" fill="url(#cream)"/>
+<rect x="330" y="455" width="14" height="62" fill="{INK}" opacity=".3"/><rect x="360" y="393" width="14" height="62" fill="{INK}" opacity=".3"/></g>
+<g filter="url(#sh)"><path d="M400 270 v80 q110 60 220 0 v-80 z" fill="{CREAM}"/><polygon points="510,130 760,235 510,340 260,235" fill="#fff"/>
+<path d="M510 235 L700 262 V352" fill="none" stroke="{GOLD}" stroke-width="9" stroke-linejoin="round"/><circle cx="700" cy="366" r="17" fill="{GOLD}"/></g>
+{coin(915, 315, 125, "10")}""",
+)
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         for slug, (cat, alt, body) in S.items():
+            if len(sys.argv) > 2 and slug not in sys.argv[2:]:
+                continue
             svg = frame(cat, body)
             page = Path(tmp) / f"{slug}.html"
             page.write_text(

@@ -24,7 +24,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 SITE = "https://www.soleoconsultoria.com.br"
-WA = "https://wa.me/5564992270765?text=Ol%C3%A1%2C%20Sol%C3%A9o!%20Li%20o%20Boletim%20Empresarial%20e%20gostaria%20de%20agendar%20um%20atendimento."
+WA = "https://wa.me/5543991560185?text=Ol%C3%A1%2C%20Sol%C3%A9o!%20Li%20o%20Boletim%20Empresarial%20e%20gostaria%20de%20agendar%20um%20atendimento."
 NOME = "Boletim Empresarial Diário"
 DIAS = [
     "segunda-feira",

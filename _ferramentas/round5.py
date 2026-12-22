@@ -410,8 +410,8 @@ def page_aulas():
         + cover("aulas", "Agenda de aulas online sobre a Reforma Tributária")
         + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo formulário e mande o seu caso junto.</p>'
         f"<h2>Próximas aulas</h2>{prox}"
-        "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo WhatsApp e envia a sua dúvida.</li>"
-        "<li>No dia, recebe o link do Google Meet. A aula dura cerca de 1h30.</li>"
+        "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo formulário da aula e envia a sua dúvida.</li>"
+        "<li>Antes da aula, recebe por e-mail o link do Google Meet. A aula dura cerca de 1h30.</li>"
         "<li>A aula explica a regra, mostra exemplos com números e responde às dúvidas enviadas, sem identificar a empresa.</li>"
         "<li>Depois da aula, quem quiser marca uma conversa técnica individual de 30 minutos sobre o próprio caso.</li></ol>"
         f'<h2>Aula fechada para a sua empresa ou escritório</h2><p>As aulas também podem ser feitas para os sócios e a equipe de uma empresa, ou para a carteira de clientes de um escritório contábil, no tema e na linguagem do setor. Veja os <a href="{SITE}/servicos/#aulas">formatos de aulas e treinamentos</a>.</p>'

@@ -53,6 +53,8 @@ AULAS = [
             "Construção e incorporação: estoque, redutor de ajuste e redutor social",
         ],
         "inscricao_txt": "Olá, Soléo! Quero participar da aula de 13/01 (Reforma no imóvel). Minha dúvida é:",
+        # formulário (conta atendimento@) com origem "site" pré-preenchida; o link do Meet vai só aos inscritos
+        "inscricao_url": "https://docs.google.com/forms/d/e/1FAIpQLSfiumoYO5OHlGD0aAWOh1fDqBwrH5UEYG4We9uKR_F-scZFxA/viewform?usp=pp_url&entry.391083155=site",
         "botao": "Quero participar da aula",
         "imagem": f"{SITE}/img/capas/aulas.jpg",
     },
@@ -298,16 +300,21 @@ def event_ld(a):
             "price": "0",
             "priceCurrency": "BRL",
             "availability": "https://schema.org/InStock",
-            "url": url,
+            "url": a.get("inscricao_url") or url,
             "validFrom": "2026-12-21T00:00:00-03:00",
         }
     return ev
 
 
+def insc(a):
+    """Link de inscrição: o formulário, quando a aula tem um; senão, o WhatsApp com a mensagem pronta."""
+    return a.get("inscricao_url") or wa(a["inscricao_txt"])
+
+
 def ev_html(a, passada=False):
     d = parse(a["inicio"])
     tops = "".join(f"<li>{esc(t)}</li>" for t in a["topicos"])
-    btn = f'<a class="btn" href="{wa(a["inscricao_txt"])}" target="_blank" rel="noopener">{esc(a["botao"])}</a>'
+    btn = f'<a class="btn" href="{esc(insc(a))}" target="_blank" rel="noopener">{esc(a["botao"])}</a>'
     tag = "" if passada else '<span class="tag">Gratuita · online</span>'
     return (
         f'<article class="ev{" past" if passada else ""}" id="{a["id"]}"><div class="dt"><b>{d.day:02d}</b><span>{MESES[d.month]} {d.year}</span></div>'
@@ -353,7 +360,7 @@ def page_aulas():
         ),
         (
             "Como me inscrevo?",
-            "Pelo botão da aula, que abre o WhatsApp com a mensagem pronta. Envie também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa.",
+            "Pelo botão da aula, que abre o formulário de inscrição. Mande também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa. O link da sala chega por e-mail a quem se inscreve.",
         ),
         (
             "Recebo a gravação se não puder assistir ao vivo?",
@@ -401,7 +408,7 @@ def page_aulas():
         f"<h1>Aulas gratuitas sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Agenda atualizada em {dt.date.today():%d/%m/%Y}</p>'
         + cover("aulas", "Agenda de aulas online sobre a Reforma Tributária")
-        + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo WhatsApp e mande o seu caso junto.</p>'
+        + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo formulário e mande o seu caso junto.</p>'
         f"<h2>Próximas aulas</h2>{prox}"
         "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo WhatsApp e envia a sua dúvida.</li>"
         "<li>No dia, recebe o link do Google Meet. A aula dura cerca de 1h30.</li>"

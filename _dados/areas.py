@@ -45,7 +45,7 @@ AREAS = [
   adm=["Rotina mensal de conferência das notas de entrada e saída.", "Calendário de obrigações e de prazos de opção.", "Treinamento da equipe que emite e recebe notas."],
   entregas=[("Diagnóstico tributário", "Carga atual, carga projetada para 2027 e os três ajustes de maior efeito."), ("Planejamento tributário", "Comparativo de regimes e de estrutura, com parecer e plano de implantação."), ("Revisão de créditos", "Levantamento do que pode ser recuperado nos últimos cinco anos."), ("Acompanhamento mensal", "Conferência de notas, apuração e alertas de mudança na lei.")],
   faq=[("O que faz uma consultoria tributária?", "Analisa como a empresa paga impostos, compara alternativas permitidas pela lei, recupera valores pagos a mais e organiza a defesa em fiscalizações. Na Soléo, o trabalho junta a leitura jurídica e o cálculo contábil."), ("Planejamento tributário é legal?", "Sim, quando usa opções que a lei oferece, como a escolha do regime ou a forma de organizar a empresa. O que a lei veda é esconder fatos ou simular operações."), ("Minha empresa é do Simples. Preciso me preocupar com a reforma?", "Sim. Entre 1º e 31 de março de 2027, a empresa do Simples que vende para outras empresas decide se recolhe CBS e IBS fora do DAS. A escolha mexe com o preço e com o crédito do cliente."), ("Quando contratar o acompanhamento mensal?", "Quando a empresa tem clientes empresas, margens apertadas ou mudou de regime. É o formato que evita erro na nota antes que ele vire autuação.")],
-  links=[(A + "consultoria-reforma-tributaria-para-empresas/", "Consultoria em Reforma Tributária"), (A + "reforma-tributaria-simples-nacional-o-que-muda/", "Simples Nacional: o que muda"), (A + "credito-de-cbs-e-ibs-como-funciona/", "Crédito de CBS e IBS"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), (S, "Reforma Tributária por setor")],
+  links=[(A + "planejamento-tributario-2027-empresas/", "Planejamento tributário para 2027"), (A + "reforma-tributaria-2027-o-que-muda/", "Reforma tributária em 2027, mês a mês"), (A + "consultoria-reforma-tributaria-para-empresas/", "Consultoria em Reforma Tributária"), (A + "reforma-tributaria-simples-nacional-o-que-muda/", "Simples Nacional: o que muda"), (A + "credito-de-cbs-e-ibs-como-funciona/", "Crédito de CBS e IBS"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), (S, "Reforma Tributária por setor")],
   setores=["holdings", "software-e-saas", "construtoras", "supermercados"],
  ),
  dict(
@@ -83,7 +83,7 @@ AREAS = [
   adm=["Cronograma de doações e registros.", "Organização de escrituras, matrículas e contratos de locação.", "Rotina de assembleia e de prestação de contas da família."],
   entregas=[("Estudo de viabilidade", "Vale ou não ter holding, com o custo de cada caminho."), ("Constituição da holding", "Contrato, integralização, registros e regras de governança familiar."), ("Plano de sucessão", "Doações, usufruto, testamento e calendário.")],
   faq=[("Holding familiar ainda vale a pena com a reforma?", "Depende do patrimônio. Para imóveis alugados, a reforma muda a tributação da locação e a holding precisa ser recalculada. O estudo de viabilidade compara os caminhos com números."), ("O ITCMD vai subir no Paraná?", "O Paraná cobra 4% fixo. Um projeto de 2024 propunha faixas de 2% a 8% e saiu de pauta, mas a progressividade passou a ser obrigatória. Se a lei for aprovada em um ano, vale no seguinte."), ("Doação em vida é melhor que inventário?", "Costuma ser mais rápida e previsível, e pode ser feita com reserva de usufruto. O custo depende da lei estadual do momento da doação.")],
-  links=[(A + "reforma-tributaria-aluguel-venda-imoveis/", "Reforma Tributária no aluguel e na venda de imóveis"), (S + "holdings/", "Holdings na Reforma Tributária"), (S + "locacao-de-imoveis-proprios/", "Locação de imóveis próprios"), ("/areas-de-atuacao/societario-e-governanca/", "Societário e governança")],
+  links=[(A + "holding-familiar-o-que-e-como-funciona/", "Holding familiar: o que é e como funciona"), (A + "reforma-tributaria-aluguel-venda-imoveis/", "Reforma Tributária no aluguel e na venda de imóveis"), (S + "holdings/", "Holdings na Reforma Tributária"), (S + "locacao-de-imoveis-proprios/", "Locação de imóveis próprios"), ("/areas-de-atuacao/societario-e-governanca/", "Societário e governança")],
   setores=["holdings", "locacao-de-imoveis-proprios", "produtores-rurais-pj"],
  ),
  dict(
@@ -159,7 +159,7 @@ AREAS = [
   adm=["Controle de prazos do INPI.", "Política de uso de marca e de confidencialidade."],
   entregas=[("Registro de marca", "Busca, pedido e acompanhamento até a concessão."), ("Pacote de proteção", "Cessão de software, confidencialidade e política de uso.")],
   faq=[("Quanto tempo leva o registro de marca?", "Depende da fila do INPI e de oposições. O que importa primeiro é o pedido: a prioridade conta da data do depósito."), ("Registrar o domínio do site protege a marca?", "Não. Domínio e razão social não substituem o registro no INPI.")],
-  links=[("/areas-de-atuacao/contratos-empresariais/", "Contratos empresariais")],
+  links=[(A + "registro-de-marca-no-inpi-passo-a-passo/", "Registro de marca no INPI: passo a passo"), ("/areas-de-atuacao/contratos-empresariais/", "Contratos empresariais")],
   setores=["software-e-saas", "confeccoes", "restaurantes"],
  ),
  dict(
@@ -197,7 +197,7 @@ AREAS = [
   adm=["BPO financeiro: contas a pagar e a receber, conciliação e relatórios.", "Reunião mensal de resultados com os sócios."],
   entregas=[("Painel de indicadores", "Margem, caixa, ponto de equilíbrio e endividamento, mês a mês."), ("Precificação", "Preço por produto ou serviço com os tributos de 2027."), ("BPO financeiro", "Rotina financeira terceirizada com relatório mensal.")],
   faq=[("Contabilidade consultiva substitui o meu contador?", "Não necessariamente. Pode trabalhar junto, usando os dados que ele já produz para gerar análise e decisão."), ("O que é BPO financeiro?", "É terceirizar a rotina financeira: pagamentos, recebimentos, conciliação e relatórios. O dono ganha tempo e passa a ter números confiáveis.")],
-  links=[(A + "como-precificar-com-cbs-e-ibs/", "Como precificar com CBS e IBS"), (A + "reforma-tributaria-simples-nacional-o-que-muda/", "Simples Nacional: o que muda"), (A + "financiamento-ou-capital-de-giro-custo-total/", "Financiamento ou capital de giro")],
+  links=[(A + "como-precificar-com-cbs-e-ibs/", "Como precificar com CBS e IBS"), (A + "reforma-tributaria-simples-nacional-o-que-muda/", "Simples Nacional: o que muda"), (A + "financiamento-ou-capital-de-giro-custo-total/", "Financiamento ou capital de giro"), (A + "pix-reforma-tributaria-2026-taxado/", "Pix e reforma tributária: o que muda")],
   setores=["escritorios-de-contabilidade", "restaurantes", "e-commerce"],
  ),
  dict(

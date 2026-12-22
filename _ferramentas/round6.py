@@ -252,6 +252,26 @@ CSS = """<style id="r6">
 .autores b{display:block;color:var(--navy,#0a1838);font-size:17px}.autores span{display:block;font-size:15px;color:#4b5563;line-height:1.4}
 @media(max-width:620px){header.top nav{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}}
 @media(max-width:560px){.lead{font-size:18px}.kpis b{font-size:24px}.cta6 .alt{display:block;margin:12px 0 0}}
+.tg{display:inline-block;font-size:12.5px;font-weight:700;line-height:1.3;padding:3px 9px;border-radius:4px;letter-spacing:.01em}
+.tg-cheia{background:#fbe9ec;color:#8a0e22}.tg-esp{background:#e6ebf5;color:#0b1d40}.tg-red{background:#dcf1ec;color:#0f3b3d}.tg-zero{background:#e3f3e8;color:#14532d}
+.lg6{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.band6{background:#fbf7ec;border:1px solid #ead7a6;border-radius:10px;padding:26px 26px 10px;margin:34px 0}
+.band6>h2{margin-top:0}
+.band6,.rk-wrap{content-visibility:auto;contain-intrinsic-size:auto 2400px}
+.gx{margin:22px 0 18px}.gx h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:24px;color:#0b1d40;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid #c89f54;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.gx h3 small{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:#4b5563}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.cg li{display:flex}
+.cg a{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid #d9cfbd;border-left:5px solid #b3122d;border-radius:6px;padding:14px 16px;text-decoration:none;color:#0b1d40;box-shadow:0 1px 2px rgba(11,29,64,.06);transition:box-shadow .2s,transform .2s}
+.cg a:hover,.cg a:focus-visible{box-shadow:0 10px 24px rgba(11,29,64,.14);transform:translateY(-2px)}
+.cg b{font-size:16.5px;line-height:1.3}.cg .ps{font-size:13px;font-weight:700;color:#86662c;letter-spacing:.04em}
+.cg .tg{margin-top:auto}
+.c-esp a,.top10 li.c-esp{border-left-color:#0b1d40}.c-red a,.top10 li.c-red{border-left-color:#0f5e5a}.c-zero a,.top10 li.c-zero{border-left-color:#1a7a43}
+.top10 li{border-top:0!important;border-left:5px solid #b3122d;box-shadow:0 1px 2px rgba(11,29,64,.06)}
+.top10 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.rk tbody tr:nth-child(even){background:#fcfaf5}.rk tbody tr:hover{background:#f4ead6}.rk th{font-size:13.5px;line-height:1.3;vertical-align:bottom}
+.grp a{border-color:#0b1d40!important;color:#0b1d40!important;font-weight:500}.grp a:hover{background:#0b1d40!important;color:#fff!important}
+@media(max-width:560px){.band6{padding:18px 14px 6px;margin:26px -4px}.gx h3{font-size:21px}}
 </style>"""
 
 
@@ -625,20 +645,34 @@ def page_nicho(n):
     return head6(title, desc, url, ld) + body + autores_html() + r5.FOOTER
 
 
+CAT = {
+    "geral": "cheia", "seletivo": "cheia",
+    "red30": "red", "red60": "red", "red60parcial": "red", "transp40": "red", "agro": "red",
+    "zero": "zero",
+    "red40": "esp", "imoveis": "esp", "financeiro": "esp", "saude_planos": "esp", "combustiveis": "esp",
+}
+CAT_NOME = {"cheia": "Carga cheia", "esp": "Regime específico", "red": "Redução de alíquota", "zero": "Alíquota zero em parte"}
+
+
+def tag(n):
+    c = CAT.get(n["regime"], "cheia")
+    return f'<span class="tg tg-{c}">{esc(REGIMES[n["regime"]]["rotulo"])}</span>'
+
+
 def row(n):
     return (
         f'<tr data-g="{n["grupo"]}" data-t="{esc((n["nome"] + " " + GRUPOS[n["grupo"]]).lower())}"><td class="n">{n["pos"]}</td>'
-        f'<td><a href="{n["url"]}">{esc(n["nome"])}</a></td><td>{esc(REGIMES[n["regime"]]["rotulo"])}</td>'
-        f'<td class="n">{br(n["ativos"])}</td><td class="n">{pct(n["p_simples"])}</td>'
+        f'<td><a href="{n["url"]}">{esc(n["nome"])}</a></td><td>{tag(n)}</td>'
+        f'<td class="n">{br(n["ativos"])}</td><td class="n">{pct(n["p_simples"])}</td><td class="n">{pct(n["p_mei"])}</td>'
         f'<td class="n">{str(n["indice"]).replace(".", ",")}</td></tr>'
     )
 
 
 def top_item(n):
     return (
-        f'<li><h3><span class="pos">{n["pos"]}º</span><a href="{n["url"]}">{esc(n["nome"])}</a></h3>'
-        f'<p class="meta"><span class="reg">{esc(REGIMES[n["regime"]]["rotulo"])}</span> · índice {str(n["indice"]).replace(".", ",")} · '
-        f'{br(n["ativos"])} estabelecimentos ativos · {pct(n["p_simples"])} no Simples</p>'
+        f'<li class="c-{CAT.get(n["regime"], "cheia")}"><h3><span class="pos">{n["pos"]}º</span><a href="{n["url"]}">{esc(n["nome"])}</a></h3>'
+        f'<p class="meta">{tag(n)} <span>Índice {str(n["indice"]).replace(".", ",")}</span> · '
+        f'<span>{br(n["ativos"])} estabelecimentos ativos</span> · <span>{pct(n["p_simples"])} das empresas no Simples (inclui MEI)</span></p>'
         f'<div class="bar" aria-hidden="true"><i style="width:{n["indice"]:.0f}%"></i></div>'
         f'<p>{esc(n["muda"])}</p><p><a href="{n["url"]}">O que muda e o que fazer em {esc(n["nome"].lower())} →</a></p></li>'
     )
@@ -715,14 +749,17 @@ def page_hub():
     grupos = [(g, GRUPOS[g]) for g in GRUPOS if any(n["grupo"] == g for n in RANK)]
     opts = "".join(f'<option value="{g}">{esc(t)}</option>' for g, t in grupos)
     chips = "".join(f'<li><a href="#g-{g}">{esc(t)}</a></li>' for g, t in grupos)
-    por_grupo = "".join(
-        f'<h3 id="g-{g}">{esc(t)}</h3><ul class="rel">'
+    legenda = '<ul class="lg6" aria-label="Legenda do tratamento na LC 214">' + "".join(
+        f'<li><span class="tg tg-{c}">{t}</span></li>' for c, t in CAT_NOME.items()
+    ) + "</ul>"
+    por_grupo = legenda + "".join(
+        f'<section class="gx" aria-labelledby="g-{g}"><h3 id="g-{g}">{esc(t)} <small>{sum(1 for n in RANK if n["grupo"] == g)} negócios</small></h3><ul class="cg">'
         + "".join(
-            f'<li><a href="{n["url"]}">{esc(n["nome"])}<small>{n["pos"]}º · {esc(REGIMES[n["regime"]]["rotulo"])}</small></a></li>'
+            f'<li class="c-{CAT.get(n["regime"], "cheia")}"><a href="{n["url"]}"><span class="ps">{n["pos"]}º</span><b>{esc(n["nome"])}</b>{tag(n)}</a></li>'
             for n in RANK
             if n["grupo"] == g
         )
-        + "</ul>"
+        + "</ul></section>"
         for g, t in grupos
     )
     body = (
@@ -740,15 +777,16 @@ def page_hub():
         '<div class="flt"><label class="sr" for="q">Buscar setor</label><input id="q" type="search" placeholder="Busque o seu setor (ex.: clínica, transporte, padaria)" autocomplete="off">'
         f'<label class="sr" for="g">Grupo</label><select id="g"><option value="">Todos os grupos</option>{opts}</select></div>'
         '<div class="rk-wrap"><table class="rk" id="rk"><thead><tr><th class="n" scope="col">#</th><th scope="col">Negócio</th><th scope="col">Tratamento na LC 214</th>'
-        '<th class="n" scope="col">Estab. ativos</th><th class="n" scope="col">No Simples</th><th class="n" scope="col">Índice</th></tr></thead><tbody>'
+        '<th class="n" scope="col">Estab. ativos</th><th class="n" scope="col">% das empresas no Simples (inclui MEI)</th><th class="n" scope="col">% MEI</th><th class="n" scope="col">Índice</th></tr></thead><tbody>'
         + "".join(row(n) for n in RANK)
         + '</tbody></table></div><p class="note" id="vazio" hidden>Nenhum setor com esse nome. <a href="'
         + wa(
             "Olá, Soléo! Meu setor não está na lista dos 100. Quero entender o impacto da Reforma Tributária."
         )
         + '" target="_blank" rel="noopener">Conte o seu pelo WhatsApp</a>.</p>'
-        "<h2>Os 100 por grupo</h2>"
+        '<div class="band6"><h2>Os 100 por grupo</h2>'
         + por_grupo
+        + "</div>"
         + '<h2 id="metodo">Como o Índice Soléo de impacto é calculado</h2>'
         "<p>Cada negócio recebe uma nota de 0 a 100, pela soma ponderada de quatro critérios de 0 a 10:</p><ul>"
         "<li><b>Variação da carga (40%).</b> Tratamento do setor na LC 214/2025 (alíquota padrão, reduções de 30%, 40%, 60% ou 100%, alíquota zero, regimes específicos e Imposto Seletivo) e peso dos insumos que geram crédito na estrutura de custos típica.</li>"

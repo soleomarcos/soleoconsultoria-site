@@ -82,6 +82,21 @@ S["reforma-tributaria-por-setor"] = (
 {coin(930, 250, 110, "100")}""",
 )
 
+S["adiamento-reforma-tributaria-cbs-ibs-marco-2027"] = (
+    "rt",
+    "Calendário de março de 2027 com a data 1º em destaque e seta saindo de janeiro",
+    f"""
+<g filter="url(#sh)" opacity=".55"><rect x="230" y="190" width="260" height="280" rx="14" fill="url(#cream)"/>
+<rect x="230" y="190" width="260" height="78" rx="14" fill="{INK}"/><rect x="230" y="240" width="260" height="28" fill="{INK}"/>
+<text x="360" y="244" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="{CREAM}">JAN</text>
+<line x1="290" y1="310" x2="430" y2="430" stroke="{INK}" stroke-width="16" stroke-linecap="round"/><line x1="430" y1="310" x2="290" y2="430" stroke="{INK}" stroke-width="16" stroke-linecap="round"/></g>
+{arrow(515, 330, 630, 330)}
+<g filter="url(#sh)"><rect x="670" y="130" width="330" height="370" rx="16" fill="#fff"/>
+<rect x="670" y="130" width="330" height="98" rx="16" fill="{GOLD}"/><rect x="670" y="190" width="330" height="38" fill="{GOLD}"/>
+<text x="835" y="198" text-anchor="middle" font-family="Georgia,serif" font-size="50" font-weight="700" fill="{INK}">MAR 2027</text>
+<text x="835" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="190" font-weight="700" fill="{INK}">1º</text></g>""",
+)
+
 
 def main():
     with tempfile.TemporaryDirectory() as tmp:

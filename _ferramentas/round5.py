@@ -96,6 +96,13 @@ TPL = re.sub(
     TPL,
     flags=re.S,
 )
+# a rodada 9 põe comentários (seção, estilo e script) nos artigos; o molde fica sem eles
+TPL = re.sub(
+    r'<section class="cmt9".*?<!--/cmt9-->|<style id="r9">.*?</style>|<script id="r9-js">.*?</script>',
+    "",
+    TPL,
+    flags=re.S,
+)
 TPL = re.sub(r'<footer class="ft8" data-r8>', "<footer>", TPL)
 FAVICONS = re.search(r'(<link rel="icon".*?apple-touch-icon"[^>]*>)', TPL, re.S).group(
     1

@@ -179,8 +179,8 @@ def hero(rel, m):
         d = r5.parse(a["inicio"])
         side = (f'<div class="side8"><div class="card8"><p class="k">Próxima aula · gratuita</p><p class="d"><b>{d:%d}</b><span>{r5.MESES[d.month]} · {d:%H}h</span></p>'
                 f'<h2>{esc(a["titulo"])}</h2><p>{esc(a["quando"])}. {esc(a["publico"])}</p>'
-                f'<a class="btn8" href="{wa(a["inscricao_txt"])}" target="_blank" rel="noopener">{esc(a["botao"])}</a></div></div>')
-        ctas = f'<a class="btn8" href="{wa(a["inscricao_txt"])}" target="_blank" rel="noopener">Inscrever-se na aula de {d:%d/%m}</a><a class="btn8 ol" href="#proximas">Ver a agenda</a>'
+                f'<a class="btn8" href="{esc(r5.insc(a))}" target="_blank" rel="noopener">{esc(a["botao"])}</a></div></div>')
+        ctas = f'<a class="btn8" href="{esc(r5.insc(a))}" target="_blank" rel="noopener">Inscrever-se na aula de {d:%d/%m}</a><a class="btn8 ol" href="#proximas">Ver a agenda</a>'
     else:
         ctas = (f'<a class="btn8" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a>'
                 + ('<a class="btn8 ol" href="/areas-de-atuacao/">Ver áreas de atuação</a>' if sec in ("/servicos/", "/aulas/") else

@@ -98,9 +98,10 @@ TPL = re.sub(
     TPL,
     flags=re.S,
 )
-# a rodada 9 põe comentários (seção, estilo e script) nos artigos; o molde fica sem eles
+# as rodadas 9 e 10 põem comentários e o convite do grupo nos artigos; o molde fica sem eles
 TPL = re.sub(
-    r'<section class="cmt9".*?<!--/cmt9-->|<style id="r9">.*?</style>|<script id="r9-js">.*?</script>',
+    r'<section class="cmt9".*?<!--/cmt9-->|<style id="r9">.*?</style>|<script id="r9-js">.*?</script>'
+    r'|<aside class="grp10".*?<!--/grp10-->|<style id="r10">.*?</style>',
     "",
     TPL,
     flags=re.S,

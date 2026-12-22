@@ -1,0 +1,108 @@
+{
+ "data": "2026-12-22",
+ "slug": "2026-12-22-cbs-ibs-adiados-1-marco-2027",
+ "tema": "Reforma Tributária",
+ "titulo": "CBS e IBS ficam para 1º de março de 2027: o que a empresa mantém em janeiro e o que revisa agora",
+ "descricao": "Acordo homologado no STF em 21/12 adia CBS, novas alíquotas do IBS e Imposto Seletivo para 1º/3/2027. Veja o que vale em janeiro e fevereiro e o checklist.",
+ "assunto": "Mudou: CBS e IBS ficam para 1º de março de 2027",
+ "preheader": "Acordo homologado no STF muda a data que valia até ontem. E mais: multas da NR-1 suspensas até março e direito ao reparo a caminho da sanção.",
+ "artigo": {
+  "lead": "A data mudou. Em 21/12/2026, o ministro Dias Toffoli, do STF, homologou um acordo que leva para 1º de março de 2027 a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Em janeiro e fevereiro, a empresa segue no regime atual, com PIS, Cofins, IPI, ICMS e ISS. A decisão já vale, mas ainda passará pelo plenário presencial do STF, sem data marcada.",
+  "secoes": [
+   {
+    "h2": "O que mudou desde a edição de ontem",
+    "html": "<p>Na <a href=\"/boletim/2026-12-21-cbs-ibs-1-janeiro-2027-stf-senado/\">edição de 21/12</a>, informamos que o STF havia mantido o início em 1º de janeiro. Essa era a posição do Plenário em 18/12. Esta edição atualiza aquela orientação quanto à data.</p><ul><li><strong>19/12:</strong> a AGU levou ao STF um acordo entre a União, o Comitê Gestor do IBS e confederações empresariais.</li><li><strong>21/12:</strong> o ministro Dias Toffoli homologou o acordo nas ADIs 8.053 e 8.071, com efeito imediato e alcance nacional.</li><li><strong>21/12, à noite:</strong> o ministro Flávio Dino pediu destaque e levou a análise ao plenário presencial. Já haviam votado pela homologação os ministros Toffoli, Luiz Fux e André Mendonça.</li></ul><p>O pedido de destaque não suspende a decisão. Até o julgamento, vale a data de 1º de março.</p>"
+   },
+   {
+    "h2": "O que vale em cada período",
+    "html": "<table><thead><tr><th>Período</th><th>O que se cobra</th></tr></thead><tbody><tr><td>1º/1 a 28/2/2027</td><td>Regime vigente em 31/12/2026: PIS/Pasep, Cofins, IPI, IOF sobre seguros, ICMS e ISS</td></tr><tr><td>A partir de 1º/3/2027</td><td>CBS no lugar de PIS e Cofins, novas alíquotas do IBS e Imposto Seletivo; ICMS e ISS continuam</td></tr></tbody></table><p>A decisão não alterou as alíquotas. A CBS padrão continua em 10,4% (referência de 10,5%, menos 0,1 ponto) e o IBS em 0,1%, agora com efeito a partir de março.</p>"
+   },
+   {
+    "h2": "O que o acordo não resolve",
+    "html": "<ul><li><strong>Não é definitivo.</strong> O Plenário ainda pode rever a homologação, e a decisão não diz o que acontece se ela for rejeitada.</li><li><strong>Não há promessa de novo prazo.</strong> O adiamento foi descrito como excepcional, único e improrrogável.</li><li><strong>Não há perdão de tributo.</strong> 2027 será um ano de orientação e regularização de inconsistências, mas o tributo devido continua exigível.</li><li><strong>Não há detalhe sobre notas fiscais.</strong> As notícias da decisão não esclarecem se o cronograma dos documentos eletrônicos, definido em atos da Receita Federal e do Comitê Gestor, também muda. Até sair orientação oficial, não desative os campos de CBS e IBS já exigidos.</li></ul>"
+   },
+   {
+    "h2": "Preços, contratos e caixa",
+    "html": "<p>O risco mais imediato é o sistema fazer a virada sozinho em 1º de janeiro. Se o emissor estiver programado para retirar PIS e Cofins nessa data, a empresa pode apurar tributo a menor em janeiro e fevereiro.</p><ul><li><strong>Preço:</strong> tabelas já recalculadas com a CBS devem ter vigência a partir de 1º/3.</li><li><strong>Contratos:</strong> confira se a cláusula de revisão cita a data de 1º de janeiro ou a troca efetiva dos tributos. O reajuste anual comum não muda de data por causa do acordo.</li><li><strong>Caixa:</strong> PIS e Cofins de fevereiro ainda vencem em março, mês em que a CBS começa a ser apurada. Reserve o valor.</li></ul>"
+   },
+   {
+    "h2": "Simples Nacional: março ganha peso",
+    "html": "<p>Pelas regras divulgadas pela Receita Federal em agosto, a opção por recolher CBS e IBS fora do DAS no segundo semestre de 2027 é feita de 1º a 31 de março, com cancelamento possível até 31 de maio. O acordo não trata desse prazo. Quem vende para outras empresas deve chegar a março com a simulação pronta. Nossa área de <a href=\"/areas-de-atuacao/consultoria-tributaria/\">consultoria tributária</a> explica como essa análise é feita.</p>"
+   },
+   {
+    "h2": "Checklist até o fim do ano",
+    "html": "<ol><li>Pedir ao fornecedor do sistema a confirmação, por escrito, de que PIS e Cofins seguem ativos em janeiro e fevereiro.</li><li>Reprogramar para 1º/3 a virada de alíquotas, preços e relatórios.</li><li>Manter o cadastro de cClassTrib e CST em andamento e testar a emissão.</li><li>Revisar comunicados a clientes e fornecedores que citem 1º de janeiro.</li><li>Separar os contratos com cláusula ligada à reforma e anotar a data que cada um usa.</li><li>Acompanhar o plenário do STF e os atos da Receita Federal e do Comitê Gestor antes de fechar a primeira apuração do ano.</li></ol>"
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "tribunal": "STF",
+   "tema": "Reforma Tributária",
+   "data": "2026-12-21",
+   "titulo": "Dino leva ao plenário presencial o acordo que adia a CBS e o IBS",
+   "resumo": "O ministro Flávio Dino pediu destaque no referendo da homologação feita pelo ministro Dias Toffoli nas ADIs 8.053 e 8.071. A sessão virtual, que terminaria em 22/12, foi interrompida com três votos pela homologação. A data do julgamento presencial será marcada pelo presidente do STF, ministro Edson Fachin.",
+   "impacto": "O início em 1º/3/2027 continua valendo. Como a palavra final é do Plenário, mantenha a preparação em dia e evite desmontar o que já foi configurado.",
+   "fonte": "https://migalhas.com.br/quentes/471038/dino-pede-destaque-em-julgamento-sobre-reforma-tributaria",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "STF",
+   "tema": "NR-1 e saúde mental",
+   "data": "2026-12-17",
+   "titulo": "Multas da NR-1 sobre riscos psicossociais seguem suspensas até março de 2027",
+   "resumo": "Na ADPF 1.316, o ministro André Mendonça prorrogou por mais 90 dias, a partir de 23/12, a suspensão das penalidades ligadas a cinco dispositivos da NR-1 sobre riscos psicossociais. A norma continua em vigor e a fiscalização pode orientar e recomendar ajustes.",
+   "impacto": "Só a punição está suspensa, a obrigação não. Use o prazo para incluir os riscos psicossociais no gerenciamento de riscos da empresa. Outras normas de saúde mental ainda podem gerar sanção.",
+   "fonte": "https://www.migalhas.com.br/quentes/470945/andre-mendonca-prorroga-ate-marco-suspensao-de-sancoes-da-nr-1",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "STJ",
+   "tema": "Recuperação judicial e crédito",
+   "data": "2026-12-01",
+   "titulo": "Banco pode cobrar adiantamento de câmbio fora da recuperação judicial",
+   "resumo": "Por maioria, a 4ª Turma decidiu, no REsp 2.117.932, relatado pelo ministro Antonio Carlos Ferreira, que o credor de adiantamento sobre contrato de câmbio (ACC) pode cobrar diretamente a empresa em recuperação, sem antes pedir restituição ao juízo da recuperação. O pedido de restituição do art. 86 da Lei 11.101/2005 vale só para a falência. A decisão foi noticiada em 18/12.",
+   "impacto": "Exportadora que negocia recuperação deve tratar o ACC à parte: ele não entra no plano e pode ser cobrado em paralelo. O fluxo de caixa precisa prever esse pagamento.",
+   "fonte": "https://www.migalhas.com.br/quentes/470849/stj-valida-execucao-de-credito-de-cambio-contra-empresa-em-recuperacao",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "TST",
+   "tema": "Relações de trabalho",
+   "data": "2026-12-17",
+   "titulo": "Dispensa de 950 empregados sem verbas rescisórias gera dano moral coletivo",
+   "resumo": "Por maioria, a SDI-1 restabeleceu o reconhecimento do dano no caso de uma empresa de engenharia que dispensou cerca de 950 pessoas em 2021, ao fim de um contrato, sem pagar as verbas rescisórias de imediato (Emb-RRAg 10529-45.2021.5.15.0149). O pagamento posterior pode reduzir o valor da indenização, mas não afasta o dano.",
+   "impacto": "Quem presta serviço por contrato ou obra deve reservar as verbas rescisórias desde o início e planejar a desmobilização da equipe antes do encerramento.",
+   "fonte": "https://jornal.adv.br/2026/12/18/tst-sdi1-restabelece-dano-moral-coletivo-dispensa-em-massa-950-trabalhadores-ultima-sessao-ano/",
+   "fonte_nome": "Jornal.adv"
+  },
+  {
+   "tribunal": "Câmara",
+   "tema": "Relações de consumo",
+   "data": "2026-12-21",
+   "titulo": "Câmara aprova direito ao reparo e texto vai à sanção",
+   "resumo": "O PL 805/2024 trata a obsolescência programada como prática abusiva no Código de Defesa do Consumidor. Fabricantes e importadores terão de oferecer peças, ferramentas e informações de reparo por pelo menos cinco anos após a entrada do produto no mercado. A multa vai de R$ 10 mil a R$ 50 mil, depois que uma emenda reduziu o teto.",
+   "impacto": "Ainda não é lei: depende de sanção presidencial. Quem fabrica, importa ou presta assistência técnica já pode mapear estoque de peças, manuais e regras de garantia.",
+   "fonte": "https://www.correiobraziliense.com.br/politica/2026/12/7558110-fim-da-obsolescencia-programada-nova-regra-amplia-direito-ao-reparo.html",
+   "fonte_nome": "Correio Braziliense"
+  },
+  {
+   "tribunal": "ANPD",
+   "tema": "LGPD",
+   "data": "2026-12-18",
+   "titulo": "ANPD publica novo regimento, em vigor a partir de 2 de janeiro",
+   "resumo": "A Resolução CD/ANPD nº 36, de 17/12/2026, reorganiza a agência em seis superintendências. A de Fiscalização analisa comunicados de incidente, abre os casos sancionadores e decide em primeira instância, com recurso ao Conselho Diretor quando cabível.",
+   "impacto": "O regimento organiza a agência, e as obrigações das empresas continuam as da LGPD. Vale conferir quem responde pelos dados na empresa e como um incidente seria comunicado.",
+   "fonte": "https://atlaspublico.com.br/noticias/anpd-aprova-novo-regimento-interno-que-reorganiza-a-agencia-112786",
+   "fonte_nome": "Atlas Público"
+  }
+ ],
+ "fontes": [
+  {"nome": "AGU · Ministro Toffoli homologa acordo e adia início da reforma tributária", "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"},
+  {"nome": "Migalhas · Dino pede destaque em julgamento sobre reforma tributária", "url": "https://migalhas.com.br/quentes/471038/dino-pede-destaque-em-julgamento-sobre-reforma-tributaria"},
+  {"nome": "O Povo · STF levará adiamento da reforma tributária ao plenário físico", "url": "https://www.opovo.com.br/noticias/economia/2026/12/21/stf-levara-adiamento-da-reforma-tributaria-ao-plenario-fisico.html"},
+  {"nome": "Contábeis · Toffoli homologa acordo e adia cobrança da CBS", "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/"},
+  {"nome": "Receita Federal · CGSN atualiza regras do Simples Nacional", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo"},
+  {"nome": "Migalhas · André Mendonça prorroga até março suspensão de sanções da NR-1", "url": "https://www.migalhas.com.br/quentes/470945/andre-mendonca-prorroga-ate-marco-suspensao-de-sancoes-da-nr-1"}
+ ]
+}

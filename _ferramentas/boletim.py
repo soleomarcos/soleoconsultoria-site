@@ -103,6 +103,16 @@ def strip_tags(s):
 def base_parts(repo):
     """Reaproveita head (ícones, estilos, GA4), header e footer de /artigos/."""
     h = (repo / "artigos/index.html").read_text()
+    # a rodada 8 troca cabeçalho, rodapé e fontes; volta ao molde (o round8 reaplica no fim)
+    h = re.sub(
+        r'<link rel="preconnect"[^>]*data-r8>|<link rel="preload"[^>]*data-r8>(?:<noscript>.*?</noscript>)?'
+        r'|<style id="r8">.*?</style>|<script id="r8-js">.*?</script>|<div class="bar8" data-r8>.*?</div>',
+        "",
+        h,
+        flags=re.S,
+    )
+    h = h.replace('<header class="hd8" data-r8>', '<header class="top">')
+    h = h.replace('<footer class="ft8" data-r8>', "<footer>")
     head = h[h.find("<head>") + 6 : h.find("</head>")]
     head = re.sub(r"<title>.*?</title>", "", head, flags=re.S)
     head = re.sub(

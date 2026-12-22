@@ -619,6 +619,13 @@ def index_page(eds, cfg, parts):
 
 
 # ---------------------------------------------------------------- e-mail
+def grupo():
+    """Convite da comunidade no WhatsApp (_dados/grupo_whatsapp.json, "geral"); None se não houver link."""
+    p = Path(__file__).resolve().parent.parent / "_dados/grupo_whatsapp.json"
+    g = (json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}).get("geral") or {}
+    return g if g.get("link", "").strip() else None
+
+
 def email_html(e):
     url = f"{SITE}/boletim/{e['slug']}/?utm_source=boletim&utm_medium=email&utm_campaign=boletim_{e['data']}"
     news = ""
@@ -636,6 +643,15 @@ def email_html(e):
             f'<p style="margin:8px 0 0;font:13px Arial,sans-serif"><a href="{esc(n["fonte"])}" style="color:#86662c">Fonte oficial</a> · <a href="{url}#n{i+1}" style="color:#86662c">Ler no site</a></p></td></tr>'
         )
     secs = e["artigo"]["secoes"][:1]
+    g = grupo()
+    grp = (
+        f'<tr><td style="padding:18px 28px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td bgcolor="#0f5e5a" style="background:#0f5e5a;border-radius:6px;padding:18px 20px">'
+        f'<p style="margin:0 0 6px;font:bold 19px/1.3 Georgia,serif;color:#ffffff">{esc(g["titulo"])}</p>'
+        f'<p style="margin:0 0 14px;font:15px/1.55 Arial,sans-serif;color:#e6f4f1">{esc(g["texto"])}</p>'
+        f'<a href="{esc(g["link"])}" style="display:inline-block;background:#ffffff;color:#0f5e5a;font:bold 15px Arial,sans-serif;text-decoration:none;border-radius:4px;padding:11px 18px">{esc(g["botao"])}</a>'
+        f'</td></tr></table></td></tr>'
+        if g else ""
+    )
     first = strip_tags(secs[0]["html"])[:420].rsplit(" ", 1)[0] + "…" if secs else ""
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"><meta name="robots" content="noindex"><title>{esc(e["assunto"])}</title></head>
 <body style="margin:0;padding:0;background:#efe9dc">
@@ -655,7 +671,7 @@ def email_html(e):
 </td></tr>
 <tr><td style="padding:22px 28px 6px"><p style="margin:0 0 4px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">Radar dos tribunais</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
-<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
+{grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
 <p style="margin:18px 0 0;font:15px/1.5 Georgia,serif;color:#0b1d40"><b>Marcos Soléo</b><br><span style="font:14px Arial,sans-serif;color:#4b5563">Consultor empresarial · Soléo Consultoria Empresarial<br><a href="{SITE}/" style="color:#86662c">soleoconsultoria.com.br</a></span></p></td></tr>
 <tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu em soleoconsultoria.com.br/boletim. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#e2c48a">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#e2c48a">Edições anteriores</a></p></td></tr>
 </table></td></tr></table></body></html>
@@ -684,6 +700,7 @@ def email_text(e):
         ]
     t += [
         "",
+        *([f"{g['titulo']}: {g['link']}", ""] if (g := grupo()) else []),
         "Marcos Soléo · Consultor empresarial · soleoconsultoria.com.br",
         "",
         "Cancelar inscrição: {{DESCADASTRO}}",

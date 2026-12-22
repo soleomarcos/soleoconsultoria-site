@@ -109,6 +109,62 @@ S["cursos-gratuitos-reforma-tributaria-gestao"] = (
 {coin(915, 315, 125, "10")}""",
 )
 
+S["holding-familiar-o-que-e-como-funciona"] = (
+    "consult",
+    "Casa e prédio dentro de um escudo dourado, com quotas passando para a próxima geração",
+    f"""
+<g filter="url(#sh)"><path d="M510 120 L760 190 V330 Q760 470 510 540 Q260 470 260 330 V190 Z" fill="url(#cream)"/>
+<polygon points="350,330 430,265 510,330" fill="url(#gold)"/><rect x="368" y="328" width="124" height="110" rx="4" fill="#fff"/><rect x="415" y="378" width="30" height="60" fill="{INK}" opacity=".8"/>
+<rect x="545" y="230" width="120" height="208" rx="4" fill="{INK}" opacity=".9"/>
+<g fill="{CREAM}"><rect x="565" y="255" width="26" height="24"/><rect x="619" y="255" width="26" height="24"/><rect x="565" y="300" width="26" height="24"/><rect x="619" y="300" width="26" height="24"/><rect x="565" y="345" width="26" height="24"/><rect x="619" y="345" width="26" height="24"/></g></g>
+{coin(900, 300, 95, "%")}""",
+)
+
+
+S["registro-de-marca-no-inpi-passo-a-passo"] = (
+    "contratos",
+    "Selo de marca registrada sobre um certificado com carimbo",
+    f"""
+{doc(300, 150, 330, 380, 7)}
+<g filter="url(#sh)"><circle cx="690" cy="300" r="150" fill="url(#gold)"/><circle cx="690" cy="300" r="118" fill="none" stroke="{INK}" stroke-width="10"/>
+<text x="690" y="352" text-anchor="middle" font-family="Georgia,serif" font-size="150" font-weight="700" fill="{INK}">R</text></g>""",
+)
+
+
+S["reforma-tributaria-2027-o-que-muda"] = (
+    "rt",
+    "Linha do tempo de 2027 com março em destaque",
+    f"""
+<line x1="220" y1="330" x2="1000" y2="330" stroke="{CREAM}" stroke-width="10" stroke-linecap="round"/>
+<g filter="url(#sh)"><circle cx="280" cy="330" r="34" fill="#fff"/><circle cx="460" cy="330" r="62" fill="url(#gold)"/><circle cx="660" cy="330" r="34" fill="#fff"/><circle cx="860" cy="330" r="34" fill="#fff"/></g>
+<text x="460" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="700" fill="{INK}">MAR</text>
+<text x="610" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="120" font-weight="700" fill="{CREAM}">2027</text>""",
+)
+
+
+S["planejamento-tributario-2027-empresas"] = (
+    "consult",
+    "Prancheta com lista de verificação e calculadora",
+    f"""
+{doc(300, 140, 340, 400, 0)}
+<g stroke="{GOLD}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M340 230 l20 20 l36 -40"/><path d="M340 320 l20 20 l36 -40"/><path d="M340 410 l20 20 l36 -40"/></g>
+<g fill="{INK}" opacity=".35"><rect x="420" y="225" width="180" height="16" rx="8"/><rect x="420" y="315" width="180" height="16" rx="8"/><rect x="420" y="405" width="180" height="16" rx="8"/></g>
+<g filter="url(#sh)"><rect x="690" y="220" width="220" height="290" rx="18" fill="#fff"/><rect x="715" y="245" width="170" height="60" rx="8" fill="{INK}"/>
+<g fill="url(#gold)"><rect x="715" y="325" width="46" height="40" rx="6"/><rect x="777" y="325" width="46" height="40" rx="6"/><rect x="839" y="325" width="46" height="40" rx="6"/><rect x="715" y="380" width="46" height="40" rx="6"/><rect x="777" y="380" width="46" height="40" rx="6"/><rect x="839" y="380" width="46" height="95" rx="6"/><rect x="715" y="435" width="108" height="40" rx="6"/></g></g>""",
+)
+
+
+S["pix-reforma-tributaria-2026-taxado"] = (
+    "preco",
+    "Celular com pagamento instantâneo e moeda dividida em duas partes",
+    f"""
+<g filter="url(#sh)"><rect x="330" y="120" width="230" height="420" rx="30" fill="#fff"/><rect x="350" y="160" width="190" height="320" rx="10" fill="{INK}"/>
+<g transform="translate(445 320) rotate(45)" fill="none" stroke="{CREAM}" stroke-width="14"><rect x="-45" y="-45" width="90" height="90" rx="18"/></g></g>
+{arrow(590, 330, 680, 330)}
+<g filter="url(#sh)"><path d="M820 200 A130 130 0 0 0 820 460 Z" fill="url(#gold)"/><path d="M840 200 A130 130 0 0 1 840 460 Z" fill="url(#cream)"/></g>""",
+)
+
+
 
 def main():
     with tempfile.TemporaryDirectory() as tmp:

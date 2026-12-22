@@ -12,7 +12,7 @@
  * comentário como "Resposta da Soléo".
  */
 var CFG = {
-  AVISAR: 'marcos@soleoconsultoria.com.br',
+  AVISAR: 'atendimento@soleoconsultoria.com.br',
   NOME_REMETENTE: 'Soléo Consultoria Empresarial',
   SITE: 'https://www.soleoconsultoria.com.br',
   TZ: 'America/Sao_Paulo',

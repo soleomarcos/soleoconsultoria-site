@@ -395,7 +395,7 @@ def razoes(n):
         )
     else:
         r.append(
-            f"<b>{pct(1 - n['p_simples'])} das empresas do setor estão fora do Simples.</b> Elas sentem a mudança diretamente desde 2027, quando a CBS substitui PIS e Cofins."
+            f"<b>{pct(1 - n['p_simples'])} das empresas do setor estão fora do Simples.</b> Elas sentem a mudança diretamente a partir de março de 2027, quando a CBS substitui PIS e Cofins."
         )
     if n["b2b"] >= 0.6:
         r.append(
@@ -437,8 +437,8 @@ def faq_n(n):
         ),
         (
             "Quando a mudança começa a valer?",
-            "Em 2027 a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% (cobrada a 10,4% enquanto o IBS fica em 0,1% de teste), "
-            "e o Imposto Seletivo começa. ICMS e ISS caem de 2029 a 2032, e o modelo novo fica completo em 2033.",
+            "Em 1º de março de 2027 a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% (cobrada a 10,4% enquanto o IBS fica em 0,1% de teste), "
+            "e o Imposto Seletivo começa. A data vem de acordo homologado no STF em 21/12/2026 e vale até o julgamento do plenário, ainda sem data marcada. ICMS e ISS caem de 2029 a 2032, e o modelo novo fica completo em 2033.",
         ),
         (
             f"Empresa de {nm} no Simples Nacional precisa fazer alguma coisa?",
@@ -601,7 +601,7 @@ def page_nicho(n):
         f"<p>{esc(reg['resumo'])}</p>"
         "<h2>Cronograma que importa para o setor</h2><ul>"
         "<li><b>2026:</b> ano de teste, com CBS e IBS destacados na nota fiscal, sem pagamento.</li>"
-        "<li><b>2027:</b> a CBS substitui PIS e Cofins (alíquota de referência de 10,5%) e o Imposto Seletivo começa.</li>"
+        "<li><b>1º de março de 2027:</b> a CBS substitui PIS e Cofins (alíquota de referência de 10,5%) e o Imposto Seletivo começa. Até o fim de fevereiro, PIS e Cofins continuam. A data vale até o julgamento do plenário do STF, ainda sem data marcada.</li>"
         "<li><b>1º a 31 de março de 2027:</b> empresas do Simples escolhem se recolhem CBS e IBS no regime regular no segundo semestre.</li>"
         "<li><b>2029 a 2032:</b> ICMS e ISS caem aos poucos e o IBS sobe na mesma medida.</li>"
         "<li><b>2033:</b> modelo novo completo.</li></ul>"

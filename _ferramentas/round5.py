@@ -618,7 +618,7 @@ def page_servicos():
         "<h1>Consultoria em Reforma Tributária: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
         + cover("servicos-pacotes", "Pacotes de consultoria em Reforma Tributária")
-        + '<p class="lead">A CBS passa a ser cobrada em janeiro de 2027, e as empresas do Simples decidem o regime do segundo semestre entre 1 e 31 de março. Os serviços abaixo vão do primeiro diagnóstico, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
+        + '<p class="lead">A CBS passa a ser cobrada em 1º de março de 2027 (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre entre 1 e 31 de março. Os serviços abaixo vão do primeiro diagnóstico, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
         + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'
         + aviso
@@ -699,7 +699,7 @@ def page_imoveis():
                 "headline": h1,
                 "description": desc,
                 "inLanguage": "pt-BR",
-                "datePublished": HOJE,
+                "datePublished": "2026-12-21",
                 "dateModified": HOJE,
                 "mainEntityOfPage": url,
                 "image": f"{SITE}/img/capas/{IMOVEIS_SLUG}.jpg",
@@ -733,14 +733,15 @@ def page_imoveis():
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/artigos/">Artigos</a> › Setor imobiliário</nav><article>'
         f"<h1>{h1}</h1>"
-        f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {dt.date.today():%d/%m/%Y} · 7 min de leitura</p>'
+        f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em 21/12/2026 · Atualizado em {dt.date.today():%d/%m/%Y} · 7 min de leitura</p>'
         + cover(
             IMOVEIS_SLUG,
             "Chave de casa sobre planta de imóvel com percentuais de redutor",
         )
-        + '<p class="lead">Em 1º de janeiro de 2027, a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% fixada pelo Senado em 9 de dezembro de 2026. O setor imobiliário tem regras próprias: redutor de 50% na venda, construção, incorporação, administração e corretagem, e de 70% no aluguel. Em 2027, a carga aproximada fica em torno de 5,25% na venda e de 3,15% no aluguel, antes dos redutores social e de ajuste. Várias decisões têm prazo até 31 de março.</p>'
+        + '<p class="lead">Em 1º de março de 2027, a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% fixada pelo Senado em 9 de dezembro de 2026. O setor imobiliário tem regras próprias: redutor de 50% na venda, construção, incorporação, administração e corretagem, e de 70% no aluguel. A partir dessa data, a carga aproximada fica em torno de 5,25% na venda e de 3,15% no aluguel, antes dos redutores social e de ajuste. Várias decisões têm prazo até 31 de março.</p>'
+        '<div class="aviso-data" role="note" style="border-left:4px solid #b3122d;background:#fbf7ec;padding:16px 20px;margin:0 0 26px;border-radius:6px"><p style="margin:0"><b>Atualização de 22/12/2026.</b> A cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo passaram de 1º de janeiro para <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071). O adiamento está em vigor até o julgamento do plenário do STF, ainda sem data marcada. Até o fim de fevereiro continuam o PIS e a Cofins. A NF-e de venda de imóveis (1º/3) e a opção do Simples (1º a 31/3) não mudaram. <a href="https://www.soleoconsultoria.com.br/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/">Veja o que muda em janeiro e fevereiro</a>.</p></div>'
         "<h2>As alíquotas do setor imobiliário em 2027</h2>"
-        "<p>Em 2027 a CBS é cobrada pela alíquota de referência menos 0,1 ponto percentual (10,4%), e o IBS fica em 0,1% como teste. Sobre essa soma (10,5%), o setor imobiliário aplica os redutores do art. 261 da LC 214/2025.</p>"
+        "<p>A partir de 1º de março de 2027, a CBS é cobrada pela alíquota de referência menos 0,1 ponto percentual (10,4%), e o IBS fica em 0,1% como teste. Sobre essa soma (10,5%), o setor imobiliário aplica os redutores do art. 261 da LC 214/2025.</p>"
         "<table><thead><tr><th>Operação</th><th>Redutor</th><th>Carga aproximada em 2027*</th></tr></thead><tbody>"
         "<tr><td>Venda, incorporação, loteamento e construção</td><td>50%</td><td>≈ 5,25%</td></tr>"
         "<tr><td>Administração e intermediação (corretagem)</td><td>50%</td><td>≈ 5,25%</td></tr>"
@@ -748,14 +749,14 @@ def page_imoveis():
         "<tr><td>Hoje: PIS e Cofins no lucro presumido</td><td>—</td><td>3,65%</td></tr></tbody></table>"
         '<p class="note">*Cálculo da Soléo para o regime regular: (10,4% + 0,1%) × 50% e × 30%. Não considera o redutor social, o redutor de ajuste nem créditos. Exemplo ilustrativo; o resultado da empresa depende dos números dela.</p>'
         "<h2>Aluguel: o que muda para pessoa física e pessoa jurídica</h2>"
-        "<p><b>Pessoa jurídica.</b> A locação tem redutor de 70% e o fato gerador ocorre no pagamento do aluguel. No aluguel residencial há ainda o redutor social de R$ 600 por mês por imóvel (art. 260), que reduz a base de cálculo. A NFS-e de locação passa a ser exigida em 2027.</p>"
+        "<p><b>Pessoa jurídica.</b> A locação tem redutor de 70% e o fato gerador ocorre no pagamento do aluguel. No aluguel residencial há ainda o redutor social de R$ 600 por mês por imóvel (art. 260), que reduz a base de cálculo. A NFS-e de locação tem início previsto para 1º/1/2027 no Ato Conjunto RFB/CGIBS 7/2026, e o Ministério da Fazenda anunciou em dezembro o adiamento para março; confirme a publicação do ato.</p>"
         "<p><b>Contratos antigos.</b> Contratos de locação firmados antes de 16/1/2025 podem optar pelo regime de transição de 3,65% sobre a receita (art. 487), sem redutor social e sem crédito. No residencial, a opção vale até o fim do contrato ou até 31/12/2028. Vale comparar as duas contas antes de escolher.</p>"
         "<p><b>Pessoa física.</b> O locador pessoa física só passa a ser contribuinte de IBS e CBS se, no ano anterior, teve receita de aluguel acima de R$ 240 mil <b>e</b> mais de 3 imóveis alugados (art. 251, §1º, I). Também passa a ser contribuinte quem vende mais de 3 imóveis no ano (art. 251, §1º, II). Para quem fica perto desses limites, a comparação com uma holding patrimonial precisa ser refeita com as regras novas.</p>"
         + ad("2386684593")
         + "<h2>Venda, construção e incorporação</h2>"
         "<p>Além do redutor de 50%, duas regras reduzem a base de cálculo na venda:</p><ul>"
         "<li><b>Redutor social:</b> R$ 100 mil por imóvel residencial novo e R$ 30 mil por lote residencial (art. 259).</li>"
-        "<li><b>Redutor de ajuste:</b> calculado por imóvel a partir de 1/1/2027. O estoque existente em 31/12/2026 entra pelo custo corrigido pelo IPCA ou pelo valor de referência (arts. 257 e 258).</li></ul>"
+        "<li><b>Redutor de ajuste:</b> calculado por imóvel, reduz a base na venda. O estoque existente em 31/12/2026 entra pelo custo corrigido pelo IPCA ou pelo valor de referência (arts. 257 e 258).</li></ul>"
         "<p>O ponto prático: quem não documentou o custo de cada imóvel em estoque perde redutor. Esse levantamento precisa ser feito agora, com o contador, enquanto os documentos ainda estão à mão. A NF-e de alienação de imóveis (modelo 77) passa a ser exigida a partir de 1/3/2027.</p>"
         "<h2>Imobiliárias e corretores no Simples: a decisão de março</h2>"
         "<p>A maior parte das imobiliárias e corretoras está no Simples Nacional. Entre 1 e 31 de março de 2027, a empresa do Simples escolhe se apura a CBS e o IBS pelo regime regular no segundo semestre. Dois números entram na conta:</p><ul>"

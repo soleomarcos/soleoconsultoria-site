@@ -15,7 +15,7 @@ var CFG = {
   SITE: 'https://www.soleoconsultoria.com.br',
   NOME_REMETENTE: 'Soléo Consultoria Empresarial',
   RESPONDER_PARA: 'atendimento@soleoconsultoria.com.br',
-  AVISAR: 'marcos@soleoconsultoria.com.br',
+  AVISAR: 'atendimento@soleoconsultoria.com.br',
   TZ: 'America/Sao_Paulo',
   JANELA_INICIO: 6,
   JANELA_FIM: 20,

@@ -13,7 +13,7 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
 | E-mail | `/boletim/email/<slug>.html` e `.txt` | Corpo enviado (placeholders `{{NOME}}`, `{{DESCADASTRO}}`); bloqueado no robots.txt |
 | Feed | `/boletim/feed.json` (lido pelo Apps Script) e `/boletim/feed.xml` (RSS) | |
 | Inscrição e envio | Apps Script "Boletim Empresarial Diário · inscrição e envio" na conta atendimento@ (código em `apps_script/Codigo.gs`) | Web app recebe inscrições (POST), confirma (dupla confirmação), descadastra; gatilho de 30 em 30 min envia a edição do dia aos inscritos ativos via Gmail de atendimento@ |
-| Inscritos | Planilha "Boletim Empresarial Diário · Inscritos" (Drive de atendimento@, compartilhada com marcos@) | abas `Inscritos` e `Envios` |
+| Inscritos | Planilha "Boletim Empresarial Diário · Inscritos" (Drive de atendimento@) | abas `Inscritos` e `Envios` |
 
 ## Esquema da edição
 

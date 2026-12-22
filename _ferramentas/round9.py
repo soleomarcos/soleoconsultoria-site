@@ -223,5 +223,8 @@ if __name__ == "__main__":
     t = p.read_text(encoding="utf-8")
     if 'class="autores"' not in t:
         i = t.rfind("<footer")
-        p.write_text(t[:i] + r6.autores_html() + t[i:], encoding="utf-8")
+        t = t[:i] + r6.autores_html() + t[i:]
+        # mesmo CSS do bloco de autores já publicado nos outros artigos
+        css = re.search(r'<style id="r6-aut">.*?</style>', r5.FONTE_TEMPLATE.read_text(encoding="utf-8"), re.S).group(0)
+        p.write_text(t.replace("</head>", css + "</head>", 1), encoding="utf-8")
     r8.patch(p)

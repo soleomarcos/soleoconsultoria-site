@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE.parent / "_dados"))
 import round7 as r7  # noqa: E402
 import round8 as r8  # noqa: E402
 from areas import AREAS  # noqa: E402
+from capas_icones import capa_de  # noqa: E402
 from problemas import LEIS, PROBLEMAS  # noqa: E402
 from temas_site import PRINCIPAL, REFORMA, SETOR_PADRAO, SETOR_TEMA, TEMAS  # noqa: E402
 
@@ -104,7 +105,7 @@ def catalogo():
         g.noindex = bool(re.search(r'<meta name="robots" content="[^"]*noindex', t))
         g.tipo = tipo_de(u)
         c = re.search(r'/img/capas/([\w-]+)\.jpg', t.split("</head>")[0])
-        g.capa = f"/img/capas/{c[1]}-640.webp" if c and g.tipo == "artigo" and (ROOT / f"img/capas/{c[1]}-640.webp").exists() else ""
+        g.capa = f"/img/capas/{c[1]}-640.webp" if c and g.tipo == "artigo" and (ROOT / f"img/capas/{c[1]}-640.webp").exists() else capa_de(u)
         m = re.search(r"(\d+) min de leitura", t.split("<main")[0])
         if m:
             g.min = int(m[1])

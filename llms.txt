@@ -1,11 +1,11 @@
 # Soléo Consultoria Empresarial
 
-> Consultoria para empresas com atendimento nacional e internacional, 100% online, em português, inglês e espanhol, sobre Reforma Tributária, contratos, crédito e formação de preço. Atendimento em três etapas: triagem de 5 minutos, reunião de 50 minutos e parecer personalizado em até 3 dias úteis, sem compromisso e sem custo.
+> Consultoria para empresas com atendimento nacional e internacional, 100% online, em português, inglês e espanhol, sobre Reforma Tributária, contratos, crédito e formação de preço. Atendimento em três etapas: triagem de 5 minutos e primeira reunião de 50 minutos, sem compromisso e sem custo, e parecer escrito em até 3 dias úteis, contratado por proposta.
 
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
 
-- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
+- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
 - [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.
 - [Diagnóstico empresarial](https://www.soleoconsultoria.com.br/diagnostico-empresarial/): 16 perguntas sobre contratos, riscos, sócios, tributos, finanças e equipe, com as três prioridades da empresa e o primeiro passo de cada uma. Gratuito e sem cadastro.
 - [Monte seu pacote](https://www.soleoconsultoria.com.br/monte-seu-pacote/): o visitante escolhe temas da reforma (split payment, IBS e CBS, planejamento tributário, Simples 2027, imóveis, nota fiscal, preço e contratos, crédito, setor), o formato (material, aula, trilha, parecer, acompanhamento), o perfil e o prazo, e envia o pedido pelo WhatsApp.

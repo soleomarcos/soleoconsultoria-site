@@ -59,6 +59,26 @@ AULAS = [
         "imagem": f"{SITE}/img/capas/aulas.jpg",
     },
     {
+        "id": "reforma-no-campo-2027-02-17",
+        "serie": "Reforma no Campo · Ed. 1",
+        "titulo": "Reforma no campo: as decisões antes de 1º de março",
+        "inicio": "2027-02-17T14:00:00-03:00",
+        "fim": "2027-02-17T15:30:00-03:00",
+        "quando": "Quarta, 17 de fevereiro de 2027, das 14h às 15h30 (Brasília)",
+        "publico": "Contadores com clientes rurais, cooperativas, cerealistas, laticínios, frigoríficos e produtores de maior porte.",
+        "resumo": "Mesmo quando o produtor não paga CBS e IBS, a nota e o pagamento dele definem o crédito de quem compra. A aula mostra a conta e o que organizar antes da cobrança.",
+        "topicos": [
+            "Quem é contribuinte: o limite de R$ 3,6 milhões por ano",
+            "CNPJ e nota fiscal do produtor em 2027",
+            "Crédito de quem compra do produtor, com exemplos de soja e leite",
+            "Arrendamento e parceria com CBS e IBS",
+        ],
+        # sem formulário próprio ainda: a inscrição cai no WhatsApp com três campos. Trocar por inscricao_url quando existir.
+        "inscricao_txt": "Olá, Soléo! Quero participar da aula de 17/02 (Reforma no campo). Meu nome é: | Meu e-mail para receber o link: | Sou (contador, comprador ou produtor):",
+        "botao": "Quero participar da aula",
+        "imagem": f"{SITE}/img/capas/aulas.jpg",
+    },
+    {
         "id": "aulao-reforma-tributaria-2026-12-03",
         "serie": "Aulão Reforma Tributária",
         "titulo": "Precificação, split payment e planejamento para 2027",
@@ -363,7 +383,7 @@ def page_aulas():
         ),
         (
             "Como me inscrevo?",
-            "Pelo botão da aula, que abre o formulário de inscrição. Mande também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa. O link da sala chega por e-mail a quem se inscreve.",
+            "Pelo botão da aula, que abre o formulário ou o WhatsApp com a mensagem pronta. Mande também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa. O link da sala chega por e-mail a quem se inscreve.",
         ),
         (
             "Recebo a gravação se não puder assistir ao vivo?",
@@ -411,9 +431,9 @@ def page_aulas():
         f"<h1>Aulas gratuitas sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Agenda atualizada em {dt.date.today():%d/%m/%Y}</p>'
         + cover("aulas", "Agenda de aulas online sobre a Reforma Tributária")
-        + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo formulário e mande o seu caso junto.</p>'
+        + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo botão da aula e mande o seu caso junto.</p>'
         f"<h2>Próximas aulas</h2>{prox}"
-        "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo formulário da aula e envia a sua dúvida.</li>"
+        "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo botão da aula e envia a sua dúvida.</li>"
         "<li>Antes da aula, recebe por e-mail o link do Google Meet. A aula dura cerca de 1h30.</li>"
         "<li>A aula explica a regra, mostra exemplos com números e responde às dúvidas enviadas, sem identificar a empresa.</li>"
         "<li>Depois da aula, quem quiser marca uma conversa técnica individual de 30 minutos sobre o próprio caso.</li></ol>"
@@ -461,12 +481,12 @@ PACOTES = [
     {
         "id": "atendimento",
         "who": "Para qualquer empresa · porta de entrada",
-        "nome": "Atendimento inicial: triagem, reunião e parecer",
+        "nome": "Primeira conversa: triagem e reunião",
         "desc": "Para entender o que é urgente na sua empresa, da reforma aos contratos, antes de decidir qualquer coisa.",
         "itens": [
             "Triagem de 5 minutos pelo WhatsApp",
             "Reunião online de 50 minutos sobre o caso",
-            "Parecer escrito em até 3 dias úteis, com prioridades e prazos",
+            "As três prioridades do caso, ditas ao fim da reunião",
         ],
         "obs": "Sem custo e sem compromisso.",
         "wa": "Olá, Soléo! Gostaria de agendar a triagem para a minha empresa.",
@@ -504,6 +524,22 @@ PACOTES = [
         "obs": f'Escopo, prazo e valor na proposta. Veja as áreas de <a href="{SITE}/areas-de-atuacao/contratos-empresariais/">contratos</a> e de <a href="{SITE}/areas-de-atuacao/responsabilidade-civil/">responsabilidade civil</a>.',
         "wa": "Olá, Soléo! Quero conversar sobre o projeto Contratos e Riscos para a minha empresa.",
         "btn": "Falar sobre os meus contratos",
+    },
+    {
+        "id": "equipe-socios",
+        "who": "Empresas com empregados, prestadores PJ ou mais de um sócio",
+        "nome": "Equipe e Sócios",
+        "desc": "Projeto de escopo fechado para os dois conflitos que mais custam ao dono: a ação trabalhista e a briga societária. Pode ser contratado inteiro ou só em uma das partes.",
+        "itens": [
+            "Equipe: mapa do passivo por tema (jornada, horas extras, prestador PJ, terceirização), com valor estimado",
+            "Equipe: NR-1 com inventário de riscos psicossociais e plano de ação",
+            "Sócios: contrato social revisado e acordo de sócios com regras de saída, lucro, falecimento e venda de quotas",
+            "Sócios: pró-labore e distribuição de lucros com a conta do imposto",
+            "Modelos de contrato, calendário de revisão e reunião de entrega com o contador",
+        ],
+        "obs": f'Escopo, prazo e valor na proposta. Veja as áreas <a href="{SITE}/areas-de-atuacao/trabalhista-preventivo/">trabalhista</a> e <a href="{SITE}/areas-de-atuacao/societario-e-governanca/">societária</a>.',
+        "wa": "Olá, Soléo! Quero conversar sobre o projeto Equipe e Sócios para a minha empresa.",
+        "btn": "Falar sobre equipe e sócios",
     },
     {
         "id": "contadores",
@@ -560,7 +596,7 @@ def page_servicos():
     faq = [
         (
             "Quanto custa?",
-            "O atendimento inicial (triagem, reunião de 50 minutos e parecer) é sem custo. Nos demais serviços, o escopo, o prazo e o valor vêm na proposta, depois da conversa sobre o caso.",
+            "A triagem e a primeira reunião, de 50 minutos, são sem custo. No parecer e nos demais serviços, o escopo, o prazo e o valor vêm na proposta, depois dessa conversa.",
         ),
         (
             "O atendimento é presencial?",
@@ -651,7 +687,7 @@ def page_servicos():
         "<h1>Consultoria empresarial: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
         + cover("servicos-pacotes", "Serviços de consultoria empresarial")
-        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão do primeiro diagnóstico, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
+        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão da primeira conversa, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
         f'<p><b>Não sabe por qual serviço começar?</b> <a href="{SITE}/diagnostico-empresarial/">Responda ao diagnóstico empresarial de 16 perguntas</a> e veja as três prioridades da sua empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
         + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'
@@ -661,7 +697,7 @@ def page_servicos():
         "<li>Proposta por escrito com escopo, prazo e valor, apresentada em reunião.</li>"
         "<li>Execução e entrega com a recomendação e o prazo de cada decisão.</li></ol>"
         + faq_html(faq)
-        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem, a reunião de 50 minutos e o parecer são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,
@@ -993,7 +1029,7 @@ def patch_llms():
     if "/servicos/" not in t:
         t = t.replace(
             "- [English]",
-            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
+            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), projeto Equipe e Sócios (passivo trabalhista, NR-1, contrato social e acordo de sócios), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
             f"- [Aulas]({SITE}/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.\n"
             "- [English]",
             1,

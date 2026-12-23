@@ -197,15 +197,15 @@ def page(d, outro):
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/artigos/">Artigos</a> › {d["crumb"]}</nav><article>'
         f'<h1>{d["h1"]}</h1><p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {d["pub_br"]} · {d["leitura"]} de leitura</p>'
         + r5.cover(slug, d["alt"]) + f'<p class="lead">{d["lead"]}</p>' + d["corpo"]()
-        + "<h2>Como a Soléo ajuda</h2>"
-        "<p>A Soléo reúne consultoria jurídica, contábil e administrativa no mesmo atendimento, em conjunto com o contador que já cuida da operação. No setor rural, isso significa olhar juntos a nota, o contrato, o crédito e a organização da família.</p>"
+        + "<h2>Como a Soléo Consultoria Empresarial ajuda</h2>"
+        "<p>Reunimos consultoria jurídica, contábil e administrativa no mesmo atendimento, em conjunto com o contador que já cuida da operação. No setor rural, isso significa olhar juntos a nota, o contrato, o crédito e a organização da família.</p>"
         f'<p>Veja também as páginas para {A}/reforma-tributaria-por-setor/produtores-rurais-pj/">produtores rurais</a>, {A}/reforma-tributaria-por-setor/cooperativas-agro/">cooperativas</a>, {A}/reforma-tributaria-por-setor/laticinios/">laticínios</a> e {A}/reforma-tributaria-por-setor/frigorificos/">frigoríficos</a>.</p>'
         + r5.ad("6022356477") + r5.faq_html(d["faq"])
-        + f'<div class="cta"><h2>{d["cta_h"]}</h2><p>{d["cta_p"]} A triagem, a reunião online de 50 minutos e o parecer escrito são sem custo e sem compromisso.</p>'
+        + f'<div class="cta"><h2>{d["cta_h"]}</h2><p>{d["cta_p"]} A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso. O parecer vem por proposta, depois dessa conversa.</p>'
         "<p><b>É contador?</b> Fale comigo sobre a sua carteira: quais produtores precisam decidir agora e quais documentos pedir.</p>"
         f'<a class="btn" href="{wa(d["cta_wa"])}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
-        '<div class="cta"><h2>Aula gratuita em 17/02, às 14h: Reforma no Campo</h2><p>As decisões antes de 1º de março, para contadores com clientes rurais, cooperativas, cerealistas, laticínios e frigoríficos. Online, com gravação. Mande a sua dúvida: os casos enviados podem ser analisados na aula, sem identificar ninguém.</p>'
-        f'<a class="btn" href="{wa("Olá, Soléo! Quero participar da aula Reforma no Campo, em 17/02 às 14h.")}" target="_blank" rel="noopener">Quero participar da aula</a></div>'
+        '<div class="cta"><h2>Aula gratuita em 17/02, às 14h: Impactos da Reforma Tributária no Produtor Rural</h2><p>As decisões antes de 1º de março, para contadores com clientes rurais, cooperativas, cerealistas, laticínios e frigoríficos. Online, com gravação. Mande a sua dúvida: os casos enviados podem ser analisados na aula, sem identificar ninguém.</p>'
+        f'<a class="btn" href="{wa("Olá, Soléo! Quero participar da aula Impactos da Reforma Tributária no Produtor Rural, em 17/02 às 14h.")}" target="_blank" rel="noopener">Quero participar da aula</a></div>'
         '<section class="rel"><h2>Leia também</h2><div class="cards">' + "".join(rel) + '</div></section><section class="src"><h2>Fontes</h2><ul>'
         + "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{t}</a></li>' for u, t in d["fontes"])
         + f'</ul><p class="note">Conteúdo informativo, com normas conferidas em {CONF}. Não substitui a análise do caso concreto com o contador da operação. Regras e prazos podem mudar por novos atos. <a href="{SITE}/sobre/#politica-editorial">Política editorial</a>.</p></section></article></main>')

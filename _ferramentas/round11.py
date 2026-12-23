@@ -429,7 +429,7 @@ def pg_temas(C):
 def pg_mapa(C):
     pt = [k for k in C.values() if k.lang == "pt" and not k.noindex]
     ul = lambda xs: "<ul>" + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in xs) + "</ul>"
-    sec = [("Comece por aqui", [("/", "Início"), ("/problemas-da-empresa/", "Problemas da empresa"), ("/temas/", "Temas"), ("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/servicos/", "Serviços"), ("/parceiros/", "Seu contador e parceiros"), ("/aulas/", "Aulas gratuitas"), ("/boletim/", "Boletim diário"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/sobre/", "Sobre")]),
+    sec = [("Comece por aqui", [("/", "Início"), ("/problemas-da-empresa/", "Problemas da empresa"), ("/temas/", "Temas"), ("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/servicos/", "Serviços"), ("/indices-economicos/", "Índices econômicos"), ("/oportunidades/", "Oportunidades e leilões"), ("/parceiros/", "Seu contador e parceiros"), ("/aulas/", "Aulas gratuitas"), ("/boletim/", "Boletim diário"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/sobre/", "Sobre")]),
            ("Temas", [(f'/temas/{t["slug"]}/', t["nome"]) for t in TEMAS]),
            ("Áreas de atuação", [("/areas-de-atuacao/", "Todas as áreas")] + [(f'/areas-de-atuacao/{a["slug"]}/', a["nome"]) for a in r7.ORD]),
            ("Artigos", [("/artigos/", "Todos os artigos")] + sorted(((k.url, k.titulo) for k in pt if k.tipo == "artigo"), key=lambda x: ascii_(x[1]))),

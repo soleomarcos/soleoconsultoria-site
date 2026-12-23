@@ -52,6 +52,10 @@
 - [Abrir, organizar e gerir a empresa: guia de leitura](https://www.soleoconsultoria.com.br/temas/abrir-e-organizar/): Tipo de empresa, MEI, alvará, certidões, contrato social, licitação e rotina: o que resolver primeiro para a empresa funcionar sem depender do dono.
 - [Mapa do site e busca](https://www.soleoconsultoria.com.br/mapa-do-site/): Encontre qualquer página do site da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.
 
+## Economia
+- [Índices econômicos de hoje](https://www.soleoconsultoria.com.br/indices-economicos/): dólar, Selic, CDI, IPCA, INPC, IGP-M, INCC, petróleo, combustíveis, boi, soja, milho, imóveis, desemprego e FIPE, com data e fonte oficial. Dados em https://www.soleoconsultoria.com.br/dados/indices.json
+- [Oportunidades](https://www.soleoconsultoria.com.br/oportunidades/): leilões públicos com proposta aberta, preços em alta e em baixa e movimento da bolsa.
+
 ## Artigos
 - [Adiamento da reforma tributária: CBS e IBS em março de 2027](https://www.soleoconsultoria.com.br/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/): CBS, IBS e Imposto Seletivo passaram para 1º/3/2027. Veja o que está decidido, o que depende do STF, o que vale em janeiro e como preparar a empresa.
 - [CBS e IBS: o que são, diferenças e o que substituem](https://www.soleoconsultoria.com.br/artigos/cbs-e-ibs-o-que-sao-e-diferencas/): Entenda o que são CBS e IBS, quem administra cada um, quais tributos eles substituem e o que muda na sua empresa. Leia o guia e agende uma triagem.

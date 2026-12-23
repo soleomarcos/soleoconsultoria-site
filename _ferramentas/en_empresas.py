@@ -63,12 +63,14 @@ def tb(cab, *lin):
 
 # inscrição e idiomas conforme os perfis públicos no LinkedIn (enviados pelo Marcos em 23/12/2026)
 REG = ("Admitted to the Paraná Bar (<b>OAB/PR 92.909</b>), in practice since 2018. You can check the registration in the Brazilian Bar's public register.")
-MARI = "Mariana Ehlers Pinto, also a Brazilian lawyer, works in English at C2 level (EF SET), with intermediate Spanish and French."
+MARI = "<b>Mariana Ehlers Pinto is a Brazilian lawyer</b> (<b>OAB/PR 93.472</b>). She handles cases alongside Marcos, with experience in corporate and commercial law, consumer litigation, compliance, contract negotiation and risk management, including work for large enterprises and international clients. She holds a law degree from the State University of Londrina and works in English at C2 level (EF SET), with intermediate Spanish and French."
 
 PROVA = ('<section class="who"><img src="/img/autores/marcos-soleo-160.webp" alt="Marcos Soléo" width="112" height="112" loading="lazy"><div>'
-         '<h2 id="who">Who handles your case</h2><p><b>Marcos Soléo is a Brazilian lawyer.</b> From 2022 to 2025 he worked as outside counsel on the national portfolio of a multinational retailer: civil and consumer claims, administrative proceedings, risk management and case workflow. '
+         '<h2 id="who">Who handles your case</h2><p>Marcos leads the firm and its main cases. Mariana works alongside him, and both deal with clients directly.</p><p><b>Marcos Soléo is a Brazilian lawyer.</b> From 2022 to 2025 he worked as outside counsel on the national portfolio of a multinational retailer: civil and consumer claims, administrative proceedings, risk management and case workflow. '
          "He holds a law degree from the State University of Londrina and a postgraduate degree in Business Law from FGV.</p>"
-         f"<p>{REG}</p><p>{MARI}</p>"
+         f"<p>{REG}</p></div>"
+         '<img src="/img/autores/mariana-ehlers-160.webp" alt="Mariana Ehlers Pinto" width="112" height="112" loading="lazy"><div>'
+         f"<p>{MARI}</p>"
          "<p>Court and administrative defense is contracted directly with Marcos, in a separate agreement from Soléo's consulting work.</p></div></section>")
 
 PASSOS = ol("<b>First conversation, at no cost.</b> You tell us what happened, where, and the next deadline.",
@@ -104,6 +106,7 @@ PAGES = {
         faq=[("Do we need a company in Brazil to be defended there?", "No. A foreign company can appoint a lawyer in Brazil through a power of attorney. Documents issued abroad usually need an apostille and a sworn translation into Portuguese."),
              ("Will we have to communicate in Portuguese?", "No. Meetings, proposals and reports are in English or Spanish. Filings are in Portuguese because Brazilian law requires it in court proceedings."),
              ("Do you work with our law firm abroad?", "Yes. We can act as local counsel and report to your in-house team, your outside firm, or both."),
+             ("Can you work with our accountant?", "Yes. We work with the accounting firm you already use in Brazil, or refer you to one of our partner accountants. When a case calls for it, we also refer engineers, real estate brokers and other professionals."),
              ("How are fees set?", "The first conversation has no cost. After reviewing the case, we send a written proposal with the scope and the fees.")]),
     LIT: dict(
         nav="Litigation defense", title="Consumer Litigation Defense in Brazil for Companies | Soléo",
@@ -221,14 +224,14 @@ main.m8 li{margin:0 0 9px}main.m8 ul,main.m8 ol{padding-left:22px;margin:0 0 16p
 .tw{overflow-x:auto;margin:16px 0 20px}.tw table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.5;background:#fff}.tw th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font-weight:600}.tw td{border:1px solid #e5e7eb;padding:11px 14px;vertical-align:top;text-align:left}.tw td:first-child{font-weight:600;color:var(--navy)}
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 10px}main.m8 .svc a{display:flex;flex-direction:column;background:#fff;border:1px solid #e5e7eb;border-top:4px solid var(--gold);border-radius:6px;padding:22px;text-decoration:none;color:var(--ink);transition:box-shadow .2s,transform .2s}.svc a:hover{box-shadow:0 14px 30px rgba(11,29,64,.14);transform:translateY(-2px)}
 .svc b{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:22px;line-height:1.25;color:var(--navy);margin-bottom:8px}.svc span{font-size:15.5px;line-height:1.55}.svc i{font-style:normal;font-weight:600;color:var(--gold-deep);margin-top:auto;padding-top:14px;font-size:15px}
-.who{display:flex;gap:24px;background:var(--gold-soft);border-radius:8px;padding:26px;margin:44px 0 0}.who img{border-radius:50%;flex:none;width:112px;height:112px;object-fit:cover}main.m8 .who h2{margin:0 0 8px;font-size:26px}.who p:last-child{margin:0}
+.who{display:grid;grid-template-columns:112px 1fr;gap:24px;background:var(--gold-soft);border-radius:8px;padding:26px;margin:44px 0 0}.who img{border-radius:50%;flex:none;width:112px;height:112px;object-fit:cover}main.m8 .who h2{margin:0 0 8px;font-size:26px}.who p:last-child{margin:0}
 .fq details{background:#fff;border:1px solid #e5e7eb;border-radius:6px;padding:14px 18px;margin:10px 0}.fq summary{cursor:pointer;font-weight:600;color:var(--navy)}.fq p{margin:10px 0 0!important}
 .frm{background:var(--navy);color:#fff;border-radius:8px;padding:32px;margin:48px 0 0}main.m8 .frm h2{color:#fff;margin:0 0 8px}.frm p{color:#e5e7eb}.frm .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.frm label{display:block;font-size:15px;font-weight:600}.frm input,.frm select,.frm textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #94a3b8;border-radius:4px;font:inherit;font-weight:400;background:#fff;color:var(--ink)}.frm .full{grid-column:1/-1}.frm .bts{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0}.frm button{font-family:inherit;cursor:pointer}.frm .btn8.gh{background:transparent;color:#fff!important;border-color:#fff}.frm small{display:block;margin-top:14px;color:#cbd5e1;font-size:14px}main.m8 .frm small a{color:#fff}
 .srcn{font-size:14.5px;color:var(--muted);margin-top:28px!important}
 .hero8 .seal8{height:auto}
 :focus-visible{outline:3px solid #c89f54;outline-offset:2px}
 @media(max-width:980px){.lay{grid-template-columns:minmax(0,1fr);gap:0}.tocx{display:none}}
-@media(max-width:620px){.svc,.frm .g2{grid-template-columns:1fr}.who{flex-direction:column;padding:20px}.frm{padding:22px 18px}.frm .btn8{width:100%}.tw thead{position:absolute;left:-9999px}.tw table,.tw tbody,.tw tr,.tw td{display:block}.tw table{background:none}.tw tr{background:#fff;border:1px solid #e5e7eb;border-left:4px solid var(--gold);border-radius:4px;margin:0 0 12px;padding:8px 0}.tw td{border:0;padding:5px 14px}.tw td:not(:first-child)::before{content:attr(data-t);display:block;font-size:13.5px;font-weight:600;color:var(--muted)}main.m8 h2{margin-top:34px}}
+@media(max-width:620px){.svc,.frm .g2{grid-template-columns:1fr}.who{grid-template-columns:1fr;gap:16px;padding:20px}.frm{padding:22px 18px}.frm .btn8{width:100%}.tw thead{position:absolute;left:-9999px}.tw table,.tw tbody,.tw tr,.tw td{display:block}.tw table{background:none}.tw tr{background:#fff;border:1px solid #e5e7eb;border-left:4px solid var(--gold);border-radius:4px;margin:0 0 12px;padding:8px 0}.tw td{border:0;padding:5px 14px}.tw td:not(:first-child)::before{content:attr(data-t);display:block;font-size:13.5px;font-weight:600;color:var(--muted)}main.m8 h2{margin-top:34px}}
 @media(max-width:400px){.hd8 .brand8 span::before{content:"Soléo"}}
 </style>"""
 

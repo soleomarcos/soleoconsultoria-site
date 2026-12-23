@@ -303,21 +303,21 @@ def autores_html(lang="pt"):
             "Marcos Soléo",
             "Consultor empresarial. Reforma Tributária, planejamento, contratos e preço.",
             "Mariana Ehlers Pinto",
-            "Consultora da Soléo. Rotina fiscal, notas e implantação de processos.",
+            "Consultora empresarial. Contratos, societário, governança e gestão de risco.",
         ),
         "en": (
             "Written by",
             "Marcos Soléo",
             "Business consultant. Brazil's tax reform, planning, contracts and pricing.",
             "Mariana Ehlers Pinto",
-            "Consultant at Soléo. Tax routines, invoicing and process implementation.",
+            "Business consultant. Contracts, corporate matters, governance and risk management.",
         ),
         "es": (
             "Quién escribe",
             "Marcos Soléo",
             "Consultor empresarial. Reforma tributaria, planificación, contratos y precios.",
             "Mariana Ehlers Pinto",
-            "Consultora de Soléo. Rutina fiscal, facturas e implementación de procesos.",
+            "Consultora empresarial. Contratos, sociedades, gobernanza y gestión de riesgos.",
         ),
     }[lang]
     return (
@@ -343,7 +343,7 @@ AUTHORS_LD = [
         "@type": "Person",
         "@id": f"{SITE}/sobre/#mariana",
         "name": "Mariana Ehlers Pinto",
-        "jobTitle": "Consultora",
+        "jobTitle": "Consultora empresarial",
         "image": f"{SITE}/img/autores/mariana-ehlers.jpg",
         "worksFor": {"@id": f"{SITE}/#org"},
     },

@@ -88,7 +88,7 @@ footer.ft8{background:var(--navy);color:#cbd5e1;padding:48px 0 110px;font-size:1
 .ft8 p{margin:0 0 6px;line-height:1.5}.ft8 .legal{font-size:12.5px;color:#94a3b8;margin-top:12px}
 .ft8 h3{margin:0 0 10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700}
 .ft8 ul{list-style:none;margin:0;padding:0}.ft8 a{color:#e5e7eb;text-decoration:none;display:inline-block;padding:7px 0}.ft8 a:hover{color:var(--gold);text-decoration:underline}
-@media(max-width:1180px){.hd8 .tog8{display:grid}.hd8 .cta8m{display:inline-flex}
+@media(max-width:1230px){.hd8 .tog8{display:grid}.hd8 .cta8m{display:inline-flex}
 .hd8 nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--navy);padding:6px 24px 18px;border-bottom:3px solid var(--gold);box-shadow:0 18px 30px rgba(0,0,0,.25);max-height:calc(100vh - 70px);overflow:auto}
 .hd8.open nav{display:flex}.hd8 nav a.lk{margin:0;padding:13px 2px;font-size:16px;border-bottom:1px solid rgba(255,255,255,.08)}.hd8 nav a.lk::after{display:none}
 .hd8 nav .btn8.sm{margin:14px 0 0;font-size:15px;padding:14px}}
@@ -142,7 +142,7 @@ def footer():
         '<div><h3>Conteúdo</h3><ul><li><a href="/problemas-da-empresa/">Problemas da empresa</a></li><li><a href="/temas/">Temas</a></li><li><a href="/artigos/">Artigos</a></li><li><a href="/boletim/">Boletim diário</a></li><li><a href="/simulador-cbs-ibs/">Simulador de CBS e IBS</a></li>'
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
-        '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/sobre/">Sobre Marcos Soléo</a></li>'
+        '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/sobre/">Quem atende</a></li>'
         '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
         "</div></footer>"
     )

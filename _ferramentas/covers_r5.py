@@ -234,6 +234,67 @@ S["distrato-imovel-na-planta-quanto-devolver"] = ("preco", "", f"""
 {coin(1010, 250, 84, "25%")}""")
 
 
+# ---------- Negócios em Dados (estudos.py) ----------
+def _bar(x, y, w, h, on=False, fill=None):
+    return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'
+
+
+def _barras(x, y, hs, on, w=78, gap=26):
+    return '<g filter="url(#sh)">' + "".join(_bar(x + i * (w + gap), y, w, h, i in on) for i, h in enumerate(hs)) + "</g>"
+
+
+def _pessoa(x, y, s=1.0, fill="url(#cream)"):
+    return f'<g transform="translate({x} {y}) scale({s})" filter="url(#sh)"><circle cx="0" cy="-70" r="46" fill="{fill}"/><path d="M-84 90 q0 -100 84 -100 q84 0 84 100 z" fill="{fill}"/></g>'
+
+
+S["imposto-das-janelas-limites-tributarios-empresa"] = ("consult", "", f"""
+<g filter="url(#sh)"><rect x="230" y="110" width="480" height="420" rx="8" fill="url(#cream)"/><rect x="210" y="92" width="520" height="30" rx="6" fill="{GOLD}"/>
+{''.join(f'<rect x="{272 + (i % 4)*106}" y="{158 + (i // 4)*122}" width="72" height="88" rx="4" fill="{"#86662c" if i in (2, 5, 8) else INK}" opacity="{.55 if i in (2, 5, 8) else .85}"/>' + (f'<path d="M{272 + (i % 4)*106} {187 + (i // 4)*122} h72 M{272 + (i % 4)*106} {217 + (i // 4)*122} h72 M{308 + (i % 4)*106} {158 + (i // 4)*122} v29 M{290 + (i % 4)*106} {187 + (i // 4)*122} v30 M{326 + (i % 4)*106} {187 + (i // 4)*122} v30 M{308 + (i % 4)*106} {217 + (i // 4)*122} v29" stroke="{CREAM}" stroke-width="4"/>' if i in (2, 5, 8) else "") for i in range(12))}</g>
+{coin(900, 310, 118, "10ª", fs=74)}""")
+S["preco-ou-volume-1-por-cento-lucro-operacional"] = ("preco", "", f"""
+{_barras(250, 500, [330, 232, 100, 70], (0,), 100, 30)}
+{coin(900, 250, 120, "+1%", fs=78)}<line x1="225" y1="502" x2="800" y2="502" stroke="{CREAM}" stroke-width="6" stroke-linecap="round"/>""")
+S["tempo-para-cobrar-contrato-na-justica-por-estado"] = ("contratos", "", f"""
+{doc(230, 140, 280, 370, 8)}{arrow(545, 325, 655, 325)}{_cal(700, 175, "DIAS", "538")}
+{coin(1010, 440, 92, "1.516", fill="url(#cream)", fs=52)}""".replace('font-size="120"', 'font-size="96"'))
+S["produtividade-agropecuaria-brasil-por-bioma"] = ("credito", "", f"""
+<g filter="url(#sh)"><circle cx="860" cy="200" r="74" fill="{GOLD}"/></g>
+<g filter="url(#sh)">{''.join(f'<path d="M{270 + i*130} 520 V{420 - i*62}" stroke="{CREAM}" stroke-width="12" stroke-linecap="round"/>' + ''.join(f'<ellipse cx="{270 + i*130 + d*24}" cy="{424 - i*62 + k*34}" rx="24" ry="11" transform="rotate({d*-35} {270 + i*130 + d*24} {424 - i*62 + k*34})" fill="{GOLD if i == 4 else CREAM}"/>' for k in range(3) for d in (-1, 1)) for i in range(5))}</g>
+<path d="M170 522 H1030" stroke="{CREAM}" stroke-width="8" stroke-linecap="round"/>""")
+S["pratica-de-gestao-produtividade-estudo-fabricas"] = ("tool", "", f"""
+{ns["factory"](250, 215)}
+<g filter="url(#sh)"><rect x="650" y="130" width="320" height="390" rx="14" fill="url(#cream)"/>{''.join(f'<rect x="690" y="{180 + i*78}" width="38" height="38" rx="6" fill="none" stroke="{INK}" stroke-width="6"/><rect x="752" y="{191 + i*78}" width="{170 - (i % 2)*46}" height="16" rx="8" fill="{INK}" opacity=".3"/><path d="M698 {199 + i*78} l10 11 l22 -26" fill="none" stroke="{GOLD}" stroke-width="9" stroke-linecap="round"/>' for i in range(4))}</g>
+{coin(1000, 480, 78, "+17%", fs=46)}""")
+S["sucessao-familiar-desempenho-da-empresa-estudo"] = ("consult", "", f"""
+{_pessoa(330, 390, 1.5)}{_pessoa(860, 400, 1.35, "url(#gold)")}
+<g filter="url(#sh)"><circle cx="545" cy="270" r="34" fill="none" stroke="{GOLD}" stroke-width="15"/><path d="M579 270 H690 M660 270 v30 M686 270 v24" stroke="{GOLD}" stroke-width="15" stroke-linecap="round" fill="none"/></g>""")
+S["custo-de-vazamento-de-dados-brasil-2026"] = ("tool", "", f"""
+<g filter="url(#sh)"><path d="M300 290 V215 a90 90 0 0 1 176 -26" fill="none" stroke="{CREAM}" stroke-width="34" stroke-linecap="round"/><rect x="260" y="285" width="310" height="235" rx="22" fill="url(#gold)"/><circle cx="415" cy="385" r="28" fill="{INK}"/><rect x="404" y="395" width="22" height="66" rx="8" fill="{INK}"/></g>
+{arrow(600, 400, 700, 400)}{_pilha(810, 510, 9, GOLD)}{coin(1000, 300, 96, "R$")}""")
+S["vender-para-o-governo-faz-empresa-crescer-estudo"] = ("rt", "", f"""
+{ns["gov"](200, 190, 1.35)}{_barras(690, 500, [90, 150, 225, 320], (3,), 70, 22)}""")
+S["primeira-marca-registrada-bass-valor-da-marca"] = ("contratos", "", f"""
+<g filter="url(#sh)"><rect x="300" y="120" width="340" height="400" rx="16" fill="url(#cream)"/><polygon points="470,190 590,400 350,400" fill="#8a0e22"/><rect x="380" y="440" width="180" height="16" rx="8" fill="{INK}" opacity=".35"/><rect x="410" y="470" width="120" height="14" rx="7" fill="{INK}" opacity=".25"/></g>
+{coin(850, 310, 130, "Nº 1", fs=76)}""")
+S["controle-de-aluguel-sao-francisco-efeitos"] = ("preco", "", f"""
+<g filter="url(#sh)">{''.join(f'<path d="M{190 + i*170} 520 V230 L{265 + i*170} 145 L{340 + i*170} 230 V520 Z" fill="{["url(#cream)", "url(#gold)", "#fff", "url(#cream)"][i]}"/><rect x="{222 + i*170}" y="270" width="36" height="58" rx="4" fill="{INK}" opacity=".7"/><rect x="{274 + i*170}" y="270" width="36" height="58" rx="4" fill="{INK}" opacity=".7"/><rect x="{246 + i*170}" y="420" width="42" height="100" rx="4" fill="{INK}" opacity=".85"/><rect x="{222 + i*170}" y="352" width="88" height="34" rx="4" fill="{INK}" opacity=".35"/>' for i in range(4))}</g>
+{coin(985, 215, 92, "15%")}""")
+S["lei-de-falencias-justica-lenta-custo-do-credito"] = ("credito", "", f"""
+<g filter="url(#sh)"><rect x="442" y="130" width="16" height="370" rx="8" fill="url(#gold)"/><rect x="350" y="490" width="200" height="22" rx="11" fill="url(#gold)"/><rect x="210" y="165" width="480" height="16" rx="8" fill="url(#gold)"/>
+<path d="M150 330 L215 175 L280 330 M620 330 L685 175 L750 330" stroke="{CREAM}" stroke-width="6" fill="none"/><path d="M140 330 h150 a75 60 0 0 1 -150 0 z M610 330 h150 a75 60 0 0 1 -150 0 z" fill="url(#cream)"/></g>
+<g filter="url(#sh)"><path d="M850 170 h200 M850 500 h200" stroke="{GOLD}" stroke-width="24" stroke-linecap="round"/><path d="M870 182 h160 q0 100 -62 153 q62 53 62 153 h-160 q0 -100 62 -153 q-62 -53 -62 -153 z" fill="url(#cream)"/><path d="M900 250 h100 q-14 48 -50 78 q-36 -30 -50 -78 z M885 485 q8 -70 65 -80 q57 10 65 80 z" fill="{GOLD}"/></g>""")
+S["assumir-o-erro-reduz-processos-estudo-michigan"] = ("contratos", "", f"""
+{_pessoa(300, 420, 1.3)}{_pessoa(900, 420, 1.3, "url(#gold)")}
+<g filter="url(#sh)"><path d="M440 130 h320 a24 24 0 0 1 24 24 v130 a24 24 0 0 1 -24 24 h-190 l-60 54 v-54 h-70 a24 24 0 0 1 -24 -24 v-130 a24 24 0 0 1 24 -24 z" fill="#fff"/><path d="M540 222 l40 40 l84 -92" fill="none" stroke="#1a7a43" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g>""")
+S["origem-da-sociedade-limitada-ltda-no-brasil"] = ("consult", "", f"""
+{doc(270, 110, 360, 420, 9)}<g transform="rotate(-10 450 400)">{_txt(450, 430, "Ltda.", 110)}</g>
+{coin(850, 310, 135, "1919", fs=84)}""")
+S["trabalho-hibrido-estudo-1612-funcionarios"] = ("rt", "", f"""
+<g filter="url(#sh)"><rect x="220" y="150" width="220" height="370" rx="8" fill="url(#cream)"/>{''.join(f'<rect x="{248 + (i % 3)*60}" y="{185 + (i // 3)*64}" width="42" height="40" rx="4" fill="{INK}" opacity=".6"/>' for i in range(12))}<rect x="302" y="448" width="56" height="72" rx="4" fill="{INK}"/>
+<polygon points="720,300 875,170 1030,300" fill="url(#gold)"/><rect x="750" y="296" width="250" height="224" rx="6" fill="url(#cream)"/><rect x="850" y="410" width="56" height="110" rx="4" fill="{INK}"/><rect x="775" y="330" width="52" height="48" rx="4" fill="{INK}" opacity=".35"/><rect x="926" y="330" width="52" height="48" rx="4" fill="{INK}" opacity=".35"/></g>
+{arrow(490, 300, 680, 300)}{arrow(680, 390, 490, 390)}""")
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         for slug, (cat, alt, body) in S.items():

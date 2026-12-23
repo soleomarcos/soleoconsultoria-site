@@ -7,7 +7,7 @@ Uso:
 
 Entradas:
   _boletim/config.json            webapp_url do Apps Script (inscrição) e parâmetros fixos
-  _boletim/edicoes/AAAA-MM-DD.json uma edição por dia (esquema em _boletim/README.md)
+  _boletim/edicoes/AAAA-MM-DD.json uma edição por dia, de segunda a sábado (esquema em _boletim/README.md)
 
 Saídas (publicadas):
   boletim/index.html              página da newsletter (inscrição + arquivo)
@@ -316,7 +316,56 @@ def load(repo):
     eds.sort(key=lambda e: e["data"])
     for i, e in enumerate(eds, 1):
         e["n"] = i
+        if semanal(e):
+            sem = dt(e["data"]).isocalendar()[:2]
+            e["_semana"] = [
+                x for x in eds[: i - 1]
+                if not semanal(x) and dt(x["data"]).isocalendar()[:2] == sem
+            ]
     return eds
+
+
+def semanal(e):
+    """Edição de sábado: resumo da semana ("tipo": "semana")."""
+    return e.get("tipo") == "semana"
+
+
+def rotulos(e):
+    if semanal(e):
+        return {
+            "kicker": "Resumo da semana",
+            "botao": "Ler o resumo completo",
+            "radar": "Decisões da semana",
+            "radar_intro": "As decisões e normas da semana com mais efeito para empresas, com o link da fonte.",
+        }
+    return {
+        "kicker": "Artigo do dia",
+        "botao": "Ler a análise completa",
+        "radar": "Radar dos tribunais",
+        "radar_intro": "Decisões e julgamentos de STF, STJ, TST, TRFs, TJs e TRTs com efeito para empresas, resumidos a partir das fontes oficiais.",
+    }
+
+
+def dia_curto(d):
+    x = dt(d)
+    return f"{DIAS[x.weekday()].split('-')[0].capitalize()}, {x.strftime('%d/%m')}"
+
+
+def nota(e, x, antes, depois=""):
+    """Aviso de que a edição x foi superada na própria semana ("notas_semana": {"AAAA-MM-DD": "…"})."""
+    n = e.get("notas_semana", {}).get(x["data"])
+    return f"{antes}{esc(n)}{depois}" if n else ""
+
+
+def semana_html(e):
+    """Lista das edições de segunda a sexta, montada a partir dos arquivos da semana."""
+    if not semanal(e):
+        return ""
+    lis = "".join(
+        f'<li><a href="{SITE}/boletim/{x["slug"]}/"><time datetime="{x["data"]}">{dia_curto(x["data"])}</time><b>{esc(x["titulo"])}{nota(e, x, "<br><small>Atualização: ", "</small>")}</b><span>Nº {x["n"]}</span></a></li>'
+        for x in e["_semana"]
+    )
+    return f'<h2 id="semana">As edições da semana</h2><ul class="nl-arch">{lis}</ul>'
 
 
 def words(e):
@@ -335,6 +384,7 @@ def qa(e):
         e["assunto"],
         e.get("preheader", ""),
         e["artigo"]["lead"],
+        *e.get("notas_semana", {}).values(),
     ]
     blobs += [s["h2"] + " " + s["html"] for s in e["artigo"]["secoes"]]
     blobs += [
@@ -345,6 +395,13 @@ def qa(e):
         {m.group(0).lower() for b in blobs for m in PROIBIDOS.finditer(strip_tags(b))}
     )
     erros = []
+    dia = dt(e["data"]).weekday()
+    if dia == 6:
+        erros.append("domingo não tem edição")
+    if (dia == 5) != semanal(e):
+        erros.append('sábado é sempre "tipo": "semana", e só sábado')
+    if semanal(e) and not e["_semana"]:
+        erros.append("resumo sem nenhuma edição na semana")
     if hits:
         erros.append("termos proibidos: " + ", ".join(hits))
     if not e["noticias"]:
@@ -388,7 +445,12 @@ def edition_page(e, prev, nxt, cfg, parts):
     toc = "".join(
         f'<li><a href="#s{i+1}">{esc(s["h2"])}</a></li>' for i, s in enumerate(secs)
     )
-    toc += f'<li><a href="#radar">Radar dos tribunais ({len(e["noticias"])} decisões)</a></li>'
+    rot = rotulos(e)
+    if semanal(e):
+        toc = '<li><a href="#semana">As edições da semana</a></li>' + toc
+        toc += f'<li><a href="#radar">{rot["radar"]} ({len(e["noticias"])})</a></li>'
+    else:
+        toc += f'<li><a href="#radar">{rot["radar"]} ({len(e["noticias"])} decisões)</a></li>'
     fontes = "".join(
         f'<li><a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f["nome"])}</a></li>'
         for f in e.get("fontes", [])
@@ -452,15 +514,16 @@ def edition_page(e, prev, nxt, cfg, parts):
     }
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/boletim/">Boletim</a> › {br(e["data"])}</nav><article>'
-        f'<p class="ed-kick">{NOME} · Edição nº {e["n"]} · {extenso(e["data"])}</p>'
+        f'<p class="ed-kick">{NOME} · {"Resumo da semana · " if semanal(e) else ""}Edição nº {e["n"]} · {extenso(e["data"])}</p>'
         f'<h1>{esc(e["titulo"])}</h1>'
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {br(e["data"])} · {mins} min de leitura</p>'
         f'<p class="lead">{esc(e["artigo"]["lead"])}</p>'
         f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
+        + semana_html(e)
         + "".join(body_secs)
-        + f'<h2 id="radar">Radar dos tribunais</h2><p>Decisões e julgamentos de STF, STJ, TST, TRFs, TJs e TRTs com efeito para empresas, resumidos a partir das fontes oficiais.</p>'
+        + f'<h2 id="radar">{rot["radar"]}</h2><p>{rot["radar_intro"]}</p>'
         + news_html(e, "6022356477")
-        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>Todo dia às 7h: um artigo de direito empresarial e o radar dos tribunais. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
+        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às 7h, um artigo de direito empresarial e o radar dos tribunais. No sábado, o resumo da semana. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
         + (
             f'<section class="src"><h2>Fontes</h2><ul>{fontes}</ul><p class="note">Conteúdo informativo elaborado a partir das fontes oficiais citadas, em {br(e["data"])}.</p></section>'
             if fontes
@@ -488,7 +551,7 @@ def index_page(eds, cfg, parts):
     head, header, footer = parts
     url = f"{SITE}/boletim/"
     last = eds[-1] if eds else None
-    desc = "Newsletter gratuita: todo dia às 7h, um artigo de direito empresarial e o radar de STF, STJ, TST, TRFs, TJs e TRTs explicado para empresas."
+    desc = "Newsletter gratuita, às 7h: de segunda a sexta, um artigo de direito empresarial e o radar dos tribunais; no sábado, o resumo da semana."
     tick = "".join(
         f"<span><b>{a}</b> {b}</span>"
         for a, b in [
@@ -509,7 +572,7 @@ def index_page(eds, cfg, parts):
             for n in last["noticias"][:4]
         )
         lastcard = (
-            f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap reveal"><h2 class="t">Edição de hoje</h2><p class="st">Leia no site a edição mais recente, publicada em {extenso(last["data"])}.</p>'
+            f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap reveal"><h2 class="t">Edição mais recente</h2><p class="st">Publicada em {extenso(last["data"])}.</p>'
             f'<a class="nl-last" href="{url}{last["slug"]}/"><div class="a"><span class="k">Edição nº {last["n"]} · {br(last["data"])}</span><h3>{esc(last["titulo"])}</h3>'
             f'<p>{esc(last["descricao"])}</p><span class="go">Ler a edição →</span></div><ul>{lis}</ul></a></div></section>'
         )
@@ -521,11 +584,11 @@ def index_page(eds, cfg, parts):
         ("Quanto custa?", "Nada. O boletim é gratuito."),
         (
             "Quando chega?",
-            "Todos os dias, por volta das 7h (horário de Brasília), inclusive fins de semana com o resumo dos temas da semana.",
+            "De segunda a sábado, por volta das 7h (horário de Brasília). De segunda a sexta, a edição do dia; no sábado, o resumo da semana. Domingo não tem edição.",
         ),
         (
             "O que vem em cada edição?",
-            "Um artigo curto sobre um tema de direito empresarial em evidência e o radar das decisões de STF, STJ, TST, TRFs, TJs e TRTs que afetam empresas, cada uma com o efeito prático e o link da fonte oficial.",
+            "De segunda a sexta, um artigo curto sobre um tema de direito empresarial em evidência e o radar das decisões de STF, STJ, TST, TRFs, TJs e TRTs que afetam empresas, cada uma com o efeito prático e o link da fonte oficial. No sábado, o que a semana mudou para a empresa, os prazos dos próximos dias e o link das edições.",
         ),
         ("Como cancelo?", "Todo e-mail traz um link de cancelamento com um clique."),
     ]
@@ -585,7 +648,7 @@ def index_page(eds, cfg, parts):
     }
     body = (
         '<section class="nl-hero"><div class="nl-wrap"><div>'
-        '<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · todo dia às 7h</p>'
+        '<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · segunda a sábado, às 7h</p>'
         f'<h1>{NOME.replace("Diário", "<em>Diário</em>")}</h1>'
         '<p class="sub">Um artigo de direito empresarial e o radar de STF, STJ, TST, TRFs, TJs e TRTs, explicados para quem decide na empresa. Leitura de 5 minutos.</p>'
         '<ul class="nl-pills"><li><b>Artigo</b> do dia</li><li><b>Radar</b> dos tribunais</li><li><b>Efeito prático</b> para a empresa</li><li>Fonte oficial em cada nota</li></ul>'
@@ -652,7 +715,15 @@ def email_html(e):
         f'</td></tr></table></td></tr>'
         if g else ""
     )
+    rot = rotulos(e)
     first = strip_tags(secs[0]["html"])[:420].rsplit(" ", 1)[0] + "…" if secs else ""
+    previa = f'<p style="margin:0 0 18px;font:15px/1.65 Arial,sans-serif;color:#374151">{esc(first)}</p>'
+    if semanal(e):
+        previa = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px">' + "".join(
+            f'<tr><td style="padding:10px 0;border-top:1px solid #e5e7eb;font:15px/1.5 Arial,sans-serif;color:#1f2937"><span style="color:#6b7280;font-size:13px">{dia_curto(x["data"])}</span><br>'
+            f'<a href="{SITE}/boletim/{x["slug"]}/?utm_source=boletim&utm_medium=email&utm_campaign=boletim_{e["data"]}" style="color:#0b1d40;font-weight:bold">{esc(x["titulo"])}</a>{nota(e, x, "<br>Atualização: ")}</td></tr>'
+            for x in e["_semana"]
+        ) + "</table>"
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"><meta name="robots" content="noindex"><title>{esc(e["assunto"])}</title></head>
 <body style="margin:0;padding:0;background:#efe9dc">
 <div style="display:none;max-height:0;overflow:hidden">{esc(e.get("preheader", e["descricao"]))}</div>
@@ -663,13 +734,13 @@ def email_html(e):
 <p style="margin:6px 0 0;font:15px Arial,sans-serif;color:#dbe3f0">Edição nº {e["n"]} · {extenso(e["data"])}</p></td></tr>
 <tr><td style="padding:26px 28px 8px">
 <p style="margin:0 0 14px;font:15px/1.6 Arial,sans-serif;color:#1f2937">Olá{{{{NOME}}}},</p>
-<p style="margin:0;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">Artigo do dia</p>
+<p style="margin:0;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{rot["kicker"]}</p>
 <h1 style="margin:6px 0 10px;font:bold 26px/1.25 Georgia,serif;color:#0b1d40">{esc(e["titulo"])}</h1>
 <p style="margin:0 0 12px;font:16px/1.6 Arial,sans-serif;color:#1f2937;background:#f4ead6;border-left:4px solid #c89f54;padding:12px 14px">{esc(e["artigo"]["lead"])}</p>
-<p style="margin:0 0 18px;font:15px/1.65 Arial,sans-serif;color:#374151">{esc(first)}</p>
-<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">Ler a análise completa →</a></td></tr></table>
+{previa}
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">{rot["botao"]} →</a></td></tr></table>
 </td></tr>
-<tr><td style="padding:22px 28px 6px"><p style="margin:0 0 4px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">Radar dos tribunais</p>
+<tr><td style="padding:22px 28px 6px"><p style="margin:0 0 4px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{rot["radar"]}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
 {grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
 <p style="margin:18px 0 0;font:15px/1.5 Georgia,serif;color:#0b1d40"><b>Marcos Soléo</b><br><span style="font:14px Arial,sans-serif;color:#4b5563">Consultor empresarial · Soléo Consultoria Empresarial<br><a href="{SITE}/" style="color:#86662c">soleoconsultoria.com.br</a></span></p></td></tr>
@@ -687,9 +758,11 @@ def email_text(e):
         "",
         e["artigo"]["lead"],
         "",
-        f"Ler a análise completa: {url}",
+        *(f"{dia_curto(x['data'])}: {x['titulo']}{nota(e, x, ' (Atualização: ', ')')} {SITE}/boletim/{x['slug']}/" for x in e.get("_semana", [])),
+        *([""] if semanal(e) else []),
+        f"{rotulos(e)['botao']}: {url}",
         "",
-        "RADAR DOS TRIBUNAIS",
+        rotulos(e)["radar"].upper(),
     ]
     for n in e["noticias"]:
         t += [
@@ -748,7 +821,7 @@ def feeds(repo, eds):
     )
     (repo / "boletim/feed.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NOME} · Soléo Consultoria Empresarial</title>'
-        f"<link>{SITE}/boletim/</link><description>Direito empresarial e radar dos tribunais, todo dia às 7h.</description><language>pt-br</language>{rss}</channel></rss>\n"
+        f"<link>{SITE}/boletim/</link><description>Direito empresarial e radar dos tribunais, de segunda a sábado, às 7h.</description><language>pt-br</language>{rss}</channel></rss>\n"
     )
 
 

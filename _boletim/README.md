@@ -33,6 +33,17 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
 }
 ```
 
+## Sábado: resumo da semana
+
+De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com `"tipo": "semana"` e o mesmo esquema. Domingo não tem edição. O `--qa` barra o que fugir disso.
+
+- `artigo.lead`: a semana em 2 ou 3 frases (também é o texto do post no WhatsApp).
+- `artigo.secoes`: o que mudou para a empresa, agrupado por assunto; os prazos dos próximos dias; checklist da semana.
+- `noticias`: as 4 a 6 decisões ou normas da semana com mais efeito, com situação conferida de novo.
+- `slug`: `AAAA-MM-DD-resumo-da-semana-palavras-chave`.
+- `notas_semana` (opcional): `{"AAAA-MM-DD": "o que mudou"}` para a edição cuja informação foi superada na própria semana; o aviso sai ao lado do título dela.
+- A lista das edições de segunda a sexta (página e e-mail) é montada pelo gerador; não escrever à mão.
+
 ## Rotina diária
 
 1. `git clone https://github.com/soleomarcos/soleoconsultoria-site.git`

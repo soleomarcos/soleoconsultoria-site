@@ -855,8 +855,8 @@ def patch_home_section():
     )
     h = re.sub(r'<style id="r6-home">.*?</style>', "", h, flags=re.S)
     h = h.replace("</head>", css + "</head>", 1)
-    # antes dos guias (artigos), depois de Sobre
-    m = re.search(r'<section[^>]*id="guias"', h)
+    # depois de Para quem é, antes do calendário da Reforma
+    m = re.search(r'<section[^>]*id="reforma"', h)
     if m:
         h = h[: m.start()] + sec + h[m.start() :]
     else:
@@ -874,6 +874,7 @@ def patch_autores():
             rel.startswith(("_", ".git", "boletim/email/"))
             or rel == "404.html"
             or rel.startswith(HUB + "/")
+            or rel in ("index.html", "en/index.html", "es/index.html", "pt-pt/index.html")  # já apresentam a equipe em #sobre
         ):
             continue
         t = f.read_text(encoding="utf-8")

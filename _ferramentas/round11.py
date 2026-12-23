@@ -474,7 +474,7 @@ def home(t):
     mk = {"/servicos/": " data-r5", "/aulas/": " data-r5", "/areas-de-atuacao/": " data-r7", "/reforma-tributaria-por-setor/": " data-r6", "/boletim/": " data-nl-nav"}
     nav = "".join(f'          <a class="lk" href="{u}"{mk.get(u, "")}>{n}</a>\n' for n, u in r8.NAV)
     t = re.sub(r'(<nav id="site-nav">\n)(?:\s*<a class="lk"[^>]*>[^<]*</a>\n)+', lambda m: m[1] + nav, t, count=1)
-    return t.replace('<section class="r7home"', bl(h) + '<section class="r7home"', 1)
+    return t.replace('<section class="alt" id="guias"', bl(h) + '<section class="alt" id="guias"', 1)
 
 
 def artigos_index(t, C):

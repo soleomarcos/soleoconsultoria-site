@@ -320,7 +320,7 @@ def main():
     s = ('<!--enx--><section class="enxh" aria-labelledby="enxh"><style>.enxh{background:#0b1d40;color:#fff;padding:44px 24px}.enxh>div{max-width:1112px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.enxh h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:34px;line-height:1.2;color:#fff;margin:0 0 12px}.enxh p{margin:0 0 20px;color:#e5e7eb;font-size:17px;line-height:1.6}.enxh ul{list-style:none;margin:0;padding:0}.enxh li{border-bottom:1px solid rgba(255,255,255,.2)}.enxh li a{display:block;padding:14px 0;color:#fff;text-decoration:none;font-weight:600}.enxh li a:hover{color:#d8b371}.enxh .go{display:inline-block;background:#c89f54;color:#0b1d40;font-weight:600;padding:14px 24px;border-radius:4px;text-decoration:none}@media(max-width:800px){.enxh>div{grid-template-columns:1fr;gap:20px}.enxh h2{font-size:27px}}</style>'
          '<div><div><h2 id="enxh">Foreign company with a case or cargo in Brazil?</h2><p>Consumer lawsuits, administrative fines, legal representation and customs defense, with reports in English.</p>'
          f'<a class="go" href="{HUB}">See support for foreign companies</a></div><ul><li><a href="{LIT}">Consumer lawsuits and administrative defense</a></li><li><a href="{REP}">Legal representative, registration and market entry</a></li><li><a href="{CUS}">Import documents and customs defense</a></li></ul></div></section><!--/enx-->\n')
-    i = t.index("<section", t.index("</section>", t.index("<main")))
+    i = t.index('<section class="alt" id="vantagens"')
     fh.write_text(t[:i] + s + t[i:], encoding="utf-8")
     # sitemap e llms.txt
     fs = ROOT / "sitemap.xml"

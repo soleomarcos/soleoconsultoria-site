@@ -93,7 +93,7 @@ def page_area(a):
             r5.faq_ld(faq),
         ],
     }
-    msg = f"Olá, Soléo! Quero falar sobre {nm.lower()} para a minha empresa. (página da área)"
+    msg = f"Olá! Quero falar sobre {nm.lower()} para a minha empresa. (página da área)"
     setores = "".join(
         f'<li><a href="{NICHOS[s]["url"]}">{esc(NICHOS[s]["nome"])}<small>{NICHOS[s]["pos"]}º entre os 100 mais afetados pela reforma</small></a></li>'
         for s in a["setores"] if s in NICHOS
@@ -117,7 +117,7 @@ def page_area(a):
         f'<p class="lead">{esc(a["lead"])}</p>' + kpis(a)
         + "<h2>O cenário</h2>" + "".join(f"<p>{esc(p)}</p>" for p in a["contexto"])
         + "<h2>Sinais de que é hora de agir</h2><ul>" + "".join(f"<li>{esc(s)}</li>" for s in a["sinais"]) + "</ul>"
-        + "<h2>Como a Soléo atua: jurídico, contábil e administrativo juntos</h2>"
+        + "<h2>Como trabalhamos: jurídico, contábil e administrativo juntos</h2>"
         "<p>Cada caso passa pelas três frentes ao mesmo tempo. A decisão jurídica já sai com o efeito no imposto calculado e com a rotina que vai sustentá-la.</p>"
         + tri + r5.ad("2386684593")
         + '<section class="ofr"><h2>O que entregamos</h2><div class="ent">'
@@ -158,10 +158,10 @@ DORES = [
 def page_hub():
     url = HUB_URL
     by = {a["slug"]: a for a in AREAS}
-    title = "Áreas de atuação: consultoria empresarial | Soléo"
+    title = "Áreas de atuação: consultoria empresarial"
     desc = "Consultoria jurídica, contábil e administrativa para empresas em 14 áreas: tributário, trabalhista, contratos, imobiliário, rural, societário e mais."
     faq = [
-        ("O que a Soléo faz além da Reforma Tributária?", "Atende empresas em catorze áreas: tributário, trabalhista, contratos, responsabilidade civil, negócios imobiliários, atividade rural, licitações, contabilidade consultiva, holding e sucessão, societário, gestão e regularização, reestruturação, LGPD e compliance, e marcas. Todas com o jurídico, o contábil e o administrativo juntos."),
+        ("O que a Soléo Consultoria Empresarial faz além da Reforma Tributária?", "Atende empresas em catorze áreas: tributário, trabalhista, contratos, responsabilidade civil, negócios imobiliários, atividade rural, licitações, contabilidade consultiva, holding e sucessão, societário, gestão e regularização, reestruturação, LGPD e compliance, e marcas. Todas com o jurídico, o contábil e o administrativo juntos."),
         ("Como foi definida a ordem das áreas?", "Por um índice de 0 a 100 que soma demanda (30%), urgência até 2027 (20%), espaço competitivo nas buscas (15%), aderência à consultoria integrada (20%) e potencial de acompanhamento mensal (15%). Os dados de demanda vêm da Receita Federal, do CNJ, da Serasa, do INPI e da ANPD."),
         ("Preciso contratar todas as áreas?", "Não. O atendimento começa pelo problema mais urgente. Você pode montar um pacote com as áreas e os formatos que fazem sentido para a empresa."),
         ("Como começar?", f"Pelo WhatsApp {r5.WA_TXT}. Em uma triagem rápida, indicamos a área e o primeiro passo."),
@@ -194,11 +194,11 @@ def page_hub():
         + f'<td class="n"><b>{str(a["indice"]).replace(".", ",")}</b></td></tr>'
         for a in ORD
     )
-    msg = "Olá, Soléo! Quero entender por qual área começar na minha empresa. (página Áreas de atuação)"
+    msg = "Olá! Quero entender por qual área começar na minha empresa. (página Áreas de atuação)"
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › Áreas de atuação</nav><article>'
         "<h1>Áreas de atuação: consultoria jurídica, contábil e administrativa para empresas</h1>"
-        '<p class="lead">A Reforma Tributária é a porta de entrada, mas a empresa não vive só de imposto. A Soléo atende catorze áreas do direito empresarial, sempre com o jurídico, o contábil e o administrativo trabalhando juntos.</p>'
+        '<p class="lead">A Reforma Tributária é a porta de entrada, mas a empresa não vive só de imposto. A Soléo Consultoria Empresarial atende catorze áreas do direito empresarial, sempre com o jurídico, o contábil e o administrativo trabalhando juntos.</p>'
         '<div class="kpis">'
         f'<div><b>28,9 mi</b><span>estabelecimentos ativos no Brasil</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">{esc(F["rfb"][0])}</a></small></div>'
         f'<div><b>5,7 mi</b><span>estabelecimentos abertos em 2026</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">Receita Federal</a></small></div>'

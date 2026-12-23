@@ -75,7 +75,7 @@ l.sort(function(x,y){return y.s-x.s});var t=l.slice(0,3),ok=n>=F.length;o.textCo
 if(!ok){p.textContent='Você respondeu '+n+' de '+F.length+'. O resultado aparece quando todas estiverem respondidas.'}
 else if(!t.length){p.textContent='Nenhuma pendência apareceu nas suas respostas. Vale repetir quando a lei ou a empresa mudar.'}
 else{p.textContent=t.length===1?'Comece por aqui:':'Comece por estas '+(t.length===2?'duas':'três')+' frentes, nesta ordem:';t.forEach(function(x){var i=document.createElement('li'),b=document.createElement('b'),k=document.createElement('a');b.textContent=x.q.n+'. ';k.href=x.q.u;k.textContent='Ver como funciona';i.appendChild(b);i.appendChild(document.createTextNode(x.q.d+' '));i.appendChild(k);o.appendChild(i)})}
-txt='Olá, Soléo! Fiz o diagnóstico empresarial no site.';if(ok&&t.length){txt+='\\n\\nPrioridades:\\n'+t.map(function(x,i){return (i+1)+'. '+x.q.n+' ('+x.r.toLowerCase()+')'}).join('\\n');var z=l.slice(3).map(function(x){return x.q.n});if(z.length)txt+='\\n\\nTambém apareceram: '+z.join(', ')+'.'}
+txt='Olá! Fiz o diagnóstico empresarial no site.';if(ok&&t.length){txt+='\\n\\nPrioridades:\\n'+t.map(function(x,i){return (i+1)+'. '+x.q.n+' ('+x.r.toLowerCase()+')'}).join('\\n');var z=l.slice(3).map(function(x){return x.q.n});if(z.length)txt+='\\n\\nTambém apareceram: '+z.join(', ')+'.'}
 a.href='https://wa.me/'+N+'?text='+encodeURIComponent(txt);a.hidden=c.hidden=!ok;c.textContent='Copiar resumo'}
 f.addEventListener('change',r);f.addEventListener('submit',function(e){e.preventDefault()});
 a.addEventListener('click',function(){try{gtag('event','diagnostico_enviado')}catch(e){}});
@@ -83,11 +83,11 @@ c.addEventListener('click',function(){try{navigator.clipboard.writeText(txt).the
 
 
 def pagina():
-    title = "Diagnóstico empresarial gratuito: 16 perguntas | Soléo"
+    title = "Diagnóstico empresarial gratuito: 16 perguntas"
     desc = "Responda a 16 perguntas sobre contratos, riscos, tributos, sócios, equipe e finanças e veja as três prioridades da sua empresa. Gratuito, sem cadastro."
     faq = [
         ("O diagnóstico é gratuito?", "Sim. O resultado aparece na própria página, sem cadastro."),
-        ("Minhas respostas ficam gravadas?", "Não. Elas ficam só no seu navegador. A Soléo recebe o resumo apenas se você enviar pelo WhatsApp."),
+        ("Minhas respostas ficam gravadas?", "Não. Elas ficam só no seu navegador. A Soléo Consultoria Empresarial recebe o resumo apenas se você enviar pelo WhatsApp."),
         ("Como a ordem das prioridades é calculada?", f'Cada "não" ou "não sei" vale o dobro de "em parte". O valor é multiplicado pela prioridade da frente, uma nota de 0 a 100 que soma demanda, urgência até 2027, espaço nas buscas, aderência e recorrência. O método está em <a href="{SITE}{AR}">áreas de atuação</a>.'),
         ("O resultado substitui um parecer?", "Não. Ele mostra por onde começar. O parecer vem depois da reunião, com os documentos e os números da empresa."),
     ]
@@ -112,7 +112,7 @@ def pagina():
         '<p class="lead">Responda a uma pergunta por área: contratos, riscos, sócios, tributos, finanças, equipe e rotina. No fim, você vê as três prioridades da empresa e o primeiro passo de cada uma.</p>'
         f'<form class="dg" id="diag" novalidate>{blocos}'
         '<div class="res" id="resultado" aria-live="polite"><h2>Suas prioridades</h2><p id="dg-p">Responda às 16 perguntas para ver o resultado.</p><ol id="dg-l"></ol>'
-        f'<a class="btn" id="dg-wa" hidden href="{wa("Olá, Soléo! Fiz o diagnóstico empresarial no site.")}" target="_blank" rel="noopener">Enviar o resultado pelo WhatsApp</a>'
+        f'<a class="btn" id="dg-wa" hidden href="{wa("Olá! Fiz o diagnóstico empresarial no site.")}" target="_blank" rel="noopener">Enviar o resultado pelo WhatsApp</a>'
         '<button type="button" class="btn2" id="dg-c" hidden>Copiar resumo</button></div></form>'
         "<h2>O que acontece depois</h2><ol><li>Você envia o resultado pelo WhatsApp, se quiser.</li><li>Em uma triagem de 5 minutos, confirmamos o que é urgente.</li>"
         "<li>Na reunião online de 50 minutos, olhamos os documentos da primeira prioridade.</li><li>Você sai da reunião com as três prioridades definidas. Essa etapa é sem custo; o parecer escrito é contratado por proposta.</li></ol>"

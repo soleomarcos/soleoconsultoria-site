@@ -63,15 +63,15 @@ def tb(cab, *lin):
 
 # inscrição e idiomas conforme os perfis públicos no LinkedIn (enviados pelo Marcos em 23/12/2026)
 REG = ("Admitted to the Paraná Bar (<b>OAB/PR 92.909</b>), in practice since 2018. You can check the registration in the Brazilian Bar's public register.")
-MARI = "<b>Mariana Ehlers Pinto is a Brazilian lawyer</b> (<b>OAB/PR 93.472</b>). She handles cases alongside Marcos, with experience in corporate and commercial law, consumer litigation, compliance, contract negotiation and risk management, including work for large enterprises and international clients. She holds a law degree from the State University of Londrina and works in English at C2 level (EF SET), with intermediate Spanish and French."
+MARI = "<b>Mariana Ehlers Pinto is a Brazilian lawyer</b> (<b>OAB/PR 93.472</b>). She has worked on contracts, corporate matters and consumer litigation, and has advised large companies and clients abroad. She holds a law degree from the State University of Londrina. Her English is C2 (EF SET), and she also speaks some Spanish and French."
 
 PROVA = ('<section class="who"><img src="/img/autores/marcos-soleo-160.webp" alt="Marcos Soléo" width="112" height="112" loading="lazy"><div>'
-         '<h2 id="who">Who handles your case</h2><p>Marcos leads the firm and its main cases. Mariana works alongside him, and both deal with clients directly.</p><p><b>Marcos Soléo is a Brazilian lawyer.</b> From 2022 to 2025 he worked as outside counsel on the national portfolio of a multinational retailer: civil and consumer claims, administrative proceedings, risk management and case workflow. '
+         '<h2 id="who">Who handles your case</h2><p>When you contact Soléo Business Consulting, you talk to Marcos or Mariana. He leads the firm and handles its main cases. She works alongside him.</p><p><b>Marcos Soléo is a Brazilian lawyer.</b> From 2022 to 2025 he worked as outside counsel on the national portfolio of a multinational retailer: civil and consumer claims, administrative proceedings, risk management and case workflow. '
          "He holds a law degree from the State University of Londrina and a postgraduate degree in Business Law from FGV.</p>"
          f"<p>{REG}</p></div>"
          '<img src="/img/autores/mariana-ehlers-160.webp" alt="Mariana Ehlers Pinto" width="112" height="112" loading="lazy"><div>'
          f"<p>{MARI}</p>"
-         "<p>Court and administrative defense is contracted directly with Marcos, in a separate agreement from Soléo's consulting work.</p></div></section>")
+         "<p>Court and administrative defense is contracted directly with Marcos, in a separate agreement from the consulting work of Soléo Business Consulting.</p></div></section>")
 
 PASSOS = ol("<b>First conversation, at no cost.</b> You tell us what happened, where, and the next deadline.",
             "<b>Document review.</b> We list what is missing, what needs an apostille and what needs a sworn translation.",
@@ -80,7 +80,7 @@ PASSOS = ol("<b>First conversation, at no cost.</b> You tell us what happened, w
 
 PAGES = {
     HUB: dict(
-        nav="Foreign companies", title="Legal Support for Foreign Companies in Brazil | Soléo",
+        nav="Foreign companies", title="Legal Support for Foreign Companies in Brazil",
         desc="Consumer lawsuits, administrative fines, legal representation, imports and market entry in Brazil, handled in English by a Brazilian lawyer.",
         eb="For foreign companies with interests in Brazil",
         h1="Sued, fined or importing in Brazil? Get one contact, in English",
@@ -106,10 +106,10 @@ PAGES = {
         faq=[("Do we need a company in Brazil to be defended there?", "No. A foreign company can appoint a lawyer in Brazil through a power of attorney. Documents issued abroad usually need an apostille and a sworn translation into Portuguese."),
              ("Will we have to communicate in Portuguese?", "No. Meetings, proposals and reports are in English or Spanish. Filings are in Portuguese because Brazilian law requires it in court proceedings."),
              ("Do you work with our law firm abroad?", "Yes. We can act as local counsel and report to your in-house team, your outside firm, or both."),
-             ("Can you work with our accountant?", "Yes. We work with the accounting firm you already use in Brazil, or refer you to one of our partner accountants. When a case calls for it, we also refer engineers, real estate brokers and other professionals."),
+             ("Can you work with our accountant?", "Yes. If you already have an accountant in Brazil, we work with them. If not, we can refer you to a partner. The same goes for engineers, real estate brokers and other professionals a case may need."),
              ("How are fees set?", "The first conversation has no cost. After reviewing the case, we send a written proposal with the scope and the fees.")]),
     LIT: dict(
-        nav="Litigation defense", title="Consumer Litigation Defense in Brazil for Companies | Soléo",
+        nav="Litigation defense", title="Consumer Litigation Defense in Brazil for Companies",
         desc="Defense for foreign companies in Brazilian consumer lawsuits, high-volume portfolios and agency proceedings, with reporting in English.",
         eb="Consumer lawsuits · Administrative proceedings",
         h1="Consumer lawsuits in Brazil: defense for single cases and large portfolios",
@@ -147,7 +147,7 @@ PAGES = {
              ("Is it better to settle or to go to judgment?", "It depends on the evidence, the amount and how many similar cases exist. We define the criteria with you and apply them case by case."),
              ("How are fees set for large portfolios?", "By written proposal, based on the number of active cases, the type of claim and the reporting you need.")]),
     REP: dict(
-        nav="Representation and entry", title="Legal Representative in Brazil for Foreign Companies | Soléo",
+        nav="Representation and entry", title="Legal Representative in Brazil for Foreign Companies",
         desc="When a foreign company needs a legal representative in Brazil, which documents to prepare, and how registration and market entry work.",
         eb="Legal representative · Registration · Market entry",
         h1="Legal representative in Brazil: who needs one and how to appoint it",
@@ -178,7 +178,7 @@ PAGES = {
              ("Do we need a Brazilian partner to open a company?", "In general, no. Some regulated activities have restrictions on foreign ownership, so the activity must be checked first."),
              ("Is an apostille enough for our documents?", "The apostille confirms the origin of the document. For official use in Brazil, a sworn translation into Portuguese is usually required as well.")]),
     CUS: dict(
-        nav="Import and customs", title="Brazil Import Documents and Customs Defense | Soléo",
+        nav="Import and customs", title="Brazil Import Documents and Customs Defense",
         desc="Import documents, importer contracts and defense against customs fines, holds and seizure of goods in Brazil, with support in English.",
         eb="Import documents · Customs clearance · Defense",
         h1="Importing into Brazil: documents in order and defense when cargo stops",
@@ -232,11 +232,11 @@ main.m8 li{margin:0 0 9px}main.m8 ul,main.m8 ol{padding-left:22px;margin:0 0 16p
 :focus-visible{outline:3px solid #c89f54;outline-offset:2px}
 @media(max-width:980px){.lay{grid-template-columns:minmax(0,1fr);gap:0}.tocx{display:none}}
 @media(max-width:620px){.svc,.frm .g2{grid-template-columns:1fr}.who{grid-template-columns:1fr;gap:16px;padding:20px}.frm{padding:22px 18px}.frm .btn8{width:100%}.tw thead{position:absolute;left:-9999px}.tw table,.tw tbody,.tw tr,.tw td{display:block}.tw table{background:none}.tw tr{background:#fff;border:1px solid #e5e7eb;border-left:4px solid var(--gold);border-radius:4px;margin:0 0 12px;padding:8px 0}.tw td{border:0;padding:5px 14px}.tw td:not(:first-child)::before{content:attr(data-t);display:block;font-size:13.5px;font-weight:600;color:var(--muted)}main.m8 h2{margin-top:34px}}
-@media(max-width:400px){.hd8 .brand8 span::before{content:"Soléo"}}
+@media(max-width:400px){.hd8 .brand8 span::before{content:"Soléo Business\\A Consulting";white-space:pre;display:block;line-height:1.2}}
 </style>"""
 
 JS = """<script id="enx-js">(function(){var f=document.getElementById("intake");if(!f)return;
-function m(){var o=["Hello, Soléo! I would like to talk about a case in Brazil.",""];f.querySelectorAll("[name]").forEach(function(i){if(i.value.trim())o.push(i.dataset.l+": "+i.value.trim())});o.push("","Page: "+location.pathname);return o.join("\\n")}
+function m(){var o=["Hello! I would like to talk about a case in Brazil.",""];f.querySelectorAll("[name]").forEach(function(i){if(i.value.trim())o.push(i.dataset.l+": "+i.value.trim())});o.push("","Page: "+location.pathname);return o.join("\\n")}
 f.addEventListener("submit",function(e){e.preventDefault();var w=e.submitter&&e.submitter.value==="wa";if(window.gtag)gtag("event","en_intake",{method:w?"whatsapp":"email"});
 if(w)window.open("https://wa.me/5543991560185?text="+encodeURIComponent(m()),"_blank","noopener");else location.href="mailto:%s?subject="+encodeURIComponent("Case in Brazil: "+(f.company.value||"new inquiry"))+"&body="+encodeURIComponent(m())})})();</script>""" % MAIL
 
@@ -253,7 +253,7 @@ FORM = ('<section class="frm" id="contact"><h2>Tell us about your case</h2><p>Fi
 def header(cur):
     nav = [("Overview", HUB), ("Litigation defense", LIT), ("Representation", REP), ("Import and customs", CUS), ("Tax Reform", TAX), ("Simulator", SIM)]
     lk = "".join(f'<a class="lk{" on" if u == cur else ""}" href="{u}"{" aria-current=\"page\"" if u == cur else ""}>{t}</a>' for t, u in nav)
-    return ('<header class="hd8"><div class="w8"><a class="brand8" href="/en/"><img src="/brasao-104.webp" alt="Soléo coat of arms" width="44" height="44"><span>Soléo Business Consulting</span></a>'
+    return ('<header class="hd8"><div class="w8"><a class="brand8" href="/en/"><img src="/brasao-104.webp" alt="Soléo Business Consulting coat of arms" width="44" height="44"><span>Soléo Business Consulting</span></a>'
             '<div class="right8"><a class="btn8 sm cta8m" href="#contact">Contact us</a><button class="tog8" type="button" aria-expanded="false" aria-controls="nav8" aria-label="Open menu"><span></span></button>'
             f'<nav id="nav8" aria-label="Main menu">{lk}<a class="btn8 sm" href="#contact">Contact us</a></nav></div></div></header>')
 
@@ -263,7 +263,7 @@ FOOT = ('<footer class="ft8"><div class="w8 g"><div><div class="b8"><img src="/b
         '<p class="legal">Soléo Business Consulting is the trade name of 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (Brazilian company ID) 68.804.940/0001-77 · © 2026</p></div>'
         f'<div><h3>Foreign companies</h3><ul><li><a href="{HUB}">Overview</a></li><li><a href="{LIT}">Litigation defense</a></li><li><a href="{REP}">Legal representative and entry</a></li><li><a href="{CUS}">Import and customs</a></li></ul></div>'
         f'<div><h3>Tax Reform</h3><ul><li><a href="{TAX}">CBS and IBS consulting</a></li><li><a href="{SIM}">CBS and IBS simulator</a></li></ul></div>'
-        f'<div><h3>Contact</h3><ul><li><a href="{WA}{quote("Hello, Soléo! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">WhatsApp +55 43 99156-0185</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li>'
+        f'<div><h3>Contact</h3><ul><li><a href="{WA}{quote("Hello! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">WhatsApp +55 43 99156-0185</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li>'
         '<li><a href="/politica-de-privacidade/" hreflang="pt-BR">Privacy (in Portuguese)</a></li><li><a href="/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></div></div></footer>')
 
 
@@ -292,7 +292,7 @@ def pagina(u, p, base):
          f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
          f'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{r8.FONTS}">{r8.CSS}{CSS}{ga}</head><body>'
          + header(u) + f'<section class="hero8"><div class="w8"><div class="txt8"><nav class="crumbs" aria-label="Breadcrumb">{cr}</nav><p class="eb8">{p["eb"]}</p><h1>{p["h1"]}</h1><p class="lead">{p["lead"]}</p>'
-         f'<div class="ctas8"><a class="btn8" href="#contact">Tell us about your case</a><a class="btn8 wa" href="{WA}{quote("Hello, Soléo! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">{r8.WA_ICO}WhatsApp</a></div></div>'
+         f'<div class="ctas8"><a class="btn8" href="#contact">Tell us about your case</a><a class="btn8 wa" href="{WA}{quote("Hello! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">{r8.WA_ICO}WhatsApp</a></div></div>'
          '<div class="side8"><img class="seal8" src="/selo-soleo-360.webp" alt="" width="360" height="360"></div></div></section>'
          f'<main class="m8 wide"><div class="lay"><div class="col">{p["body"]}{faq}{FORM}<p class="srcn">Updated on {DATA_TXT}. General information on Brazilian rules; deadlines depend on how and when each company was notified.</p></div>'
          f'<aside><nav class="tocx" aria-label="On this page"><b>On this page</b>{toc}<hr><b>Other services</b>{outros}</nav></aside></div></main>'

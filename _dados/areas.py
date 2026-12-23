@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Áreas de atuação da Soléo (estudo de 21/12/2026).
+"""Áreas de atuação da Soléo Consultoria Empresarial (estudo de 21/12/2026).
 
 Cada área traz: dados de demanda com fonte, sinais de que a empresa precisa de ajuda,
 o que fazem juntos o jurídico, o contábil e o administrativo, entregas, perguntas
 frequentes e links internos. A prioridade sai de cinco notas de 0 a 10:
 demanda (volume de empresas e de buscas), urgência (prazo ou norma nova até 2027),
 espaço competitivo (quanto o resultado do Google ainda não é dominado por grandes
-marcas), aderência à Soléo (consultoria integrada) e recorrência (potencial de
+marcas), aderência à Soléo Consultoria Empresarial (consultoria integrada) e recorrência (potencial de
 relação mensal). Índice = 30% demanda + 20% urgência + 15% espaço + 20% aderência + 15% recorrência.
 """
 
@@ -19,7 +19,7 @@ F = {
     "lc214": ("LC 214/2025 (CBS e IBS)", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"),
     "cmn5314": ("Migalhas, Resolução CMN 5.314/2026 e a prorrogação do crédito rural", "https://www.migalhas.com.br/depeso/460488/cmn-5-314-26-credito-rural-e-conveniencia-ou-direito-vinculado"),
     "cnj216": ("CNJ, Provimento 216/2026, recuperação judicial do produtor rural", "https://atos.cnj.jus.br/atos/detalhar/6778"),
-    "rfb": ("Receita Federal, base CNPJ aberta (dez/2026), cálculo Soléo", "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/consultas/dados-publicos-cnpj"),
+    "rfb": ("Receita Federal, base CNPJ aberta (dez/2026), cálculo da Soléo Consultoria Empresarial", "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/consultas/dados-publicos-cnpj"),
     "cnj": ("CNJ, Justiça em Números 2026", "https://www.cnj.jus.br/pesquisas-judiciarias/justica-em-numeros/"),
     "judit": ("Resumo do Justiça em Números 2026 (Judit)", "https://judit.io/?p=19107"),
     "serasa": ("Serasa Experian, recuperações judiciais 2025", "https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/recuperacoes-judiciais-avancam-no-brasil-e-atingem-25-mil-empresas-em-2025-maior-nivel-da-serie-aponta-serasa-experian/"),
@@ -45,29 +45,29 @@ A = "/artigos/"
 AREAS = [
  dict(
   slug="consultoria-tributaria", nome="Consultoria tributária", curto="Tributário",
-  title="Consultoria tributária para empresas | Soléo",
+  title="Consultoria tributária para empresas | Soléo Consultoria Empresarial",
   desc="Planejamento tributário, Reforma Tributária, créditos e defesa em autuações: a consultoria que junta o jurídico e o contábil para pagar o imposto certo.",
   h1="Consultoria tributária para empresas",
   lead="Imposto é o maior custo que a empresa pode reduzir sem cortar nada da operação. A partir de 1º de março de 2027 a CBS substitui o PIS e a Cofins, e a escolha de regime, o preço e o crédito precisam ser refeitos.",
   nota=dict(demanda=9, urgencia=10, espaco=5, aderencia=10, recorrencia=9),
   kpis=[("10,5%", "alíquota de referência da CBS em 2027", "senado"), ("6,5 mi", "empresas ativas fora do Simples e do MEI", "rfb"), ("178 mil", "novas execuções fiscais federais em 2025 (+90,9%)", "judit"), ("1º–31/3", "janela de 2027 para o Simples decidir sobre CBS e IBS", "senado")],
   contexto=["A Reforma Tributária muda a base, a alíquota e a lógica do crédito. Quem continuar calculando preço com PIS e Cofins vai errar margem já em março de 2027. A nova data vem de acordo homologado no STF em 21/12/2026 e vale até o julgamento do plenário, ainda sem data marcada. Ao mesmo tempo, a cobrança federal ficou mais rápida: o número de novas execuções fiscais na Justiça Federal quase dobrou em 2025.",
-   "A consultoria tributária da Soléo trabalha em três frentes: escolher a estrutura que paga menos dentro da lei, recuperar o que foi pago a mais e organizar a defesa quando o Fisco autua."],
+   "A consultoria tributária da Soléo Consultoria Empresarial trabalha em três frentes: escolher a estrutura que paga menos dentro da lei, recuperar o que foi pago a mais e organizar a defesa quando o Fisco autua."],
   sinais=["A margem caiu e ninguém sabe dizer quanto é imposto.", "A empresa nunca comparou Simples, lucro presumido e lucro real com números próprios.", "Clientes empresas pedem nota com crédito de CBS e IBS.", "Chegou uma intimação, um auto de infração ou uma cobrança da Receita ou do Estado.", "Há benefícios de ICMS, incentivos ou regimes especiais que ninguém revisa há anos."],
   juridico=["Leitura da LC 214/2025, das leis estaduais e das decisões do STF, do STJ e do CARF aplicáveis ao seu caso.", "Pareceres sobre enquadramento, benefícios e teses de recuperação.", "Estratégia de defesa em fiscalização e auto de infração."],
   contabil=["Simulação de carga em cada regime com os números da empresa.", "Revisão de créditos de PIS, Cofins, ICMS e, a partir de 2027, de CBS e IBS.", "Conferência de CST e cClassTrib na nota fiscal."],
   adm=["Rotina mensal de conferência das notas de entrada e saída.", "Calendário de obrigações e de prazos de opção.", "Treinamento da equipe que emite e recebe notas."],
   entregas=[("Diagnóstico tributário", "Carga atual, carga projetada para 2027 e os três ajustes de maior efeito."), ("Planejamento tributário", "Comparativo de regimes e de estrutura, com parecer e plano de implantação."), ("Revisão de créditos", "Levantamento do que pode ser recuperado nos últimos cinco anos."), ("Acompanhamento mensal", "Conferência de notas, apuração e alertas de mudança na lei.")],
-  faq=[("O que faz uma consultoria tributária?", "Analisa como a empresa paga impostos, compara alternativas permitidas pela lei, recupera valores pagos a mais e organiza a defesa em fiscalizações. Na Soléo, o trabalho junta a leitura jurídica e o cálculo contábil."), ("Planejamento tributário é legal?", "Sim, quando usa opções que a lei oferece, como a escolha do regime ou a forma de organizar a empresa. O que a lei veda é esconder fatos ou simular operações."), ("Minha empresa é do Simples. Preciso me preocupar com a reforma?", "Sim. Entre 1º e 31 de março de 2027, a empresa do Simples que vende para outras empresas decide se recolhe CBS e IBS fora do DAS. A escolha mexe com o preço e com o crédito do cliente."), ("Quando contratar o acompanhamento mensal?", "Quando a empresa tem clientes empresas, margens apertadas ou mudou de regime. É o formato que evita erro na nota antes que ele vire autuação.")],
+  faq=[("O que faz uma consultoria tributária?", "Analisa como a empresa paga impostos, compara alternativas permitidas pela lei, recupera valores pagos a mais e organiza a defesa em fiscalizações. Na Soléo Consultoria Empresarial, o trabalho junta a leitura jurídica e o cálculo contábil."), ("Planejamento tributário é legal?", "Sim, quando usa opções que a lei oferece, como a escolha do regime ou a forma de organizar a empresa. O que a lei veda é esconder fatos ou simular operações."), ("Minha empresa é do Simples. Preciso me preocupar com a reforma?", "Sim. Entre 1º e 31 de março de 2027, a empresa do Simples que vende para outras empresas decide se recolhe CBS e IBS fora do DAS. A escolha mexe com o preço e com o crédito do cliente."), ("Quando contratar o acompanhamento mensal?", "Quando a empresa tem clientes empresas, margens apertadas ou mudou de regime. É o formato que evita erro na nota antes que ele vire autuação.")],
   links=[(A + "planejamento-tributario-2027-empresas/", "Planejamento tributário para 2027"), (A + "reforma-tributaria-2027-o-que-muda/", "Reforma tributária em 2027, mês a mês"), (A + "consultoria-reforma-tributaria-para-empresas/", "Consultoria em Reforma Tributária"), (A + "reforma-tributaria-simples-nacional-o-que-muda/", "Simples Nacional: o que muda"), (A + "credito-de-cbs-e-ibs-como-funciona/", "Crédito de CBS e IBS"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), (S, "Reforma Tributária por setor")],
   setores=["holdings", "software-e-saas", "construtoras", "supermercados"],
  ),
  dict(
   slug="societario-e-governanca", nome="Societário e governança", curto="Societário",
-  title="Consultoria societária: contrato social e sócios | Soléo",
+  title="Consultoria societária: contrato social e sócios",
   desc="Contrato social, acordo de sócios, entrada e saída de sócio, governança e compra e venda de empresas, com a parte contábil e fiscal resolvida junto.",
   h1="Societário e governança: contrato social, sócios e decisões",
-  lead="A maior parte das brigas entre sócios nasce de um contrato social copiado de modelo. A Soléo desenha a estrutura da empresa olhando ao mesmo tempo o direito, o imposto e a rotina de quem decide.",
+  lead="A maior parte das brigas entre sócios nasce de um contrato social copiado de modelo. A Soléo Consultoria Empresarial desenha a estrutura da empresa olhando ao mesmo tempo o direito, o imposto e a rotina de quem decide.",
   nota=dict(demanda=9, urgencia=5, espaco=5, aderencia=9, recorrencia=6),
   kpis=[("5,7 mi", "estabelecimentos abertos em 2026", "rfb"), ("3,1 mi", "estabelecimentos baixados em 2026", "rfb"), ("27,6 mi", "empresas ativas (matrizes)", "rfb")],
   contexto=["Todo ano milhões de empresas nascem e outras milhões fecham. Entre um momento e outro ficam as decisões que o contrato social deveria responder: quem decide o quê, como um sócio sai, quanto vale a parte dele e o que acontece se ele falecer.",
@@ -83,7 +83,7 @@ AREAS = [
  ),
  dict(
   slug="holding-e-sucessao", nome="Holding familiar e sucessão patrimonial", curto="Holding e sucessão",
-  title="Holding familiar e planejamento sucessório | Soléo",
+  title="Holding familiar e planejamento sucessório",
   desc="Holding familiar, doação de quotas e planejamento sucessório diante do ITCMD progressivo da reforma: o que fazer antes de os estados mudarem as alíquotas.",
   h1="Holding familiar e planejamento sucessório",
   lead="A reforma obriga os estados a cobrar o ITCMD com alíquotas progressivas e sobre o valor de mercado dos bens. Para famílias com imóveis e empresas, o custo da sucessão pode mais que dobrar.",
@@ -102,7 +102,7 @@ AREAS = [
  ),
  dict(
   slug="contratos-empresariais", nome="Contratos empresariais", curto="Contratos",
-  title="Contratos empresariais: elaboração e revisão | Soléo",
+  title="Contratos empresariais: elaboração e revisão",
   desc="Contratos de prestação de serviços, fornecimento, franquia, representação e locação comercial, revisados para a Reforma Tributária e para evitar disputa.",
   h1="Contratos empresariais que protegem margem e relação",
   lead="Contrato bom é o que resolve a divergência antes de ela virar conflito. Em 2027, os contratos de longo prazo também precisam dizer como o preço se ajusta à CBS e ao IBS.",
@@ -121,7 +121,7 @@ AREAS = [
  ),
  dict(
   slug="responsabilidade-civil", nome="Responsabilidade civil, consumo e seguros", curto="Responsabilidade civil",
-  title="Responsabilidade civil da empresa: prevenção | Soléo",
+  title="Responsabilidade civil da empresa: prevenção",
   desc="Quando a empresa responde por produto, serviço, empregado ou terceirizado, como limitar a indenização no contrato e o que conferir na apólice de seguro.",
   h1="Responsabilidade civil da empresa: saber por que responde e até quanto",
   lead="Um produto com defeito, um erro na execução do serviço ou um acidente com o carro da empresa podem custar mais do que o lucro do contrato. A prevenção começa antes: no contrato, na rotina e na apólice.",
@@ -146,7 +146,7 @@ AREAS = [
  ),
  dict(
   slug="trabalhista-preventivo", nome="Trabalhista preventivo e NR-1", curto="Trabalhista",
-  title="Consultoria trabalhista preventiva e NR-1 | Soléo",
+  title="Consultoria trabalhista preventiva e NR-1",
   desc="Passivo trabalhista, NR-1 e riscos psicossociais, jornada, terceirização, PLR e relação com o sindicato: consultoria preventiva com folha e rotina em ordem.",
   h1="Trabalhista preventivo: menos passivo, NR-1 em dia",
   lead="A Justiça do Trabalho recebeu 5,2 milhões de novas ações em 2025. Desde maio de 2026, a NR-1 também exige que a empresa avalie riscos psicossociais. As multas estão suspensas pelo STF até março de 2027.",
@@ -165,7 +165,7 @@ AREAS = [
  ),
  dict(
   slug="reestruturacao-e-credito", nome="Reestruturação, crise e recuperação de crédito", curto="Reestruturação",
-  title="Reestruturação de empresas e recuperação de crédito | Soléo",
+  title="Reestruturação de empresas e recuperação de crédito",
   desc="Renegociação com credores, recuperação extrajudicial e judicial, cobrança de clientes e caixa: plano jurídico e financeiro para atravessar a crise.",
   h1="Reestruturação de empresas e recuperação de crédito",
   lead="Em 2025, 2.466 empresas entraram em recuperação judicial, recorde da série. A maioria chega tarde: quando o caixa já não paga a folha. Reestruturar cedo custa menos e preserva mais.",
@@ -184,7 +184,7 @@ AREAS = [
  ),
  dict(
   slug="marcas-e-propriedade-intelectual", nome="Marcas e propriedade intelectual", curto="Marcas",
-  title="Registro de marca e propriedade intelectual | Soléo",
+  title="Registro de marca e propriedade intelectual",
   desc="Busca de anterioridade, registro de marca no INPI, contratos de licença, software e segredo de negócio para proteger o que a empresa construiu.",
   h1="Registro de marca e proteção do que a empresa criou",
   lead="O INPI recebeu cerca de 505 mil pedidos de marca em 2025, recorde, a maioria de pequenos negócios. Quem não registra pode ter de trocar de nome depois de investir na marca.",
@@ -203,7 +203,7 @@ AREAS = [
  ),
  dict(
   slug="lgpd-e-compliance", nome="LGPD e compliance", curto="LGPD e compliance",
-  title="LGPD e compliance para empresas | Soléo",
+  title="LGPD e compliance para empresas | Soléo Consultoria Empresarial",
   desc="Adequação à LGPD, programa de integridade, código de conduta e canal de denúncias, em formato proporcional ao tamanho da empresa.",
   h1="LGPD e compliance na medida da empresa",
   lead="A ANPD abriu 19 processos sancionadores só em junho de 2026, contra 5 entre 2020 e 2024. A fiscalização acelerou, e clientes grandes já exigem adequação dos fornecedores.",
@@ -222,14 +222,14 @@ AREAS = [
  ),
  dict(
   slug="contabilidade-consultiva-e-financas", nome="Contabilidade consultiva e gestão financeira", curto="Contábil e finanças",
-  title="Contabilidade consultiva e gestão financeira | Soléo",
+  title="Contabilidade consultiva e gestão financeira",
   desc="Indicadores, fluxo de caixa, precificação, BPO financeiro e escolha de regime: a contabilidade que ajuda a decidir, não só a entregar guia.",
   h1="Contabilidade consultiva: números para decidir",
   lead="Há 21 milhões de MEIs e empresas do Simples no Brasil, e em março de 2027 boa parte delas precisa decidir como recolher CBS e IBS. Essa decisão depende de números que muitas empresas não têm.",
   nota=dict(demanda=8, urgencia=8, espaco=4, aderencia=9, recorrencia=10),
   kpis=[("14,1 mi", "MEIs ativos", "rfb"), ("7,0 mi", "empresas no Simples Nacional", "rfb"), ("1º–31/3/2027", "janela de opção do Simples", "senado")],
   contexto=["A contabilidade tradicional olha para trás: apura, paga e arquiva. A consultiva usa os mesmos dados para responder perguntas do dono: quanto sobra por produto, quanto posso retirar, quando contratar, que preço cobrar.",
-   "A Soléo trabalha junto com o contador da empresa ou assume a parte gerencial, conforme o caso."],
+   "A Soléo Consultoria Empresarial trabalha junto com o contador da empresa ou assume a parte gerencial, conforme o caso."],
   sinais=["O dono não sabe a margem por produto ou serviço.", "O caixa aperta mesmo com vendas crescendo.", "A retirada dos sócios é decidida pelo saldo da conta.", "A empresa precisa decidir sobre o Simples em 2027.", "Os relatórios do contador chegam sem explicação."],
   juridico=["Leitura dos efeitos tributários e societários de cada decisão financeira.", "Contratos de crédito e garantias."],
   contabil=["DRE gerencial, indicadores e orçamento.", "Fluxo de caixa projetado e capital de giro.", "Precificação com CBS e IBS e escolha de regime."],
@@ -241,14 +241,14 @@ AREAS = [
  ),
  dict(
   slug="gestao-administrativa-e-processos", nome="Gestão administrativa, processos e regularização", curto="Gestão e processos",
-  title="Gestão administrativa e regularização de empresas | Soléo",
+  title="Gestão administrativa e regularização de empresas",
   desc="Abertura, alteração, regularização e encerramento de empresas, rotina fiscal, processos internos e licitações, com o jurídico e o contábil juntos.",
   h1="Gestão administrativa, processos e regularização da empresa",
   lead="Em 2026, 5,7 milhões de estabelecimentos foram abertos e 3,1 milhões baixados. Entre abrir e fechar, o que separa as empresas que crescem é a rotina: notas certas, prazos cumpridos e processos que não dependem de uma só pessoa.",
   nota=dict(demanda=8, urgencia=6, espaco=3, aderencia=8, recorrencia=8),
   kpis=[("5,7 mi", "estabelecimentos abertos em 2026", "rfb"), ("3,1 mi", "estabelecimentos baixados em 2026", "rfb"), ("2,05 mi", "estabelecimentos ativos no Paraná", "rfb")],
   contexto=["Abrir CNPJ é rápido. Escolher a atividade, o regime e a estrutura certos não é: um CNAE errado muda o imposto, a licença e até o direito ao Simples.",
-   "Depois de aberta, a empresa precisa de rotina: emissão e conferência de notas, certidões em dia, cadastros atualizados e processos escritos. É nessa área que a equipe da Soléo cuida do dia a dia fiscal e administrativo."],
+   "Depois de aberta, a empresa precisa de rotina: emissão e conferência de notas, certidões em dia, cadastros atualizados e processos escritos. É nessa área que a equipe da Soléo Consultoria Empresarial cuida do dia a dia fiscal e administrativo."],
   sinais=["A empresa está com CNPJ inapto, certidão negativa vencida ou pendência cadastral.", "A atividade real não bate com o CNAE.", "Uma pessoa concentra toda a rotina fiscal.", "A empresa quer vender para o poder público.", "Os sócios querem encerrar a empresa sem deixar pendências."],
   juridico=["Escolha da natureza jurídica e da atividade.", "Regularização de pendências e defesa em processos administrativos.", "Habilitação e documentos para licitações."],
   contabil=["Escolha do regime na abertura.", "Baixa com balanço de encerramento e quitação de tributos.", "Conferência mensal de notas fiscais e obrigações."],
@@ -259,7 +259,7 @@ AREAS = [
   setores=["traducao-e-servicos-administrativos", "consultoria-empresarial", "despachantes"],
  ),
  dict(slug="negocios-imobiliarios", nome="Negócios imobiliários e construção", curto="Imobiliário",
-  title="Consultoria para imobiliárias e construtoras | Soléo",
+  title="Consultoria para imobiliárias e construtoras",
   desc="Contratos de compra e venda, locação, corretagem, distrato e obra, com o efeito da CBS e do IBS em cada operação. Para imobiliárias, construtoras e donos de imóveis.",
   h1="Consultoria para imobiliárias, construtoras e donos de imóveis",
   lead="O Brasil tem 2,5 milhões de estabelecimentos no setor imobiliário e da construção. Em cada venda, aluguel ou obra, três perguntas decidem o resultado: o que o contrato diz, quem responde pelo atraso e quanto imposto cabe no preço.",
@@ -278,7 +278,7 @@ AREAS = [
   extra_fontes=["lc214"],
  ),
  dict(slug="direito-rural-e-agronegocio", nome="Atividade rural e agronegócio", curto="Rural",
-  title="Consultoria para produtor rural e agronegócio | Soléo",
+  title="Consultoria para produtor rural e agronegócio",
   desc="Arrendamento e parceria, CPR, crédito rural, sucessão na fazenda e CBS e IBS no campo. Consultoria jurídica e contábil para produtores, cooperativas e cerealistas.",
   h1="Consultoria para o produtor rural e a empresa do agro",
   lead="No 2º trimestre de 2026, 448 produtores e empresas do agro pediram recuperação judicial. O número caiu 20,7% em um ano, mas o crédito ficou mais difícil: desde julho, a prorrogação da dívida rural passou a depender da decisão do banco. Contrato e contabilidade em ordem viraram condição para plantar.",
@@ -297,7 +297,7 @@ AREAS = [
   extra_fontes=["cmn5314", "cnj216"],
  ),
  dict(slug="licitacoes-e-contratos-publicos", nome="Licitações e contratos públicos", curto="Licitações",
-  title="Consultoria em licitações e contratos públicos | Soléo",
+  title="Consultoria em licitações e contratos públicos",
   desc="Participar, vencer, receber e pedir reequilíbrio pela reforma: consultoria em licitações para empresas que vendem ou querem vender ao poder público.",
   h1="Consultoria em licitações e contratos com o poder público",
   lead="As compras públicas passaram de R$ 1 trilhão em 2025, e as micro e pequenas empresas ficaram com R$ 272,6 bilhões. Em 2027, a faixa reservada a elas cresce. Vender para o governo é um bom mercado para quem tem documento, preço e caixa preparados.",

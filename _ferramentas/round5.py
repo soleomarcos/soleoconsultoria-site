@@ -52,7 +52,7 @@ AULAS = [
             "Aluguel: contratos antigos, redutor social e NFS-e de locação",
             "Construção e incorporação: estoque, redutor de ajuste e redutor social",
         ],
-        "inscricao_txt": "Olá, Soléo! Quero participar da aula de 13/01 (Reforma no imóvel). Minha dúvida é:",
+        "inscricao_txt": "Olá! Quero participar da aula de 13/01 (Reforma no imóvel). Minha dúvida é:",
         # formulário (conta atendimento@) com origem "site" pré-preenchida; o link do Meet vai só aos inscritos
         "inscricao_url": "https://docs.google.com/forms/d/e/1FAIpQLSfiumoYO5OHlGD0aAWOh1fDqBwrH5UEYG4We9uKR_F-scZFxA/viewform?usp=pp_url&entry.391083155=site",
         "botao": "Quero participar da aula",
@@ -74,7 +74,7 @@ AULAS = [
             "Arrendamento e parceria com CBS e IBS",
         ],
         # sem formulário próprio ainda: a inscrição cai no WhatsApp com três campos. Trocar por inscricao_url quando existir.
-        "inscricao_txt": "Olá, Soléo! Quero participar da aula de 17/02 (Reforma no campo). Meu nome é: | Meu e-mail para receber o link: | Sou (contador, comprador ou produtor):",
+        "inscricao_txt": "Olá! Quero participar da aula de 17/02 (Reforma no campo). Meu nome é: | Meu e-mail para receber o link: | Sou (contador, comprador ou produtor):",
         "botao": "Quero participar da aula",
         "imagem": f"{SITE}/img/capas/aulas.jpg",
     },
@@ -92,7 +92,7 @@ AULAS = [
             "Split payment em 2027: facultativo e entre empresas",
             "Prazos do Simples Nacional para 2027",
         ],
-        "inscricao_txt": "Olá, Soléo! Assisti (ou perdi) o aulão de 03/12 e quero receber o material.",
+        "inscricao_txt": "Olá! Assisti (ou perdi) o aulão de 03/12 e quero receber o material.",
         "botao": "Pedir o material",
         "imagem": f"{SITE}/img/capas/aulas.jpg",
     },
@@ -144,7 +144,7 @@ NAV = (
     f'<nav><a href="{SITE}/">Início</a><a href="{SITE}/servicos/">Serviços</a>'
     f'<a href="{SITE}/aulas/">Aulas</a><a href="{SITE}/artigos/">Artigos</a>'
     f'<a href="{SITE}/simulador-cbs-ibs/">Simulador</a>'
-    f'<a href="{wa("Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">WhatsApp</a></nav>'
+    f'<a href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">WhatsApp</a></nav>'
 )
 
 EXTRA_CSS = """<style id="r5">
@@ -360,7 +360,7 @@ TEMAS_PROPOSTOS = [
 def temas_propostos_html():
     itens = "".join(
         f'<article><p class="who">Proposta</p><h3>{esc(t)}</h3><p>{esc(por)}</p>'
-        f'<a class="btn" href="{wa(f"Olá, Soléo! Quero uma aula sobre: {curto}.")}" target="_blank" rel="noopener">Quero esta aula</a></article>'
+        f'<a class="btn" href="{wa(f"Olá! Quero uma aula sobre: {curto}.")}" target="_blank" rel="noopener">Quero esta aula</a></article>'
         for t, por, curto in TEMAS_PROPOSTOS
     )
     return (
@@ -441,7 +441,7 @@ def page_aulas():
         + temas_propostos_html()
         + (f"<h2>Aulas anteriores</h2>{ant}" if ant else "")
         + faq_html(faq)
-        + f'<div class="cta"><h2>Quer receber o aviso das próximas aulas?</h2><p>Peça pelo WhatsApp e entre na lista de avisos. Você recebe a data, o tema e o link de inscrição de cada nova aula.</p><a class="btn" href="{wa("Olá, Soléo! Quero receber o aviso das próximas aulas sobre a Reforma Tributária.")}" target="_blank" rel="noopener">Quero receber os avisos</a></div>'
+        + f'<div class="cta"><h2>Quer receber o aviso das próximas aulas?</h2><p>Peça pelo WhatsApp e entre na lista de avisos. Você recebe a data, o tema e o link de inscrição de cada nova aula.</p><a class="btn" href="{wa("Olá! Quero receber o aviso das próximas aulas sobre a Reforma Tributária.")}" target="_blank" rel="noopener">Quero receber os avisos</a></div>'
         + '<section class="rel"><h2>Para estudar antes da aula</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,
@@ -489,7 +489,7 @@ PACOTES = [
             "As três prioridades do caso, ditas ao fim da reunião",
         ],
         "obs": "Sem custo e sem compromisso.",
-        "wa": "Olá, Soléo! Gostaria de agendar a triagem para a minha empresa.",
+        "wa": "Olá! Gostaria de agendar a triagem para a minha empresa.",
         "btn": "Agendar a triagem",
     },
     {
@@ -506,7 +506,7 @@ PACOTES = [
             "Reunião de entrega com a empresa e o contador dela",
         ],
         "obs": "Escopo, prazo e valor na proposta, depois de uma conversa técnica de 30 minutos.",
-        "wa": "Olá, Soléo! Quero conversar sobre o Projeto Reforma no Imóvel para a minha empresa.",
+        "wa": "Olá! Quero conversar sobre o Projeto Reforma no Imóvel para a minha empresa.",
         "btn": "Marcar a conversa de 30 minutos",
     },
     {
@@ -522,7 +522,7 @@ PACOTES = [
             "Planilha de vencimentos, reajustes e renovação de seguros",
         ],
         "obs": f'Escopo, prazo e valor na proposta. Veja as áreas de <a href="{SITE}/areas-de-atuacao/contratos-empresariais/">contratos</a> e de <a href="{SITE}/areas-de-atuacao/responsabilidade-civil/">responsabilidade civil</a>.',
-        "wa": "Olá, Soléo! Quero conversar sobre o projeto Contratos e Riscos para a minha empresa.",
+        "wa": "Olá! Quero conversar sobre o projeto Contratos e Riscos para a minha empresa.",
         "btn": "Falar sobre os meus contratos",
     },
     {
@@ -538,7 +538,7 @@ PACOTES = [
             "Modelos de contrato, calendário de revisão e reunião de entrega com o contador",
         ],
         "obs": f'Escopo, prazo e valor na proposta. Veja as áreas <a href="{SITE}/areas-de-atuacao/trabalhista-preventivo/">trabalhista</a> e <a href="{SITE}/areas-de-atuacao/societario-e-governanca/">societária</a>.',
-        "wa": "Olá, Soléo! Quero conversar sobre o projeto Equipe e Sócios para a minha empresa.",
+        "wa": "Olá! Quero conversar sobre o projeto Equipe e Sócios para a minha empresa.",
         "btn": "Falar sobre equipe e sócios",
     },
     {
@@ -553,7 +553,7 @@ PACOTES = [
             "Atendimento conjunto quando o caso pede planejamento, revisão de contrato ou análise de risco",
         ],
         "obs": "Formato e valor na proposta, de acordo com o tamanho da carteira.",
-        "wa": "Olá, Soléo! Sou contador(a) e quero conversar sobre a retaguarda técnica para a minha carteira.",
+        "wa": "Olá! Sou contador(a) e quero conversar sobre a retaguarda técnica para a minha carteira.",
         "btn": "Falar sobre a minha carteira",
     },
     {
@@ -568,7 +568,7 @@ PACOTES = [
             "Formato para escritórios contábeis apresentarem aos próprios clientes",
         ],
         "obs": f'Também há <a href="{SITE}/aulas/">aulas abertas e gratuitas</a>.',
-        "wa": "Olá, Soléo! Quero uma aula sobre a Reforma Tributária para a minha equipe.",
+        "wa": "Olá! Quero uma aula sobre a Reforma Tributária para a minha equipe.",
         "btn": "Pedir uma aula para a equipe",
     },
     {
@@ -583,7 +583,7 @@ PACOTES = [
             "Plano de ação com prioridades, responsáveis e prazos",
         ],
         "obs": f'Veja um <a href="{SITE}/exemplo-de-parecer/">exemplo de parecer</a>.',
-        "wa": "Olá, Soléo! Preciso de um parecer sobre uma decisão da minha empresa.",
+        "wa": "Olá! Preciso de um parecer sobre uma decisão da minha empresa.",
         "btn": "Descrever o caso",
     },
 ]
@@ -591,7 +591,7 @@ PACOTES = [
 
 def page_servicos():
     url = f"{SITE}/servicos/"
-    title = "Consultoria empresarial: serviços e projetos | Soléo"
+    title = "Consultoria empresarial: serviços e projetos"
     desc = "Consultoria empresarial 100% online: contratos e riscos, Reforma Tributária, projeto para o setor imobiliário, retaguarda para contadores, aulas e pareceres."
     faq = [
         (
@@ -608,7 +608,7 @@ def page_servicos():
         ),
         (
             "E se eu não tiver contador ou precisar de outro profissional?",
-            "Indicamos um dos escritórios ou contadores parceiros. Conforme o caso, indicamos também corretores, engenheiros e profissionais de outras áreas, e coordenamos o trabalho com eles.",
+            "Indicamos um escritório de contabilidade parceiro. Se o caso pedir um corretor, um engenheiro ou alguém de outra área, também indicamos, e acompanhamos o trabalho junto com você.",
         ),
         (
             "Por que a pressa até 31 de março de 2027?",
@@ -701,7 +701,7 @@ def page_servicos():
         "<li>Proposta por escrito com escopo, prazo e valor, apresentada em reunião.</li>"
         "<li>Execução e entrega com a recomendação e o prazo de cada decisão.</li></ol>"
         + faq_html(faq)
-        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,
@@ -821,7 +821,7 @@ def page_imoveis():
         "<tr><td>Administração e intermediação (corretagem)</td><td>50%</td><td>≈ 5,25%</td></tr>"
         "<tr><td>Locação, cessão onerosa e arrendamento</td><td>70%</td><td>≈ 3,15%</td></tr>"
         "<tr><td>Hoje: PIS e Cofins no lucro presumido</td><td>—</td><td>3,65%</td></tr></tbody></table>"
-        '<p class="note">*Cálculo da Soléo para o regime regular: (10,4% + 0,1%) × 50% e × 30%. Não considera o redutor social, o redutor de ajuste nem créditos. Exemplo ilustrativo; o resultado da empresa depende dos números dela.</p>'
+        '<p class="note">*Cálculo da Soléo Consultoria Empresarial para o regime regular: (10,4% + 0,1%) × 50% e × 30%. Não considera o redutor social, o redutor de ajuste nem créditos. Exemplo ilustrativo; o resultado da empresa depende dos números dela.</p>'
         "<h2>Aluguel: o que muda para pessoa física e pessoa jurídica</h2>"
         "<p><b>Pessoa jurídica.</b> A locação tem redutor de 70% e o fato gerador ocorre no pagamento do aluguel. No aluguel residencial há ainda o redutor social de R$ 600 por mês por imóvel (art. 260), que reduz a base de cálculo. A NFS-e de locação tem início previsto para 1º/1/2027 no Ato Conjunto RFB/CGIBS 7/2026, e o Ministério da Fazenda anunciou em dezembro o adiamento para março; confirme a publicação do ato.</p>"
         "<p><b>Contratos antigos.</b> Contratos de locação firmados antes de 16/1/2025 podem optar pelo regime de transição de 3,65% sobre a receita (art. 487), sem redutor social e sem crédito. No residencial, a opção vale até o fim do contrato ou até 31/12/2028. Vale comparar as duas contas antes de escolher.</p>"
@@ -847,7 +847,7 @@ def page_imoveis():
         "<li>Revisar a cláusula tributária e de reajuste dos contratos longos.</li></ol>"
         + ad("6022356477")
         + faq_html(faq)
-        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma no Imóvel</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá, Soléo! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Marcar conversa pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma no Imóvel</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Marcar conversa pelo WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             "reforma-tributaria-simples-nacional-o-que-muda",
@@ -1080,7 +1080,7 @@ FORMATOS = [
 
 def page_pacote():
     url = f"{SITE}/monte-seu-pacote/"
-    title = "Monte seu pacote de estudos sobre a Reforma Tributária | Soléo"
+    title = "Monte seu pacote de estudos sobre a Reforma Tributária"
     desc = "Escolha os temas da reforma tributária, o formato (material, aula, trilha, parecer ou acompanhamento) e o setor. Receba uma proposta sob medida pelo WhatsApp."
     faq = [
         ("Quanto custa um pacote?", "O valor depende dos temas, do formato e do tamanho da equipe. Ele vem na proposta, depois que você envia o pacote e conversamos sobre o caso."),
@@ -1138,7 +1138,7 @@ def page_pacote():
         '<label for="prazo">Prazo<select id="prazo"><option>Antes de 31/03/2027</option><option>Neste semestre</option><option>Sem pressa</option></select></label>'
         '</div><label for="obs" style="display:grid;gap:6px;margin-top:12px;font-weight:600;font-size:15px">Conte o seu caso em uma frase (opcional)<textarea id="obs" maxlength="400"></textarea></label></fieldset>'
         '<div class="resumo" aria-live="polite"><h2>Seu pacote</h2><pre id="txt">Escolha ao menos um tema e um formato.</pre>'
-        f'<a class="btn" id="enviar" href="{wa("Olá, Soléo! Quero montar um pacote de estudos sobre a Reforma Tributária.")}" target="_blank" rel="noopener">Enviar meu pacote pelo WhatsApp</a>'
+        f'<a class="btn" id="enviar" href="{wa("Olá! Quero montar um pacote de estudos sobre a Reforma Tributária.")}" target="_blank" rel="noopener">Enviar meu pacote pelo WhatsApp</a>'
         '<button type="button" class="btn2" id="copiar">Copiar resumo</button></div>'
         "</form>"
         f'<p class="note">Prefere e-mail? Copie o resumo e envie para <a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a>. Nada é gravado nesta página: o resumo só sai quando você envia.</p>'
@@ -1152,7 +1152,7 @@ def page_pacote():
         f"var N='{WA_NUM}';"
         "function g(n){return [].slice.call(f.querySelectorAll('input[name='+n+']:checked')).map(function(i){return i.value})}"
         "function v(id){var e=document.getElementById(id);return e?e.value.trim():''}"
-        "function r(){var te=g('tema'),fo=g('formato');var s='Olá, Soléo! Montei um pacote no site:\\n\\nTemas: '+(te.length?te.join('; '):'(escolher)')+'\\nFormato: '+(fo.length?fo.join('; '):'(escolher)')+'\\nPerfil: '+v('perfil')+' · Setor: '+v('setor')+'\\nPessoas: '+v('equipe')+' · Prazo: '+v('prazo');"
+        "function r(){var te=g('tema'),fo=g('formato');var s='Olá! Montei um pacote no site:\\n\\nTemas: '+(te.length?te.join('; '):'(escolher)')+'\\nFormato: '+(fo.length?fo.join('; '):'(escolher)')+'\\nPerfil: '+v('perfil')+' · Setor: '+v('setor')+'\\nPessoas: '+v('equipe')+' · Prazo: '+v('prazo');"
         "if(v('obs'))s+='\\nCaso: '+v('obs');t.textContent=(te.length&&fo.length)?s:'Escolha ao menos um tema e um formato.\\n\\n'+s;a.href='https://wa.me/'+N+'?text='+encodeURIComponent(s);}"
         "f.addEventListener('change',r);f.addEventListener('input',r);f.addEventListener('submit',function(e){e.preventDefault()});"
         "a.addEventListener('click',function(){try{gtag('event','pacote_enviado',{temas:g('tema').length,formatos:g('formato').join('|').slice(0,90),setor:v('setor')})}catch(e){}});"

@@ -15,7 +15,7 @@ from pathlib import Path
 
 PALETA = {
     # marca
-    "#0b1d40": "azul Soléo: títulos, cabeçalho, botões escuros, links fortes",
+    "#0b1d40": "azul Soléo Consultoria Empresarial: títulos, cabeçalho, botões escuros, links fortes",
     "#132a55": "azul médio: faixas e segundo plano do azul",
     "#0b1220": "azul noite: barra de idiomas e rodapé",
     "#c89f54": "dourado: botão principal, filetes e bordas de destaque",

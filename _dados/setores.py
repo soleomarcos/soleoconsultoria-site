@@ -378,7 +378,7 @@ s("escritorios-de-contabilidade",
    "Como cobrar pelo trabalho novo?|Descrevendo o serviço: diagnóstico, cadastro, simulação do Simples e conciliação de crédito são entregas próprias, fora do honorário mensal antigo.",
    "O escritório deve sair do DAS?|Se a carteira é de empresas no regime regular, o crédito cheio pode pesar. Com carteira de Simples e MEI, raramente."],
   ["Contrato de honorários|Escopo, prazo de entrega de documentos e limite de responsabilidade evitam que o erro do cliente vire dívida do escritório.|contratos-empresariais",
-   "Retaguarda técnica|A Soléo apoia escritórios contábeis com nota técnica por caso e reunião de atualização. O cliente continua sendo do escritório.|consultoria-tributaria"])
+   "Retaguarda técnica|A Soléo Consultoria Empresarial apoia escritórios contábeis com nota técnica por caso e reunião de atualização. O cliente continua sendo do escritório.|consultoria-tributaria"])
 s("arquitetura",
   "Arquitetura e urbanismo têm redução de 30% quando a sociedade cumpre os requisitos do art. 127. Projeto é serviço profissional. Execução de obra segue o regime de bens imóveis, com redução de 50%. Reserva técnica paga por loja não é honorário de projeto e fica sujeita à alíquota padrão.",
   ["Projeto e obra são coisas diferentes|Projeto tem redução de 30%. Serviço de construção civil está no regime de bens imóveis (arts. 252, V, e 261), com 50%.",

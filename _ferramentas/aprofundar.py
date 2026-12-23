@@ -306,7 +306,7 @@ rep("aulas/index.html", ("3.600 buscas por mês, clique entre os mais caros da �
 rep("sobre/index.html",
  ("Novos conteúdos são publicados em ritmo semanal, depois de conferidas as fontes.", "O boletim sai de segunda a sábado, e os artigos e guias são publicados e revisados ao longo da semana, depois de conferidas as fontes."),
  ("<h2>O que a consultoria faz e o que não faz</h2>",
-  '<h2>Quem mais atende</h2><div class="prof"><img src="/img/autores/mariana-ehlers-160.webp" alt="Retrato de Mariana Ehlers Pinto" width="160" height="160" loading="lazy" decoding="async"><div><p><b>Mariana Ehlers Pinto</b> é consultora da Soléo e cuida da rotina fiscal, das notas e da implantação de processos. É quem transforma o parecer em tarefa, com responsável e prazo.</p></div></div><h2>O que a consultoria faz e o que não faz</h2>'),
+  '<h2>Quem mais atende</h2><div class="prof"><img src="/img/autores/mariana-ehlers-160.webp" alt="Retrato de Mariana Ehlers Pinto" width="160" height="160" loading="lazy" decoding="async"><div><p><b>Mariana Ehlers Pinto</b> é consultora da Soléo Consultoria Empresarial e cuida da rotina fiscal, das notas e da implantação de processos. É quem transforma o parecer em tarefa, com responsável e prazo.</p></div></div><h2>O que a consultoria faz e o que não faz</h2>'),
  ("em tributos (CBS, IBS e escolha de regime), contratos, crédito e preço. Veja um",
   'em tributos, contratos, sociedade, trabalho, crédito e gestão. São <a href="/areas-de-atuacao/">catorze áreas de atuação</a>, e a <a href="/problemas-da-empresa/">central de problemas da empresa</a> responde às dúvidas mais comuns de cada uma. Veja um'),
 )

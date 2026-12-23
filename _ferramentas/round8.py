@@ -26,7 +26,7 @@ FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&fam
 WIDE = ("aulas", "servicos", "diagnostico-empresarial", "monte-seu-pacote", "areas-de-atuacao", "reforma-tributaria-por-setor", "artigos", "boletim", "glossario-reforma-tributaria", "simulador-cbs-ibs")
 NAV = [("Problemas", "/problemas-da-empresa/"), ("Serviços", "/servicos/"), ("Áreas", "/areas-de-atuacao/"), ("Setores", "/reforma-tributaria-por-setor/"),
        ("Aulas", "/aulas/"), ("Artigos", "/artigos/"), ("Boletim", "/boletim/"), ("Simulador", "/simulador-cbs-ibs/"), ("Sobre", "/sobre/")]
-WA_MSG = "Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa."
+WA_MSG = "Olá! Gostaria de agendar um atendimento para a minha empresa."
 WA_ICO = '<svg class="ico8" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>'
 
 CSS = """<style id="r8">
@@ -96,7 +96,7 @@ footer.ft8{background:var(--navy);color:#cbd5e1;padding:48px 0 110px;font-size:1
 @media(max-width:560px){.w8{padding:0 16px}header.hd8 .w8{height:60px;gap:8px}.hd8 .brand8 img{width:34px;height:34px}.hd8 .brand8 span{font-size:15px;overflow:hidden;text-overflow:ellipsis}
 .hd8 .cta8m{padding:9px 10px;font-size:13px;margin-left:0}.hero8 .w8{padding-top:22px;padding-bottom:34px}.hero8 h1{font-size:31px}.hero8 p.lead{font-size:17px}
 .hero8 .ctas8 .btn8{width:100%}.hero8 .seal8{display:none}main.m8{padding:24px 16px 6px}main.m8 h2{font-size:26px}.ft8 .g{grid-template-columns:1fr}}
-@media(max-width:400px){.hd8 .brand8 span{font-size:0}.hd8 .brand8 span::before{content:"Soléo";font-size:17px}}
+@media(max-width:400px){.hd8 .brand8 span{font-size:0}.hd8 .brand8 span::before{content:"Soléo Consultoria\\A Empresarial";white-space:pre;display:block;font-size:14px;line-height:1.2}}
 </style>"""
 
 JS = ('<script id="r8-js">(function(){var h=document.querySelector("header.hd8");if(!h)return;var b=h.querySelector(".tog8");'
@@ -169,7 +169,7 @@ def hero(rel, m):
             "/diagnostico-empresarial/": "Ferramenta gratuita",
             "/monte-seu-pacote/": "Proposta sob medida",
             "/areas-de-atuacao/": "Áreas de atuação",
-            "/reforma-tributaria-por-setor/": "Índice Soléo · dados da Receita Federal",
+            "/reforma-tributaria-por-setor/": "Índice de impacto · dados da Receita Federal",
             "/artigos/": "Artigos",
             "/problemas-da-empresa/": "Central de respostas · 14 áreas",
             "/temas/": "Tema · trilha de leitura",

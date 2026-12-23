@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 API = "https://script.google.com/macros/s/AKfycbyCMYOIgbIgnXYl6n8zAmN7Ha4gtkwtCNztj5Z2q1Z1Cg7rv8o0kZ09lrOwkY9Ryz_9/exec"
-WA = "https://wa.me/5543991560185?text=" + "Ol%C3%A1%2C%20Sol%C3%A9o!%20Li%20um%20conte%C3%BAdo%20no%20site%20e%20quero%20falar%20sobre%20o%20caso%20da%20minha%20empresa."
+WA = "https://wa.me/5543991560185?text=" + "Ol%C3%A1!%20Li%20um%20conte%C3%BAdo%20no%20site%20e%20quero%20falar%20sobre%20o%20caso%20da%20minha%20empresa."
 SECOES = ("artigos", "boletim", "reforma-tributaria-por-setor", "areas-de-atuacao")
 
 CSS = """<style id="r9">
@@ -46,14 +46,14 @@ CSS = """<style id="r9">
 
 SEC = f"""<section class="cmt9" id="comentarios" aria-labelledby="cmt9-t" data-r9><div class="in9">
 <h2 id="cmt9-t">Comentários e dúvidas</h2>
-<p class="sub9">Conte a sua dúvida ou como o tema afeta a sua empresa. Os comentários são publicados depois de uma revisão, e as dúvidas de interesse geral recebem resposta da Soléo aqui mesmo. Para analisar o caso da sua empresa, <a href="{WA}" target="_blank" rel="noopener">fale conosco no WhatsApp</a>.</p>
+<p class="sub9">Conte a sua dúvida ou como o tema afeta a sua empresa. Os comentários são publicados depois de uma revisão, e as dúvidas de interesse geral recebem resposta da Soléo Consultoria Empresarial aqui mesmo. Para analisar o caso da sua empresa, <a href="{WA}" target="_blank" rel="noopener">fale conosco no WhatsApp</a>.</p>
 <ol id="cmt9-l" aria-live="polite"></ol><p class="vz9" id="cmt9-v" hidden>Ainda não há comentários nesta página. Envie a primeira dúvida pelo formulário abaixo.</p>
 <form id="cmt9-f" novalidate>
 <div class="g9"><label>Nome<input type="text" name="nome" required maxlength="80" autocomplete="name"></label>
 <label>E-mail (não é publicado)<input type="email" name="email" required maxlength="120" autocomplete="email"></label></div>
 <label>Comentário<textarea name="texto" required minlength="10" maxlength="2000"></textarea></label>
 <label class="hp9" aria-hidden="true">Empresa<input type="text" name="empresa" tabindex="-1" autocomplete="off"></label>
-<label class="ck9"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo a publicação do meu nome e do meu comentário nesta página. O e-mail fica só com a Soléo, para resposta (<a href="/politica-de-privacidade/">Política de Privacidade</a>).</span></label>
+<label class="ck9"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo a publicação do meu nome e do meu comentário nesta página. O e-mail fica só com a Soléo Consultoria Empresarial, para resposta (<a href="/politica-de-privacidade/">Política de Privacidade</a>).</span></label>
 <button type="submit">Enviar comentário</button><p class="st9" id="cmt9-s" role="status"></p>
 </form></div></section><!--/cmt9-->"""
 
@@ -63,7 +63,7 @@ function el(t,k,x){var e=document.createElement(t);if(k)e.className=k;if(x!=null
 function dt(d){var m=/^(\\d{4})-(\\d{2})-(\\d{2})/.exec(d||"");return m?m[3]+"/"+m[2]+"/"+m[1]:""}
 function carrega(){if(c)return;c=!0;fetch(A+"?p="+encodeURIComponent(P)).then(function(r){return r.json()}).then(function(j){var it=(j&&j.itens)||[];L.textContent="";
 it.forEach(function(i){var li=el("li"),q=el("div","q9");q.appendChild(el("b",null,i.nome));var tm=el("time",null,dt(i.data));tm.setAttribute("datetime",i.data||"");q.appendChild(tm);li.appendChild(q);li.appendChild(el("p",null,i.texto));
-if(i.resposta){var r=el("div","r9");r.appendChild(el("b",null,"Resposta da Soléo"));r.appendChild(el("p",null,i.resposta));li.appendChild(r)}L.appendChild(li)});V.hidden=it.length>0}).catch(function(){V.hidden=!1})}
+if(i.resposta){var r=el("div","r9");r.appendChild(el("b",null,"Resposta da Soléo Consultoria Empresarial"));r.appendChild(el("p",null,i.resposta));li.appendChild(r)}L.appendChild(li)});V.hidden=it.length>0}).catch(function(){V.hidden=!1})}
 if("IntersectionObserver"in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){carrega();o.disconnect()}},{rootMargin:"600px"});o.observe(s)}else carrega();
 var M={nome:"Informe o seu nome.",email:"Informe um e-mail válido.",texto:"Escreva um comentário com pelo menos 10 caracteres.",aceite:"Marque a autorização de publicação para enviar.",rapido:"Revise o texto e envie de novo em alguns segundos.",limite:"Você já enviou vários comentários. Tente mais tarde.",links:"Use no máximo dois links."};
 F.addEventListener("submit",function(ev){ev.preventDefault();var d=new FormData(F),b=F.querySelector("button");

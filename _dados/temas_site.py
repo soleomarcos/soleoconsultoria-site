@@ -120,6 +120,7 @@ TEMAS = [
 
 # tema principal, quando a página está em mais de um
 PRINCIPAL = {
+ A+"contador-ou-advogado-tributarista-qual-a-diferenca/": "simples-nacional-e-regimes",
  A+"cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/": "caixa-credito-e-dividas",
  A+"pro-labore-o-que-e-como-calcular/": "socios-e-sucessao",
  A+"contrato-de-arrendamento-rural-modelo-e-regras/": "imoveis",

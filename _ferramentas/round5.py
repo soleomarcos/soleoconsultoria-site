@@ -607,7 +607,7 @@ def page_servicos():
         ),
         (
             "E se eu não tiver contador ou precisar de outro profissional?",
-            "Indicamos um escritório de contabilidade parceiro. Se o caso pedir um corretor, um engenheiro ou alguém de outra área, também indicamos, e acompanhamos o trabalho junto com você.",
+            f'Indicamos um contador parceiro. Se o caso pedir um corretor, um engenheiro ou alguém de outra área, também indicamos. Veja <a href="{SITE}/parceiros/">como trabalhamos com o seu contador</a>.',
         ),
         (
             "Por que a pressa até 31 de março de 2027?",

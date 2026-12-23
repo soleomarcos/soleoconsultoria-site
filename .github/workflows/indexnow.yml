@@ -1,0 +1,31 @@
+name: Avisar buscadores (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths: ["**/index.html", "index.html", "sitemap.xml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: indexnow
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Esperar o GitHub Pages publicar
+        run: sleep 180
+      - name: Enviar páginas alteradas
+        env:
+          ANTES: ${{ github.event.before }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && git cat-file -e "$ANTES^{commit}" 2>/dev/null; then
+            python3 _ferramentas/indexnow.py --desde "$ANTES"
+          else
+            python3 _ferramentas/indexnow.py --todas
+          fi

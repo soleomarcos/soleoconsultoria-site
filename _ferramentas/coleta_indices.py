@@ -21,6 +21,7 @@ from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "_dados"))
+from agenda_info import IBGE_AGENDA  # noqa: E402
 from indices_info import INFO  # noqa: E402
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
@@ -177,6 +178,7 @@ COLETA = {
     "euro": lambda: item(sgs(21619, 370), "pct", "no dia"),
     "desemprego": lambda: item(sgs(24369, 1150)[-25:], "pp", "sobre o trimestre móvel anterior"),
     "imoveis": imoveis,
+    "inadimplencia": lambda: item(sgs(21086, 1150)[-25:], "pp", "sobre o mês anterior"),
     "soja": lambda: conab("SOJA", "EM GRÃOS", "PR", 60),
     "boi": lambda: conab("BOI", "GORDO", "SP", 15),
     "milho": lambda: conab("MILHO", "EM GRÃOS", "PR", 60),
@@ -225,6 +227,20 @@ def fipe(velho):
     return {"mes": refs[0]["month"], "veiculos": out}
 
 
+def agenda():
+    """Próximas divulgações do IBGE (API de calendário): [{d, h, k (título), ref}]. O horário vem em UTC."""
+    j = js(f"https://servicodados.ibge.gov.br/api/v3/calendario/?qtd=100&de={HOJE:%m-%d-%Y}&ate={HOJE + dt.timedelta(days=100):%m-%d-%Y}")
+    out = []
+    for x in j["items"]:
+        if x["titulo"] not in IBGE_AGENDA:
+            continue
+        q = dt.datetime.strptime(x["data_divulgacao"], "%d/%m/%Y %H:%M:%S") - dt.timedelta(hours=3)
+        out.append({"d": q.date().isoformat(), "h": q.hour, "k": x["titulo"], "ref": f"{x['ano_referencia_inicio']}-{x['mes_referencia_inicio']:02d}" if x["mes_referencia_inicio"] else ""})
+    if not out:
+        raise ValueError("calendário do IBGE vazio")
+    return sorted(out, key=lambda x: (x["d"], x["k"]))
+
+
 def leiloes():
     """Leilões com proposta aberta no Portal Nacional de Contratações Públicas (modalidades 1 e 13)."""
     out, fim = [], (HOJE + dt.timedelta(days=60)).strftime("%Y%m%d")
@@ -271,7 +287,11 @@ def main():
         exp = focus()
     except Exception as e:
         falhas["focus"], exp = f"{type(e).__name__}: {str(e)[:120]}", velho.get("expectativas", [])
-    f.write_text(json.dumps({"atualizado": AGORA.isoformat(timespec="minutes"), "indices": novo, "expectativas": exp, "fipe": fp, "falhas": sorted(falhas)}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    try:
+        ag = agenda()
+    except Exception as e:
+        falhas["agenda"], ag = f"{type(e).__name__}: {str(e)[:120]}", velho.get("agenda", [])
+    f.write_text(json.dumps({"atualizado": AGORA.isoformat(timespec="minutes"), "indices": novo, "expectativas": exp, "fipe": fp, "agenda": ag, "falhas": sorted(falhas)}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     try:
         L = leiloes()
         (ROOT / "dados/leiloes.json").write_text(json.dumps({"atualizado": AGORA.isoformat(timespec="minutes"), "leiloes": L}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

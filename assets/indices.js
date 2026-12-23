@@ -115,4 +115,45 @@
     mais.addEventListener("click", function () { lim += 24; filtra(); });
     filtra();
   }
+
+  /* agenda: some o que já passou */
+  var hoje = new Date(Date.now() - 108e5).toISOString().slice(0, 10);
+  $$("[data-dia]").forEach(function (x) { if (x.getAttribute("data-dia") < hoje) x.remove(); });
+
+  /* licitações: um arquivo por setor, filtro por estado e palavra */
+  var P = $("#ixli");
+  if (P) {
+    var bs = $$(".ixls button"), ul = $("ul", P), ip = $("input", P), es = $("select", P), mb = $(".mais", P), ct = $(".ct", P), h = $("#lista"), dados = [], lm = 12;
+    var sa = function (s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    var cria = function (t, c, x) { var e = d.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+    var cartaoL = function (x) {
+      var l = cria("li"), a = cria("a"), p = cria("p"), k = cria("p", "k"), f = x.f;
+      a.href = "https://pncp.gov.br/app/editais/" + x.l; a.target = "_blank"; a.rel = "noopener"; a.append(cria("b", "", x.t));
+      p.append(cria("span", "", x.o), cria("span", "", x.c + ", " + x.u));
+      k.append(cria("span", "", "Propostas até " + f.slice(8, 10) + "/" + f.slice(5, 7) + "/" + f.slice(0, 4) + ", " + (+f.slice(11, 13)) + "h" + f.slice(14, 16)));
+      if (x.v) k.append(cria("span", "", "Valor estimado: R$ " + n(x.v, 0)));
+      l.append(a, p, k); return l;
+    };
+    var pinta = function () {
+      var q = sa(ip.value.trim()), r = dados.filter(function (x) { return (!es.value || x.u === es.value) && (!q || sa(x.t + " " + x.o + " " + x.c).indexOf(q) >= 0); });
+      ul.replaceChildren.apply(ul, r.slice(0, lm).map(cartaoL));
+      ct.textContent = r.length ? r.length + (r.length === 1 ? " edital na lista" : " editais na lista, por ordem de prazo") : "Nenhum edital com esse filtro. Tente outro estado, outra palavra ou outro setor.";
+      mb.hidden = r.length <= lm;
+    };
+    var abre = function (k, foco) {
+      var b = bs.filter(function (x) { return x.getAttribute("data-s") === k; })[0]; if (!b) return;
+      bs.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      fetch("/dados/licitacoes/" + k + ".json?v=" + encodeURIComponent(P.getAttribute("data-v"))).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (J) {
+        if (b.getAttribute("aria-pressed") !== "true") return;
+        var ag = new Date(Date.now() - 108e5).toISOString().slice(0, 16);
+        dados = J.filter(function (x) { return x.f > ag; }); lm = 12;
+        h.textContent = "Editais abertos: " + $("b", b).textContent; pinta();
+        if (foco) { h.focus({ preventScroll: true }); h.scrollIntoView({ block: "start" }); history.replaceState(null, "", "#" + k); ev("licitacoes_setor", { setor: k }); }
+      }).catch(function () { ct.textContent = "Não foi possível carregar a lista agora. Tente de novo em alguns instantes."; });
+    };
+    bs.forEach(function (b) { b.addEventListener("click", function () { abre(b.getAttribute("data-s"), true); }); });
+    ip.addEventListener("input", function () { lm = 12; pinta(); }); es.addEventListener("change", function () { lm = 12; pinta(); });
+    mb.addEventListener("click", function () { lm += 24; pinta(); });
+    var ini = location.hash.slice(1); abre(bs.some(function (b) { return b.getAttribute("data-s") === ini; }) ? ini : bs[0].getAttribute("data-s"), false);
+  }
 })();

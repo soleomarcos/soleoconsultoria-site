@@ -69,10 +69,12 @@ html .lat11 .st11 .toc11 li a{border-left:2px solid #e5e7eb;margin-left:0}html .
 /* 5. tabelas com contorno, na largura do texto */
 html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:#fff}
 
+@media(min-width:760px){html main.m8 article table,html main.m8>table{display:table;width:100%;border-radius:0}}
+
 /* 6. anúncio só ocupa espaço quando existe */
 html .ad:not(:has(ins[data-ad-status="filled"])){min-height:0;height:0;margin:0;overflow:hidden}
 
 @media(max-width:980px){html .eco:not(:has(.eco-i>*)) .nth{display:block}html .eco:not(:has(.eco-i>*)) .nth>ul{border-left:0;padding-left:0}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child{border-top:1px solid #cbd5e1}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child a{padding-top:12px}}
-@media(max-width:620px){:root{--bg:14px}html .formats{display:grid;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
+@media(max-width:620px){:root{--bg:14px}html .formats{display:grid!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
 html .nth,html .eco-i>*,html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:18px}html .bl,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html .vant>div,html .who>div{padding:16px}}
 @media print{html .bl,html .prb11>article{box-shadow:none}}

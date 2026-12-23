@@ -52,7 +52,7 @@ aulas=presentation-chart diagnostico-empresarial=clipboard-text exemplo-de-parec
 monte-seu-pacote=puzzle-piece reforma-tributaria-por-setor=ranking servicos=briefcase-metal simulador-cbs-ibs=sliders-horizontal
 artigos=newspaper areas-de-atuacao=squares-four boletim=envelope-open temas=signpost problemas-da-empresa=question mapa-do-site=map-pin-line
 sobre=user-circle reforma-consultoria=chart-pie-slice empresas-estrangeiras=globe-hemisphere-west defesa-consumo=gavel representante=user-check
-importacao=boat padrao=seal-check
+importacao=boat calculadora-custo-funcionario=calculator calendario-empresarial-2027=calendar-dots padrao=seal-check
 """.split())
 # boletim diário: a imagem sai do assunto no endereço da edição
 BOLETIM = [

@@ -6,10 +6,14 @@
 .nt-m{display:block;padding:0 0 18px}
 .nt-m b{display:block;font:400 28px/1.25 "Playfair Display",Georgia,serif;margin:0 0 8px}
 .nt-m em{display:block;font-style:normal;font-size:16px;line-height:1.55;color:#1f2937}
-.nth ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.nth li{margin:0;border-top:1px solid #cbd5e1}
-.nth li a{display:block;padding:12px 0 14px;font-size:16px;font-weight:600;line-height:1.4;text-align:left}
-.nt-m:hover b,.nth li a:hover,.ntl li a:hover{text-decoration:underline;text-underline-offset:3px}
+.nth .nt-o{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.nt-o li{margin:0;border-top:1px solid #cbd5e1}
+.nt-o a{display:block;padding:12px 0 14px;font-size:16px;font-weight:600;line-height:1.4;text-align:left}
+.nt-m:hover b,.nt-o a:hover,.ntl li a:hover{text-decoration:underline;text-underline-offset:3px}
+.nt-e{background:#f4ead6;border-left:4px solid #c89f54;padding:14px 18px;margin:0 0 20px}
+.nt-e h4{font-size:16px;line-height:1.4;font-weight:700;color:#0b1d40;margin:0 0 6px}
+.nt-e ul{margin:0;padding:0 0 0 20px}
+.nt-e li{margin:0 0 4px;font-size:16px;line-height:1.5;color:#1f2937;text-align:left}
 .nt-l{display:flex;flex-wrap:wrap;gap:4px 24px;margin:6px 0 0}
 .nt-l a{display:inline-block;padding:11px 0;font-weight:700;color:#86662c}.nt-l a:hover{text-decoration:underline}
 .nth a:focus-visible,.ntl a:focus-visible{outline:3px solid #1d5fd1;outline-offset:2px}
@@ -20,5 +24,5 @@
 .lat11 .ntl li{border-top:1px solid #cbd5e1;margin:0;text-align:left}
 .ntl li a{display:block;padding:10px 0;font-size:15px;line-height:1.4}
 .ntl .nt-l{display:block}
-@media(max-width:640px){.nth ul{grid-template-columns:1fr}.nt-m b{font-size:24px}}
+@media(max-width:640px){.nth .nt-o{grid-template-columns:1fr}.nt-m b{font-size:24px}}
 @media print{.ntl{display:none}}

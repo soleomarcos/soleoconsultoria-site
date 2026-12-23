@@ -168,6 +168,8 @@ def hero(rel, m):
             "/aulas/": "Aulas gratuitas · online e com gravação",
             "/servicos/": "Consultoria jurídica, contábil e administrativa",
             "/diagnostico-empresarial/": "Ferramenta gratuita",
+            "/calculadora-custo-funcionario/": "Ferramenta gratuita",
+            "/calendario-empresarial-2027/": "Ferramenta gratuita",
             "/monte-seu-pacote/": "Proposta sob medida",
             "/areas-de-atuacao/": "Áreas de atuação",
             "/reforma-tributaria-por-setor/": "Índice de impacto · dados da Receita Federal",

@@ -100,7 +100,7 @@ NOTA = dict(
          "O calendário nacional do ICMS substituiu o talão pela nota eletrônica até 5 de janeiro de 2026. Confirme na Secretaria da Fazenda se o seu estado tem regra própria."),
     ],
     cta_h="A nota do produtor está certa para a sua operação?",
-    cta_p="Para produtor de maior porte, cooperativa, cerealista, laticínio ou frigorífico: mande o seu caso pelo WhatsApp. A triagem leva 5 minutos e mostra quem deve emitir, o que muda no contrato e quanto crédito está em jogo.",
+    cta_p="Para produtor de maior porte, cooperativa, cerealista, laticínio ou frigorífico: conte o seu caso pelo WhatsApp. A triagem leva 5 minutos e mostra quem deve emitir, o que muda no contrato e quanto crédito está em jogo.",
     cta_wa="Olá, Soléo! Li o artigo sobre a nota fiscal do produtor rural e quero ver o meu caso.",
     fontes=[ATO12, DECRETO, PLANALTO, AGU, CONJUR, CONTABEIS, SINIEF, CNA],
 )
@@ -170,7 +170,7 @@ CNPJ = dict(
          "Para quem é obrigado, cada imóvel é cadastrado: o primeiro como matriz e os outros como filiais. Áreas separadas só por estrada ou córrego podem ficar no mesmo cadastro. Confirme o seu caso com o contador."),
     ],
     cta_h="Está perto dos R$ 3,6 milhões ou tem empresa na família?",
-    cta_p="Mande o seu caso pelo WhatsApp. Em uma triagem de 5 minutos, vemos o que entra na soma, se o CNPJ é obrigatório e se vale comparar o regime regular.",
+    cta_p="Conte o seu caso pelo WhatsApp. Em uma triagem de 5 minutos, vemos o que entra na soma, se o CNPJ é obrigatório e se vale comparar o regime regular.",
     cta_wa="Olá, Soléo! Li o artigo sobre o CNPJ do produtor rural e quero ver o meu caso.",
     fontes=[ATO8, DECRETO, PLANALTO, AGU, CONTABEIS, MISTRELLO, CALC],
 )
@@ -202,9 +202,9 @@ def page(d, outro):
         f'<p>Veja também as páginas para {A}/reforma-tributaria-por-setor/produtores-rurais-pj/">produtores rurais</a>, {A}/reforma-tributaria-por-setor/cooperativas-agro/">cooperativas</a>, {A}/reforma-tributaria-por-setor/laticinios/">laticínios</a> e {A}/reforma-tributaria-por-setor/frigorificos/">frigoríficos</a>.</p>'
         + r5.ad("6022356477") + r5.faq_html(d["faq"])
         + f'<div class="cta"><h2>{d["cta_h"]}</h2><p>{d["cta_p"]} A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso. O parecer vem por proposta, depois dessa conversa.</p>'
-        "<p><b>É contador?</b> Fale comigo sobre a sua carteira: quais produtores precisam decidir agora e quais documentos pedir.</p>"
+        "<p><b>É contador?</b> Fale conosco sobre a sua carteira: quais produtores precisam decidir agora e quais documentos pedir.</p>"
         f'<a class="btn" href="{wa(d["cta_wa"])}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
-        '<div class="cta"><h2>Aula gratuita em 17/02, às 14h: Impactos da Reforma Tributária no Produtor Rural</h2><p>As decisões antes de 1º de março, para contadores com clientes rurais, cooperativas, cerealistas, laticínios e frigoríficos. Online, com gravação. Mande a sua dúvida: os casos enviados podem ser analisados na aula, sem identificar ninguém.</p>'
+        '<div class="cta"><h2>Aula gratuita em 17/02, às 14h: Impactos da Reforma Tributária no Produtor Rural</h2><p>As decisões antes de 1º de março, para contadores com clientes rurais, cooperativas, cerealistas, laticínios e frigoríficos. Online, com gravação. Envie a sua dúvida: os casos enviados podem ser analisados na aula, sem identificar ninguém.</p>'
         f'<a class="btn" href="{wa("Olá, Soléo! Quero participar da aula Impactos da Reforma Tributária no Produtor Rural, em 17/02 às 14h.")}" target="_blank" rel="noopener">Quero participar da aula</a></div>'
         '<section class="rel"><h2>Leia também</h2><div class="cards">' + "".join(rel) + '</div></section><section class="src"><h2>Fontes</h2><ul>'
         + "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{t}</a></li>' for u, t in d["fontes"])

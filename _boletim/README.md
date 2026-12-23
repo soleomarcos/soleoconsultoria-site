@@ -42,6 +42,7 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
   "tipo": "noticiario",
   "numeros": [{"nome": "Dólar", "valor": "R$ 5,65", "variacao": "-0,10% no dia", "data": "23/12/2026", "fonte_nome": "…"}],
   "artigo": {"titulo": "Análise do dia", "lead": "O dia em 3 frases (abre a página, o e-mail e o WhatsApp)", "secoes": [{"h2": "…", "html": "…"}]},
+  "o_que_muda": ["Efeito prático da manchete para a empresa", "…", "…"],
   "noticias": [{"editoria": "brasil|mundo|mercados|energia|campo|imoveis|empresas|tribunais", "tribunal": "só em tribunais: STF, STJ…",
                 "data": "AAAA-MM-DD", "titulo": "…", "resumo": "…", "impacto": "efeito para a empresa", "fonte": "https://…", "fonte_nome": "…"}],
   "opinioes": [{"nome": "…", "cargo": "economista do Banco X", "texto": "paráfrase", "fonte": "https://…", "fonte_nome": "…"}],
@@ -52,6 +53,7 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
 ```
 
 - `noticias`: de 6 a 10, em pelo menos 4 editorias, com brasil, mundo e tribunais. A primeira é a manchete.
+- `o_que_muda`: três frases de até 160 caracteres com o efeito prático da manchete. Sai no topo da edição, no e-mail e na home ("O que muda para a sua empresa").
 - `numeros`: `python3 _ferramentas/noticias.py . --numeros`. A edição guarda a cópia dos valores do dia.
 - `opinioes` e `historia` são obrigatórios (não repetir o que está em `_dados/historias.json` nem em `_dados/programacao_estudos.json`); `agenda` e `artigos_do_dia` são opcionais. O sábado também aceita `numeros` e `historia`.
 - O `--qa` barra o que fugir disso, inclusive notícia com mais de 4 dias.

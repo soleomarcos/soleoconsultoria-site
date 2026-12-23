@@ -744,7 +744,7 @@ def email_html(e):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
 {grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
 <p style="margin:18px 0 0;font:15px/1.5 Georgia,serif;color:#0b1d40"><b>Marcos Soléo</b><br><span style="font:14px Arial,sans-serif;color:#4b5563">Consultor empresarial · Soléo Consultoria Empresarial<br><a href="{SITE}/" style="color:#86662c">soleoconsultoria.com.br</a></span></p></td></tr>
-<tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu em soleoconsultoria.com.br/boletim. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#e2c48a">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#e2c48a">Edições anteriores</a></p></td></tr>
+<tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu no site ou em uma aula da Soléo. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#e2c48a">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#e2c48a">Edições anteriores</a></p></td></tr>
 </table></td></tr></table></body></html>
 """
 

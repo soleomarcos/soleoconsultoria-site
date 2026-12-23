@@ -25,7 +25,7 @@ ns = {"__name__": "covers", "__file__": str(AQUI / "covers.py")}
 argv, sys.argv = sys.argv, [sys.argv[0], str(OUT)]
 exec(compile(src, "covers.py", "exec"), ns)
 sys.argv = argv
-frame, coin, doc, arrow = ns["frame"], ns["coin"], ns["doc"], ns["arrow"]
+frame, coin, doc, arrow, store = ns["frame"], ns["coin"], ns["doc"], ns["arrow"], ns["store"]
 W, H, GOLD, CREAM, INK = ns["W"], ns["H"], ns["GOLD"], ns["CREAM"], ns["INK"]
 
 S = {}
@@ -164,6 +164,60 @@ S["pix-reforma-tributaria-2026-taxado"] = (
 <g filter="url(#sh)"><path d="M820 200 A130 130 0 0 0 820 460 Z" fill="url(#gold)"/><path d="M840 200 A130 130 0 0 1 840 460 Z" fill="url(#cream)"/></g>""",
 )
 
+
+
+# ---- rodada 13: artigos de direito empresarial ----
+_txt = lambda x, y, s, fs, fill=INK: f'<text x="{x}" y="{y}" text-anchor="middle" font-family="Georgia,serif" font-size="{fs}" font-weight="700" fill="{fill}">{s}</text>'
+_cal = lambda x, y, topo, num: f"""<g filter="url(#sh)"><rect x="{x}" y="{y}" width="260" height="290" rx="16" fill="#fff"/><rect x="{x}" y="{y}" width="260" height="84" rx="16" fill="{GOLD}"/><rect x="{x}" y="{y+54}" width="260" height="30" fill="{GOLD}"/>{_txt(x+130, y+58, topo, 38)}{_txt(x+130, y+225, num, 120)}</g>"""
+_pilha = lambda x, base, n, cor: "".join(f'<ellipse cx="{x}" cy="{base - i*30}" rx="95" ry="26" fill="{cor}" stroke="{INK}" stroke-opacity=".35" stroke-width="4"/>' for i in range(n))
+_check = lambda x, y, r: f'<g filter="url(#sh)"><circle cx="{x}" cy="{y}" r="{r}" fill="url(#gold)"/><path d="M{x-r*.45} {y} l{r*.33} {r*.33} l{r*.62} {-r*.7}" fill="none" stroke="{INK}" stroke-width="{r*.2}" stroke-linecap="round" stroke-linejoin="round"/></g>'
+
+S["pro-labore-o-que-e-como-calcular"] = ("consult", "", f"""
+<g filter="url(#sh)">{_pilha(400, 470, 6, CREAM)}{_pilha(760, 470, 10, GOLD)}</g>
+<line x1="580" y1="140" x2="580" y2="520" stroke="{CREAM}" stroke-width="6" stroke-dasharray="18 14"/>
+{coin(400, 215, 62, "R$", fill="url(#cream)")}{coin(985, 235, 80, "10%")}""")
+S["recuperacao-judicial-o-que-e-como-funciona"] = ("credito", "", f"""
+<g filter="url(#sh)"><rect x="220" y="140" width="520" height="370" rx="16" fill="url(#cream)"/>
+<polyline points="265,220 350,265 430,350 520,440 600,380 690,245" fill="none" stroke="{INK}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><circle cx="520" cy="440" r="20" fill="{GOLD}" stroke="{INK}" stroke-width="6"/></g>
+{_cal(790, 180, "DIAS", "180")}""")
+S["como-dar-baixa-no-cnpj-encerrar-empresa"] = ("tool", "", f"""
+<g filter="url(#sh)"><rect x="260" y="150" width="280" height="370" rx="10" fill="url(#gold)"/><rect x="290" y="180" width="220" height="310" rx="6" fill="{INK}" opacity=".85"/>
+<rect x="315" y="270" width="170" height="76" rx="8" fill="#fff"/>{_txt(400, 322, "FECHADO", 30)}<path d="M400 215 L330 270 M400 215 L470 270" stroke="{CREAM}" stroke-width="6"/></g>
+{doc(620, 130, 270, 380, 8)}{_check(935, 420, 82)}""")
+S["como-participar-de-licitacao-mei-pequena-empresa"] = ("tool", "", f"""
+{ns["gov"](260, 180, 1.5)}
+<g filter="url(#sh)"><rect x="690" y="230" width="310" height="210" rx="12" fill="url(#cream)"/><path d="M690 242 L845 355 L1000 242" fill="none" stroke="{INK}" stroke-width="10" stroke-linejoin="round" opacity=".6"/></g>
+{_check(985, 430, 74)}""")
+S["contrato-de-arrendamento-rural-modelo-e-regras"] = ("credito", "", f"""
+<g filter="url(#sh)"><circle cx="350" cy="225" r="62" fill="{GOLD}"/><path d="M210 520 V400 Q400 320 640 400 V520 Z" fill="url(#cream)"/>
+{''.join(f'<path d="M{425 + (i-3)*14} 368 L{425 + (i-3)*75} 520" stroke="{INK}" stroke-width="8" opacity=".35"/>' for i in range(7))}</g>
+{doc(700, 130, 270, 380, 7, fill="#fff")}
+<g filter="url(#sh)"><circle cx="945" cy="455" r="38" fill="none" stroke="{GOLD}" stroke-width="16"/><path d="M983 455 H1090 M1060 455 v30 M1084 455 v24" stroke="{GOLD}" stroke-width="15" stroke-linecap="round" fill="none"/></g>""")
+S["saida-de-socio-como-calcular-haveres"] = ("contratos", "", f"""
+<g filter="url(#sh)"><rect x="300" y="150" width="170" height="170" rx="14" fill="url(#cream)"/><rect x="300" y="340" width="170" height="170" rx="14" fill="url(#cream)"/><rect x="490" y="340" width="170" height="170" rx="14" fill="url(#cream)"/>
+<rect x="640" y="120" width="170" height="170" rx="14" fill="url(#gold)" transform="rotate(10 725 205)"/></g>
+{arrow(830, 230, 950, 260)}{_txt(725, 224, "25%", 54)}{coin(1010, 340, 86, "R$")}""")
+S["cliente-nao-pagou-como-cobrar-notificacao-extrajudicial"] = ("credito", "", f"""
+{doc(270, 130, 330, 390, 8)}
+<g transform="rotate(-14 450 390)"><rect x="315" y="345" width="280" height="84" rx="10" fill="none" stroke="{INK}" stroke-width="9"/>{_txt(455, 405, "VENCIDO", 50)}</g>
+{arrow(640, 330, 760, 330)}{_cal(800, 180, "PRAZO", "15")}""")
+S["produto-com-defeito-quem-responde-loja-ou-fabricante"] = ("contratos", "", f"""
+{store(230, 230, 1.15)}{ns["factory"](850, 235)}
+<g filter="url(#sh)"><rect x="565" y="260" width="200" height="190" rx="10" fill="url(#gold)"/><path d="M665 260 L640 320 L690 360 L655 450" fill="none" stroke="{INK}" stroke-width="11" stroke-linejoin="round"/><rect x="565" y="236" width="200" height="34" rx="6" fill="{CREAM}"/></g>
+{_txt(665, 200, "?", 110, CREAM)}""")
+S["nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer"] = ("consult", "", f"""
+<g filter="url(#sh)"><rect x="270" y="150" width="340" height="380" rx="16" fill="url(#cream)"/><rect x="375" y="125" width="130" height="50" rx="12" fill="{GOLD}"/>
+{''.join(f'<rect x="310" y="{215 + i*72}" width="36" height="36" rx="6" fill="none" stroke="{INK}" stroke-width="6"/><rect x="370" y="{225 + i*72}" width="{190 - (i % 2)*50}" height="16" rx="8" fill="{INK}" opacity=".3"/>' + (f'<path d="M316 {233 + i*72} l10 10 l20 -24" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>' if i < 3 else '') for i in range(4))}</g>
+{_cal(740, 185, "MAR 2027", "NR-1")}""".replace('font-size="120"', 'font-size="78"'))
+S["vazamento-de-dados-o-que-fazer-lgpd"] = ("tool", "", f"""
+<g filter="url(#sh)"><path d="M350 300 V220 a90 90 0 0 1 180 0" fill="none" stroke="{CREAM}" stroke-width="34" stroke-linecap="round"/><rect x="310" y="290" width="300" height="230" rx="22" fill="url(#gold)"/><circle cx="460" cy="385" r="28" fill="{INK}"/><rect x="449" y="395" width="22" height="66" rx="8" fill="{INK}"/></g>
+{''.join(f'<rect x="{650 + (i % 3)*46}" y="{300 + (i // 3)*52 + (i % 3)*10}" width="30" height="30" rx="5" fill="{CREAM}" opacity="{.95 - (i % 3)*.25}"/>' for i in range(9))}
+{_cal(830, 180, "DIAS", "3")}""")
+S["distrato-imovel-na-planta-quanto-devolver"] = ("preco", "", f"""
+<g filter="url(#sh)"><rect x="270" y="150" width="230" height="370" rx="8" fill="url(#cream)"/>{''.join(f'<rect x="{298 + (i % 3)*62}" y="{185 + (i // 3)*62}" width="42" height="38" rx="4" fill="{INK}" opacity="{.7 if i < 9 else .18}"/>' for i in range(15))}
+<path d="M565 520 V130 M480 175 H790 M565 130 L490 175 M565 130 L770 175 M745 175 V225" stroke="{GOLD}" stroke-width="14" fill="none" stroke-linecap="round"/></g>
+<g filter="url(#sh)"><path d="M640 290 h190 l-24 60 l24 50 l-20 60 l14 60 H640 z" fill="#fff"/><path d="M850 290 h90 v230 H846 l-14 -60 l20 -60 l-24 -50 z" fill="#fff"/></g>
+{coin(1010, 250, 84, "25%")}""")
 
 
 def main():

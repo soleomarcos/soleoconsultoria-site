@@ -1,0 +1,16 @@
+name: Teste da leitura das licitações
+on:
+  push:
+    branches: [corrige-licitacoes]
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet openpyxl
+      - run: python3 _ferramentas/coleta_licitacoes.py .
+      - run: python3 _ferramentas/indices.py . --dados
+      - run: git status --short | head -40

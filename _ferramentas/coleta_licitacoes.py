@@ -8,6 +8,9 @@ os de maior valor estimado). Se o portal falhar em mais de 10% das páginas, nad
 import datetime as dt
 import json
 import sys
+import threading
+import time
+import urllib.error
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -17,27 +20,57 @@ sys.path[:0] = [str(Path(__file__).resolve().parent), str(ROOT / "_dados")]
 from coleta_indices import AGORA, HOJE, js  # noqa: E402
 from licitacoes_setores import OUTROS, SETORES, setor  # noqa: E402
 
-POR_UF, DIAS = 8, 30
+POR_UF, DIAS, MINUTOS = 8, 30, 20
 MODALIDADES = (6, 4)  # pregão eletrônico, concorrência eletrônica
 URL = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal={}&codigoModalidadeContratacao={}&pagina={}&tamanhoPagina=50"
 
 
+class Ritmo:
+    """Fila única de acessos: intervalo entre os pedidos e pausa geral quando o portal recusa."""
+
+    def __init__(self, intervalo=1.0):
+        self.trava, self.intervalo, self.livre, self.recusas = threading.Lock(), intervalo, 0.0, Counter()
+
+    def espera(self):
+        with self.trava:
+            vez = max(time.monotonic(), self.livre)
+            self.livre = vez + self.intervalo
+        time.sleep(max(0, vez - time.monotonic()))
+
+    def recusou(self, motivo, pausa):
+        with self.trava:
+            self.recusas[motivo] += 1
+            self.livre = max(self.livre, time.monotonic() + pausa)
+
+
 def baixa_tudo():
     fim = (HOJE + dt.timedelta(days=DIAS)).strftime("%Y%m%d")
+    ritmo, limite = Ritmo(), time.monotonic() + MINUTOS * 60
 
     def pag(a):
-        try:
-            return js(URL.format(fim, *a), espera=60)
-        except Exception as e:
-            print("falhou", a, type(e).__name__)
-            return None
+        for i in range(6):
+            if time.monotonic() > limite:
+                break
+            ritmo.espera()
+            try:
+                return js(URL.format(fim, *a), espera=60, tentativas=1)
+            except urllib.error.HTTPError as e:
+                pedida = e.headers.get("Retry-After") or ""
+                if not ritmo.recusas[f"HTTP {e.code}"]:
+                    print(f"HTTP {e.code} em {a}, Retry-After: {pedida or 'não informado'}", flush=True)
+                ritmo.recusou(f"HTTP {e.code}", min(int(pedida), 120) if pedida.isdigit() else 15 * (i + 1))
+            except Exception as e:
+                ritmo.recusou(type(e).__name__, 3)
+        print("falhou", a, flush=True)
+        return None
 
     ini = [pag((m, 1)) for m in MODALIDADES]
     if None in ini:
-        sys.exit("PNCP sem resposta")
+        sys.exit(f"PNCP sem resposta: {dict(ritmo.recusas)}")
     fila = [(m, p) for m, d in zip(MODALIDADES, ini) for p in range(2, d["totalPaginas"] + 1)]
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         r = list(ex.map(pag, fila))
+    print(f"{len(r) - r.count(None)} de {len(r)} páginas lidas; recusas: {dict(ritmo.recusas)}")
     if r.count(None) > .1 * len(r):
         sys.exit(f"{r.count(None)} de {len(r)} páginas falharam")
     return [x for d in ini + r if d for x in d["data"]]

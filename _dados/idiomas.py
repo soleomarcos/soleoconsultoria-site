@@ -42,6 +42,18 @@ EN_HOME = [
     ("your agenda and up to", "your topics and up to"),
     ("Does the service have any cost?", "Is there a cost?"),
     ("The intake, the 50-minute meeting and the tailored report are with no obligation and no cost.", "The intake, the 50-minute meeting and the tailored report come at no cost and with no obligation."),
+    # Decisão do Marcos (23/12/2026): para clientes de fora, só a primeira conversa é gratuita; o parecer é pago.
+    ("No. The intake, the 50-minute meeting and the tailored report come at no cost and with no obligation. If the company wants to proceed with implementing the measures, we present a separate proposal.",
+     "The intake and the first conversation (50 minutes) have no cost and no obligation. The tailored report is a paid service: after the conversation, we send a written proposal with the scope and the fees."),
+    ("Portuguese, English and Spanish: Tax Reform, contracts, credit and pricing. First report at no cost.", "Portuguese, English and Spanish: Tax Reform, contracts, credit and pricing. First conversation at no cost."),
+    ("No-obligation, no-cost service: intake, a 50-minute meeting and a tailored report for your company.", "First conversation at no cost and no obligation. Then a tailored report for your company, under a written proposal."),
+    ("No obligation, no cost", "First conversation at no cost"),
+    ("Delivered within 3 business days after the meeting, with:", "Delivered within 3 business days after you approve our proposal, with:"),
+    ("It is delivered within 3 business days after the meeting.", "It is delivered within 3 business days after you approve our proposal."),
+    ("within 3 business days after the meeting</b>", "within 3 business days after you approve our proposal</b>"),
+    ("a 50-minute meeting within 5 business days and a tailored report within 3 business days after the meeting. No obligation and no cost.",
+     "and a first 50-minute conversation within 5 business days, at no cost and with no obligation. If you want the tailored report, we send a written proposal with the scope and the fees."),
+    ("with personalized service, no obligation and no cost.", "with personalized service and a first conversation at no cost."),
     ("It does not replace it: it complements it.", "No. It complements your accountant's work."),
     ("Where do you provide service?", "Where do you work?"),
     ("Service is national and international, 100% online,", "We serve companies in Brazil and abroad, 100% online,"),
@@ -268,6 +280,11 @@ PT_HOME = [
 ]
 
 EN_SERV = [
+    ("The intake, the meeting and the report are provided at no cost and with no obligation.",
+     "The intake and the first conversation (50 minutes) have no cost and no obligation. The tailored report is a paid service: after the conversation, we send a written proposal with the scope and the fees."),
+    ("The intake, the 50-minute meeting and the tailored report are provided at no cost and with no obligation.",
+     "The intake and the first conversation (50 minutes) have no cost and no obligation. The tailored report is a paid service: after the conversation, we send a written proposal with the scope and the fees."),
+    ("English, Spanish and Portuguese. Free intake.", "English, Spanish and Portuguese. Free first conversation."),
     ("<td>Aug 3, Oct 1 and Dec 1, 2026</td>", "<td>Aug 3 and Oct 1, 2026</td>"),
     ("Invoice fields for CBS and IBS required for NF-e, NFC-e and CT-e (Aug 3), NFS-e (Oct 1) and other documents (Dec 1).",
      "CBS and IBS fields required on electronic invoices for goods, retail and freight (NF-e, NFC-e and CT-e, Aug 3) and for services (NFS-e, Oct 1). Other documents follow on Jan 1 or Mar 1, 2027, depending on the type."),
@@ -298,6 +315,8 @@ ES_SERV = [
     ('"dateModified": "2026-11-11"', '"dateModified": "2026-12-23"'),
 ]
 EN_SIM = [
+    ("The intake, the 50-minute meeting and the tailored report are free and carry no obligation.",
+     "The intake and the first conversation (50 minutes) are free and carry no obligation."),
     ("official information available on 11 Nov 2026", "official information available on Dec 23, 2026"),
     ("9 Dec 2026", "Dec 9, 2026"),
     ("and are extinguished in 2033", "and are abolished in 2033"),

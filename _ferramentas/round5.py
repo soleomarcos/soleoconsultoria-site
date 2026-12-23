@@ -607,6 +607,10 @@ def page_servicos():
             "Não. O trabalho é feito junto com o contador da empresa: a entrega inclui uma reunião com ele, e os escritórios contábeis podem contratar a retaguarda técnica para a carteira.",
         ),
         (
+            "E se eu não tiver contador ou precisar de outro profissional?",
+            "Indicamos um dos escritórios ou contadores parceiros. Conforme o caso, indicamos também corretores, engenheiros e profissionais de outras áreas, e coordenamos o trabalho com eles.",
+        ),
+        (
             "Por que a pressa até 31 de março de 2027?",
             f'Porque as empresas do Simples Nacional escolhem de 1 a 31 de março de 2027 se adotam o regime regular de CBS e IBS no segundo semestre. A escolha precisa de conta feita antes do prazo. Veja o <a href="{IMOVEIS_URL}">guia do setor imobiliário</a>.',
         ),
@@ -687,7 +691,7 @@ def page_servicos():
         "<h1>Consultoria empresarial: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
         + cover("servicos-pacotes", "Serviços de consultoria empresarial")
-        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão da primeira conversa, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
+        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão da primeira conversa, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa ou com um contador parceiro.</p>'
         f'<p><b>Não sabe por qual serviço começar?</b> <a href="{SITE}/diagnostico-empresarial/">Responda ao diagnóstico empresarial de 16 perguntas</a> e veja as três prioridades da sua empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
         + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'

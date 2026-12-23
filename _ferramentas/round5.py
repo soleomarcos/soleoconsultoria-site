@@ -38,8 +38,8 @@ IMOVEIS_URL = f"{SITE}/artigos/{IMOVEIS_SLUG}/"
 AULAS = [
     {
         "id": "reforma-no-imovel-2027-01-13",
-        "serie": "Reforma no Imóvel · Ed. 1",
-        "titulo": "Reforma no imóvel: as decisões até 31 de março",
+        "serie": "Reforma Tributária · Imóveis · Ed. 1",
+        "titulo": "Impactos da Reforma Tributária nos Imóveis: as decisões até 31 de março",
         "inicio": "2027-01-13T14:00:00-03:00",
         "fim": "2027-01-13T15:30:00-03:00",
         "quando": "Quarta, 13 de janeiro de 2027, das 14h às 15h30 (Brasília)",
@@ -52,7 +52,7 @@ AULAS = [
             "Aluguel: contratos antigos, redutor social e NFS-e de locação",
             "Construção e incorporação: estoque, redutor de ajuste e redutor social",
         ],
-        "inscricao_txt": "Olá! Quero participar da aula de 13/01 (Reforma no imóvel). Minha dúvida é:",
+        "inscricao_txt": "Olá! Quero participar da aula de 13/01 (Reforma Tributária nos Imóveis). Minha dúvida é:",
         # formulário (conta atendimento@) com origem "site" pré-preenchida; o link do Meet vai só aos inscritos
         "inscricao_url": "https://docs.google.com/forms/d/e/1FAIpQLSfiumoYO5OHlGD0aAWOh1fDqBwrH5UEYG4We9uKR_F-scZFxA/viewform?usp=pp_url&entry.391083155=site",
         "botao": "Quero participar da aula",
@@ -353,7 +353,7 @@ TEMAS_PROPOSTOS = [
     ("Simples Nacional: a decisão de 1 a 31 de março de 2027", "Ficar no DAS ou recolher CBS e IBS por fora no segundo semestre: a conta para cada perfil de cliente, com o prazo mais próximo do calendário.", "Simples Nacional 2027"),
     ("Planejamento tributário para 2027 com IBS e CBS", "Regime, preço, contratos, pró-labore e dividendos. Já temos um guia com as oito decisões para revisar antes de março; a aula mostra a conta com números de empresa.", "Planejamento tributário 2027"),
     ("Nota fiscal com IBS e CBS: CST e cClassTrib na prática", "Como escolher os códigos dos itens que mais faturam e evitar nota rejeitada ou cliente sem crédito. Para fiscal e contabilidade.", "Nota fiscal, CST e cClassTrib"),
-    ("Split payment e capital de giro", "Quanto dinheiro deixa de passar pelo caixa quando o imposto sai no pagamento, e como ajustar prazos antes disso.", "Split payment e caixa"),
+    ("Split payment e capital de giro", "Hoje o imposto fica uns dias no seu caixa antes de sair. Com o split payment ele sai na hora do pagamento. A aula mostra quanto isso tira do giro e como acertar os prazos antes.", "Split payment e caixa"),
 ]
 
 
@@ -365,8 +365,7 @@ def temas_propostos_html():
     )
     return (
         '<h2 id="proximos-temas">Temas propostos para as próximas aulas</h2>'
-        '<p>Os temas abaixo foram escolhidos pelo que as empresas e os contadores mais procuram no Google e pelos prazos de 2027. '
-        'Vote no que interessa à sua empresa: os mais pedidos entram primeiro na agenda.</p>'
+        '<p>Escolhemos estes temas pelo que empresas e contadores mais procuram no Google e pelos prazos de 2027. Vote no que interessa a você, porque os mais pedidos entram primeiro na agenda.</p>'
         f'<section class="pk" aria-label="Temas propostos">{itens}</section>'
         f'<p>Quer outro tema ou um conjunto de temas só para a sua equipe? <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos</a>.</p>'
     )
@@ -431,13 +430,13 @@ def page_aulas():
         f"<h1>Aulas gratuitas sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Agenda atualizada em {dt.date.today():%d/%m/%Y}</p>'
         + cover("aulas", "Agenda de aulas online sobre a Reforma Tributária")
-        + '<p class="lead">Aulas online, gratuitas e com gravação, por setor. Cada aula explica o que muda com a CBS e o IBS, mostra as decisões com prazo e analisa ao vivo as dúvidas enviadas na inscrição. Inscreva-se pelo botão da aula e mande o seu caso junto.</p>'
+        + '<p class="lead">As aulas são online, gratuitas e ficam gravadas. Cada uma trata de um setor: o que muda no preço e na nota com a CBS e o IBS, o que você precisa decidir e até quando. Mande a sua dúvida na inscrição, que a gente responde ao vivo.</p>'
         f"<h2>Próximas aulas</h2>{prox}"
         "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo botão da aula e envia a sua dúvida.</li>"
         "<li>Antes da aula, recebe por e-mail o link do Google Meet. A aula dura cerca de 1h30.</li>"
         "<li>A aula explica a regra, mostra exemplos com números e responde às dúvidas enviadas, sem identificar a empresa.</li>"
         "<li>Depois da aula, quem quiser marca uma conversa técnica individual de 30 minutos sobre o próprio caso.</li></ol>"
-        f'<h2>Aula fechada para a sua empresa ou escritório</h2><p>As aulas também podem ser feitas para os sócios e a equipe de uma empresa, ou para a carteira de clientes de um escritório contábil, no tema e na linguagem do setor. Veja os <a href="{SITE}/servicos/#aulas">formatos de aulas e treinamentos</a>.</p>'
+        f'<h2>Aula fechada para a sua empresa ou escritório</h2><p>Também damos a aula só para a sua equipe ou para os clientes do seu escritório contábil, com os exemplos do setor de vocês. Veja os <a href="{SITE}/servicos/#aulas">formatos de aulas e treinamentos</a>.</p>'
         + temas_propostos_html()
         + (f"<h2>Aulas anteriores</h2>{ant}" if ant else "")
         + faq_html(faq)
@@ -482,7 +481,7 @@ PACOTES = [
         "id": "atendimento",
         "who": "Para qualquer empresa · porta de entrada",
         "nome": "Primeira conversa: triagem e reunião",
-        "desc": "Para entender o que é urgente na sua empresa, da reforma aos contratos, antes de decidir qualquer coisa.",
+        "desc": "Antes de contratar qualquer coisa, a gente olha a sua empresa e diz o que é urgente e o que pode esperar.",
         "itens": [
             "Triagem de 5 minutos pelo WhatsApp",
             "Reunião online de 50 minutos sobre o caso",
@@ -496,24 +495,24 @@ PACOTES = [
         "id": "imoveis",
         "hl": True,
         "who": "Imobiliárias, corretoras, administradoras e construtoras",
-        "nome": "Projeto Reforma no Imóvel",
-        "desc": "Projeto de escopo fechado para tomar as decisões de 2027 com conta feita, antes do prazo de 31 de março.",
+        "nome": "Projeto Reforma Tributária nos Imóveis",
+        "desc": "A escolha de março vale para o segundo semestre inteiro. Neste projeto fazemos a conta antes, para você decidir com o número na mão até 31 de março.",
         "itens": [
-            "Levantamento: receitas, contratos de locação, estoque e custos, notas fiscais, regime e clientes PF ou PJ",
-            "Simulação: Simples ou regime regular de CBS e IBS, contratos antigos de aluguel (opção de 3,65%) ou regime novo, redutores social e de ajuste",
-            "Contratos: cláusula tributária e de reequilíbrio nos contratos longos",
+            "Olhamos receitas, contratos de locação, estoque, custos, notas, regime e quem compra de você, se pessoa física ou empresa",
+            "Comparamos Simples e regime regular de CBS e IBS, a opção de 3,65% dos contratos antigos de aluguel e o regime novo, com os redutores social e de ajuste",
+            "Escrevemos a cláusula de imposto e de reequilíbrio dos contratos longos",
             "Relatório com a recomendação e o prazo de cada decisão",
             "Reunião de entrega com a empresa e o contador dela",
         ],
         "obs": "Escopo, prazo e valor na proposta, depois de uma conversa técnica de 30 minutos.",
-        "wa": "Olá! Quero conversar sobre o Projeto Reforma no Imóvel para a minha empresa.",
+        "wa": "Olá! Quero conversar sobre o Projeto Reforma Tributária nos Imóveis para a minha empresa.",
         "btn": "Marcar a conversa de 30 minutos",
     },
     {
         "id": "contratos-riscos",
         "who": "Empresas com contratos de clientes, fornecedores ou locação",
         "nome": "Contratos e Riscos",
-        "desc": "Projeto de escopo fechado que revisa, de uma vez, os contratos da empresa e o quanto ela responde se algo der errado.",
+        "desc": "Lemos os contratos da empresa de uma vez e mostramos quanto ela pode ter de pagar se algo der errado. O escopo é fechado, com começo e fim.",
         "itens": [
             "Levantamento dos contratos ativos, das reclamações, dos acidentes e das apólices",
             "Classificação por risco: o que corrigir antes de 1º de março, quando a CBS começa, e o que pode esperar",
@@ -529,12 +528,12 @@ PACOTES = [
         "id": "equipe-socios",
         "who": "Empresas com empregados, prestadores PJ ou mais de um sócio",
         "nome": "Equipe e Sócios",
-        "desc": "Projeto de escopo fechado para os dois conflitos que mais custam ao dono: a ação trabalhista e a briga societária. Pode ser contratado inteiro ou só em uma das partes.",
+        "desc": "Ação trabalhista e briga de sócio são os dois conflitos que mais custam ao dono. Este projeto trata dos dois, com escopo fechado, e você pode contratar só a parte de que precisa.",
         "itens": [
-            "Equipe: mapa do passivo por tema (jornada, horas extras, prestador PJ, terceirização), com valor estimado",
-            "Equipe: NR-1 com inventário de riscos psicossociais e plano de ação",
-            "Sócios: contrato social revisado e acordo de sócios com regras de saída, lucro, falecimento e venda de quotas",
-            "Sócios: pró-labore e distribuição de lucros com a conta do imposto",
+            "Na equipe, o passivo por tema (jornada, horas extras, prestador PJ, terceirização), com valor estimado",
+            "Ainda na equipe, a NR-1, com inventário de riscos psicossociais e plano de ação",
+            "Entre os sócios, contrato social revisado e um acordo que diga como se sai, como se divide o lucro, o que acontece no falecimento e como se vende a quota",
+            "Pró-labore e distribuição de lucros, com a conta do imposto",
             "Modelos de contrato, calendário de revisão e reunião de entrega com o contador",
         ],
         "obs": f'Escopo, prazo e valor na proposta. Veja as áreas <a href="{SITE}/areas-de-atuacao/trabalhista-preventivo/">trabalhista</a> e <a href="{SITE}/areas-de-atuacao/societario-e-governanca/">societária</a>.',
@@ -545,7 +544,7 @@ PACOTES = [
         "id": "contadores",
         "who": "Escritórios contábeis",
         "nome": "Retaguarda técnica para escritórios contábeis",
-        "desc": "Acompanhamento mensal para o escritório responder aos clientes sobre a reforma com segurança. O cliente é seu: trabalhamos por trás ou junto com você, quando você chamar.",
+        "desc": "O seu cliente pergunta da reforma e você precisa responder no mesmo dia. Ficamos na retaguarda todo mês para isso. O cliente continua sendo seu, e só aparecemos quando você chamar.",
         "itens": [
             "Canal direto para dúvidas, com prazo de resposta",
             "Nota técnica escrita por caso",
@@ -560,7 +559,7 @@ PACOTES = [
         "id": "aulas",
         "who": "Equipes de empresas e carteiras de escritórios",
         "nome": "Aulas e treinamentos fechados",
-        "desc": "A Reforma Tributária explicada para sócios, financeiro, fiscal e vendas, no tema e na linguagem do setor.",
+        "desc": "Uma aula para o pessoal que vende, emite nota e fecha o caixa entender o que muda no trabalho deles, com exemplos do setor da empresa.",
         "itens": [
             "Aula online ao vivo, com gravação para a equipe",
             "Exemplos com números do setor da empresa",
@@ -575,7 +574,7 @@ PACOTES = [
         "id": "pareceres",
         "who": "Decisões pontuais",
         "nome": "Pareceres, contratos e planos de ação",
-        "desc": "Análise por escrito de uma decisão específica: preço, contratos de longo prazo, crédito, capital de giro ou regime.",
+        "desc": "Você tem uma decisão para tomar e quer a resposta por escrito, com a conta. Pode ser sobre preço, contrato longo, crédito, capital de giro ou regime.",
         "itens": [
             "Revisão de contratos de longo prazo diante da reforma",
             "Formação de preço com CBS e IBS e efeito do split payment no caixa",
@@ -600,11 +599,11 @@ def page_servicos():
         ),
         (
             "O atendimento é presencial?",
-            "Não. Todo o atendimento é online, em todo o Brasil e no exterior, em português, inglês e espanhol.",
+            "Não. Atendemos online, no Brasil todo e fora dele, em português, inglês e espanhol.",
         ),
         (
             "O trabalho substitui o meu contador?",
-            "Não. O trabalho é feito junto com o contador da empresa: a entrega inclui uma reunião com ele, e os escritórios contábeis podem contratar a retaguarda técnica para a carteira.",
+            "Não. A gente trabalha junto com ele, e a entrega inclui uma reunião com o contador na mesa. Escritório contábil também pode nos contratar como retaguarda para os clientes dele.",
         ),
         (
             "E se eu não tiver contador ou precisar de outro profissional?",
@@ -691,7 +690,7 @@ def page_servicos():
         "<h1>Consultoria empresarial: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
         + cover("servicos-pacotes", "Serviços de consultoria empresarial")
-        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão da primeira conversa, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa ou com um contador parceiro.</p>'
+        + '<p class="lead">Aqui a gente cuida do contrato, do imposto e da rotina da empresa no mesmo lugar, sem você ter de levar recado de um profissional para outro. E o calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Dá para começar pela primeira conversa, que não tem custo, e parar nela, ou seguir até o acompanhamento mensal. Em qualquer serviço trabalhamos junto com o seu contador. Se você não tiver um, indicamos um parceiro.</p>'
         f'<p><b>Não sabe por qual serviço começar?</b> <a href="{SITE}/diagnostico-empresarial/">Responda ao diagnóstico empresarial de 16 perguntas</a> e veja as três prioridades da sua empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
         + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'
@@ -831,7 +830,7 @@ def page_imoveis():
         "<p>Além do redutor de 50%, duas regras reduzem a base de cálculo na venda:</p><ul>"
         "<li><b>Redutor social:</b> R$ 100 mil por imóvel residencial novo e R$ 30 mil por lote residencial (art. 259).</li>"
         "<li><b>Redutor de ajuste:</b> calculado por imóvel, reduz a base na venda. O estoque existente em 31/12/2026 entra pelo custo corrigido pelo IPCA ou pelo valor de referência (arts. 257 e 258).</li></ul>"
-        "<p>O ponto prático: quem não documentou o custo de cada imóvel em estoque perde redutor. Esse levantamento precisa ser feito agora, com o contador, enquanto os documentos ainda estão à mão. A NF-e de alienação de imóveis (modelo 77) passa a ser exigida a partir de 1/3/2027.</p>"
+        "<p>Se você não documentou o custo de cada imóvel em estoque, perde redutor. Faça esse levantamento agora, com o contador, enquanto os documentos ainda estão à mão. A NF-e de alienação de imóveis (modelo 77) passa a ser exigida a partir de 1/3/2027.</p>"
         "<h2>Imobiliárias e corretores no Simples: a decisão de março</h2>"
         "<p>A maior parte das imobiliárias e corretoras está no Simples Nacional. Entre 1 e 31 de março de 2027, a empresa do Simples escolhe se apura a CBS e o IBS pelo regime regular no segundo semestre. Dois números entram na conta:</p><ul>"
         "<li>Corretagem no Simples (Anexo III) tem exemplos de alíquota efetiva de 6% a 7,3%, contra cerca de 5,25% no regime regular em 2027.</li>"
@@ -847,7 +846,7 @@ def page_imoveis():
         "<li>Revisar a cláusula tributária e de reajuste dos contratos longos.</li></ol>"
         + ad("6022356477")
         + faq_html(faq)
-        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma no Imóvel</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Marcar conversa pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma Tributária nos Imóveis</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Marcar conversa pelo WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             "reforma-tributaria-simples-nacional-o-que-muda",
@@ -1033,8 +1032,8 @@ def patch_llms():
     if "/servicos/" not in t:
         t = t.replace(
             "- [English]",
-            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), projeto Equipe e Sócios (passivo trabalhista, NR-1, contrato social e acordo de sócios), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
-            f"- [Aulas]({SITE}/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.\n"
+            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma Tributária nos Imóveis (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), projeto Equipe e Sócios (passivo trabalhista, NR-1, contrato social e acordo de sócios), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
+            f"- [Aulas]({SITE}/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Impactos da Reforma Tributária nos Imóveis: as decisões até 31 de março.\n"
             "- [English]",
             1,
         )
@@ -1073,7 +1072,7 @@ FORMATOS = [
     ("material", "Material de estudo escrito", "Guia sob medida com os temas escolhidos, exemplos e checklist."),
     ("aula", "Aula ao vivo para a equipe", "Online, com gravação e perguntas, no tema e na linguagem do setor."),
     ("trilha", "Trilha de aulas", "Uma aula por tema, em semanas seguidas, com material de apoio."),
-    ("parecer", "Parecer sobre o caso", "Análise por escrito de uma decisão, com recomendação e prazos."),
+    ("parecer", "Parecer sobre o caso", "A resposta por escrito para uma decisão, com a conta e o prazo."),
     ("acomp", "Acompanhamento mensal", "Canal direto, notas técnicas e reunião mensal. Para empresas e escritórios contábeis."),
 ]
 
@@ -1127,7 +1126,7 @@ def page_pacote():
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/servicos/">Serviços</a> › Monte seu pacote</nav>'
         "<h1>Monte o seu pacote de estudos sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · 100% online</p>'
-        '<p class="lead">Escolha os temas, o formato e o seu setor. O resumo vai pronto para o WhatsApp, e você recebe uma proposta sob medida: material de estudo, aula para a equipe, trilha de aulas, parecer ou acompanhamento. Os temas estão na ordem do que mais se procura no Google sobre a reforma.</p>'
+        '<p class="lead">Marque o que você quer entender, em que formato e qual é o seu setor. O resumo vai pronto para o WhatsApp e a gente responde com uma proposta. Os temas estão na ordem do que mais se procura no Google sobre a reforma.</p>'
         '<form class="pb" id="pacote" novalidate>'
         f'<fieldset><legend>1. Temas</legend><div class="ops">{mods}</div></fieldset>'
         f'<fieldset><legend>2. Formato</legend><div class="ops">{fmts}</div></fieldset>'

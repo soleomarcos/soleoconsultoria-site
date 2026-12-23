@@ -109,7 +109,7 @@ def pagina():
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/servicos/">Serviços</a> › Diagnóstico empresarial</nav>'
         "<h1>Diagnóstico empresarial: por onde a sua empresa deve começar</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · 16 perguntas · sem cadastro</p>'
-        '<p class="lead">Responda a uma pergunta por área: contratos, riscos, sócios, tributos, finanças, equipe e rotina. No fim, você vê as três prioridades da empresa e o primeiro passo de cada uma.</p>'
+        '<p class="lead">São 16 perguntas, uma para cada área da empresa, dos contratos à rotina. No fim, você vê o que resolver primeiro, com até três prioridades e o primeiro passo de cada uma.</p>'
         f'<form class="dg" id="diag" novalidate>{blocos}'
         '<div class="res" id="resultado" aria-live="polite"><h2>Suas prioridades</h2><p id="dg-p">Responda às 16 perguntas para ver o resultado.</p><ol id="dg-l"></ol>'
         f'<a class="btn" id="dg-wa" hidden href="{wa("Olá! Fiz o diagnóstico empresarial no site.")}" target="_blank" rel="noopener">Enviar o resultado pelo WhatsApp</a>'

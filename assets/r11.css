@@ -102,3 +102,5 @@ main .stage li,main .dado{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 /* selo do topo sem achatar */
 .seal8{height:auto!important}
 .resp{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:16px 20px;margin:18px 0}.resp p{margin:0}
+main .r6home ol li{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+@media(max-width:480px){.contact a[href^="mailto:"]{font-size:14px;overflow-wrap:anywhere}}

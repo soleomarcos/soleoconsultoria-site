@@ -154,7 +154,7 @@ def page():
         "<li>Leve ao contador as dúvidas que apareceram e peça a simulação com os dados reais.</li>"
         "<li>Registre a decisão, o responsável e o prazo.</li></ol>"
         "<h2>O que o curso não faz pela sua empresa</h2>"
-        "<p>O curso explica a regra geral. A escolha entre Simples e regime regular, a cláusula de um contrato longo ou a sucessão dependem dos números e dos documentos da empresa. E quase nunca são só de uma área: a decisão tributária muda o contrato, o preço e a rotina de quem emite a nota.</p>"
+        "<p>O curso explica a regra geral. Já a escolha entre Simples e regime regular, a cláusula de um contrato longo ou a sucessão dependem dos seus números e dos seus documentos. E uma decisão puxa a outra, porque o que você muda no imposto mexe no contrato, no preço e no trabalho de quem emite a nota.</p>"
         f'<p>Essa parte é o nosso trabalho. Na Soléo Consultoria Empresarial, olhamos o jurídico, o contábil e o administrativo do caso na mesma conversa, junto com o seu contador.</p>'
         '<div class="prox"><div><h3>Para empresas</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 50 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
         f'{a}/servicos/">Ver os serviços para empresas</a></div>'

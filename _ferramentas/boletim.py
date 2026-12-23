@@ -673,7 +673,7 @@ def index_page(eds, cfg, parts):
         head,
         header,
         footer,
-        title=f"{NOME}: empresa e tribunais | Soléo Consultoria Empresarial",
+        title=f"{NOME}: empresa e tribunais",
         desc=desc,
         canonical=url,
         og_type="website",

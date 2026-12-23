@@ -96,7 +96,7 @@ footer.ft8{background:var(--navy);color:#cbd5e1;padding:48px 0 110px;font-size:1
 @media(max-width:560px){.w8{padding:0 16px}header.hd8 .w8{height:60px;gap:8px}.hd8 .brand8 img{width:34px;height:34px}.hd8 .brand8 span{font-size:15px;overflow:hidden;text-overflow:ellipsis}
 .hd8 .cta8m{padding:9px 10px;font-size:13px;margin-left:0}.hero8 .w8{padding-top:22px;padding-bottom:34px}.hero8 h1{font-size:31px}.hero8 p.lead{font-size:17px}
 .hero8 .ctas8 .btn8{width:100%}.hero8 .seal8{display:none}main.m8{padding:24px 16px 6px}main.m8 h2{font-size:26px}.ft8 .g{grid-template-columns:1fr}}
-@media(max-width:400px){.hd8 .brand8 span{font-size:0}.hd8 .brand8 span::before{content:"Soléo Consultoria\\A Empresarial";white-space:pre;display:block;font-size:14px;line-height:1.2}}
+@media(max-width:480px){.hd8 .brand8 span{font-size:0}.hd8 .brand8 span::before{content:"Soléo Consultoria\\A Empresarial";white-space:pre;display:block;font-size:14px;line-height:1.2}.hd8 .right8{gap:8px}.hd8 .cta8m{padding:9px 8px;font-size:12px}}@media(max-width:379px){.hd8 .cta8m{display:none}}
 </style>"""
 
 JS = ('<script id="r8-js">(function(){var h=document.querySelector("header.hd8");if(!h)return;var b=h.querySelector(".tog8");'

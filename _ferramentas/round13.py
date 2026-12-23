@@ -78,7 +78,7 @@ def regimes():
             "<h3>O que a tabela ensina</h3><ul>"
             f"<li><b>O lucro real ganha do presumido</b> porque a empresa lucra {base/rec*100:.0f}% antes do imposto de renda, e o presumido cobra como se ela lucrasse 32%. Com margem acima de 32%, o resultado se inverte.</li>"
             + "<li><b>O Simples por fora ganha do DAS cheio</b> porque todos os clientes tomam crédito e a empresa recupera o imposto das compras. Se vendesse ao consumidor, perderia. Teste na <a href=\"" + SITE + "/artigos/reforma-tributaria-simples-nacional-o-que-muda/#calculadora-das-ou-cbs-e-ibs-por-fora\">calculadora do Simples</a>.</li>"
-            "<li><b>A folha decide.</b> No Simples, a parte patronal do INSS está dentro do DAS. Fora dele, custa R$ 9.730 por mês neste exemplo.</li></ul>"
+            "<li><b>Olhe primeiro a folha.</b> No Simples, a parte patronal do INSS está dentro do DAS. Fora dele, custa R$ 9.730 por mês neste exemplo.</li></ul>"
             "<p>Os números são hipotéticos e mostram o método. Troque receita, folha, margem e tipo de cliente antes de decidir.</p>")
 
 
@@ -171,7 +171,7 @@ PARECER = ('<h2 id="exemplo-contratos">Segundo exemplo: contratos</h2><p>O mesmo
  "<tr><td>Reajuste daqui para a frente</td><td>17 contratos, R$ 61 mil por mês × 4,5%</td><td>R$ 2.745 por mês</td></tr>"
  "<tr><td>Multa e juros nos contratos novos</td><td>R$ 54 mil vencidos × (10% + 1% ao mês, por 38 dias)</td><td>R$ 6.084</td></tr>"
  "<tr><td>Atraso médio de 38 para 15 dias</td><td>R$ 180 mil ÷ 30 × 23 dias</td><td>R$ 138 mil a mais no caixa</td></tr></table></div>"
- "<p>A cobrança vem primeiro porque não custa nada e devolve caixa no mesmo mês. O contrato novo evita que o atraso se repita.</p><p><i>Base legal consultada: Código Civil, arts. 389, 406, 408 a 416, 473 e 944. O limite de indenização não vale para o consumidor pessoa física (CDC, arts. 25 e 51). Os números são da empresa fictícia.</i></p></div>")
+ "<p>Comece pela cobrança, que não custa nada e pode trazer dinheiro já neste mês. O contrato novo vem em seguida, para o atraso não se repetir.</p><p><i>Base legal consultada: Código Civil, arts. 389, 406, 408 a 416, 473 e 944. O limite de indenização não vale para o consumidor pessoa física (CDC, arts. 25 e 51). Os números são da empresa fictícia.</i></p></div>")
 
 
 A = "artigos/{}/index.html".format

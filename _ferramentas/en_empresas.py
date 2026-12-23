@@ -99,7 +99,7 @@ PAGES = {
              ("You run a platform, app or online service", f"Since July 2026, internet application providers must keep {a(D12975, 'a head office and a legal representative in Brazil')}.", "Check whether and how the rule applies to you"),
              ("Your goods are held at customs", f"A seizure penalty must be challenged within {a(PERD, '20 days of notice')}.", "Send us the notice and the import documents"),
              ("You are opening or buying a company", f"Foreign capital movements of {a(SCE, 'US$100,000 or more')} must be reported to the Central Bank.", "Plan structure, documents and reporting together"))
-        + '<h2 id="incentives">Incentives and trade agreements</h2><p>Two recent changes are drawing foreign companies to Brazil. We check whether your project qualifies and list the documents you need.</p>'
+        + '<h2 id="incentives">Incentives and trade agreements</h2><p>Two recent changes may matter to you. Tell us about the project, and we check whether it qualifies and which documents you need.</p>'
         + ul(f"<b>EU-Mercosur agreement.</b> It has been {a(UE, 'provisionally applied since May 1, 2026')}, with the first tariff cuts already in effect. Your goods must meet the rules of origin.",
              f"<b>Redata, the data center regime.</b> {a(REDATA, 'Signed into law on September 15, 2026')}, it offers federal tax benefits tied to sustainability and other conditions. Some criteria still depend on regulation.")
         + '<h2 id="how">How we work</h2>' + PASSOS + PROVA,
@@ -113,11 +113,11 @@ PAGES = {
         desc="Defense for foreign companies in Brazilian consumer lawsuits, high-volume portfolios and agency proceedings, with reporting in English.",
         eb="Consumer lawsuits · Administrative proceedings",
         h1="Consumer lawsuits in Brazil: defense for single cases and large portfolios",
-        lead="Brazilian consumers sue often, and each case has its own deadline and hearing. We defend the cases, organize the portfolio and show your team what is causing the claims.",
+        lead="Brazilian consumers sue often, and every case has its own deadline and hearing. We defend you, keep all the cases in one list and show your team what is causing them.",
         body='<h2 id="scale">Why volume is the real problem</h2>'
         + f"<p>Airlines faced {a(AIR, '331,032 lawsuits in Brazil from January to October 2026')}, about one for every 335 passengers. They are not alone. A survey of {a(CONJ, 'five Brazilian states, from January 2023 to May 2025')}, shows how consumer cases spread across sectors:</p>"
         + tb(("Sector sued", "Consumer cases"), ("Airlines", "266,067"), ("Retailers", "220,010"), ("Travel agencies", "92,284"), ("Big tech", "44,848"))
-        + "<p>One case is a legal matter. Hundreds of similar cases are also an operational matter: the same complaint, repeated, points to a policy, a supplier or a process that can be fixed.</p>"
+        + "<p>With one case, you need a lawyer. With hundreds of similar cases, you also need to find out why customers keep complaining. The same complaint, over and over, usually comes from a policy or a supplier you can change.</p>"
         + '<h2 id="exposure">Can a foreign company be sued in Brazil?</h2><p>Yes, in several situations:</p>'
         + ul(f"The {a(CDC, 'Consumer Code')} defines a supplier as any company, national or foreign, that sells products or services in the market (art. 3).",
              "Manufacturers, foreign ones included, and importers answer for damage caused by defective products, even without fault (art. 12).",
@@ -151,7 +151,7 @@ PAGES = {
         desc="When a foreign company needs a legal representative in Brazil, which documents to prepare, and how registration and market entry work.",
         eb="Legal representative · Registration · Market entry",
         h1="Legal representative in Brazil: who needs one and how to appoint it",
-        lead="Platforms, foreign shareholders and non-resident sellers follow different rules. We identify which ones apply to you and prepare the documents to comply.",
+        lead="The rules for a platform are not the rules for a foreign shareholder or a non-resident seller. We find out which ones apply to you and prepare the documents.",
         body='<h2 id="who-needs">Who needs a representative or registration</h2>'
         + tb(("Who you are", "What Brazil requires", "Source"),
              ("Internet application provider: platform, app or online service", "Head office and legal representative in Brazil. The representative must be a legal entity, with contact details easy to find on your website", a(D12975, "Decree 12,975/2026")),
@@ -161,7 +161,7 @@ PAGES = {
              ("Board member living abroad, in a Brazilian corporation", "Representative in Brazil, with powers lasting at least three years after the term ends", a(LSA, "Law 6,404/1976, art. 146")))
         + '<h2 id="role">What the platform representative does</h2><p>Under the decree, the representative must have powers to:</p>'
         + ul("answer to courts and administrative authorities;", "give authorities information on how the service works, its moderation rules and its advertising;", "comply with court orders;", "answer for penalties and fines, and pay them.")
-        + "<p>This is a position of responsibility, not a mailing address. We help you define the powers, the information flow and the guarantees, and coordinate the appointment of a qualified Brazilian entity. The authority may set different criteria for small providers.</p>"
+        + "<p>The representative answers for the company, so a mailing address will not do. We help you decide which powers to give and how information reaches them, and we coordinate the appointment of a qualified Brazilian entity. The authority may set different criteria for small providers.</p>"
         + f"<p>The child protection law provides for fines of up to {a(ECA, '10% of the group revenue in Brazil, capped at R$50 million per violation')}.</p>"
         + '<h2 id="tax">Non-resident tax registration</h2>'
         + f"<p>Foreign sellers and platforms must register {a(KPMG, 'before starting taxable activity in Brazil')}. The registration rules took effect on August 1, 2026. CBS collection is now scheduled for March 1, 2027, under a settlement ratified at the Supreme Court. See {a(TAX, 'our page on the Tax Reform')} for the calendar.</p>"
@@ -182,7 +182,7 @@ PAGES = {
         desc="Import documents, importer contracts and defense against customs fines, holds and seizure of goods in Brazil, with support in English.",
         eb="Import documents · Customs clearance · Defense",
         h1="Importing into Brazil: documents in order and defense when cargo stops",
-        lead="A wrong code, a missing attribute or an unclear contract can hold a shipment. We prepare the legal side of the import and defend the company when customs issues a fine or a seizure.",
+        lead="One wrong code or one unclear clause can hold your shipment. We prepare the legal side of the import and defend you if customs issues a fine or seizes the goods.",
         body='<h2 id="new">What changed: the DUIMP import declaration</h2>'
         + f"<p>Brazil is replacing its old import declaration with the DUIMP, a single electronic declaration. It became mandatory in stages during 2026, and {a(DUIMP, 'land transport followed on December 1, 2026')}. Two points delay foreign exporters most:</p>"
         + ul("<b>Product Catalog.</b> The importer must register each product, with its attributes, before the declaration. That information comes from you.",
@@ -232,7 +232,7 @@ main.m8 li{margin:0 0 9px}main.m8 ul,main.m8 ol{padding-left:22px;margin:0 0 16p
 :focus-visible{outline:3px solid #c89f54;outline-offset:2px}
 @media(max-width:980px){.lay{grid-template-columns:minmax(0,1fr);gap:0}.tocx{display:none}}
 @media(max-width:620px){.svc,.frm .g2{grid-template-columns:1fr}.who{grid-template-columns:1fr;gap:16px;padding:20px}.frm{padding:22px 18px}.frm .btn8{width:100%}.tw thead{position:absolute;left:-9999px}.tw table,.tw tbody,.tw tr,.tw td{display:block}.tw table{background:none}.tw tr{background:#fff;border:1px solid #e5e7eb;border-left:4px solid var(--gold);border-radius:4px;margin:0 0 12px;padding:8px 0}.tw td{border:0;padding:5px 14px}.tw td:not(:first-child)::before{content:attr(data-t);display:block;font-size:13.5px;font-weight:600;color:var(--muted)}main.m8 h2{margin-top:34px}}
-@media(max-width:400px){.hd8 .brand8 span::before{content:"Soléo Business\\A Consulting";white-space:pre;display:block;line-height:1.2}}
+@media(max-width:480px){.hd8 .brand8 span::before{content:"Soléo Business\\A Consulting";white-space:pre;display:block;line-height:1.2}}
 </style>"""
 
 JS = """<script id="enx-js">(function(){var f=document.getElementById("intake");if(!f)return;

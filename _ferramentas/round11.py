@@ -330,7 +330,7 @@ def cta(msg, titulo="Quer resolver isso com quem faz a conta e o contrato juntos
         a = r5.PROXIMAS[0]
         d = r5.parse(a["inicio"])
         aula = f' Se preferir começar aprendendo, a próxima aula gratuita é em {d:%d/%m}, às {d:%H}h: <a href="/aulas/">{esc(a["titulo"])}</a>.'
-    return (f'<section class="cta6"><h2>{esc(titulo)}</h2><p>Conte o caso em uma triagem rápida pelo WhatsApp. O jurídico, o contábil e o administrativo analisam juntos e você recebe o primeiro passo.{aula}</p>'
+    return (f'<section class="cta6"><h2>{esc(titulo)}</h2><p>Conte o caso em uma triagem rápida pelo WhatsApp. O jurídico, o contábil e o administrativo olham juntos e dizem por onde começar.{aula}</p>'
             f'<a class="btn" href="{r5.wa(msg)}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a> <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico gratuito →</a></section>')
 
 
@@ -385,7 +385,7 @@ def pg_problemas():
     c += cta("Olá! Li a central de problemas da empresa e quero falar sobre o meu caso.", "O seu problema não está na lista?")
     grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 84 dúvidas respondidas",
           desc="Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 84 problemas de empresa com resposta direta e passo a passo.",
-          h1="Problemas da empresa: respostas diretas para 84 situações", lead="Escolha a área ou digite uma palavra. Cada resposta leva ao passo a passo, com os prazos e a base legal.",
+          h1="Problemas da empresa: respostas diretas para 84 situações", lead="Escolha a área ou digite uma palavra. A resposta vem em duas linhas, e o link leva ao passo a passo, com prazo e base legal.",
           corpo=c, crumbs=[("Início", "/")], ld_extra=lista_ld([(plink(i)[0], PROB[i][1][1]) for i in PROB]))
 
 
@@ -402,7 +402,7 @@ def pg_temas(C):
         cards += f'<li><a href="/temas/{t["slug"]}/"><b>{esc(t["nome"])}</b><span>{esc(t["desc"])}</span><em>{n} conteúdos · trilha de {m} min →</em></a></li>'
     c = f'<ul class="tm11">{cards}</ul><h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá! Estou lendo os temas do site e quero falar sobre a minha empresa.")
     grava("/temas/", "0.8", title="Temas para empresários: 13 trilhas de leitura", desc="Treze trilhas de leitura para empresários: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão, na ordem certa.",
-          h1="Temas: escolha por onde começar", lead="Cada tema reúne artigos, respostas rápidas, ferramentas e setores, na ordem em que faz sentido ler.", corpo=c, crumbs=[("Início", "/")],
+          h1="Temas: escolha por onde começar", lead="Escolha o assunto que está tirando o seu sono e leia de cima para baixo. Em cada tema estão os artigos, as respostas rápidas, as ferramentas e os setores ligados a ele.", corpo=c, crumbs=[("Início", "/")],
           ld_extra=lista_ld([(f'/temas/{t["slug"]}/', t["nome"]) for t in TEMAS]))
     for x, t in enumerate(TEMAS):
         tr = [C[u] for u in t["trilha"]]

@@ -118,7 +118,7 @@ def page_area(a):
         + "<h2>O cenário</h2>" + "".join(f"<p>{esc(p)}</p>" for p in a["contexto"])
         + "<h2>Sinais de que é hora de agir</h2><ul>" + "".join(f"<li>{esc(s)}</li>" for s in a["sinais"]) + "</ul>"
         + "<h2>Como trabalhamos: jurídico, contábil e administrativo juntos</h2>"
-        "<p>Cada caso passa pelas três frentes ao mesmo tempo. A decisão jurídica já sai com o efeito no imposto calculado e com a rotina que vai sustentá-la.</p>"
+        "<p>O jurídico, o contábil e o administrativo olham o seu caso ao mesmo tempo. Quando a decisão sai, você já sabe quanto muda no imposto e o que a equipe tem de fazer no dia seguinte.</p>"
         + tri + r5.ad("2386684593")
         + '<section class="ofr"><h2>O que entregamos</h2><div class="ent">'
         + "".join(f"<div><b>{esc(e)}</b>{esc(d)}</div>" for e, d in a["entregas"]) + "</div></section>"
@@ -198,7 +198,7 @@ def page_hub():
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › Áreas de atuação</nav><article>'
         "<h1>Áreas de atuação: consultoria jurídica, contábil e administrativa para empresas</h1>"
-        '<p class="lead">A Reforma Tributária é a porta de entrada, mas a empresa não vive só de imposto. A Soléo Consultoria Empresarial atende catorze áreas do direito empresarial, sempre com o jurídico, o contábil e o administrativo trabalhando juntos.</p>'
+        '<p class="lead">Muita gente chega aqui por causa da Reforma Tributária e descobre que o problema também está no contrato, no sócio ou na folha. A Soléo Consultoria Empresarial atende catorze áreas do direito empresarial, e o jurídico, o contábil e o administrativo olham o mesmo caso juntos.</p>'
         '<div class="kpis">'
         f'<div><b>28,9 mi</b><span>estabelecimentos ativos no Brasil</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">{esc(F["rfb"][0])}</a></small></div>'
         f'<div><b>5,7 mi</b><span>estabelecimentos abertos em 2026</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">Receita Federal</a></small></div>'
@@ -211,11 +211,11 @@ def page_hub():
         f'<ul class="ag">{cards}</ul>'
         + r5.ad("2386684593")
         + "<h2>Por que jurídico, contábil e administrativo juntos</h2>"
-        "<p>Uma cláusula de contrato muda o imposto. Uma escolha de regime muda o contrato. Uma rotina mal feita desfaz as duas. Quando cada frente é tratada por um fornecedor diferente, a empresa vira a ponte entre eles e paga pelos desencontros.</p>"
-        '<div class="tri"><div><h3>Jurídico</h3><p>Lê a lei e as decisões dos tribunais, escreve contratos e pareceres e prepara a defesa.</p></div>'
+        "<p>Uma cláusula de contrato muda o imposto, e a escolha do regime muda o contrato. Se a rotina não acompanha, as duas decisões se perdem na primeira nota errada. Quando cada parte está com um fornecedor diferente, sobra para você fazer a ponte entre eles, e o desencontro sai do seu caixa.</p>"
+        '<div class="tri"><div><h3>Jurídico</h3><p>Lê a lei e as decisões dos tribunais, escreve o contrato e o parecer e, se precisar, monta a defesa.</p></div>'
         "<div><h3>Contábil</h3><p>Calcula o efeito de cada decisão no imposto, na margem e no caixa.</p></div>"
-        "<div><h3>Administrativo</h3><p>Transforma a decisão em rotina: prazos, notas, cadastros e processos.</p></div></div>"
-        f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem. Indicamos a área e o primeiro passo.</p>'
+        "<div><h3>Administrativo</h3><p>Põe a decisão para funcionar no dia a dia, com prazo, nota e cadastro no lugar certo.</p></div></div>"
+        f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem, do jeito que ele aparece aí na empresa. A gente diz qual é a área e o que fazer primeiro.</p>'
         f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_areas">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico de 16 perguntas →</a></section>'
         "<h2>Como a prioridade foi calculada</h2>"

@@ -315,7 +315,7 @@ def ano12():
     m = max(abs(v) for v, _ in r)
     return ('<figure class="ixd"><figcaption><b>Variação em 12 meses</b><span>Preço mais recente comparado com o de um ano antes</span></figcaption><ul>'
             + "".join(f'<li><a href="{PG}#{k}">{esc(INFO[k][1])}</a><span class="br"><i class="{"p" if v >= 0 else "n"}" style="width:{abs(v) / m * 50:.1f}%"></i></span><b>{"+" if v > 0 else "−" if v < 0 else ""}{num(abs(v), 1)}%</b></li>' for v, k in r)
-            + "</ul><p>Fontes: Banco Central, Ipeadata, Conab e ANP.</p></figure>")
+            + "</ul><p>Fontes: Banco Central, EIA, Conab e ANP.</p></figure>")
 
 
 def pg_oportunidades():

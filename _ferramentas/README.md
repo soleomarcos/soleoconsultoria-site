@@ -26,6 +26,7 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | após artigos_dados | `artigos_empresa.py <repo>` | 11 artigos de direito empresarial, com texto em `_dados/artigos_empresa.py` e `artigos_empresa2.py` (marcação simples: `##`, `- `, `1. **passo**`, tabelas com `|`, `AD`, `BAIXAR|url|nome|nota`) | página do artigo |
 | após artigos_empresa | `round13.py <repo>` | Calculadoras, arquivos para baixar e exemplos nos artigos antigos; estilo em `assets/r13.css` e `r13.js` | `<!--r13:nome-->` |
 | só quando mudar texto ou alíquota | `modelos.py <repo>` | Modelos em Word e planilha de preço em `/baixar/` (pede python-docx, openpyxl e LibreOffice) | não se aplica |
+| só quando entrar setor, área, tema ou ferramenta | `capas_icones.py <repo> <pasta duotone>` | Imagem de cada página que não é artigo, em `img/capas/ico/` (ícones Phosphor, licença MIT; pede Playwright e Pillow) | não se aplica |
 | último | `paleta.py <repo>` | Padrão único de cores: 26 cores oficiais (`PALETA`), troca as quase iguais (`MAPA`). `--fontes` ajusta também os geradores. Página nova usa só essas cores; o `qa_estatico.py` acusa qualquer outra | — |
 | — | `qa_estatico.py <repo>` | Cores fora da paleta, links, âncoras, ids, JSON-LD, title, description, canonical, h1 e sitemap. Tem de terminar com 0 achados antes de publicar | — |
 

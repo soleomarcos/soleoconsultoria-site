@@ -61,10 +61,15 @@ def tb(cab, *lin):
             + "".join("<tr>" + "".join(f'<td data-t="{esc(h)}">{c}</td>' for h, c in zip(cab, l)) + "</tr>" for l in lin) + "</tbody></table></div>")
 
 
+# inscrição e idiomas conforme os perfis públicos no LinkedIn (enviados pelo Marcos em 23/12/2026)
+REG = ("Admitted to the Paraná Bar (<b>OAB/PR 92.909</b>), in practice since 2018. You can check the registration in the Brazilian Bar's public register.")
+MARI = "Mariana Ehlers Pinto, also a Brazilian lawyer, works in English at C2 level (EF SET), with intermediate Spanish and French."
+
 PROVA = ('<section class="who"><img src="/img/autores/marcos-soleo-160.webp" alt="Marcos Soléo" width="112" height="112" loading="lazy"><div>'
          '<h2 id="who">Who handles your case</h2><p><b>Marcos Soléo is a Brazilian lawyer.</b> From 2022 to 2025 he worked as outside counsel on the national portfolio of a multinational retailer: civil and consumer claims, administrative proceedings, risk management and case workflow. '
          "He holds a law degree from the State University of Londrina and a postgraduate degree in Business Law from FGV.</p>"
-         "<p>Court and administrative defense is contracted directly with him, in a separate agreement from Soléo's consulting work.</p></div></section>")
+         f"<p>{REG}</p><p>{MARI}</p>"
+         "<p>Court and administrative defense is contracted directly with Marcos, in a separate agreement from Soléo's consulting work.</p></div></section>")
 
 PASSOS = ol("<b>First conversation, at no cost.</b> You tell us what happened, where, and the next deadline.",
             "<b>Document review.</b> We list what is missing, what needs an apostille and what needs a sworn translation.",

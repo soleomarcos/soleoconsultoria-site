@@ -44,4 +44,7 @@ err += [f"sitemap sem {x}" for x in locs - set(sm)] + [f"sitemap a mais {x}" for
 sys.path.insert(0, str(R / "_ferramentas"))
 from paleta import arquivos, fora_da_paleta  # noqa: E402
 err += [f"{f.relative_to(R)}: cor fora da paleta {', '.join(c)}" for f in arquivos(R) if (c := fora_da_paleta(f.read_text(encoding="utf-8")))]
+for f in pg:  # miniatura sem imagem (rótulo de texto) não passa
+    if 'class="ph11' in Path(f).read_text(encoding="utf-8"):
+        err.append(f"{f}: miniatura sem imagem")
 print(len(pg), "páginas;", len(err), "achados"); print("\n".join(err)); sys.exit(bool(err))

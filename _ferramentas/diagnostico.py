@@ -115,7 +115,7 @@ def pagina():
         f'<a class="btn" id="dg-wa" hidden href="{wa("Olá, Soléo! Fiz o diagnóstico empresarial no site.")}" target="_blank" rel="noopener">Enviar o resultado pelo WhatsApp</a>'
         '<button type="button" class="btn2" id="dg-c" hidden>Copiar resumo</button></div></form>'
         "<h2>O que acontece depois</h2><ol><li>Você envia o resultado pelo WhatsApp, se quiser.</li><li>Em uma triagem de 5 minutos, confirmamos o que é urgente.</li>"
-        "<li>Na reunião online de 50 minutos, olhamos os documentos da primeira prioridade.</li><li>Você recebe um parecer escrito em até 3 dias úteis. Essa etapa é sem custo.</li></ol>"
+        "<li>Na reunião online de 50 minutos, olhamos os documentos da primeira prioridade.</li><li>Você sai da reunião com as três prioridades definidas. Essa etapa é sem custo; o parecer escrito é contratado por proposta.</li></ol>"
         + r5.faq_html(faq)
         + f'<p><a href="{SITE}/servicos/">Ver os serviços</a> · <a href="{SITE}{AR}">Ver as áreas de atuação</a></p></main>'
     )

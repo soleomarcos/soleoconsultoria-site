@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(ROOT / "_dados"))
+from capas_icones import capa_de  # noqa: E402
 from idiomas import ANOS, EXTERNAS, GUIAS, PAGINAS, TEXTOS, UI  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
@@ -147,7 +148,7 @@ def interna(u, t, svgs):
     guias = [(f"/artigos/{g[0]}/", g[k]) for g in GUIAS]
     img = lambda s, w: f'<img src="/img/capas/{s}-640.webp" {w} alt="" loading="lazy" decoding="async">'
     lat = (f'<aside class="lat11" aria-label="{L["lateral"]}"><div class="st11"><nav class="toc11" aria-label="{L["nesta"]}"><b>{L["nesta"]}</b><ol>{ol}</ol></nav>'
-           f'<div class="sug11"><b>{L["leia"]}</b><ul>' + "".join(f'<li><a href="{a}" data-c11="lateral"><span class="ph11 t">Soléo</span><span>{esc(b)}</span></a></li>' for a, b, _ in outras if a != h)
+           f'<div class="sug11"><b>{L["leia"]}</b><ul>' + "".join(f'<li><a href="{a}" data-c11="lateral"><img src="{capa_de(a)}" width="72" height="54" alt="" loading="lazy" decoding="async"><span>{esc(b)}</span></a></li>' for a, b, _ in outras if a != h)
            + "".join(f'<li><a href="{a}" data-c11="lateral">{img(g[0], "width=\"72\" height=\"54\"")}<span>{esc(b)}</span></a></li>' for (a, b), g in zip(guias[2:5], GUIAS[2:5])) + "</ul></div>"
            f'<nav class="map11" aria-label="{L["mapa"]}"><b>{L["mapa"]}</b>'
            f'<details open><summary>{L["paginas"]}</summary>{li([(a, b) for a, b, _ in PAGINAS[lang] + EXTERNAS[lang]])}</details>'
@@ -158,7 +159,7 @@ def interna(u, t, svgs):
     # continue lendo
     p = outras[0]
     cont = (f'<section class="cont11" aria-labelledby="cont11-t"><div class="in11"><p class="kk11">{L["kk"]}</p><h2 id="cont11-t">{L["cont"]}</h2>'
-            f'<a class="prox11" href="{p[0]}" data-c11="proxima"><span class="ph11 g">{esc(p[1])}</span><span class="tx11"><b>{esc(p[1])}</b><span>{esc(p[2])}</span><em>{L["abrir"]} →</em></span></a><div class="cards11">'
+            f'<a class="prox11" href="{p[0]}" data-c11="proxima"><img src="{capa_de(p[0])}" width="640" height="336" alt="" loading="lazy" decoding="async"><span class="tx11"><b>{esc(p[1])}</b><span>{esc(p[2])}</span><em>{L["abrir"]} →</em></span></a><div class="cards11">'
             + "".join(f'<a href="/artigos/{g[0]}/" data-c11="sugestao">{img(g[0], "width=\"640\" height=\"336\"")}<span class="tx11"><b>{esc(g[k])}</b><em>{L["pt"]} · {minutos(g[0])} {L["min"]}</em></span></a>' for g in (GUIAS[2], GUIAS[7], GUIAS[4])) + "</div></div></section>")
     t = t[:i] + m + "</main>" + bl(cont) + t[j + 7:]
     # o convite final também abre o formulário no idioma

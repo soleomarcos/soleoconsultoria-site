@@ -189,7 +189,7 @@ PT_HOME = [
     ("Gostaria de marcar um atendimento para a minha empresa", "Gostaria de marcar uma reunião para a minha empresa"),
     ("monte a agenda do seu atendimento", "prepare a agenda da sua reunião"),
     ("agenda do seu atendimento", "agenda da sua reunião"),
-    ("Atendimento de triagem, reunião e parecer personalizado.", "Triagem, reunião e parecer personalizado."),
+    ("Triagem e primeira reunião sem custo.", "Triagem e primeira reunião sem custos."),
     ("Atendimento nacional e internacional", "Serviço nacional e internacional"),
     ("Atendimento sem compromisso", "Serviço sem compromisso"),
     ("com atendimento personalizado", "com um serviço personalizado"),

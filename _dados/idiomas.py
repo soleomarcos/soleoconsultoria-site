@@ -146,6 +146,7 @@ ES_HOME = [
     ("Haga clic en los años para ver los hitos de la transición y", "Elija un año para ver los hitos de la transición y"),
     ("Acerca de</a>", "Quiénes somos</a>"),
     ('href="#indique">Recomiende</a>', 'href="#indique">Compartir</a>'),
+    ('<a class="lk" href="#indique">Compartir</a>', ''),
     ("Actualizado el 12/11/2026", "Actualizado el 23/12/2026"),
     ("Exclusivo para llamadas y mensajes por WhatsApp", "Solo llamadas y mensajes por WhatsApp"),
     ("Convivencia de dos sistemas: atención redoblada a créditos y contratos.", "Conviven dos sistemas: más atención a créditos y contratos."),
@@ -159,6 +160,25 @@ ES_HOME = [
     ("Clases y capacitaciones", "Clases y capacitación"),
     ("Artículos directos para empresas sobre CBS, IBS, split payment, precios y contratos (en portugués).",
      "Respuestas directas para empresas sobre CBS, IBS, split payment, precios y contratos. Los artículos están en portugués."),
+    # Decisão do Marcos (23/12/2026): só a primeira conversa é gratuita; o parecer é pago.
+    ("No. La evaluación inicial, la reunión de 50 minutos y el informe personalizado son sin compromiso y sin costo. Si la empresa quiere seguir con la implementación de las medidas, presentamos una propuesta aparte.",
+     "La evaluación inicial y la primera conversación (50 minutos) no tienen costo ni compromiso. El informe personalizado es un servicio pagado: después de la conversación, enviamos una propuesta escrita con el alcance y los honorarios."),
+    ("Consultoría para empresas en Brasil y en el exterior, 100% en línea en portugués, inglés y español: Reforma Tributaria, contratos, crédito y precio. Sin costo.",
+     "Consultoría en español para empresas en Brasil y en el exterior: Reforma Tributaria, contratos, crédito y precio. Primera conversación sin costo."),
+    ("Servicio sin compromiso y sin costo: evaluación inicial, reunión de 50 minutos e informe personalizado para su empresa.",
+     "Primera conversación sin costo ni compromiso. Después, un informe personalizado para su empresa, con propuesta escrita."),
+    ("Respuesta en un máximo de 24 horas, reunión de 50 minutos en un máximo de 5 días hábiles e informe personalizado en un máximo de 3 días hábiles después de la reunión. Sin compromiso y sin costo.",
+     "Respuesta en un máximo de 24 horas y primera conversación de 50 minutos en un máximo de 5 días hábiles, sin costo ni compromiso. Si desea el informe personalizado, enviamos una propuesta escrita con el alcance y los honorarios."),
+    ("Sin compromiso y sin costo",
+     "Primera conversación sin costo"),
+    ("Entregado en un máximo de 3 días hábiles después de la reunión, con:",
+     "Entregado en un máximo de 3 días hábiles después de que apruebe nuestra propuesta, con:"),
+    ("Se entrega en un máximo de 3 días hábiles después de la reunión.",
+     "Se entrega en un máximo de 3 días hábiles después de que apruebe nuestra propuesta."),
+    ("hasta 3 días hábiles después de la reunión</b>",
+     "hasta 3 días hábiles después de que apruebe nuestra propuesta</b>"),
+    ("con atención personalizada, sin compromiso y sin costo.",
+     "con atención personalizada y la primera conversación sin costo."),
 ]
 
 PT_HOME = [
@@ -313,6 +333,11 @@ ES_SERV = [
     ("Evaluación inicial (5 minutos, WhatsApp):", "Evaluación inicial (5 minutos, en línea):"),
     ("Describa su empresa por WhatsApp y agendamos la reunión en línea.", "Cuéntenos sobre su empresa, por formulario, WhatsApp o correo, y agendamos la reunión en línea."),
     ('"dateModified": "2026-11-11"', '"dateModified": "2026-12-23"'),
+    # Decisão do Marcos (23/12/2026): só a primeira conversa é gratuita; o parecer é pago.
+    ("La evaluación, la reunión y el informe se ofrecen sin costo y sin compromiso.",
+     "La evaluación inicial y la primera conversación (50 minutos) no tienen costo ni compromiso. El informe personalizado es un servicio pagado: después de la conversación, enviamos una propuesta escrita con el alcance y los honorarios."),
+    ("La evaluación inicial, la reunión de 50 minutos y el informe personalizado se ofrecen sin costo y sin compromiso.",
+     "La evaluación inicial y la primera conversación (50 minutos) no tienen costo ni compromiso. El informe personalizado es un servicio pagado: después de la conversación, enviamos una propuesta escrita con el alcance y los honorarios."),
 ]
 EN_SIM = [
     ("The intake, the 50-minute meeting and the tailored report are free and carry no obligation.",
@@ -341,6 +366,9 @@ ES_SIM = [
     ("Lucro Presumido o Real (régimen regular)", "Ganancia presunta o real (Lucro Presumido o Lucro Real, régimen regular)"),
     ("Valídelo con su contador.", "Confírmelo con su contador."),
     ('"dateModified": "2026-11-11"', '"dateModified": "2026-12-23"'),
+    # Decisão do Marcos (23/12/2026): só a primeira conversa é gratuita; o parecer é pago.
+    ("La evaluación, la reunión de 50 minutos y el informe personalizado son gratuitos y sin compromiso.",
+     "La evaluación y la primera conversación (50 minutos) son gratuitas y sin compromiso."),
 ]
 
 TEXTOS = {

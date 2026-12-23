@@ -20,12 +20,18 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "_dados"))
 import round5 as r5  # noqa: E402  (reaproveita head, CSS, GA, rodapé)
 from nichos import NICHOS, REGIMES, GRUPOS  # noqa: E402
+from setores import S  # noqa: E402  (conteúdo próprio de cada setor)
+from areas import AREAS  # noqa: E402
 
 ROOT, SITE, esc, wa, write = r5.ROOT, r5.SITE, r5.esc, r5.wa, r5.write
 HUB = "reforma-tributaria-por-setor"
 HUB_URL = f"{SITE}/{HUB}/"
 OG = f"{SITE}/img/capas/{HUB}.jpg"
 RELEASE = "dezembro de 2026"
+# data da última revisão de conteúdo dos setores: mudar só quando o texto for revisado de verdade
+REV, PUB = "2026-12-23", "2026-12-22"
+REV_BR = "23/12/2026"
+ALIQ = 0.105  # CBS 10,4% + IBS 0,1% em 2027
 UF_NOME = {
     "AC": "Acre",
     "AL": "Alagoas",
@@ -72,6 +78,14 @@ HOJE_TRIB = {
 }
 
 
+SIGLAS = {w.lower(): w for w in ("SaaS", "RH", "TI", "PJ", "CNPJ", "EAD", "EPI", "GLP", "B2B", "ONGs", "TV")}
+
+
+def low(s):
+    """minúsculas sem estragar siglas"""
+    return re.sub(r"[\wÀ-ÿ]+", lambda m: SIGLAS.get(m.group(0).lower(), m.group(0).lower()), s)
+
+
 def br(n):
     return f"{n:,.0f}".replace(",", ".")
 
@@ -101,6 +115,8 @@ def agrega(n):
 
 
 for n in NICHOS:
+    if n["slug"] in S:
+        n.update(S[n["slug"]]["aj"], muda=S[n["slug"]]["muda"])
     n.update(agrega(n))
     m = max(n["matrizes"], 1)
     n["p_simples"] = n["simples"] / m  # inclui MEI
@@ -122,8 +138,10 @@ for n in NICHOS:
     )
 
 RANK = sorted(
-    [n for n in NICHOS if n["ativos"] > 0], key=lambda n: (-n["indice"], -n["ativos"])
-)[:100]
+    # conjunto fixo: só quem tem página publicada e conteúdo em setores.py (endereço nunca some do ar)
+    [n for n in NICHOS if n["slug"] in S], key=lambda n: (-n["indice"], -n["ativos"])
+)
+assert len(RANK) == 100
 for i, n in enumerate(RANK, 1):
     n["pos"] = i
     n["url"] = f"{HUB_URL}{n['slug']}/"
@@ -214,26 +232,29 @@ with open(ROOT / "_dados/nichos_ranking.csv", "w", newline="", encoding="utf-8")
 # --------------------------------------------------------------------------
 # Peças
 # --------------------------------------------------------------------------
+AREA_NOME = {a["slug"]: a["nome"] for a in AREAS}
+
 CSS = """<style id="r6">
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
-.kpis div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 16px}
-.kpis b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:28px;line-height:1.1;color:var(--navy)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;margin:22px 0}
+.kpis div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 12px}
+.kpis b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:26px;line-height:1.1;color:var(--navy)}
 .kpis span{display:block;font-size:14px;color:#4b5563;margin-top:4px;line-height:1.35}
-.reg{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#dcf1ec;color:#0f3b3d}
+.reg{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
+.cmp td.n,.cmp th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.ex6{margin:0;min-width:520px}.ex6 .g th{background:#fbf7ec;font-size:14px}.ex6 tfoot th,.ex6 tfoot td{background:#f4ead6;color:#0b1d40}
 .lead{font-size:19px;line-height:1.6}
-.cmp{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:16px}.cmp th,.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}.cmp th{background:#f4ead6;color:var(--navy)}
-.ofr{background:#fff;border:1px solid var(--line);border-left:4px solid #0f5e5a;border-radius:6px;padding:18px 22px;margin:18px 0}
+main table.cmp{display:table}.cmp{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:16px}.cmp th,.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}.cmp th{background:#f4ead6;color:var(--navy)}
+.ofr{background:#fff;border:1px solid var(--line);border-left:4px solid #132a55;border-radius:6px;padding:18px 22px;margin:18px 0}
 .ofr ul{padding-left:20px;margin:8px 0}.ofr li{margin:6px 0}
 .cta6{background:var(--navy);color:#fff;border-radius:8px;padding:26px 24px;margin:30px 0}
-.cta6 h2{color:#fff;margin-top:0}.cta6 p{color:#f4ead6}.cta6 .btn{background:#b3122d;color:#fff;border:0}
+.cta6 h2{color:#fff;margin-top:0}.cta6 p{color:#f4ead6}.cta6 .btn{background:#c89f54;color:#0b1d40;border:0}
 .cta6 .alt{color:#fff;margin-left:14px;font-weight:600}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0 26px;padding:0;list-style:none}
 .rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 14px;text-decoration:none;color:var(--navy);font-weight:600;line-height:1.35}
 .rel a small{display:block;font-weight:400;color:#4b5563;margin-top:4px}
 .top10{counter-reset:t;display:grid;gap:16px;margin:20px 0;padding:0;list-style:none}
-.top10 li{background:#fff;border:1px solid var(--line);border-top:4px solid #b3122d;border-radius:6px;padding:18px 20px}
+.top10 li{background:#fff;border:1px solid var(--line);border-top:4px solid #c89f54;border-radius:6px;padding:18px 20px}
 .top10 h3{margin:0 0 6px;font-family:"Playfair Display",Georgia,serif;font-size:23px;line-height:1.3}
-.top10 h3 a{color:var(--navy);text-decoration:none}.top10 .pos{color:#b3122d;margin-right:6px}
+.top10 h3 a{color:var(--navy);text-decoration:none}.top10 .pos{color:#86662c;margin-right:6px}
 .top10 .meta{font-size:15px;color:#4b5563;margin:4px 0 8px}
 .rk-wrap{overflow-x:auto;margin:14px 0 26px;-webkit-overflow-scrolling:touch}
 .rk{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}.rk th,.rk td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left}
@@ -243,17 +264,17 @@ CSS = """<style id="r6">
 .flt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flt input{flex:1 1 240px;padding:12px 14px;border:1px solid var(--line);border-radius:6px;font-size:16px}
 .flt select{padding:12px 10px;border:1px solid var(--line);border-radius:6px;font-size:16px;background:#fff}
 .grp{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px;padding:0;list-style:none}.grp a{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;color:var(--navy);text-decoration:none}
-.bar{height:8px;background:#ead7a6;border-radius:4px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:#b3122d}
+.bar{height:8px;background:#ead7a6;border-radius:4px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:#c89f54}
 .autores{border-top:1px solid var(--line);margin:34px auto 0;padding:26px 20px 8px;max-width:1080px}
 .autores h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#4b5563;margin:0 0 14px;font-family:inherit}
 .autores .aw{display:flex;flex-wrap:wrap;gap:22px}
 .autores .au{display:flex;gap:14px;align-items:center;flex:1 1 300px}
-.autores img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #d9a21b;flex:none}
-.autores b{display:block;color:var(--navy,#0a1838);font-size:17px}.autores span{display:block;font-size:15px;color:#4b5563;line-height:1.4}
+.autores img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #c89f54;flex:none}
+.autores b{display:block;color:var(--navy,#0b1d40);font-size:17px}.autores span{display:block;font-size:15px;color:#4b5563;line-height:1.4}
 @media(max-width:620px){header.top nav{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}}
 @media(max-width:560px){.lead{font-size:18px}.kpis b{font-size:24px}.cta6 .alt{display:block;margin:12px 0 0}}
 .tg{display:inline-block;font-size:12.5px;font-weight:700;line-height:1.3;padding:3px 9px;border-radius:4px;letter-spacing:.01em}
-.tg-cheia{background:#fbe9ec;color:#8a0e22}.tg-esp{background:#e6ebf5;color:#0b1d40}.tg-red{background:#dcf1ec;color:#0f3b3d}.tg-zero{background:#e3f3e8;color:#14532d}
+.tg-cheia{background:#fbe9ec;color:#8a0e22}.tg-esp{background:#e6ecf7;color:#0b1d40}.tg-red{background:#f4ead6;color:#6b5122}.tg-zero{background:#e6f4ec;color:#15693a}
 .lg6{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
 .band6{background:#fbf7ec;border:1px solid #ead7a6;border-radius:10px;padding:26px 26px 10px;margin:34px 0}
 .band6>h2{margin-top:0}
@@ -262,14 +283,14 @@ CSS = """<style id="r6">
 .gx h3 small{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:#4b5563}
 .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:0;padding:0;list-style:none}
 .cg li{display:flex}
-.cg a{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid #d9cfbd;border-left:5px solid #b3122d;border-radius:6px;padding:14px 16px;text-decoration:none;color:#0b1d40;box-shadow:0 1px 2px rgba(11,29,64,.06);transition:box-shadow .2s,transform .2s}
+.cg a{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid #ead7a6;border-left:5px solid #cbd5e1;border-radius:6px;padding:14px 16px;text-decoration:none;color:#0b1d40;box-shadow:0 1px 2px rgba(11,29,64,.06);transition:box-shadow .2s,transform .2s}
 .cg a:hover,.cg a:focus-visible{box-shadow:0 10px 24px rgba(11,29,64,.14);transform:translateY(-2px)}
 .cg b{font-size:16.5px;line-height:1.3}.cg .ps{font-size:13px;font-weight:700;color:#86662c;letter-spacing:.04em}
 .cg .tg{margin-top:auto}
-.c-esp a,.top10 li.c-esp{border-left-color:#0b1d40}.c-red a,.top10 li.c-red{border-left-color:#0f5e5a}.c-zero a,.top10 li.c-zero{border-left-color:#1a7a43}
-.top10 li{border-top:0!important;border-left:5px solid #b3122d;box-shadow:0 1px 2px rgba(11,29,64,.06)}
+.c-cheia a,.top10 li.c-cheia{border-left-color:#8a0e22}.c-esp a,.top10 li.c-esp{border-left-color:#0b1d40}.c-red a,.top10 li.c-red{border-left-color:#c89f54}.c-zero a,.top10 li.c-zero{border-left-color:#1a7a43}
+.top10 li{border-top:0!important;border-left:5px solid #8a0e22;box-shadow:0 1px 2px rgba(11,29,64,.06)}
 .top10 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-.rk tbody tr:nth-child(even){background:#fcfaf5}.rk tbody tr:hover{background:#f4ead6}.rk th{font-size:13.5px;line-height:1.3;vertical-align:bottom}
+.rk tbody tr:nth-child(even){background:#fbf7ec}.rk tbody tr:hover{background:#f4ead6}.rk th{font-size:13.5px;line-height:1.3;vertical-align:bottom}
 .grp a{border-color:#0b1d40!important;color:#0b1d40!important;font-weight:500}.grp a:hover{background:#0b1d40!important;color:#fff!important}
 @media(max-width:560px){.band6{padding:18px 14px 6px;margin:26px -4px}.gx h3{font-size:21px}}
 </style>"""
@@ -347,89 +368,10 @@ def trib_hoje(n):
 def depois(n):
     r = n["regime"]
     if r == "seletivo":
-        return "CBS e IBS pela alíquota padrão + Imposto Seletivo sobre os produtos listados"
+        return "CBS e IBS pela alíquota padrão, mais Imposto Seletivo sobre os produtos listados"
     if r == "combustiveis":
         return "CBS e IBS monofásicos no combustível (alíquota fixa por litro) e regra geral no resto"
-    return f"CBS e IBS · {REGIMES[r]['rotulo'].lower()}"
-
-
-def ofertas(n):
-    o = [
-        f"<b>Diagnóstico de carga 2027 a 2033.</b> Comparamos o que o seu negócio paga hoje com o que vai pagar em cada ano da transição, a partir da sua estrutura de custos e de clientes."
-    ]
-    if n["p_simples"] >= 0.4:
-        o.append(
-            "<b>Decisão do Simples Nacional.</b> Ficar no DAS ou recolher CBS e IBS por fora, com a conta feita a partir dos seus clientes e fornecedores, antes da janela de 1º a 31 de março de 2027."
-        )
-    if n["regime"] in ("red60parcial", "zero", "seletivo"):
-        o.append(
-            "<b>Classificação fiscal do que você vende.</b> Conferência das NCMs e das listas de alíquota zero e de redução, para o cadastro e o preço saírem certos."
-        )
-    if n["regime"] in (
-        "red40",
-        "imoveis",
-        "financeiro",
-        "saude_planos",
-        "combustiveis",
-        "transp40",
-        "agro",
-        "red60",
-    ):
-        o.append(
-            f"<b>Enquadramento no tratamento do setor.</b> O que entra na base, o que fica de fora e quais créditos se mantêm ({esc(REGIMES[n['regime']]['artigos'])})."
-        )
-    if n["regime"] == "red30":
-        o.append(
-            "<b>Requisitos da redução de 30%.</b> Conferência das condições do art. 127 da LC 214/2025 para a sociedade e para os profissionais."
-        )
-    if n["b2b"] >= 0.5:
-        o.append(
-            "<b>Contratos e propostas.</b> Cláusula de repasse e de reequilíbrio para contratos que atravessam 2027, e nota fiscal que gere crédito ao cliente."
-        )
-    o.append(
-        "<b>Preço e caixa.</b> Tabela de preço com CBS e IBS e plano para o split payment, para o imposto não sair da sua margem."
-    )
-    o.append(
-        "<b>Junto com o seu contador.</b> O trabalho é entregue em reunião com o contador da empresa, com material para a equipe."
-    )
-    return o[:6]
-
-
-def razoes(n):
-    r = []
-    if n["carga"] >= 8:
-        r.append(
-            f"<b>A carga pode subir de forma relevante.</b> {esc(REGIMES[n['regime']]['resumo'])} Para quem tem pouco insumo para creditar, a diferença vai direto para o preço ou para a margem."
-        )
-    elif n["carga"] <= 4:
-        r.append(
-            f"<b>O efeito pode ser favorável, mas não é automático.</b> {esc(REGIMES[n['regime']]['resumo'])} O ganho depende de cadastro, crédito e preço bem feitos."
-        )
-    else:
-        r.append(
-            f"<b>O imposto muda de base, de alíquota e de momento.</b> {esc(REGIMES[n['regime']]['resumo'])}"
-        )
-    if n["p_simples"] >= 0.4:
-        r.append(
-            f"<b>{pct(n['p_simples'])} das empresas do setor estão no Simples Nacional.</b> No DAS, o cliente empresa só aproveita como crédito o valor de CBS e IBS pago dentro do Simples, e a escolha de março de 2027 define o segundo semestre."
-        )
-    else:
-        r.append(
-            f"<b>{pct(1 - n['p_simples'])} das empresas do setor estão fora do Simples.</b> Elas sentem a mudança diretamente a partir de março de 2027, quando a CBS substitui PIS e Cofins."
-        )
-    if n["b2b"] >= 0.6:
-        r.append(
-            "<b>Clientes empresas vão comparar fornecedores pelo crédito.</b> A nota que gera crédito de CBS e IBS vira argumento de venda, e a que não gera vira desconto pedido."
-        )
-    elif n["cx"] >= 8:
-        r.append(
-            "<b>As regras do setor têm detalhes próprios.</b> Base de cálculo, listas de produtos e créditos pedem leitura cuidadosa da lei e dos regulamentos."
-        )
-    else:
-        r.append(
-            f"<b>{br(n['novos_3a'])} estabelecimentos abriram desde 2024.</b> A concorrência que nasce agora já forma preço no modelo novo."
-        )
-    return r
+    return f"CBS e IBS, {REGIMES[r]['rotulo'][0].lower()}{REGIMES[r]['rotulo'][1:]}"
 
 
 def kpis(n):
@@ -445,31 +387,55 @@ def kpis(n):
     )
 
 
+def reais(v):
+    return ("−" if v < -0.5 else "") + "R$ " + br(abs(round(v)))
+
+
+def dec(x, c=2):
+    return f"{x:.{c}f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
+def conta(ex):
+    """Débitos, créditos e saldo do mês de exemplo, com as alíquotas de 2027."""
+    f = lambda v, r: v * ALIQ * (1 - r)  # noqa: E731
+    rec, com = sum(v for _, v, _ in ex["itens"]), sum(v for _, v, _ in ex["compras"])
+    deb, cre = sum(f(v, r) for _, v, r in ex["itens"]), sum(f(v, r) for _, v, r in ex["compras"])
+    hoje = {"p": rec * 0.0365, "r": 0.0925 * (rec - com), None: None}[ex["hoje"]]
+    return f, rec, com, deb, cre, deb - cre, hoje
+
+
+def exemplo_html(n):
+    ex = S[n["slug"]]["ex"]
+    f, rec, com, deb, cre, saldo, hoje = conta(ex)
+    lin = lambda r: "".join(  # noqa: E731
+        f'<tr><td>{esc(t)}</td><td class="n">{reais(v)}</td><td class="n">{dec(ALIQ * (1 - x) * 100)}%</td><td class="n">{reais(f(v, x))}</td></tr>'
+        for t, v, x in r
+    )
+    res = ("Imposto a recolher no mês", saldo) if saldo >= 0 else ("Crédito que sobra no mês", -saldo)
+    comp = ""
+    if hoje is not None:
+        reg = "3,65% sobre a receita, no lucro presumido" if ex["hoje"] == "p" else "9,25% com crédito das compras, no lucro real"
+        comp = (f" Hoje, a mesma empresa paga cerca de <b>{reais(hoje)}</b> de PIS e Cofins ({reg}). ICMS e ISS não entram na comparação, porque só começam a cair em 2029.")
+    return (
+        "<h2>A conta de um mês, com números</h2>"
+        "<p>Empresa hipotética no regime regular, com as alíquotas de 2027 (CBS de 10,4% e IBS de 0,1%). Troque pelos seus valores.</p>"
+        '<div class="rk-wrap"><table class="cmp ex6"><thead><tr><th scope="col">Item</th><th class="n" scope="col">Valor sem imposto</th><th class="n" scope="col">Alíquota</th><th class="n" scope="col">CBS + IBS</th></tr></thead><tbody>'
+        f'<tr class="g"><th colspan="4" scope="rowgroup">Vendas (débito)</th></tr>{lin(ex["itens"])}'
+        f'<tr class="g"><th colspan="4" scope="rowgroup">Compras (crédito)</th></tr>{lin(ex["compras"])}'
+        f'</tbody><tfoot><tr><th scope="row" colspan="3">{res[0]}</th><td class="n"><b>{reais(res[1])}</b></td></tr></tfoot></table></div>'
+        f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>")
+    )
+
+
 def faq_n(n):
-    nm = n["nome"].lower() if not n["nome"].isupper() else n["nome"]
-    return [
-        (f"O que muda na Reforma Tributária para {nm}?", esc(n["muda"])),
+    ex = S[n["slug"]]
+    return [(p, esc(r)) for p, r in ex["faq"]] + [
         (
-            f"Quantas empresas de {nm} existem no Brasil?",
-            f"A base CNPJ da Receita Federal ({RELEASE}) tem {br(n['ativos'])} estabelecimentos ativos com atividade principal no setor "
-            f"(CNAE {', '.join(n['cnaes'][:6])}). Das empresas, {pct(n['p_simples'])} estão no Simples Nacional e {pct(n['p_mei'])} são MEI. "
-            f"Os estados com mais estabelecimentos são {', '.join(UF_NOME[u] for u in n['top_uf'])}.",
-        ),
-        (
-            "Quando a mudança começa a valer?",
-            "Em 1º de março de 2027 a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% (cobrada a 10,4% enquanto o IBS fica em 0,1% de teste), "
-            "e o Imposto Seletivo começa. A data vem de acordo homologado no STF em 21/12/2026 e vale até o julgamento do plenário, ainda sem data marcada. ICMS e ISS caem de 2029 a 2032, e o modelo novo fica completo em 2033.",
-        ),
-        (
-            f"Empresa de {nm} no Simples Nacional precisa fazer alguma coisa?",
-            "Sim. A empresa do Simples pode continuar recolhendo CBS e IBS dentro do DAS ou optar por recolher esses tributos no regime regular. "
-            "No DAS, o cliente empresa aproveita como crédito apenas o valor pago dentro do Simples. A escolha para o segundo semestre de 2027 é feita de 1º a 31 de março de 2027.",
-        ),
-        (
-            f"Como a Soléo ajuda {nm}?",
-            "Com diagnóstico de carga para 2027 a 2033, revisão de preço, contratos e cadastro fiscal e, quando for o caso, a decisão sobre o Simples. "
-            f"O primeiro passo é uma triagem pelo WhatsApp {r5.WA_TXT}. O escopo e o prazo vêm na proposta, depois da conversa.",
-        ),
+            "Quantas empresas do setor existem no Brasil?",
+            f"São {br(n['ativos'])} estabelecimentos ativos na base CNPJ da Receita Federal ({RELEASE}), na atividade principal CNAE {', '.join(n['cnaes'][:6])}. "
+            f"No Simples Nacional estão {pct(n['p_simples'])} das empresas, já contando os MEI, que são {pct(n['p_mei'])}. "
+            f"{UF_NOME[n['top_uf'][0]]}, {UF_NOME[n['top_uf'][1]]} e {UF_NOME[n['top_uf'][2]]} concentram o maior número.",
+        )
     ]
 
 
@@ -556,10 +522,14 @@ def page_nicho(n):
     curto = re.split(r" \(| e |, ", nm)[0]
     cands += [f"Reforma Tributária: {curto} em 2027 | Soléo", f"Reforma Tributária: {curto} | Soléo"]
     title = next((c for c in cands if len(c) <= 60), cands[-1])
-    desc = (
-        f"{nm}: {reg['rotulo'].lower()}. {br(n['ativos'])} estabelecimentos ativos, {pct(n['p_simples'])} no Simples. "
-        f"{n['pos']}º entre os 100 negócios mais afetados. O que muda e o que fazer."
-    )[:158]
+    fim = f"{n['pos']}º entre os 100 mais afetados."
+    desc = next(d for d in (
+        f"{nm} na Reforma Tributária: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos, Simples e o que fazer até março. {fim}",
+        f"{nm} na Reforma Tributária: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos e Simples. {fim}",
+        f"{nm}: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos e Simples. {fim}",
+        f"{nm} em 2027: regras, conta de exemplo, créditos e Simples. {fim}",
+    ) if len(d) <= 158)
+
     faq = faq_n(n)
     ld = {
         "@context": "https://schema.org",
@@ -569,15 +539,15 @@ def page_nicho(n):
                 "headline": f"Reforma Tributária para {nm}: o que muda em 2027",
                 "description": desc,
                 "inLanguage": "pt-BR",
-                "datePublished": r5.HOJE,
-                "dateModified": r5.HOJE,
+                "datePublished": PUB,
+                "dateModified": REV,
                 "mainEntityOfPage": url,
                 "image": OG,
                 "author": [{"@id": a["@id"]} for a in AUTHORS_LD],
                 "publisher": {"@id": f"{SITE}/#org"},
                 "about": {
                     "@type": "Thing",
-                    "name": f"Reforma Tributária no setor de {nm.lower()}",
+                    "name": f"Reforma Tributária no setor de {low(nm)}",
                 },
                 "isPartOf": {"@type": "CollectionPage", "@id": HUB_URL},
             },
@@ -585,7 +555,7 @@ def page_nicho(n):
             r5.ORG,
             {
                 "@type": "Service",
-                "name": f"Consultoria em Reforma Tributária para {nm.lower()}",
+                "name": f"Consultoria em Reforma Tributária para {low(nm)}",
                 "serviceType": "Consultoria em Reforma Tributária",
                 "provider": {"@id": f"{SITE}/#org"},
                 "areaServed": "BR",
@@ -600,38 +570,39 @@ def page_nicho(n):
             r5.faq_ld(faq),
         ],
     }
-    msg = f"Olá, Soléo! Tenho um negócio de {nm.lower()} e quero entender o impacto da Reforma Tributária. (página do setor, {n['pos']}º)"
+    msg = f"Olá, Soléo! Tenho um negócio de {low(nm)} e quero entender o impacto da Reforma Tributária. (página do setor, {n['pos']}º)"
     prox = r5.PROXIMAS[0] if r5.PROXIMAS else None
     aula = ""
     if prox:
         d = r5.parse(prox["inicio"])
         aula = f' <a class="alt" href="{SITE}/aulas/#{prox["id"]}">Ou venha à aula gratuita de {d:%d/%m} →</a>'
+    ex = S[n["slug"]]
+    simples = (
+        f"<p><b>Está no Simples?</b> {pct(n['p_simples'])} das empresas do setor estão. A escolha entre manter tudo no DAS ou recolher CBS e IBS por fora no segundo semestre é feita de 1º a 31 de março de 2027. "
+        f'<a href="{SITE}/artigos/reforma-tributaria-simples-nacional-o-que-muda/">Veja quando cada opção compensa</a>.</p>'
+        if n["p_simples"] >= 0.4 else ""
+    )
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › <a href="{HUB_URL}">Reforma Tributária por setor</a> › {esc(nm)}</nav>'
         f'<article><p><span class="reg">{esc(reg["rotulo"])}</span></p>'
-        f"<h1>Reforma Tributária para {esc(nm.lower() if nm[0].isupper() and not nm.isupper() else nm)}: o que muda em 2027</h1>"
+        f"<h1>Reforma Tributária para {esc(low(nm) if nm[0].isupper() and not nm.isupper() else nm)}: o que muda em 2027</h1>"
+        f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {REV_BR}</p>'
         f'<p class="lead">{esc(n["muda"])}</p>'
         + kpis(n)
-        + f'<p class="note">{esc(nm)} ocupa o {n["pos"]}º lugar entre os <a href="{HUB_URL}">100 negócios mais afetados pela Reforma Tributária</a>. '
-        f"Dados da base CNPJ da Receita Federal ({RELEASE}), só estabelecimentos ativos.</p>"
-        f"<h2>O que muda para {esc(nm.lower())}</h2>"
-        f'<table class="cmp"><thead><tr><th scope="col">Hoje</th><th scope="col">A partir de 2027 (transição até 2033)</th></tr></thead>'
-        f"<tbody><tr><td>{esc(trib_hoje(n))}</td><td>{esc(depois(n))}</td></tr>"
-        f"<tr><td colspan=\"2\"><b>Base legal:</b> {esc(reg['artigos'])}.</td></tr></tbody></table>"
-        f"<p>{esc(reg['resumo'])}</p>"
-        "<h2>Cronograma que importa para o setor</h2><ul>"
-        "<li><b>2026:</b> ano de teste, com CBS e IBS destacados na nota fiscal, sem pagamento.</li>"
-        "<li><b>1º de março de 2027:</b> a CBS substitui PIS e Cofins (alíquota de referência de 10,5%) e o Imposto Seletivo começa. Até o fim de fevereiro, PIS e Cofins continuam. A data vale até o julgamento do plenário do STF, ainda sem data marcada.</li>"
-        "<li><b>1º a 31 de março de 2027:</b> empresas do Simples escolhem se recolhem CBS e IBS no regime regular no segundo semestre.</li>"
-        "<li><b>2029 a 2032:</b> ICMS e ISS caem aos poucos e o IBS sobe na mesma medida.</li>"
-        "<li><b>2033:</b> modelo novo completo.</li></ul>"
+        + "<h2>As regras que decidem o seu imposto</h2>"
+        + "".join(f"<h3>{esc(a)}</h3><p>{esc(b)}</p>" for a, b in ex["regras"])
+        + f'<table class="cmp"><thead><tr><th scope="col">Hoje</th><th scope="col">Na transição, de 2027 a 2033</th></tr></thead>'
+        f"<tbody><tr><td>{esc(trib_hoje(n))}</td><td>{esc(depois(n))}</td></tr></tbody></table>"
+        f'<p class="note"><b>Base legal:</b> {esc(reg["artigos"])}, com as mudanças da LC 227/2026 e da LC 242/2026.</p>'
+        + exemplo_html(n)
+        + simples
+        + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
-        + f"<h2>Por que a consultoria é essencial para {esc(nm.lower())}</h2><ul>"
-        + "".join(f"<li>{x}</li>" for x in razoes(n))
-        + "</ul>"
-        + f'<section class="ofr"><h2>O que a Soléo faz pelo seu negócio</h2><ul>'
-        + "".join(f"<li>{x}</li>" for x in ofertas(n))
-        + "</ul></section>"
+        + "<h2>Além do imposto: o que mais tira dinheiro do setor</h2>"
+        + "".join(
+            f'<h3>{esc(a)}</h3><p>{esc(b)} <a href="{SITE}/areas-de-atuacao/{c}/">Ver {esc(AREA_NOME[c])}</a>.</p>'
+            for a, b, c in ex["alem"]
+        )
         + f'<section class="cta6"><h2>{esc(n["dor"])}</h2><p>Conte o seu caso em uma triagem rápida pelo WhatsApp. '
         f"Você recebe o caminho para a sua empresa e, se fizer sentido, uma proposta com escopo e prazo.</p>"
         f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_setor">Fale conosco no WhatsApp</a>{aula}</section>'
@@ -674,8 +645,19 @@ def top_item(n):
         f'<p class="meta">{tag(n)} <span>Índice {str(n["indice"]).replace(".", ",")}</span> · '
         f'<span>{br(n["ativos"])} estabelecimentos ativos</span> · <span>{pct(n["p_simples"])} das empresas no Simples (inclui MEI)</span></p>'
         f'<div class="bar" aria-hidden="true"><i style="width:{n["indice"]:.0f}%"></i></div>'
-        f'<p>{esc(n["muda"])}</p><p><a href="{n["url"]}">O que muda e o que fazer em {esc(n["nome"].lower())} →</a></p></li>'
+        f'<p>{esc(n["muda"])}</p><p><a href="{n["url"]}">O que muda e o que fazer em {esc(low(n["nome"]))} →</a></p></li>'
     )
+
+
+CSV_PUB = "indice-soleo-100-setores.csv"
+
+
+def ix(n):
+    return str(n["indice"]).replace(".", ",")
+
+
+def ncat(c):
+    return sum(1 for n in RANK if CAT.get(n["regime"], "cheia") == c)
 
 
 def page_hub():
@@ -687,7 +669,7 @@ def page_hub():
         (
             "Quais são os negócios mais afetados pela Reforma Tributária?",
             "Pelo Índice Soléo de impacto, os dez primeiros são "
-            + ", ".join(n["nome"].lower() for n in RANK[:10])
+            + ", ".join(low(n["nome"]) for n in RANK[:10])
             + ". A lista completa, com os 100, está nesta página.",
         ),
         (
@@ -718,7 +700,7 @@ def page_hub():
                 "name": "Os 100 negócios mais afetados pela Reforma Tributária",
                 "description": desc,
                 "inLanguage": "pt-BR",
-                "dateModified": r5.HOJE,
+                "dateModified": REV,
                 "image": OG,
                 "author": [{"@id": a["@id"]} for a in AUTHORS_LD],
                 "publisher": {"@id": f"{SITE}/#org"},
@@ -736,6 +718,8 @@ def page_hub():
                 "creator": {"@id": f"{SITE}/#org"},
                 "license": "https://creativecommons.org/licenses/by/4.0/",
                 "isBasedOn": "https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj",
+                "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{HUB_URL}{CSV_PUB}"},
+                "dateModified": REV,
                 "temporalCoverage": "2026-12",
                 "spatialCoverage": "BR",
                 "url": url,
@@ -765,9 +749,12 @@ def page_hub():
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › Reforma Tributária por setor</nav>'
         "<h1>Os 100 negócios mais afetados pela Reforma Tributária</h1>"
-        f'<p class="lead">A troca de PIS, Cofins, ICMS, ISS e IPI por CBS, IBS e Imposto Seletivo não atinge todos do mesmo jeito. '
-        f"Cruzamos o tratamento de cada setor na LC 214/2025 com {br(tot)} estabelecimentos ativos da base da Receita Federal ({RELEASE}) "
-        f"e ordenamos os 100 negócios em que a mudança pesa mais. Os mais afetados são {esc(RANK[0]['nome'].lower())}, {esc(RANK[1]['nome'].lower())} e {esc(RANK[2]['nome'].lower())}.</p>"
+        f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {REV_BR}</p>'
+        f'<p class="lead">Os negócios mais afetados pela Reforma Tributária são {esc(low(RANK[0]["nome"]))} (índice {ix(RANK[0])} de 100), {esc(low(RANK[1]["nome"]))} ({ix(RANK[1])}) e {esc(low(RANK[2]["nome"]))} ({ix(RANK[2])}). '
+        f"O ranking cruza o tratamento de cada setor na LC 214/2025 com {br(tot)} estabelecimentos ativos da base CNPJ da Receita Federal, de {RELEASE}.</p>"
+        f"<p>Depois deles vêm {', '.join(esc(low(n['nome'])) + ' (' + ix(n) + ')' for n in RANK[3:9])} e {esc(low(RANK[9]['nome']))} ({ix(RANK[9])}). "
+        f"Dos 100, {ncat('cheia')} pagam a alíquota padrão, {ncat('esp')} têm regime específico, {ncat('red')} têm redução de alíquota e {ncat('zero')} vendem itens com alíquota zero. "
+        f'<a href="#metodo">Método</a> · <a href="{HUB_URL}{CSV_PUB}" download>Baixar a tabela em CSV</a> · <a href="#citar">Como citar</a></p>'
         f'<ul class="grp" aria-label="Grupos de setores">{chips}</ul>'
         '<h2>Top 10 em detalhe</h2><ol class="top10">'
         + "".join(top_item(n) for n in RANK[:10])
@@ -798,7 +785,10 @@ def page_hub():
         'Para a conta da sua empresa, use o <a href="'
         + SITE
         + '/simulador-cbs-ibs/">simulador</a> ou fale conosco.</p>'
-        '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Mande o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
+        '<h2 id="citar">Como citar e reutilizar</h2>'
+        f"<p>A tabela é livre para uso com crédito (licença CC BY 4.0). Citação sugerida: <b>Soléo Consultoria Empresarial. Índice Soléo de impacto da Reforma Tributária: 100 setores. Dezembro de 2026. {HUB_URL}</b></p>"
+        f'<p><a href="{HUB_URL}{CSV_PUB}" download>Baixar os 100 setores em CSV</a>, com posição, tratamento, CNAEs, estabelecimentos ativos, Simples, MEI e as quatro notas. Fonte primária: <a href="https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj" rel="noopener" target="_blank">base CNPJ aberta da Receita Federal</a>.</p>'
+        + '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Mande o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
         f'<a class="btn" href="{wa("Olá, Soléo! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/servicos/">Ver serviços →</a></section>'
         + r5.faq_html(faq)
@@ -859,8 +849,8 @@ def patch_home_section():
     css = (
         '<style id="r6-home">.r6home{background:#fbf7ec;border-top:1px solid #ead7a6;border-bottom:1px solid #ead7a6;padding:34px 0}'
         ".r6home ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:16px 0}"
-        ".r6home li a{display:block;background:#fff;border:1px solid #ead7a6;border-radius:6px;padding:12px 14px;color:#0a1838;text-decoration:none;font-weight:600}"
-        ".r6home li b{color:#b3122d;margin-right:4px}.r6home .more{font-weight:700}</style>"
+        ".r6home li a{display:block;background:#fff;border:1px solid #ead7a6;border-radius:6px;padding:12px 14px;color:#0b1d40;text-decoration:none;font-weight:600}"
+        ".r6home li b{color:#86662c;margin-right:4px}.r6home .more{font-weight:700}</style>"
     )
     h = re.sub(r'<style id="r6-home">.*?</style>', "", h, flags=re.S)
     h = h.replace("</head>", css + "</head>", 1)
@@ -919,7 +909,7 @@ def patch_sitemap():
     img_ns = "image:image" in s
     blocos = []
     for loc, pr in [(HUB_URL, "0.9")] + [(n["url"], "0.7") for n in RANK]:
-        b = f"<url><loc>{loc}</loc><lastmod>{r5.HOJE}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority>"
+        b = f"<url><loc>{loc}</loc><lastmod>{REV}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority>"
         if img_ns:
             b += f"<image:image><image:loc>{OG}</image:loc></image:image>"
         blocos.append(b + "</url>\n")
@@ -1036,6 +1026,8 @@ if __name__ == "__main__":
     for n in RANK:
         write(f"{HUB}/{n['slug']}/index.html", page_nicho(n))
     write(f"{HUB}/index.html", page_hub())
+    # cópia pública da tabela, com BOM para abrir com acentos no Excel
+    (ROOT / HUB / CSV_PUB).write_text("\ufeff" + (ROOT / "_dados/nichos_ranking.csv").read_text(encoding="utf-8"), encoding="utf-8")
     patch_nav()
     patch_home_section()
     patch_autores()

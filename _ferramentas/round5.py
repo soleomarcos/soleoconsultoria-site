@@ -132,15 +132,15 @@ EXTRA_CSS = """<style id="r5">
 .pk article h2,.pk article h3{margin:0 0 6px;font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:23px;line-height:1.3}
 .pk .who{font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
 .pk ul{padding-left:20px;margin:10px 0 14px}.pk .btn{margin-top:4px}
-.pk article.hl{border-top-color:#0f5e5a}.pk article.hl .who{color:#0f5e5a}
+.pk article.hl{border-top-color:#132a55}.pk article.hl .who{color:#132a55}
 .ev{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px;margin:18px 0;display:grid;grid-template-columns:110px 1fr;gap:20px}
 .ev .dt{background:var(--navy);color:#fff;border-radius:6px;text-align:center;padding:14px 6px;align-self:start}
 .ev .dt b{display:block;font-size:38px;line-height:1;font-family:"Playfair Display",Georgia,serif}.ev .dt span{display:block;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#f4ead6}
 .ev h3{margin:0 0 4px;font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:23px;line-height:1.3}
-.ev .serie{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0f5e5a;margin:0 0 6px}
+.ev .serie{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#132a55;margin:0 0 6px}
 .ev .quando{font-weight:600;margin:4px 0}.ev ul{padding-left:20px;margin:8px 0 14px}
 .ev.past{border-style:dashed}.ev.past .dt{background:#4b5563}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#dcf1ec;color:#0f3b3d;margin-left:6px;vertical-align:middle}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#e6ecf7;color:#0b1d40;margin-left:6px;vertical-align:middle}
 @media(max-width:560px){.ev{grid-template-columns:1fr}.ev .dt{display:flex;gap:10px;align-items:baseline;justify-content:center}.ev .dt b{font-size:28px}}
 </style>"""
 
@@ -172,6 +172,7 @@ ORG = {
     "name": "Soléo Consultoria Empresarial",
     "url": f"{SITE}/",
     "logo": {"@type": "ImageObject", "url": f"{SITE}/brasao.png"},
+    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/"],
 }
 
 
@@ -329,10 +330,10 @@ def ev_html(a, passada=False):
 # Temas propostos para as próximas aulas, escolhidos pela base _dados/temas.csv
 # (volume de busca, CPC, dificuldade e prazo legal). Ver _dados/temas_build.py.
 TEMAS_PROPOSTOS = [
-    ("Simples Nacional: a decisão de 1 a 31 de março de 2027", "Buscas com intenção de agir (\"opção pelo Simples Nacional 2027\", \"tabela 2027\") e o prazo mais próximo do calendário.", "Simples Nacional 2027"),
-    ("Planejamento tributário para 2027 com IBS e CBS", "3.600 buscas por mês. Já temos um guia com as oito decisões para revisar antes de março; a aula mostra a conta com números de empresa.", "Planejamento tributário 2027"),
-    ("Nota fiscal com IBS e CBS: CST e cClassTrib na prática", "Tema de baixa concorrência e muita dúvida operacional de fiscal e contabilidade.", "Nota fiscal, CST e cClassTrib"),
-    ("Split payment e capital de giro", "O tema mais buscado da reforma, com mais de 60 mil buscas por mês.", "Split payment e caixa"),
+    ("Simples Nacional: a decisão de 1 a 31 de março de 2027", "Ficar no DAS ou recolher CBS e IBS por fora no segundo semestre: a conta para cada perfil de cliente, com o prazo mais próximo do calendário.", "Simples Nacional 2027"),
+    ("Planejamento tributário para 2027 com IBS e CBS", "Regime, preço, contratos, pró-labore e dividendos. Já temos um guia com as oito decisões para revisar antes de março; a aula mostra a conta com números de empresa.", "Planejamento tributário 2027"),
+    ("Nota fiscal com IBS e CBS: CST e cClassTrib na prática", "Como escolher os códigos dos itens que mais faturam e evitar nota rejeitada ou cliente sem crédito. Para fiscal e contabilidade.", "Nota fiscal, CST e cClassTrib"),
+    ("Split payment e capital de giro", "Quanto dinheiro deixa de passar pelo caixa quando o imposto sai no pagamento, e como ajustar prazos antes disso.", "Split payment e caixa"),
 ]
 
 
@@ -508,7 +509,7 @@ PACOTES = [
         "id": "contadores",
         "who": "Escritórios contábeis",
         "nome": "Retaguarda técnica para escritórios contábeis",
-        "desc": "Acompanhamento mensal para o escritório responder aos clientes sobre a reforma com segurança. O cliente é seu: eu trabalho por trás ou junto com você, quando você chamar.",
+        "desc": "Acompanhamento mensal para o escritório responder aos clientes sobre a reforma com segurança. O cliente é seu: trabalhamos por trás ou junto com você, quando você chamar.",
         "itens": [
             "Canal direto para dúvidas, com prazo de resposta",
             "Nota técnica escrita por caso",
@@ -700,7 +701,7 @@ def page_imoveis():
     url = IMOVEIS_URL
     title = "Reforma tributária no aluguel e na venda de imóveis em 2027"
     h1 = "Reforma tributária no aluguel, na venda e na construção de imóveis: o que muda em 2027"
-    desc = "CBS de 10,5% em 2027, redutor de 50% na venda e de 70% no aluguel, regras para pessoa física, contratos antigos e o prazo do Simples. Veja o guia e as decisões até 31/03."
+    desc = "CBS e IBS no aluguel e na venda de imóveis em 2027: redutores de 70% e 50%, regras para pessoa física, contratos antigos e o prazo do Simples em março."
     faq = [
         (
             "Quanto será o imposto sobre aluguel em 2027?",
@@ -772,7 +773,7 @@ def page_imoveis():
             "Chave de casa sobre planta de imóvel com percentuais de redutor",
         )
         + '<p class="lead">Em 1º de março de 2027, a CBS substitui o PIS e a Cofins, com alíquota de referência de 10,5% fixada pelo Senado em 9 de dezembro de 2026. O setor imobiliário tem regras próprias: redutor de 50% na venda, construção, incorporação, administração e corretagem, e de 70% no aluguel. A partir dessa data, a carga aproximada fica em torno de 5,25% na venda e de 3,15% no aluguel, antes dos redutores social e de ajuste. Várias decisões têm prazo até 31 de março.</p>'
-        '<div class="aviso-data" role="note" style="border-left:4px solid #b3122d;background:#fbf7ec;padding:16px 20px;margin:0 0 26px;border-radius:6px"><p style="margin:0"><b>Atualização de 22/12/2026.</b> A cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo passaram de 1º de janeiro para <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071). O adiamento está em vigor até o julgamento do plenário do STF, ainda sem data marcada. Até o fim de fevereiro continuam o PIS e a Cofins. A NF-e de venda de imóveis (1º/3) e a opção do Simples (1º a 31/3) não mudaram. <a href="https://www.soleoconsultoria.com.br/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/">Veja o que muda em janeiro e fevereiro</a>.</p></div>'
+        '<div class="aviso-data" role="note" style="border-left:4px solid #c89f54;background:#fbf7ec;padding:16px 20px;margin:0 0 26px;border-radius:6px"><p style="margin:0"><b>Atualização de 22/12/2026.</b> A cobrança da CBS, as novas alíquotas do IBS e o Imposto Seletivo passaram de 1º de janeiro para <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026 (ADIs 8.053 e 8.071). O adiamento está em vigor até o julgamento do plenário do STF, ainda sem data marcada. Até o fim de fevereiro continuam o PIS e a Cofins. A NF-e de venda de imóveis (1º/3) e a opção do Simples (1º a 31/3) não mudaram. <a href="https://www.soleoconsultoria.com.br/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/">Veja o que muda em janeiro e fevereiro</a>.</p></div>'
         "<h2>As alíquotas do setor imobiliário em 2027</h2>"
         "<p>A partir de 1º de março de 2027, a CBS é cobrada pela alíquota de referência menos 0,1 ponto percentual (10,4%), e o IBS fica em 0,1% como teste. Sobre essa soma (10,5%), o setor imobiliário aplica os redutores do art. 261 da LC 214/2025.</p>"
         "<table><thead><tr><th>Operação</th><th>Redutor</th><th>Carga aproximada em 2027*</th></tr></thead><tbody>"
@@ -890,8 +891,8 @@ def patch_home():
         )
         h = h.replace('<main id="inicio">', bar + '<main id="inicio">', 1)
     css = (
-        '<style id="r5-home">.r5bar{background:#0f5e5a;text-align:center;font-size:15px;line-height:1.4}'
-        ".r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e6f4f1}"
+        '<style id="r5-home">.r5bar{background:#132a55;text-align:center;font-size:15px;line-height:1.4}'
+        ".r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e6ecf7}"
         ".r5bar u{color:#fff;font-weight:700;margin-left:6px}"
         ".fmt .more{display:inline-block;margin-top:8px;padding:10px 0;font-weight:700;color:var(--gold-deep,#86662c)}</style>"
     )
@@ -1070,10 +1071,10 @@ def page_pacote():
 .pb legend{font-family:"Playfair Display",Georgia,serif;font-size:21px;color:var(--navy);padding:0 6px}
 .pb .ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
 .op{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:6px;padding:12px;cursor:pointer;min-height:44px}
-.op:has(input:checked){border-color:#0f5e5a;background:#eef7f5}
-.op input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#0f5e5a}
+.op:has(input:checked){border-color:#132a55;background:#fbf7ec}
+.op input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#132a55}
 .op b{display:block;color:var(--navy);line-height:1.35}.op small{display:block;font-size:14px;color:var(--muted);line-height:1.45}
-.op small.bd{color:#0f5e5a;font-weight:700;font-size:13px}
+.op small.bd{color:#132a55;font-weight:700;font-size:13px}
 .pb select{font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:6px;background:#fff;min-height:44px;width:100%;max-width:360px}
 .pb .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
 .pb .row label{font-weight:600;font-size:15px;display:grid;gap:6px}

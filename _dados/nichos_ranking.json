@@ -231,29 +231,6 @@
  },
  {
   "pos": 11,
-  "slug": "distribuidoras-de-bebidas",
-  "nome": "Distribuidoras de bebidas",
-  "grupo": "alimentacao",
-  "regime": "seletivo",
-  "ativos": 305707,
-  "matrizes": 299143,
-  "p_simples": 0.8520506914753145,
-  "p_mei": 0.6690412277740078,
-  "novos_3a": 137169,
-  "top_uf": [
-   "SP",
-   "MG",
-   "RJ"
-  ],
-  "carga": 9,
-  "exp": 4.549267741514927,
-  "cx": 9,
-  "porte": 9.098934601499039,
-  "indice": 81.3,
-  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/distribuidoras-de-bebidas/"
- },
- {
-  "pos": 12,
   "slug": "obras-de-infraestrutura",
   "nome": "Obras de infraestrutura",
   "grupo": "imoveis",
@@ -276,7 +253,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/obras-de-infraestrutura/"
  },
  {
-  "pos": 13,
+  "pos": 12,
   "slug": "consultoria-empresarial",
   "nome": "Consultorias de gestão",
   "grupo": "profissoes",
@@ -299,7 +276,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/consultoria-empresarial/"
  },
  {
-  "pos": 14,
+  "pos": 13,
   "slug": "consultoria-em-ti",
   "nome": "Consultoria e suporte em TI",
   "grupo": "tecnologia",
@@ -322,7 +299,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/consultoria-em-ti/"
  },
  {
-  "pos": 15,
+  "pos": 14,
   "slug": "industria-automotiva",
   "nome": "Indústria automotiva e de autopeças",
   "grupo": "industria",
@@ -345,30 +322,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-automotiva/"
  },
  {
-  "pos": 16,
-  "slug": "mineracao",
-  "nome": "Mineração e extração",
-  "grupo": "industria",
-  "regime": "seletivo",
-  "ativos": 16495,
-  "matrizes": 11845,
-  "p_simples": 0.5150696496411988,
-  "p_mei": 0.0,
-  "novos_3a": 2428,
-  "top_uf": [
-   "MG",
-   "SP",
-   "BA"
-  ],
-  "carga": 7,
-  "exp": 9.742465175179401,
-  "cx": 9,
-  "porte": 6.995674856606467,
-  "indice": 79.5,
-  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/mineracao/"
- },
- {
-  "pos": 17,
+  "pos": 15,
   "slug": "escritorios-de-advocacia",
   "nome": "Escritórios de advocacia",
   "grupo": "profissoes",
@@ -391,7 +345,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/escritorios-de-advocacia/"
  },
  {
-  "pos": 18,
+  "pos": 16,
   "slug": "representantes-comerciais",
   "nome": "Representantes comerciais",
   "grupo": "profissoes",
@@ -414,7 +368,30 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/representantes-comerciais/"
  },
  {
-  "pos": 19,
+  "pos": 17,
+  "slug": "fornecimento-de-refeicoes",
+  "nome": "Cozinhas industriais e fornecimento de refeições",
+  "grupo": "alimentacao",
+  "regime": "geral",
+  "ativos": 461293,
+  "matrizes": 446641,
+  "p_simples": 0.8891010901372691,
+  "p_mei": 0.8036499112262421,
+  "novos_3a": 241151,
+  "top_uf": [
+   "SP",
+   "RJ",
+   "MG"
+  ],
+  "carga": 9,
+  "exp": 3.8846313929979557,
+  "cx": 8,
+  "porte": 9.395311923921604,
+  "indice": 78.6,
+  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/fornecimento-de-refeicoes/"
+ },
+ {
+  "pos": 18,
   "slug": "call-center",
   "nome": "Call center e teleatendimento",
   "grupo": "servicos",
@@ -437,7 +414,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/call-center/"
  },
  {
-  "pos": 20,
+  "pos": 19,
   "slug": "engenharia",
   "nome": "Escritórios de engenharia",
   "grupo": "profissoes",
@@ -460,7 +437,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/engenharia/"
  },
  {
-  "pos": 21,
+  "pos": 20,
   "slug": "escritorios-de-contabilidade",
   "nome": "Escritórios de contabilidade",
   "grupo": "profissoes",
@@ -481,6 +458,29 @@
   "porte": 8.395428994049587,
   "indice": 78.0,
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/escritorios-de-contabilidade/"
+ },
+ {
+  "pos": 21,
+  "slug": "distribuidoras-de-bebidas",
+  "nome": "Distribuidoras de bebidas",
+  "grupo": "alimentacao",
+  "regime": "seletivo",
+  "ativos": 305707,
+  "matrizes": 299143,
+  "p_simples": 0.8520506914753145,
+  "p_mei": 0.6690412277740078,
+  "novos_3a": 137169,
+  "top_uf": [
+   "SP",
+   "MG",
+   "RJ"
+  ],
+  "carga": 8,
+  "exp": 4.549267741514927,
+  "cx": 9,
+  "porte": 9.098934601499039,
+  "indice": 77.3,
+  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/distribuidoras-de-bebidas/"
  },
  {
   "pos": 22,
@@ -645,6 +645,29 @@
  },
  {
   "pos": 29,
+  "slug": "mineracao",
+  "nome": "Mineração e extração",
+  "grupo": "industria",
+  "regime": "geral",
+  "ativos": 16495,
+  "matrizes": 11845,
+  "p_simples": 0.5150696496411988,
+  "p_mei": 0.0,
+  "novos_3a": 2428,
+  "top_uf": [
+   "MG",
+   "SP",
+   "BA"
+  ],
+  "carga": 6,
+  "exp": 9.742465175179401,
+  "cx": 9,
+  "porte": 6.995674856606467,
+  "indice": 75.5,
+  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/mineracao/"
+ },
+ {
+  "pos": 30,
   "slug": "factoring-e-securitizadoras",
   "nome": "Factorings e securitizadoras",
   "grupo": "financeiro",
@@ -667,7 +690,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/factoring-e-securitizadoras/"
  },
  {
-  "pos": 30,
+  "pos": 31,
   "slug": "industria-quimica-e-cosmeticos",
   "nome": "Indústria química e de cosméticos",
   "grupo": "industria",
@@ -690,11 +713,11 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-quimica-e-cosmeticos/"
  },
  {
-  "pos": 31,
+  "pos": 32,
   "slug": "comercio-de-veiculos-usados",
   "nome": "Revendas de veículos usados",
   "grupo": "comercio",
-  "regime": "seletivo",
+  "regime": "geral",
   "ativos": 55924,
   "matrizes": 53276,
   "p_simples": 0.2804827689766499,
@@ -713,7 +736,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/comercio-de-veiculos-usados/"
  },
  {
-  "pos": 32,
+  "pos": 33,
   "slug": "planos-de-saude",
   "nome": "Operadoras de planos de saúde",
   "grupo": "financeiro",
@@ -736,7 +759,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/planos-de-saude/"
  },
  {
-  "pos": 33,
+  "pos": 34,
   "slug": "transporte-de-cargas",
   "nome": "Transportadoras de cargas",
   "grupo": "transporte",
@@ -759,7 +782,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/transporte-de-cargas/"
  },
  {
-  "pos": 34,
+  "pos": 35,
   "slug": "cursos-livres-e-treinamentos",
   "nome": "Cursos livres, treinamentos e cursos online",
   "grupo": "educacao",
@@ -782,7 +805,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cursos-livres-e-treinamentos/"
  },
  {
-  "pos": 35,
+  "pos": 36,
   "slug": "hospitais",
   "nome": "Hospitais",
   "grupo": "saude",
@@ -805,7 +828,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/hospitais/"
  },
  {
-  "pos": 36,
+  "pos": 37,
   "slug": "cooperativas-agro",
   "nome": "Cooperativas e cerealistas",
   "grupo": "agro",
@@ -828,7 +851,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/cooperativas-agro/"
  },
  {
-  "pos": 37,
+  "pos": 38,
   "slug": "atacado-em-geral",
   "nome": "Atacadistas e distribuidores em geral",
   "grupo": "comercio",
@@ -851,7 +874,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/atacado-em-geral/"
  },
  {
-  "pos": 38,
+  "pos": 39,
   "slug": "correspondentes-e-fintechs",
   "nome": "Correspondentes bancários e instituições de pagamento",
   "grupo": "financeiro",
@@ -874,7 +897,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/correspondentes-e-fintechs/"
  },
  {
-  "pos": 39,
+  "pos": 40,
   "slug": "coworking-e-escritorios",
   "nome": "Coworking e escritórios compartilhados",
   "grupo": "servicos",
@@ -897,7 +920,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/coworking-e-escritorios/"
  },
  {
-  "pos": 40,
+  "pos": 41,
   "slug": "supermercados",
   "nome": "Supermercados e hipermercados",
   "grupo": "alimentacao",
@@ -920,7 +943,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/supermercados/"
  },
  {
-  "pos": 41,
+  "pos": 42,
   "slug": "atacado-de-alimentos",
   "nome": "Atacadistas e distribuidores de alimentos",
   "grupo": "alimentacao",
@@ -943,7 +966,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/atacado-de-alimentos/"
  },
  {
-  "pos": 42,
+  "pos": 43,
   "slug": "energia-eletrica-e-gas",
   "nome": "Geração e comercialização de energia",
   "grupo": "industria",
@@ -966,7 +989,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/energia-eletrica-e-gas/"
  },
  {
-  "pos": 43,
+  "pos": 44,
   "slug": "imobiliarias-e-corretores",
   "nome": "Imobiliárias e corretores",
   "grupo": "imoveis",
@@ -989,7 +1012,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/imobiliarias-e-corretores/"
  },
  {
-  "pos": 44,
+  "pos": 45,
   "slug": "traducao-e-servicos-administrativos",
   "nome": "Serviços administrativos, tradução e apoio",
   "grupo": "servicos",
@@ -1012,7 +1035,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/traducao-e-servicos-administrativos/"
  },
  {
-  "pos": 45,
+  "pos": 46,
   "slug": "postos-de-combustiveis",
   "nome": "Postos de combustíveis",
   "grupo": "comercio",
@@ -1035,7 +1058,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/postos-de-combustiveis/"
  },
  {
-  "pos": 46,
+  "pos": 47,
   "slug": "locadoras-de-veiculos",
   "nome": "Locadoras de veículos",
   "grupo": "transporte",
@@ -1058,7 +1081,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/locadoras-de-veiculos/"
  },
  {
-  "pos": 47,
+  "pos": 48,
   "slug": "arquitetura",
   "nome": "Escritórios de arquitetura",
   "grupo": "profissoes",
@@ -1079,29 +1102,6 @@
   "porte": 7.732812850310723,
   "indice": 70.8,
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/arquitetura/"
- },
- {
-  "pos": 48,
-  "slug": "fornecimento-de-refeicoes",
-  "nome": "Cozinhas industriais e fornecimento de refeições",
-  "grupo": "alimentacao",
-  "regime": "red40",
-  "ativos": 461293,
-  "matrizes": 446641,
-  "p_simples": 0.8891010901372691,
-  "p_mei": 0.8036499112262421,
-  "novos_3a": 241151,
-  "top_uf": [
-   "SP",
-   "RJ",
-   "MG"
-  ],
-  "carga": 7,
-  "exp": 3.8846313929979557,
-  "cx": 8,
-  "porte": 9.395311923921604,
-  "indice": 70.6,
-  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/fornecimento-de-refeicoes/"
  },
  {
   "pos": 49,
@@ -1200,7 +1200,7 @@
   "slug": "concessionarias-de-veiculos",
   "nome": "Concessionárias e revendas de veículos",
   "grupo": "comercio",
-  "regime": "seletivo",
+  "regime": "geral",
   "ativos": 106657,
   "matrizes": 95128,
   "p_simples": 0.7598393743167101,
@@ -2048,29 +2048,6 @@
  },
  {
   "pos": 90,
-  "slug": "academias",
-  "nome": "Academias e estúdios de atividade física",
-  "grupo": "saude",
-  "regime": "geral",
-  "ativos": 85990,
-  "matrizes": 80707,
-  "p_simples": 0.8294076102444645,
-  "p_mei": 0.0,
-  "novos_3a": 31653,
-  "top_uf": [
-   "SP",
-   "MG",
-   "RJ"
-  ],
-  "carga": 8,
-  "exp": 2.120627702677587,
-  "cx": 5,
-  "porte": 8.185181324539357,
-  "indice": 62.6,
-  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/academias/"
- },
- {
-  "pos": 91,
   "slug": "lanchonetes",
   "nome": "Lanchonetes, cafés e sorveterias",
   "grupo": "alimentacao",
@@ -2093,7 +2070,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/lanchonetes/"
  },
  {
-  "pos": 92,
+  "pos": 91,
   "slug": "aquicultura-e-pesca",
   "nome": "Pesca e aquicultura",
   "grupo": "agro",
@@ -2116,7 +2093,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/aquicultura-e-pesca/"
  },
  {
-  "pos": 93,
+  "pos": 92,
   "slug": "eletroeletronicos",
   "nome": "Lojas de eletrodomésticos e eletrônicos",
   "grupo": "comercio",
@@ -2139,7 +2116,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/eletroeletronicos/"
  },
  {
-  "pos": 94,
+  "pos": 93,
   "slug": "farmacias",
   "nome": "Farmácias e drogarias",
   "grupo": "saude",
@@ -2162,7 +2139,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/farmacias/"
  },
  {
-  "pos": 95,
+  "pos": 94,
   "slug": "industria-de-plasticos",
   "nome": "Indústria de plásticos e embalagens",
   "grupo": "industria",
@@ -2185,7 +2162,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-plasticos/"
  },
  {
-  "pos": 96,
+  "pos": 95,
   "slug": "autoescolas",
   "nome": "Autoescolas",
   "grupo": "educacao",
@@ -2208,7 +2185,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/autoescolas/"
  },
  {
-  "pos": 97,
+  "pos": 96,
   "slug": "laticinios",
   "nome": "Laticínios",
   "grupo": "industria",
@@ -2231,7 +2208,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/laticinios/"
  },
  {
-  "pos": 98,
+  "pos": 97,
   "slug": "industria-de-calcados",
   "nome": "Indústria de calçados",
   "grupo": "industria",
@@ -2254,7 +2231,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-calcados/"
  },
  {
-  "pos": 99,
+  "pos": 98,
   "slug": "educacao-infantil",
   "nome": "Creches e educação infantil",
   "grupo": "educacao",
@@ -2277,7 +2254,7 @@
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/educacao-infantil/"
  },
  {
-  "pos": 100,
+  "pos": 99,
   "slug": "estacionamentos",
   "nome": "Estacionamentos",
   "grupo": "pessoais",
@@ -2298,5 +2275,28 @@
   "porte": 7.552355339703021,
   "indice": 61.2,
   "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/estacionamentos/"
+ },
+ {
+  "pos": 100,
+  "slug": "academias",
+  "nome": "Academias e estúdios de atividade física",
+  "grupo": "saude",
+  "regime": "red30",
+  "ativos": 85990,
+  "matrizes": 80707,
+  "p_simples": 0.8294076102444645,
+  "p_mei": 0.0,
+  "novos_3a": 31653,
+  "top_uf": [
+   "SP",
+   "MG",
+   "RJ"
+  ],
+  "carga": 7,
+  "exp": 2.120627702677587,
+  "cx": 5,
+  "porte": 8.185181324539357,
+  "indice": 58.6,
+  "url": "https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/academias/"
  }
 ]

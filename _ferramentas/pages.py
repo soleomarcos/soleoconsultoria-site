@@ -114,7 +114,7 @@ footer a{display:inline-block;padding:10px 2px}
 .card.ci .desc{font-size:15px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card.ci .rtime{margin-top:auto;font-size:14px;font-weight:700;color:var(--gold-deep)}
 .card .chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
-.card .chip.preco{background:#dcf1ec;color:#0f3b3d}.card .chip.contratos{background:#f6e1e8;color:#6b2740}.card .chip.credito{background:#dff1e6;color:#1d5e40}.card .chip.consult{background:#ebe8fb;color:#3d3480}.card .chip.tool{background:#f4ead6;color:#6b5122}
+.card .chip.preco{background:#e6ecf7;color:#0b1d40}.card .chip.contratos{background:#e6ecf7;color:#0b1d40}.card .chip.credito{background:#e6f4ec;color:#15693a}.card .chip.consult{background:#e6ecf7;color:#0b1d40}.card .chip.tool{background:#f4ead6;color:#6b5122}
 main.idx{max-width:1140px}
 body:has(main.idx) header.top .in{max-width:1100px}
 .idx .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
@@ -140,7 +140,7 @@ HOME_CSS = """
 .gcards b{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:21px;line-height:1.28;color:var(--navy)}
 .gcards .rtime{margin-top:auto;font-size:14px;font-weight:700;color:var(--gold-deep)}
 .gcards .chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
-.gcards .chip.preco{background:#dcf1ec;color:#0f3b3d}.gcards .chip.contratos{background:#f6e1e8;color:#6b2740}.gcards .chip.credito{background:#dff1e6;color:#1d5e40}.gcards .chip.consult{background:#ebe8fb;color:#3d3480}.gcards .chip.tool{background:#f4ead6;color:#6b5122}
+.gcards .chip.preco{background:#e6ecf7;color:#0b1d40}.gcards .chip.contratos{background:#e6ecf7;color:#0b1d40}.gcards .chip.credito{background:#e6f4ec;color:#15693a}.gcards .chip.consult{background:#e6ecf7;color:#0b1d40}.gcards .chip.tool{background:#f4ead6;color:#6b5122}
 .gcards li:first-child{grid-column:span 2}
 .gcards li:first-child a{flex-direction:row}
 .gcards li:first-child img{width:56%;flex:none}

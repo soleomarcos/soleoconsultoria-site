@@ -31,15 +31,15 @@ NICHOS = {n["slug"]: n for n in json.load(open(ROOT / "_dados/nichos_ranking.jso
 CSS7 = """<style id="r7">
 .tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0 24px}
 .tri div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:6px;padding:16px 18px}
-.tri div:nth-child(2){border-top-color:#0f5e5a}.tri div:nth-child(3){border-top-color:#b3122d}
+.tri div:nth-child(2){border-top-color:#132a55}.tri div:nth-child(3){border-top-color:#c89f54}
 .tri h3{margin:0 0 6px;font-size:19px;color:var(--navy)}.tri ul{padding-left:18px;margin:6px 0}.tri li{margin:5px 0}
 .kpis small{display:block;font-size:12px;color:#4b5563;margin-top:6px}.kpis small a{color:#4b5563}
 .ent{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
 .ent div{background:#fbf7ec;border:1px solid #ead7a6;border-radius:6px;padding:14px 16px}.ent b{display:block;color:var(--navy);margin-bottom:4px}
 .ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:18px 0;padding:0;list-style:none}
-.ag li{background:#fff;border:1px solid var(--line);border-top:4px solid #d9a21b;border-radius:6px;padding:18px 20px}
+.ag li{background:#fff;border:1px solid var(--line);border-top:4px solid #c89f54;border-radius:6px;padding:18px 20px}
 .ag h3{margin:0 0 6px;font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.3}.ag h3 a{color:var(--navy);text-decoration:none}
-.ag .meta{font-size:14px;color:#4b5563;margin:0 0 8px}.ag .dado{font-weight:600;color:#0a1838}
+.ag .meta{font-size:14px;color:#4b5563;margin:0 0 8px}.ag .dado{font-weight:600;color:#0b1d40}
 .fontes{font-size:14px;color:#4b5563}.fontes a{color:#4b5563}
 </style>"""
 
@@ -78,7 +78,7 @@ def page_area(a):
         "@graph": [
             {
                 "@type": "WebPage", "@id": url, "url": url, "name": a["h1"], "description": a["desc"],
-                "inLanguage": "pt-BR", "dateModified": r5.HOJE,
+                "inLanguage": "pt-BR", "dateModified": r6.REV,
                 "author": [{"@id": x["@id"]} for x in r6.AUTHORS_LD], "publisher": {"@id": f"{SITE}/#org"},
                 "isPartOf": {"@type": "CollectionPage", "@id": HUB_URL},
             },
@@ -113,6 +113,7 @@ def page_area(a):
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › <a href="{HUB_URL}">Áreas de atuação</a> › {esc(nm)}</nav>'
         f'<article><p><span class="reg">Área de atuação · {a["pos"]}ª prioridade</span></p><h1>{esc(a["h1"])}</h1>'
+        f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {r6.REV_BR}</p>'
         f'<p class="lead">{esc(a["lead"])}</p>' + kpis(a)
         + "<h2>O cenário</h2>" + "".join(f"<p>{esc(p)}</p>" for p in a["contexto"])
         + "<h2>Sinais de que é hora de agir</h2><ul>" + "".join(f"<li>{esc(s)}</li>" for s in a["sinais"]) + "</ul>"
@@ -121,7 +122,7 @@ def page_area(a):
         + tri + r5.ad("2386684593")
         + '<section class="ofr"><h2>O que entregamos</h2><div class="ent">'
         + "".join(f"<div><b>{esc(e)}</b>{esc(d)}</div>" for e, d in a["entregas"]) + "</div></section>"
-        + f'<section class="cta6"><h2>Quer saber por onde começar em {esc(a["curto"].lower())}?</h2><p>Conte o seu caso em uma triagem rápida pelo WhatsApp. '
+        + f'<section class="cta6"><h2>Quer saber por onde começar em {esc(a["curto"] if a["slug"] == "lgpd-e-compliance" else a["curto"].lower())}?</h2><p>Conte o seu caso em uma triagem rápida pelo WhatsApp. '
         "Você recebe o caminho para a sua empresa e, se fizer sentido, uma proposta com escopo e prazo.</p>"
         f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_area">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/monte-seu-pacote/">Ou monte o seu pacote →</a></section>'
@@ -167,7 +168,7 @@ def page_hub():
         "@graph": [
             {
                 "@type": "CollectionPage", "@id": url, "url": url, "name": "Áreas de atuação da Soléo Consultoria Empresarial",
-                "description": desc, "inLanguage": "pt-BR", "dateModified": r5.HOJE, "publisher": {"@id": f"{SITE}/#org"},
+                "description": desc, "inLanguage": "pt-BR", "dateModified": r6.REV, "publisher": {"@id": f"{SITE}/#org"},
                 "mainEntity": {"@type": "ItemList", "numberOfItems": len(ORD), "itemListElement": [
                     {"@type": "ListItem", "position": a["pos"], "url": a["url"], "name": a["nome"]} for a in ORD]},
             },
@@ -274,7 +275,7 @@ def patch_home():
     h = re.sub(r'<style id="r7-home">.*?</style>', "", h, flags=re.S)
     css = (
         '<style id="r7-home">.r7home{padding:34px 0}.r7home ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:16px 0}'
-        ".r7home li a{display:block;background:#fff;border:1px solid #ead7a6;border-left:4px solid #0f5e5a;border-radius:6px;padding:12px 14px;color:#0a1838;text-decoration:none;font-weight:600}"
+        ".r7home li a{display:block;background:#fff;border:1px solid #ead7a6;border-left:4px solid #132a55;border-radius:6px;padding:12px 14px;color:#0b1d40;text-decoration:none;font-weight:600}"
         ".r7home .more{font-weight:700}</style>"
     )
     h = h.replace("</head>", css + "</head>", 1)
@@ -295,7 +296,7 @@ def patch_servicos():
         h = h.replace(
             "</head>",
             '<style id="r7-home">.r7home{padding:10px 0 20px}.r7home .wrap{padding:0}.r7home ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:16px 0}'
-            ".r7home li a{display:block;background:#fff;border:1px solid #ead7a6;border-left:4px solid #0f5e5a;border-radius:6px;padding:12px 14px;color:#0a1838;text-decoration:none;font-weight:600}.r7home .more{font-weight:700}</style></head>",
+            ".r7home li a{display:block;background:#fff;border:1px solid #ead7a6;border-left:4px solid #132a55;border-radius:6px;padding:12px 14px;color:#0b1d40;text-decoration:none;font-weight:600}.r7home .more{font-weight:700}</style></head>",
             1,
         )
     i = h.find('<section class="faq"')

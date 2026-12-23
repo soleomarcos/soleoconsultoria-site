@@ -39,7 +39,7 @@ header.hd8 .w8{display:flex;align-items:center;justify-content:space-between;gap
 .hd8 .brand8 img{width:44px;height:44px;object-fit:contain;flex:none}
 .hd8 .brand8 span{font-family:"Playfair Display",Georgia,serif;font-size:20px;color:#fff;line-height:1.1;white-space:nowrap}
 .hd8 nav{display:flex;align-items:center}
-.hd8 nav a.lk{color:#d1d5db;text-decoration:none;font-size:14.5px;margin-left:18px;position:relative;padding:4px 0;font-weight:500}
+.hd8 nav a.lk{color:#cbd5e1;text-decoration:none;font-size:14.5px;margin-left:18px;position:relative;padding:4px 0;font-weight:500}
 .hd8 nav a.lk{margin-left:15px}.hd8 nav a.lk::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .25s}
 .hd8 nav a.lk:hover,.hd8 nav a.lk.on{color:#fff}.hd8 nav a.lk:hover::after,.hd8 nav a.lk.on::after{width:100%}
 .btn8{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--navy)!important;font-weight:600;text-decoration:none!important;padding:15px 26px;border-radius:var(--r);font-size:16px;border:2px solid var(--gold);transition:transform .2s,box-shadow .2s,background .2s;line-height:1.2}
@@ -53,7 +53,7 @@ header.hd8 .w8{display:flex;align-items:center;justify-content:space-between;gap
 .tog8 span::before,.tog8 span::after{content:"";position:absolute;left:0}.tog8 span::before{top:-6px}.tog8 span::after{top:6px}
 .hd8.open .tog8 span{background:transparent}.hd8.open .tog8 span::before{transform:translateY(6px) rotate(45deg)}.hd8.open .tog8 span::after{transform:translateY(-6px) rotate(-45deg)}
 .hd8 .right8{display:flex;align-items:center;gap:10px}.hd8 .cta8m{display:none}
-.bar8{background:#0f5e5a;text-align:center;font-size:15px;line-height:1.4}.bar8 a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.bar8 span{color:#e6f4f1}.bar8 u{font-weight:700;margin-left:6px}
+.bar8{background:#132a55;text-align:center;font-size:15px;line-height:1.4}.bar8 a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.bar8 span{color:#e6ecf7}.bar8 u{font-weight:700;margin-left:6px}
 .hero8{background:linear-gradient(180deg,#fbf7ec 0%,#fafafa 100%);border-bottom:1px solid #ead7a6;position:relative;overflow:hidden}
 .hero8::before{content:"";position:absolute;right:-180px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,var(--gold-soft),transparent 70%)}
 .hero8 .w8{position:relative;display:grid;grid-template-columns:1.45fr 1fr;gap:48px;align-items:center;padding-top:40px;padding-bottom:52px}
@@ -77,6 +77,9 @@ main.m8:not(.wide)>*{max-width:820px}
 main.m8 h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;color:var(--navy);font-size:32px;line-height:1.2}
 main.m8 .cta h2,main.m8 .cta6 h2,main.m8 .resumo h2{color:#fff}
 main.m8 h3{color:var(--navy)}
+main.m8 h3+p{margin-top:0}main.m8 h3:has(+p){margin-bottom:6px}
+main.m8 .cta6 .btn,main.m8 .cta .btn{background:#c89f54;color:#0b1d40!important;border:0}main.m8 .nl-inline h2{color:#fff}
+main.m8 .cta6 a:not(.btn):not(.alt):not(.btn8),main.m8 .cta a:not(.btn):not(.btn8):not(.sec){color:#d8b371}
 main.m8 a.sec,main.m8 a.btn{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 .autores{max-width:1160px!important}
 footer.ft8{background:var(--navy);color:#cbd5e1;padding:48px 0 110px;font-size:14.5px;text-align:left;border-top:3px solid var(--gold)}
@@ -140,7 +143,7 @@ def footer():
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
         '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/sobre/">Sobre Marcos Soléo</a></li>'
-        '<li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
+        '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
         "</div></footer>"
     )
 

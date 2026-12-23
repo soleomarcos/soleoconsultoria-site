@@ -143,20 +143,20 @@ def nav_patch_str(s):
 
 # ---------------------------------------------------------------- CSS / JS próprios
 CSS = """<style id="nl-css">
-:root{--navy2:#13295a;--ink2:#0b1220}
+:root{--navy2:#132a55;--ink2:#0b1220}
 .nl-wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.nl-hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,#1c3a78 0%,rgba(28,58,120,0) 60%),linear-gradient(160deg,#0b1d40 0%,#0a1733 70%,#08122a 100%);color:#fff;padding:56px 0 64px}
+.nl-hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,#132a55 0%,rgba(19,42,85,0) 60%),linear-gradient(160deg,#0b1d40 0%,#0b1d40 70%,#0b1220 100%);color:#fff;padding:56px 0 64px}
 .nl-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(200,159,84,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(200,159,84,.09) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 30%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 0%,transparent 70%);animation:nlgrid 26s linear infinite}
 .nl-hero:after{content:"";position:absolute;left:-30%;top:0;width:30%;height:2px;background:linear-gradient(90deg,transparent,#c89f54,transparent);animation:nlsweep 7s ease-in-out infinite}
 @keyframes nlgrid{to{background-position:56px 56px,56px 56px}}
 @keyframes nlsweep{0%{left:-30%}60%,100%{left:110%}}
 .nl-hero .nl-wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.nl-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#e8d3a6;margin:0 0 14px}
+.nl-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#d8b371;margin:0 0 14px}
 .nl-dot{width:8px;height:8px;border-radius:50%;background:#c89f54;box-shadow:0 0 0 0 rgba(200,159,84,.6);animation:nlpulse 2.4s infinite}
 @keyframes nlpulse{0%{box-shadow:0 0 0 0 rgba(200,159,84,.55)}70%{box-shadow:0 0 0 10px rgba(200,159,84,0)}100%{box-shadow:0 0 0 0 rgba(200,159,84,0)}}
 .nl-hero h1{font-family:"Playfair Display",Georgia,serif;color:#fff;font-size:52px;line-height:1.08;margin:0 0 16px;letter-spacing:-.01em}
-.nl-hero h1 em{font-style:normal;color:#e2c48a}
-.nl-hero .sub{font-size:19px;line-height:1.6;color:#dbe3f0;margin:0 0 22px;max-width:560px}
+.nl-hero h1 em{font-style:normal;color:#d8b371}
+.nl-hero .sub{font-size:19px;line-height:1.6;color:#cbd5e1;margin:0 0 22px;max-width:560px}
 .nl-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .nl-pills li{font-size:14px;color:#e5e7eb;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;background:rgba(255,255,255,.04)}
 .nl-pills b{color:#fff}
@@ -171,28 +171,28 @@ CSS = """<style id="nl-css">
 .nl-form .ck input{margin-top:4px;width:18px;height:18px;flex:none}
 .nl-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .btn-gold{display:block;width:100%;border:0;cursor:pointer;background:#c89f54;color:#0b1d40;font:700 17px Inter,system-ui,sans-serif;padding:14px 20px;border-radius:4px;transition:background .2s,transform .2s}
-.btn-gold:hover{background:#d8b26c}.btn-gold:active{transform:translateY(1px)}.btn-gold[disabled]{opacity:.6;cursor:wait}
-.nl-msg{margin:12px 0 0;font-size:15px;min-height:1px}.nl-msg.ok{color:#14532d;background:#dcfce7;border-radius:4px;padding:12px 14px}.nl-msg.err{color:#7f1d1d;background:#fee2e2;border-radius:4px;padding:12px 14px}
-.nl-ticker{background:#08122a;border-top:1px solid rgba(200,159,84,.35);border-bottom:1px solid rgba(200,159,84,.35);overflow:hidden;white-space:nowrap}
+.btn-gold:hover{background:#d8b371}.btn-gold:active{transform:translateY(1px)}.btn-gold[disabled]{opacity:.6;cursor:wait}
+.nl-msg{margin:12px 0 0;font-size:15px;min-height:1px}.nl-msg.ok{color:#15693a;background:#e6f4ec;border-radius:4px;padding:12px 14px}.nl-msg.err{color:#8a0e22;background:#fbe9ec;border-radius:4px;padding:12px 14px}
+.nl-ticker{background:#0b1220;border-top:1px solid rgba(200,159,84,.35);border-bottom:1px solid rgba(200,159,84,.35);overflow:hidden;white-space:nowrap}
 .nl-ticker .tr{display:inline-flex;gap:0;animation:nltick 40s linear infinite;padding:12px 0}
 .nl-ticker span{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cbd5e1;padding:0 22px;border-right:1px solid rgba(255,255,255,.12)}
-.nl-ticker span b{color:#e2c48a}
+.nl-ticker span b{color:#d8b371}
 @keyframes nltick{to{transform:translateX(-50%)}}
 .nl-sec{padding:56px 0}.nl-sec h2.t{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:32px;margin:0 0 8px}.nl-sec p.st{color:var(--muted);margin:0 0 26px;max-width:720px}
 .nl-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .nl-feat div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px}
-.nl-feat .n{font-family:"Playfair Display",Georgia,serif;font-size:30px;color:#c89f54;line-height:1}
+.nl-feat .n{font-family:"Playfair Display",Georgia,serif;font-size:30px;color:#86662c;line-height:1}
 .nl-feat h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:20px;margin:10px 0 6px}
 .nl-feat p{margin:0;font-size:15px;color:var(--muted)}
 .nl-last{display:grid;grid-template-columns:1.2fr .8fr;gap:0;background:#0b1d40;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;transition:transform .2s,box-shadow .2s}
 .nl-last:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(11,29,64,.25)}
-.nl-last .a{padding:30px 32px}.nl-last .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#e2c48a}
+.nl-last .a{padding:30px 32px}.nl-last .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d8b371}
 .nl-last h3{font-family:"Playfair Display",Georgia,serif;font-size:28px;line-height:1.25;margin:10px 0;color:#fff}
-.nl-last p{color:#dbe3f0;margin:0 0 14px}.nl-last .go{font-weight:700;color:#e2c48a}
-.nl-last ul{list-style:none;margin:0;padding:26px 28px;background:#13295a;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.nl-last p{color:#cbd5e1;margin:0 0 14px}.nl-last .go{font-weight:700;color:#d8b371}
+.nl-last ul{list-style:none;margin:0;padding:26px 28px;background:#132a55;display:flex;flex-direction:column;gap:12px;justify-content:center}
 .nl-last li{font-size:15px;color:#e5e7eb;display:flex;gap:10px;align-items:baseline}
 .badge{display:inline-block;flex:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
-.badge.stf{background:#0b1d40;color:#fff;box-shadow:inset 0 0 0 1px #c89f54}.badge.stj{background:#dcf1ec;color:#0f3b3d}.badge.trab{background:#dff1e6;color:#1d5e40}.badge.trf{background:#ebe8fb;color:#3d3480}.badge.tj{background:#f6e1e8;color:#6b2740}.badge.adm{background:#f4ead6;color:#6b5122}
+.badge.stf{background:#0b1d40;color:#fff;box-shadow:inset 0 0 0 1px #c89f54}.badge.stj{background:#e6ecf7;color:#0b1d40}.badge.trab{background:#e6f4ec;color:#15693a}.badge.trf{background:#e6ecf7;color:#0b1d40}.badge.tj{background:#e6ecf7;color:#0b1d40}.badge.adm{background:#f4ead6;color:#6b5122}
 .nl-arch{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .nl-arch li{border-bottom:1px solid var(--line)}
 .nl-arch a{display:grid;grid-template-columns:130px 1fr auto;gap:16px;align-items:baseline;padding:14px 4px;text-decoration:none;color:var(--ink)}
@@ -209,9 +209,9 @@ CSS = """<style id="nl-css">
 .nw h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:21px;line-height:1.3;margin:8px 0 6px}
 .nw p{margin:0 0 8px}.nw .imp{font-size:16px;background:var(--gold-soft);border-radius:4px;padding:10px 12px}
 .nw .src a{font-size:14px;font-weight:600;display:inline-block;padding:8px 0}
-.nl-inline{background:linear-gradient(160deg,#0b1d40,#13295a);color:#fff;border-radius:6px;padding:26px;margin:38px 0}
-.nl-inline h2{color:#fff;margin:0 0 6px;font-size:24px}.nl-inline p{color:#dbe3f0;margin:0 0 16px}
-.nl-inline .nl-form label{color:#fff}.nl-inline .nl-form .ck{color:#cbd5e1}.nl-inline .nl-form .ck a{color:#e2c48a}
+.nl-inline{background:linear-gradient(160deg,#0b1d40,#132a55);color:#fff;border-radius:6px;padding:26px;margin:38px 0}
+.nl-inline h2{color:#fff;margin:0 0 6px;font-size:24px}.nl-inline p{color:#cbd5e1;margin:0 0 16px}
+.nl-inline .nl-form label{color:#fff}.nl-inline .nl-form .ck{color:#cbd5e1}.nl-inline .nl-form .ck a{color:#d8b371}
 .ed-nav{display:flex;justify-content:space-between;gap:16px;margin:30px 0;font-size:15px}.ed-nav a{display:inline-block;padding:10px 0;font-weight:600}
 @media(max-width:900px){.nl-hero .nl-wrap{grid-template-columns:1fr;gap:30px}.nl-hero h1{font-size:40px}.nl-feat{grid-template-columns:1fr}.nl-last{grid-template-columns:1fr}}
 @media(max-width:560px){.nl-hero{padding:36px 0 44px}.nl-hero h1{font-size:33px}.nl-hero .sub{font-size:17px}.nl-form .row{grid-template-columns:1fr}.nl-arch a{grid-template-columns:1fr;gap:2px}.nl-sec{padding:40px 0}.nl-sec h2.t{font-size:26px}.nl-card{padding:20px}.nl-last .a{padding:22px}.nl-last h3{font-size:23px}}
@@ -303,6 +303,7 @@ ORG = {
     "name": "Soléo Consultoria Empresarial",
     "url": f"{SITE}/",
     "logo": f"{SITE}/favicon-192.png",
+    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/"],
 }
 
 
@@ -518,7 +519,8 @@ def edition_page(e, prev, nxt, cfg, parts):
         f'<h1>{esc(e["titulo"])}</h1>'
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {br(e["data"])} · {mins} min de leitura</p>'
         f'<p class="lead">{esc(e["artigo"]["lead"])}</p>'
-        f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
+        + (f'<div class="resp"><p><b>Atenção:</b> {e["aviso"]}</p></div>' if e.get("aviso") else "")
+        + f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
         + semana_html(e)
         + "".join(body_secs)
         + f'<h2 id="radar">{rot["radar"]}</h2><p>{rot["radar_intro"]}</p>'
@@ -671,7 +673,7 @@ def index_page(eds, cfg, parts):
         head,
         header,
         footer,
-        title=f"{NOME}: direito empresarial e tribunais | Soléo",
+        title=f"{NOME}: empresa e tribunais | Soléo",
         desc=desc,
         canonical=url,
         og_type="website",
@@ -694,7 +696,7 @@ def email_html(e):
     news = ""
     for i, n in enumerate(e["noticias"]):
         imp = (
-            f'<p style="margin:6px 0 0;font:15px/1.55 Arial,sans-serif;color:#5b4a26;background:#f4ead6;padding:8px 10px;border-radius:4px"><b>Na prática:</b> {esc(n["impacto"])}</p>'
+            f'<p style="margin:6px 0 0;font:15px/1.55 Arial,sans-serif;color:#6b5122;background:#f4ead6;padding:8px 10px;border-radius:4px"><b>Na prática:</b> {esc(n["impacto"])}</p>'
             if n.get("impacto")
             else ""
         )
@@ -708,16 +710,16 @@ def email_html(e):
     secs = e["artigo"]["secoes"][:1]
     g = grupo()
     grp = (
-        f'<tr><td style="padding:18px 28px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td bgcolor="#0f5e5a" style="background:#0f5e5a;border-radius:6px;padding:18px 20px">'
+        f'<tr><td style="padding:18px 28px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td bgcolor="#132a55" style="background:#132a55;border-radius:6px;padding:18px 20px">'
         f'<p style="margin:0 0 6px;font:bold 19px/1.3 Georgia,serif;color:#ffffff">{esc(g["titulo"])}</p>'
-        f'<p style="margin:0 0 14px;font:15px/1.55 Arial,sans-serif;color:#e6f4f1">{esc(g["texto"])}</p>'
-        f'<a href="{esc(g["link"])}" style="display:inline-block;background:#ffffff;color:#0f5e5a;font:bold 15px Arial,sans-serif;text-decoration:none;border-radius:4px;padding:11px 18px">{esc(g["botao"])}</a>'
+        f'<p style="margin:0 0 14px;font:15px/1.55 Arial,sans-serif;color:#e6ecf7">{esc(g["texto"])}</p>'
+        f'<a href="{esc(g["link"])}" style="display:inline-block;background:#ffffff;color:#132a55;font:bold 15px Arial,sans-serif;text-decoration:none;border-radius:4px;padding:11px 18px">{esc(g["botao"])}</a>'
         f'</td></tr></table></td></tr>'
         if g else ""
     )
     rot = rotulos(e)
     first = strip_tags(secs[0]["html"])[:420].rsplit(" ", 1)[0] + "…" if secs else ""
-    previa = f'<p style="margin:0 0 18px;font:15px/1.65 Arial,sans-serif;color:#374151">{esc(first)}</p>'
+    previa = f'<p style="margin:0 0 18px;font:15px/1.65 Arial,sans-serif;color:#1f2937">{esc(first)}</p>'
     if semanal(e):
         previa = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px">' + "".join(
             f'<tr><td style="padding:10px 0;border-top:1px solid #e5e7eb;font:15px/1.5 Arial,sans-serif;color:#1f2937"><span style="color:#6b7280;font-size:13px">{dia_curto(x["data"])}</span><br>'
@@ -725,13 +727,13 @@ def email_html(e):
             for x in e["_semana"]
         ) + "</table>"
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"><meta name="robots" content="noindex"><title>{esc(e["assunto"])}</title></head>
-<body style="margin:0;padding:0;background:#efe9dc">
+<body style="margin:0;padding:0;background:#f4ead6">
 <div style="display:none;max-height:0;overflow:hidden">{esc(e.get("preheader", e["descricao"]))}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#efe9dc"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4ead6"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#ffffff;border-radius:6px;overflow:hidden">
 <tr><td bgcolor="#0b1d40" style="background:#0b1d40;border-bottom:4px solid #c89f54;padding:22px 28px">
-<p style="margin:0;font:700 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e2c48a">{NOME}</p>
-<p style="margin:6px 0 0;font:15px Arial,sans-serif;color:#dbe3f0">Edição nº {e["n"]} · {extenso(e["data"])}</p></td></tr>
+<p style="margin:0;font:700 12px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d8b371">{NOME}</p>
+<p style="margin:6px 0 0;font:15px Arial,sans-serif;color:#cbd5e1">Edição nº {e["n"]} · {extenso(e["data"])}</p></td></tr>
 <tr><td style="padding:26px 28px 8px">
 <p style="margin:0 0 14px;font:15px/1.6 Arial,sans-serif;color:#1f2937">Olá{{{{NOME}}}},</p>
 <p style="margin:0;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{rot["kicker"]}</p>
@@ -744,7 +746,7 @@ def email_html(e):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
 {grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
 <p style="margin:18px 0 0;font:15px/1.5 Georgia,serif;color:#0b1d40"><b>Marcos Soléo</b><br><span style="font:14px Arial,sans-serif;color:#4b5563">Consultor empresarial · Soléo Consultoria Empresarial<br><a href="{SITE}/" style="color:#86662c">soleoconsultoria.com.br</a></span></p></td></tr>
-<tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu no site ou em uma aula da Soléo. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#e2c48a">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#e2c48a">Edições anteriores</a></p></td></tr>
+<tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu no site ou em uma aula da Soléo. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#d8b371">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#d8b371">Edições anteriores</a></p></td></tr>
 </table></td></tr></table></body></html>
 """
 

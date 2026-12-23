@@ -41,4 +41,7 @@ for d in (tit, des):
 sm = re.findall(r"<loc>(https://www[^<]+?)</loc>\s*<lastmod>", (R / "sitemap.xml").read_text())
 locs = {f"{S}/{f.relative_to(R).as_posix()[:-10]}" for f in pg if f.name == "index.html" and "noindex" not in pg[f].split("</head>")[0]}
 err += [f"sitemap sem {x}" for x in locs - set(sm)] + [f"sitemap a mais {x}" for x in set(sm) - locs] + (["sitemap com URL repetida"] if len(sm) != len(set(sm)) else [])
+sys.path.insert(0, str(R / "_ferramentas"))
+from paleta import arquivos, fora_da_paleta  # noqa: E402
+err += [f"{f.relative_to(R)}: cor fora da paleta {', '.join(c)}" for f in arquivos(R) if (c := fora_da_paleta(f.read_text(encoding="utf-8")))]
 print(len(pg), "páginas;", len(err), "achados"); print("\n".join(err)); sys.exit(bool(err))

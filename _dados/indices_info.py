@@ -11,15 +11,15 @@ INFO = {
               "É a referência do custo do crédito. Também corrige tributo federal pago em atraso e os valores que a empresa tem a restituir."),
     "cdi": ("CDI", "CDI", "", "% ao ano", 2, "d", (BCB, "https://www.bcb.gov.br/estatisticas/txjuros"),
             "Serve de base para capital de giro, desconto de recebíveis e aplicações. O contrato costuma trazer “CDI mais uma taxa”: some as duas para saber o custo."),
-    "giro": ("Juros do capital de giro, até 365 dias", "Capital de giro", "", "% ao ano", 2, "m", (BCB, "https://dadosabertos.bcb.gov.br/dataset/20722-taxa-media-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-juridicas---capital-d"),
+    "giro": ("Juros do capital de giro, até 365 dias", "Capital de giro", "", "% ao ano", 2, "m", (BCB, "https://dadosabertos.bcb.gov.br/dataset/20722-taxa-media-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-juridicas---capita"),
              "Taxa média que os bancos cobram das empresas. Compare com a proposta do seu banco antes de assinar ou renovar."),
     "ipca": ("IPCA, acumulado em 12 meses", "IPCA 12 meses", "", "%", 2, "m", (IBGE, "https://www.ibge.gov.br/explica/inflacao.php"),
              "É a inflação oficial. Aparece em contratos de prestação de serviço, de aluguel e de longo prazo."),
     "inpc": ("INPC, acumulado em 12 meses", "INPC 12 meses", "", "%", 2, "m", (IBGE, "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9258-indice-nacional-de-precos-ao-consumidor.html"),
              "Mede a inflação das famílias de menor renda. É a base mais comum nas negociações de reajuste salarial."),
-    "igpm": ("IGP-M, acumulado em 12 meses", "IGP-M 12 meses", "", "%", 2, "m", ("FGV IBRE", "https://portalibre.fgv.br/igp"),
+    "igpm": ("IGP-M, acumulado em 12 meses", "IGP-M 12 meses", "", "%", 2, "m", ("FGV IBRE", "https://portalibre.fgv.br/"),
              "Ainda reajusta boa parte dos aluguéis comerciais. Quando se afasta do IPCA, vale renegociar o índice do contrato."),
-    "incc": ("INCC, acumulado em 12 meses", "INCC 12 meses", "", "%", 2, "m", ("FGV IBRE", "https://portalibre.fgv.br/incc"),
+    "incc": ("INCC, acumulado em 12 meses", "INCC 12 meses", "", "%", 2, "m", ("FGV IBRE", "https://portalibre.fgv.br/"),
              "Corrige as parcelas do imóvel na planta durante a obra e os contratos de empreitada."),
     "dolar": ("Dólar comercial, venda (PTAX)", "Dólar", "R$ ", "", 4, "d", COTA,
               "É a cotação oficial usada em contratos e na contabilidade. Afeta insumo importado, frete e o preço de quem exporta."),
@@ -63,7 +63,7 @@ SUF = {"en": {"% ao ano": "% p.a."}, "es": {"% ao ano": "% anual"}}
 # Leilões oficiais: nome, endereço, o que vende, quem publica
 PORTAIS = [
     ("Receita Federal", "https://www.gov.br/pt-br/servicos/acompanhar-e-participar-de-leiloes-eletronicos-da-receita-federal", "Mercadorias apreendidas ou abandonadas, veículos e eletrônicos. A proposta é enviada pela conta gov.br, nível prata ou ouro."),
-    ("Caixa", "https://venda-imoveis.caixa.gov.br/", "Imóveis retomados de financiamento, em leilão ou venda direta, com busca por estado e cidade."),
+    ("Caixa", "https://www.caixa.gov.br/imoveiscaixa", "Imóveis retomados de financiamento, em leilão ou venda direta, com busca por estado e cidade."),
     ("PGFN, portal Comprei", "https://comprei.pgfn.gov.br/", "Bens de devedores da União, como imóveis, máquinas e veículos, oferecidos para pagar a dívida."),
     ("PNCP", "https://pncp.gov.br/app/editais", "Portal que reúne os editais de União, estados e municípios. É a fonte da lista desta página."),
 ]

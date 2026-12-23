@@ -41,3 +41,5 @@ main .ixq li{margin:0 0 12px}
 #ativo .alvo{min-height:460px}#ativo .lk{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
 @media(max-width:760px){.ix2,.ixr{grid-template-columns:minmax(0,1fr)}.ixcs,main .ixo ul,main .ixp{grid-template-columns:minmax(0,1fr)}.ixf>div{padding:0 14px}.ixd li{grid-template-columns:92px 1fr 64px;gap:8px;font-size:14.5px}.ixg{grid-template-columns:1fr 1fr}.ixg a{padding:12px}.ixg .v{display:block;font-size:19px}}
 @media(max-width:1099px){.ixl a[data-ix]{font-size:16px;padding:11px 0}.lat11 .ixl a b{font-size:16px}}
+.ixg .v{white-space:nowrap}.ixg i{display:inline-block}
+@media(min-width:981px){.eco:has(.eco-n *){row-gap:0}.eco:has(.eco-n *)>.eco-i,.eco:has(.eco-n *) .ixh{display:contents}.eco:has(.eco-n *) .ixg{align-self:start}.eco:has(.eco-n *) .ixh>:not(.ixg){grid-column:1/-1}}

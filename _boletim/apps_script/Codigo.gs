@@ -7,7 +7,7 @@
  * Depois de implantar, rodar configurar() uma vez (cria a planilha e o gatilho de 30 em 30 min).
  *
  * Fluxo diário: a tarefa agendada publica a edição no site (boletim/feed.json).
- * enviarEdicao() roda a cada 30 min das 6h às 20h; quando o item mais recente do feed é de hoje
+ * enviarEdicao() roda a cada 30 min das 10h às 20h (o site é atualizado às 8h); quando o item mais recente do feed é de hoje
  * e ainda não foi enviado, manda o e-mail a cada inscrito ativo, em lotes, retomando de onde parou.
  */
 var CFG = {
@@ -17,7 +17,7 @@ var CFG = {
   RESPONDER_PARA: 'atendimento@soleoconsultoria.com.br',
   AVISAR: 'atendimento@soleoconsultoria.com.br',
   TZ: 'America/Sao_Paulo',
-  JANELA_INICIO: 6,
+  JANELA_INICIO: 10,
   JANELA_FIM: 20,
   LOTE_MAX: 90,
   RESERVA_COTA: 20
@@ -149,7 +149,7 @@ function enviarConfirmacao_(email, nome, token) {
   var ola = nome ? 'Olá, ' + nome.split(' ')[0] + '.' : 'Olá.';
   var html = moldura_(
     '<p style="margin:0 0 14px;font:16px/1.6 Arial,sans-serif;color:#1f2937">' + ola + '</p>' +
-    '<p style="margin:0 0 18px;font:16px/1.6 Arial,sans-serif;color:#1f2937">Confirme sua inscrição no <b>Boletim Empresarial Diário</b> para receber às 7h, de segunda a sexta, um artigo de direito empresarial e o radar dos tribunais. No sábado, chega o resumo da semana.</p>' +
+    '<p style="margin:0 0 18px;font:16px/1.6 Arial,sans-serif;color:#1f2937">Confirme sua inscrição no <b>Boletim Empresarial Diário</b> para receber às 10h, de segunda a sexta, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, chega o resumo da semana.</p>' +
     botao_(url, 'Confirmar inscrição') +
     '<p style="margin:18px 0 0;font:13px/1.6 Arial,sans-serif;color:#6b7280">Se você não pediu a inscrição, ignore este e-mail.</p>');
   GmailApp.sendEmail(email, 'Confirme sua inscrição no Boletim Empresarial Diário',
@@ -172,7 +172,7 @@ function confirmar_(token) {
         '\nPlanilha: https://docs.google.com/spreadsheets/d/' + props_().getProperty('SHEET_ID') + '/edit');
     } catch (e) {}
   }
-  return { ok: true, titulo: 'Inscrição confirmada', msg: 'A partir da próxima edição, o boletim chega no seu e-mail por volta das 7h.', link: CFG.SITE + '/boletim/', rotulo: 'Ler as edições publicadas' };
+  return { ok: true, titulo: 'Inscrição confirmada', msg: 'A partir da próxima edição, o boletim chega no seu e-mail por volta das 10h.', link: CFG.SITE + '/boletim/', rotulo: 'Ler as edições publicadas' };
 }
 
 function cancelar_(token) {

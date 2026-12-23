@@ -46,3 +46,7 @@ Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 
 ## Base de temas
 `_dados/temas_build.py` gera `keywords.csv`, `temas.csv` e `temas.json` (Ubersuggest, Google Brasil). O ranking de oportunidade orienta a ordem dos temas em /monte-seu-pacote/ e os temas propostos em /aulas/.
+
+## Negócios em Dados em inglês e espanhol
+
+`estudos_idiomas.py` gera `/en/insights/` e `/es/estudios/` a partir de `_dados/estudos_en.py` e `_dados/estudos_es.py`. O campo `pt` aponta o artigo original, de onde saem capa, data e fontes (rótulos em `_dados/fontes_idiomas.json`). Todo artigo novo em português entra nos dois arquivos.

@@ -22,3 +22,7 @@
 .dec .ef{background:#fbf7ec;border-left:4px solid #c89f54;border-radius:0 6px 6px 0;padding:12px 16px}.dec .ef b{display:block;color:#0b1d40}.dec .fn{font-size:14px}
 @media(max-width:640px){.graf{padding:16px 14px 12px}.graf li{grid-template-columns:1fr auto;gap:4px 12px}.graf .rt{grid-column:1/-1}.graf li b{min-width:74px}.ficha dl>div{grid-template-columns:1fr;gap:0}.ctam{flex-direction:column;align-items:stretch}.ctam a{text-align:center}}
 .ests{max-width:none!important}main.m8 .ests{width:100%}
+.idi,.meti{color:#4b5563;font-size:15px}.cap8{display:block;width:100%;height:auto;border-radius:8px}
+.esti .resp{background:#fbf7ec;border-left:4px solid #c89f54;border-radius:0 8px 8px 0;padding:18px 20px;margin:0 0 24px}.esti main.m8 .resp p{margin:0}
+.esti main.m8 .ctam a{color:#fff}.esti main.m8 .ctam p,.esti main.m8 .graf p{margin:0}.esti main.m8 .graf li{margin:0}.esti main.m8 .graf ul{padding:0;margin:16px 0 10px}
+.esti main.m8 h3{color:#0b1d40;font-size:20px;line-height:1.35;margin:26px 0 8px}.esti .fts{font-size:15.5px}.esti .col{min-width:0;overflow-wrap:break-word}

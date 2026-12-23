@@ -16,8 +16,8 @@ import round8 as r8  # noqa: E402
 ROOT, SITE, esc, wa = r5.ROOT, r5.SITE, r5.esc, r5.wa
 SLUG = "cursos-gratuitos-reforma-tributaria-gestao"
 URL = f"{SITE}/artigos/{SLUG}/"
-PUBLICADO, REVISADO = "2026-12-22", "2026-12-22"
-REV_BR = "22/12/2026"
+PUBLICADO, REVISADO = "2026-12-22", "2026-12-23"
+REV_BR = "23/12/2026"
 TITLE = "Curso gratuito de reforma tributária e gestão: 10 opções"
 H1 = "10 cursos gratuitos para empresários: reforma tributária, caixa e gestão"
 DESC = "Curso gratuito de reforma tributária, preço, caixa, crédito, compliance e sucessão: 10 opções online do Sebrae, Enap, Receita Federal e Fundação Bradesco."
@@ -135,7 +135,7 @@ def page():
         "<h2>Os 10 cursos e a decisão que cada um ajuda a tomar</h2>"
         f"<table><thead><tr><th>Curso</th><th>Instituição</th><th>Carga</th><th>Pergunta que ajuda a responder</th></tr></thead><tbody>{linhas}</tbody></table>"
         f'<p class="note">Gratuidade e carga horária conforme as páginas das instituições e os comunicados oficiais consultados até {REV_BR}. Turmas e condições podem mudar.</p>'
-        '<div role="note" style="border-left:4px solid #b3122d;background:#fbf7ec;padding:16px 20px;margin:0 0 26px;border-radius:6px"><p style="margin:0"><b>Atenção às datas nas aulas gravadas.</b> A cobrança da CBS passou de 1º de janeiro para <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026, ainda sujeito ao plenário. Cursos gravados antes disso podem citar a data antiga. '
+        '<div role="note" style="border-left:4px solid #c89f54;background:#fbf7ec;padding:16px 20px;margin:0 0 26px;border-radius:6px"><p style="margin:0"><b>Atenção às datas nas aulas gravadas.</b> A cobrança da CBS passou de 1º de janeiro para <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026, ainda sujeito ao plenário. Cursos gravados antes disso podem citar a data antiga. '
         f'{a}/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/">Veja o que mudou</a>.</p></div>'
         "<h2>Cursos gratuitos de reforma tributária</h2><p>Comece por aqui se a empresa ainda não calculou o efeito da CBS e do IBS.</p>" + lista(1, 4)
         + r5.ad("2386684593")

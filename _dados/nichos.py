@@ -37,12 +37,12 @@ REGIMES = {
     ),
     "zero": dict(
         rotulo="Alíquota zero em parte do mix",
-        artigos="LC 214/2025, art. 125 (Cesta Básica Nacional, anexo I) e art. 143 (hortícolas, frutas e ovos)",
+        artigos="LC 214/2025, art. 125 (Cesta Básica Nacional, anexo I) e art. 148 e anexo XV (hortícolas, frutas e ovos)",
         resumo="Os itens da Cesta Básica Nacional e os hortifrutis têm alíquota zero. O restante do mix segue a redução de 60% (alimentos do anexo VII) ou a alíquota padrão.",
     ),
     "red40": dict(
         rotulo="Regime específico com redução de 40%",
-        artigos="LC 214/2025, bares e restaurantes (arts. 273 a 276), hotelaria e parques (arts. 277 a 283) e agências de turismo (arts. 288 a 292)",
+        artigos="LC 214/2025, bares e restaurantes (arts. 273 a 276), hotelaria e parques (arts. 277 a 283) e agências de turismo (arts. 288 a 291)",
         resumo="Entra em regime específico, com redução de 40% nas alíquotas e regras próprias de base de cálculo e de crédito.",
     ),
     "transp40": dict(
@@ -500,7 +500,7 @@ N = [
         0.05,
         9,
         "reforma tributária farmácias",
-        "Medicamentos podem ter alíquota zero (lista do anexo XIV), redução de 60% ou alíquota padrão, e higiene e cosméticos se dividem entre 60% e padrão. A farmácia passa a conviver com vários tratamentos no mesmo cupom e com o fim da substituição tributária do ICMS ao longo da transição.",
+        "Medicamentos podem ter alíquota zero (por finalidade, em relação publicada em ato conjunto), redução de 60% ou alíquota padrão, e higiene e cosméticos se dividem entre 60% e padrão. A farmácia passa a conviver com vários tratamentos no mesmo cupom e com o fim da substituição tributária do ICMS ao longo da transição.",
         "Cada medicamento do meu estoque vai ter qual alíquota?",
     ),
     (
@@ -1444,7 +1444,7 @@ N = [
         0.98,
         10,
         "reforma tributária indústria farmacêutica",
-        "Medicamentos se dividem entre alíquota zero (anexo XIV), redução de 60% e alíquota padrão. A lista de cada produto define o preço máximo e a negociação com distribuidores e com o governo.",
+        "Medicamentos se dividem entre alíquota zero (por finalidade), redução de 60% e alíquota padrão. A lista de cada produto define o preço máximo e a negociação com distribuidores e com o governo.",
         "Meu medicamento está em qual lista?",
     ),
     # ---------------- transporte

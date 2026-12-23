@@ -330,12 +330,13 @@ def cta(msg, titulo="Quer resolver isso com quem faz a conta e o contrato juntos
 
 def monta(caminho, title, desc, h1, lead, corpo, crumbs, ld_extra, data):
     url = f"{SITE}{caminho}"
+    autoria = f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {data[8:]}/{data[5:7]}/{data[:4]}</p>' if caminho.startswith("/temas/") else ""
     trilha = "".join(f'<a href="{SITE}{u}">{esc(n)}</a> › ' for n, u in crumbs)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": h1, "description": desc, "inLanguage": "pt-BR", "dateModified": data, "publisher": {"@id": f"{SITE}/#org"}, **ld_extra},
         r5.ORG, r5.crumbs_ld(*[(n, SITE + u) for n, u in crumbs], (h1, url))]}
     return (r7.head7(title, desc, url, ld)
-            + f'<main class="wrap"><nav class="crumbs" aria-label="Trilha">{trilha}{esc(h1)}</nav><article><h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p>'
+            + f'<main class="wrap"><nav class="crumbs" aria-label="Trilha">{trilha}{esc(h1)}</nav><article><h1>{esc(h1)}</h1>{autoria}<p class="lead">{esc(lead)}</p>'
             + corpo + "</article></main>" + r6.autores_html() + r5.FOOTER)
 
 

@@ -51,3 +51,6 @@ De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com
 3. `python3 _ferramentas/boletim.py <repo> --qa` (zero termos proibidos) e `python3 _ferramentas/boletim.py <repo>`.
 4. Subir pela web do GitHub, nesta ordem (uma pasta por commit): `_boletim/edicoes`, `boletim/<slug>`, `boletim/email`, raiz (`sitemap.xml`), e por último `boletim` (`index.html`, `feed.json`, `feed.xml`) — o feed dispara o envio.
 5. Conferir no ar (SHA-256 e render 390/1440 px). O Apps Script envia em até 30 min.
+
+## Edição superada
+Quando uma notícia posterior muda a orientação de uma edição, inclua no JSON dela o campo `"aviso"` (HTML curto, com link para a edição nova). A página mostra o aviso logo abaixo do lead.

@@ -65,7 +65,7 @@ section.dark .contract .eyebrow,.contract .eyebrow{color:var(--gold-deep)}
 .hero .btn.wa{background:transparent;color:var(--wa);border:2px solid var(--wa);padding:13px 24px}
 .hero .btn.wa .wa-ico{fill:currentColor}
 .hero .btn.wa:hover{background:var(--wa);color:#fff;box-shadow:none}
-.cta .btn.wa,.tray .btn.wa{background:transparent;color:#fff;border:2px solid #3fbf74}
+.cta .btn.wa,.tray .btn.wa{background:transparent;color:#fff;border:2px solid #1a7a43}
 .cta .btn.wa{padding:13px 24px}
 .cta .btn.wa:hover,.tray .btn.wa:hover{background:var(--wa);border-color:var(--wa);box-shadow:none}
 

@@ -56,11 +56,11 @@ OPS = [("0", "Sim"), ("1", "Em parte"), ("2", "Não"), ("2", "Não sei"), ("x", 
 CSS = """<style id="diag-css">
 .dg fieldset.bl{border:0;padding:0;margin:0 0 26px}.dg legend.bt{font-family:"Playfair Display",Georgia,serif;font-size:25px;color:var(--navy);padding:0;margin:0 0 10px}
 .dg .q{border:1px solid var(--line);border-radius:6px;background:#fff;padding:16px 18px;margin:0 0 12px;min-width:0}
-.dg .q legend{float:left;width:100%;padding:0;margin:0 0 12px;font-weight:600;color:var(--navy);line-height:1.45}.dg .q legend small{display:block;color:#0f5e5a;font-weight:700;font-size:13px;margin-bottom:2px}
+.dg .q legend{float:left;width:100%;padding:0;margin:0 0 12px;font-weight:600;color:var(--navy);line-height:1.45}.dg .q legend small{display:block;color:#132a55;font-weight:700;font-size:13px;margin-bottom:2px}
 .dg .os{clear:both;display:flex;flex-wrap:wrap;gap:8px}
 .dg .os label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;cursor:pointer;box-sizing:border-box}
-.dg .os label:has(input:checked){border-color:#0f5e5a;background:#eef7f5;font-weight:600}.dg .os label:focus-within{outline:3px solid #d9a21b;outline-offset:2px}
-.dg .os input{width:18px;height:18px;accent-color:#0f5e5a;margin:0}
+.dg .os label:has(input:checked){border-color:#132a55;background:#fbf7ec;font-weight:600}.dg .os label:focus-within{outline:3px solid #c89f54;outline-offset:2px}
+.dg .os input{width:18px;height:18px;accent-color:#132a55;margin:0}
 .dg .res{background:var(--navy);color:#fff;border-radius:6px;padding:22px 24px;margin:18px 0;scroll-margin-top:90px}.dg .res h2{color:#fff;margin:0 0 8px}.dg .res p{color:#e5e7eb;margin:0 0 12px}
 .dg .res ol{padding-left:22px;margin:0 0 16px}.dg .res li{margin:0 0 12px;color:#e5e7eb}.dg .res li b{color:#fff}.dg .res li a{color:#f4ead6}
 .dg .btn2{display:inline-block;margin:6px 0 0 10px;color:#f4ead6;background:none;border:1px solid #f4ead6;border-radius:4px;padding:11px 16px;font:inherit;font-weight:600;cursor:pointer;min-height:44px}

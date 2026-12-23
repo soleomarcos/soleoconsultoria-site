@@ -33,14 +33,14 @@ CSS = """<style id="r9">
 .cmt9 form{background:#fff;border:1px solid rgba(0,0,0,.1);border-top:4px solid var(--navy,#0b1d40);border-radius:6px;padding:22px}
 .cmt9 .g9{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cmt9 label{display:block;font-size:14.5px;font-weight:600;color:var(--navy,#0b1d40);margin:0 0 14px}
-.cmt9 input[type=text],.cmt9 input[type=email],.cmt9 textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:inherit;font-weight:400;font-size:16px;padding:11px 12px;border:1px solid #9ca3af;border-radius:4px;background:#fff;color:#1f2937}
+.cmt9 input[type=text],.cmt9 input[type=email],.cmt9 textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:inherit;font-weight:400;font-size:16px;padding:11px 12px;border:1px solid #cbd5e1;border-radius:4px;background:#fff;color:#1f2937}
 .cmt9 textarea{min-height:130px;resize:vertical}
 .cmt9 input:focus,.cmt9 textarea:focus{outline:3px solid rgba(200,159,84,.45);border-color:var(--gold-deep,#86662c)}
 .cmt9 .ck9{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:#1f2937}.cmt9 .ck9 input{margin-top:4px;width:18px;height:18px;flex:none}
 .cmt9 .hp9{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .cmt9 button{background:var(--gold,#c89f54);color:var(--navy,#0b1d40);border:2px solid var(--gold,#c89f54);font:inherit;font-weight:600;font-size:16px;padding:13px 24px;border-radius:4px;cursor:pointer}
 .cmt9 button:hover{background:#d8b371}.cmt9 button[disabled]{opacity:.6;cursor:wait}
-.cmt9 .st9{margin:14px 0 0;font-weight:600}.cmt9 .st9.ok{color:#1a7a43}.cmt9 .st9.er{color:#b3122d}
+.cmt9 .st9{margin:14px 0 0;font-weight:600}.cmt9 .st9.ok{color:#1a7a43}.cmt9 .st9.er{color:#8a0e22}
 @media(max-width:560px){.cmt9{padding:6px 16px 26px}.cmt9 h2{font-size:26px}.cmt9 .g9{grid-template-columns:1fr;gap:0}.cmt9 form{padding:18px}.cmt9 button{width:100%}}
 </style>"""
 

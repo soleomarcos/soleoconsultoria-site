@@ -5,8 +5,9 @@
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
 
-- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
+- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
 - [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.
+- [Diagnóstico empresarial](https://www.soleoconsultoria.com.br/diagnostico-empresarial/): 16 perguntas sobre contratos, riscos, sócios, tributos, finanças e equipe, com as três prioridades da empresa e o primeiro passo de cada uma. Gratuito e sem cadastro.
 - [Monte seu pacote](https://www.soleoconsultoria.com.br/monte-seu-pacote/): o visitante escolhe temas da reforma (split payment, IBS e CBS, planejamento tributário, Simples 2027, imóveis, nota fiscal, preço e contratos, crédito, setor), o formato (material, aula, trilha, parecer, acompanhamento), o perfil e o prazo, e envia o pedido pelo WhatsApp.
 - [English](https://www.soleoconsultoria.com.br/en/): same content in English.
 - [Español](https://www.soleoconsultoria.com.br/es/): mismo contenido en español.
@@ -155,11 +156,12 @@
 - [100º Estacionamentos](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/estacionamentos/): Alíquota padrão; 35.723 estabelecimentos ativos; 81% no Simples.
 
 ## Áreas de atuação
-- [Áreas de atuação](https://www.soleoconsultoria.com.br/areas-de-atuacao/): consultoria jurídica, contábil e administrativa para empresas em dez áreas, ordenadas por um índice de demanda, urgência, espaço, aderência e recorrência.
+- [Áreas de atuação](https://www.soleoconsultoria.com.br/areas-de-atuacao/): consultoria jurídica, contábil e administrativa para empresas em onze áreas, ordenadas por um índice de demanda, urgência, espaço, aderência e recorrência.
 - [Consultoria tributária](https://www.soleoconsultoria.com.br/areas-de-atuacao/consultoria-tributaria/): Planejamento tributário, Reforma Tributária, créditos e defesa em autuações: a consultoria que junta o jurídico e o contábil para pagar o imposto certo.
 - [Trabalhista preventivo e NR-1](https://www.soleoconsultoria.com.br/areas-de-atuacao/trabalhista-preventivo/): Passivo trabalhista, NR-1 e riscos psicossociais, jornada, terceirização, PLR e relação com o sindicato: consultoria preventiva com folha e rotina em ordem.
 - [Contratos empresariais](https://www.soleoconsultoria.com.br/areas-de-atuacao/contratos-empresariais/): Contratos de prestação de serviços, fornecimento, franquia, representação e locação comercial, revisados para a Reforma Tributária e para evitar disputa.
 - [Contabilidade consultiva e gestão financeira](https://www.soleoconsultoria.com.br/areas-de-atuacao/contabilidade-consultiva-e-financas/): Indicadores, fluxo de caixa, precificação, BPO financeiro e escolha de regime: a contabilidade que ajuda a decidir, não só a entregar guia.
+- [Responsabilidade civil, consumo e seguros](https://www.soleoconsultoria.com.br/areas-de-atuacao/responsabilidade-civil/): Quando a empresa responde por produto, serviço, empregado ou terceirizado, como limitar a indenização no contrato e o que conferir na apólice de seguro.
 - [Holding familiar e sucessão patrimonial](https://www.soleoconsultoria.com.br/areas-de-atuacao/holding-e-sucessao/): Holding familiar, doação de quotas e planejamento sucessório diante do ITCMD progressivo da reforma: o que fazer antes de os estados mudarem as alíquotas.
 - [Societário e governança](https://www.soleoconsultoria.com.br/areas-de-atuacao/societario-e-governanca/): Contrato social, acordo de sócios, entrada e saída de sócio, governança e compra e venda de empresas, com a parte contábil e fiscal resolvida junto.
 - [Gestão administrativa, processos e regularização](https://www.soleoconsultoria.com.br/areas-de-atuacao/gestao-administrativa-e-processos/): Abertura, alteração, regularização e encerramento de empresas, rotina fiscal, processos internos e licitações, com o jurídico e o contábil juntos.

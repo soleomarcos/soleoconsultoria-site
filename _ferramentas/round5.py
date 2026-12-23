@@ -460,7 +460,7 @@ PACOTES = [
         "id": "atendimento",
         "who": "Para qualquer empresa · porta de entrada",
         "nome": "Atendimento inicial: triagem, reunião e parecer",
-        "desc": "Para entender onde a reforma pega na sua empresa antes de decidir qualquer coisa.",
+        "desc": "Para entender o que é urgente na sua empresa, da reforma aos contratos, antes de decidir qualquer coisa.",
         "itens": [
             "Triagem de 5 minutos pelo WhatsApp",
             "Reunião online de 50 minutos sobre o caso",
@@ -488,6 +488,22 @@ PACOTES = [
         "btn": "Marcar a conversa de 30 minutos",
     },
     {
+        "id": "contratos-riscos",
+        "who": "Empresas com contratos de clientes, fornecedores ou locação",
+        "nome": "Contratos e Riscos",
+        "desc": "Projeto de escopo fechado que revisa, de uma vez, os contratos da empresa e o quanto ela responde se algo der errado.",
+        "itens": [
+            "Levantamento dos contratos ativos, das reclamações, dos acidentes e das apólices",
+            "Classificação por risco: o que corrigir antes de 1º de março, quando a CBS começa, e o que pode esperar",
+            "Minuta das cláusulas de preço e tributos, multa, garantia, rescisão e limite de indenização",
+            "Modelos padrão de contrato e roteiro de resposta a reclamações",
+            "Planilha de vencimentos, reajustes e renovação de seguros",
+        ],
+        "obs": f'Escopo, prazo e valor na proposta. Veja as áreas de <a href="{SITE}/areas-de-atuacao/contratos-empresariais/">contratos</a> e de <a href="{SITE}/areas-de-atuacao/responsabilidade-civil/">responsabilidade civil</a>.',
+        "wa": "Olá, Soléo! Quero conversar sobre o projeto Contratos e Riscos para a minha empresa.",
+        "btn": "Falar sobre os meus contratos",
+    },
+    {
         "id": "contadores",
         "who": "Escritórios contábeis",
         "nome": "Retaguarda técnica para escritórios contábeis",
@@ -496,7 +512,7 @@ PACOTES = [
             "Canal direto para dúvidas, com prazo de resposta",
             "Nota técnica escrita por caso",
             "Reunião mensal de atualização sobre a legislação",
-            "Atendimento conjunto quando o caso pede revisão de contrato ou planejamento",
+            "Atendimento conjunto quando o caso pede planejamento, revisão de contrato ou análise de risco",
         ],
         "obs": "Formato e valor na proposta, de acordo com o tamanho da carteira.",
         "wa": "Olá, Soléo! Sou contador(a) e quero conversar sobre a retaguarda técnica para a minha carteira.",
@@ -537,8 +553,8 @@ PACOTES = [
 
 def page_servicos():
     url = f"{SITE}/servicos/"
-    title = "Consultoria em Reforma Tributária: serviços | Soléo"
-    desc = "Serviços de consultoria em Reforma Tributária: projeto para imobiliárias e construtoras, retaguarda para contadores, aulas, pareceres e contratos. 100% online."
+    title = "Consultoria empresarial: serviços e projetos | Soléo"
+    desc = "Consultoria empresarial 100% online: contratos e riscos, Reforma Tributária, projeto para o setor imobiliário, retaguarda para contadores, aulas e pareceres."
     faq = [
         (
             "Quanto custa?",
@@ -563,7 +579,7 @@ def page_servicos():
     ]
     catalog = {
         "@type": "OfferCatalog",
-        "name": "Serviços de consultoria em Reforma Tributária",
+        "name": "Serviços de consultoria empresarial",
         "itemListElement": [
             {
                 "@type": "Offer",
@@ -572,7 +588,7 @@ def page_servicos():
                     "@id": f"{url}#{p['id']}",
                     "name": p["nome"],
                     "description": p["desc"],
-                    "serviceType": "Consultoria em Reforma Tributária",
+                    "serviceType": "Consultoria empresarial",
                     "areaServed": "BR",
                     "audience": {"@type": "BusinessAudience", "audienceType": p["who"]},
                     "provider": {"@id": f"{SITE}/#org"},
@@ -630,10 +646,11 @@ def page_servicos():
     )
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › Serviços</nav>'
-        "<h1>Consultoria em Reforma Tributária: serviços para empresas e escritórios contábeis</h1>"
+        "<h1>Consultoria empresarial: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
-        + cover("servicos-pacotes", "Pacotes de consultoria em Reforma Tributária")
-        + '<p class="lead">A CBS passa a ser cobrada em 1º de março de 2027 (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre entre 1 e 31 de março. Os serviços abaixo vão do primeiro diagnóstico, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
+        + cover("servicos-pacotes", "Serviços de consultoria empresarial")
+        + '<p class="lead">Contratos, riscos, tributos e rotina tratados no mesmo lugar. O calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Os serviços abaixo vão do primeiro diagnóstico, sem custo, ao acompanhamento mensal. Em todos, o trabalho é feito junto com o contador da empresa.</p>'
+        f'<p><b>Não sabe por qual serviço começar?</b> <a href="{SITE}/diagnostico-empresarial/">Responda ao diagnóstico empresarial de 16 perguntas</a> e veja as três prioridades da sua empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
         + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'
         + aviso
@@ -974,7 +991,7 @@ def patch_llms():
     if "/servicos/" not in t:
         t = t.replace(
             "- [English]",
-            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
+            f"- [Serviços]({SITE}/servicos/): pacotes de consultoria: atendimento inicial sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.\n"
             f"- [Aulas]({SITE}/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.\n"
             "- [English]",
             1,

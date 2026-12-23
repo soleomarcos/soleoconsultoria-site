@@ -23,7 +23,7 @@ import round5 as r5  # noqa: E402
 
 ROOT, SITE, esc, wa = r5.ROOT, r5.SITE, r5.esc, r5.wa
 FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
-WIDE = ("aulas", "servicos", "monte-seu-pacote", "areas-de-atuacao", "reforma-tributaria-por-setor", "artigos", "boletim", "glossario-reforma-tributaria", "simulador-cbs-ibs")
+WIDE = ("aulas", "servicos", "diagnostico-empresarial", "monte-seu-pacote", "areas-de-atuacao", "reforma-tributaria-por-setor", "artigos", "boletim", "glossario-reforma-tributaria", "simulador-cbs-ibs")
 NAV = [("Serviços", "/servicos/"), ("Áreas", "/areas-de-atuacao/"), ("Setores", "/reforma-tributaria-por-setor/"),
        ("Aulas", "/aulas/"), ("Artigos", "/artigos/"), ("Boletim", "/boletim/"), ("Simulador", "/simulador-cbs-ibs/"), ("Sobre", "/sobre/")]
 WA_MSG = "Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa."
@@ -135,7 +135,7 @@ def footer():
         "<p>Consultoria jurídica, contábil e administrativa para empresas. Atendimento nacional e internacional, 100% online, em português, inglês e espanhol.</p>"
         '<p class="legal">Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ 68.804.940/0001-77 · © 2026</p></div>'
         '<div><h3>Atuação</h3><ul><li><a href="/servicos/">Serviços</a></li><li><a href="/areas-de-atuacao/">Áreas de atuação</a></li>'
-        '<li><a href="/reforma-tributaria-por-setor/">Reforma Tributária por setor</a></li><li><a href="/monte-seu-pacote/">Monte seu pacote</a></li><li><a href="/aulas/">Aulas</a></li></ul></div>'
+        '<li><a href="/reforma-tributaria-por-setor/">Reforma Tributária por setor</a></li><li><a href="/diagnostico-empresarial/">Diagnóstico empresarial</a></li><li><a href="/monte-seu-pacote/">Monte seu pacote</a></li><li><a href="/aulas/">Aulas</a></li></ul></div>'
         '<div><h3>Conteúdo</h3><ul><li><a href="/artigos/">Artigos</a></li><li><a href="/boletim/">Boletim diário</a></li><li><a href="/simulador-cbs-ibs/">Simulador de CBS e IBS</a></li>'
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
@@ -163,6 +163,7 @@ def hero(rel, m):
         kick = {
             "/aulas/": "Aulas gratuitas · online e com gravação",
             "/servicos/": "Consultoria jurídica, contábil e administrativa",
+            "/diagnostico-empresarial/": "Ferramenta gratuita",
             "/monte-seu-pacote/": "Proposta sob medida",
             "/areas-de-atuacao/": "Áreas de atuação",
             "/reforma-tributaria-por-setor/": "Índice Soléo · dados da Receita Federal",

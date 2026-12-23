@@ -148,6 +148,9 @@ DORES = [
     ("Abrir, regularizar ou encerrar a empresa; organizar a rotina", "gestao-administrativa-e-processos"),
     ("Negociar com credores ou receber de clientes", "reestruturacao-e-credito"),
     ("Responder a um questionário de LGPD ou de integridade", "lgpd-e-compliance"),
+    ("Vender, alugar ou construir imóveis com contrato e imposto certos", "negocios-imobiliarios"),
+    ("Arrendar, vender a safra, renegociar o custeio ou passar a fazenda aos filhos", "direito-rural-e-agronegocio"),
+    ("Participar de licitação ou rever um contrato com o governo", "licitacoes-e-contratos-publicos"),
     ("Registrar a marca ou proteger um software", "marcas-e-propriedade-intelectual"),
 ]
 
@@ -156,9 +159,9 @@ def page_hub():
     url = HUB_URL
     by = {a["slug"]: a for a in AREAS}
     title = "Áreas de atuação: consultoria empresarial | Soléo"
-    desc = "Consultoria jurídica, contábil e administrativa para empresas em 11 áreas: tributário, trabalhista, contratos, responsabilidade civil, societário e mais."
+    desc = "Consultoria jurídica, contábil e administrativa para empresas em 14 áreas: tributário, trabalhista, contratos, imobiliário, rural, societário e mais."
     faq = [
-        ("O que a Soléo faz além da Reforma Tributária?", "Atende empresas em onze áreas: tributário, trabalhista, contratos, responsabilidade civil, contabilidade consultiva, holding e sucessão, societário, gestão e regularização, reestruturação, LGPD e compliance, e marcas. Todas com o jurídico, o contábil e o administrativo juntos."),
+        ("O que a Soléo faz além da Reforma Tributária?", "Atende empresas em catorze áreas: tributário, trabalhista, contratos, responsabilidade civil, negócios imobiliários, atividade rural, licitações, contabilidade consultiva, holding e sucessão, societário, gestão e regularização, reestruturação, LGPD e compliance, e marcas. Todas com o jurídico, o contábil e o administrativo juntos."),
         ("Como foi definida a ordem das áreas?", "Por um índice de 0 a 100 que soma demanda (30%), urgência até 2027 (20%), espaço competitivo nas buscas (15%), aderência à consultoria integrada (20%) e potencial de acompanhamento mensal (15%). Os dados de demanda vêm da Receita Federal, do CNJ, da Serasa, do INPI e da ANPD."),
         ("Preciso contratar todas as áreas?", "Não. O atendimento começa pelo problema mais urgente. Você pode montar um pacote com as áreas e os formatos que fazem sentido para a empresa."),
         ("Como começar?", f"Pelo WhatsApp {r5.WA_TXT}. Em uma triagem rápida, indicamos a área e o primeiro passo."),
@@ -195,7 +198,7 @@ def page_hub():
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › Áreas de atuação</nav><article>'
         "<h1>Áreas de atuação: consultoria jurídica, contábil e administrativa para empresas</h1>"
-        '<p class="lead">A Reforma Tributária é a porta de entrada, mas a empresa não vive só de imposto. A Soléo atende onze áreas do direito empresarial, sempre com o jurídico, o contábil e o administrativo trabalhando juntos.</p>'
+        '<p class="lead">A Reforma Tributária é a porta de entrada, mas a empresa não vive só de imposto. A Soléo atende catorze áreas do direito empresarial, sempre com o jurídico, o contábil e o administrativo trabalhando juntos.</p>'
         '<div class="kpis">'
         f'<div><b>28,9 mi</b><span>estabelecimentos ativos no Brasil</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">{esc(F["rfb"][0])}</a></small></div>'
         f'<div><b>5,7 mi</b><span>estabelecimentos abertos em 2026</span><small>Fonte: <a href="{F["rfb"][1]}" target="_blank" rel="noopener">Receita Federal</a></small></div>'
@@ -204,7 +207,7 @@ def page_hub():
         "</div>"
         "<h2>Por onde começar: o seu problema e a área que resolve</h2>"
         f'<div class="rk-wrap"><table class="rk"><thead><tr><th scope="col">Se a sua empresa precisa…</th><th scope="col">Área</th></tr></thead><tbody>{dores}</tbody></table></div>'
-        "<h2>As onze áreas, em ordem de prioridade</h2>"
+        "<h2>As catorze áreas, em ordem de prioridade</h2>"
         f'<ul class="ag">{cards}</ul>'
         + r5.ad("2386684593")
         + "<h2>Por que jurídico, contábil e administrativo juntos</h2>"
@@ -263,7 +266,7 @@ def bloco_areas(cls):
     li = "".join(f'<li><a href="/{HUB}/{a["slug"]}/">{esc(a["nome"])}</a></li>' for a in ORD)
     return (
         f'<section class="{cls}" data-r7><div class="wrap"><h2>Áreas de atuação</h2>'
-        "<p>Além da Reforma Tributária: consultoria jurídica, contábil e administrativa em onze áreas do direito empresarial.</p>"
+        "<p>Além da Reforma Tributária: consultoria jurídica, contábil e administrativa em catorze áreas do direito empresarial.</p>"
         f'<ol>{li}</ol><p><a class="more" href="/{HUB}/">Ver todas as áreas e por onde começar →</a></p></div></section>\n      '
     )
 
@@ -324,7 +327,7 @@ def patch_llms():
     t = p.read_text(encoding="utf-8")
     t = re.sub(r"\n## Áreas de atuação.*?(?=\n## |\Z)", "", t, flags=re.S)
     t = t.rstrip("\n") + (
-        f"\n\n## Áreas de atuação\n- [Áreas de atuação]({HUB_URL}): consultoria jurídica, contábil e administrativa para empresas em onze áreas, ordenadas por um índice de demanda, urgência, espaço, aderência e recorrência.\n"
+        f"\n\n## Áreas de atuação\n- [Áreas de atuação]({HUB_URL}): consultoria jurídica, contábil e administrativa para empresas em catorze áreas, ordenadas por um índice de demanda, urgência, espaço, aderência e recorrência.\n"
         + "\n".join(f"- [{a['nome']}]({a['url']}): {a['desc']}" for a in ORD)
         + "\n"
     )

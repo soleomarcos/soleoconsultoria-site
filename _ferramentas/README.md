@@ -23,10 +23,13 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | idiomas | `idiomas.py <repo>` | Páginas em EN, ES e PT-PT: correções de tradução, calendário da reforma nas quatro homes, menu, menu lateral, "Keep reading", hreflang e formulário no idioma (`assets/r12.css` e `r12.js`). Textos em `_dados/idiomas.py`; página nova em EN ou ES entra em `PAGINAS` | `<!--r12-->` |
 | — | `en_empresas.py <repo>` | Páginas em inglês para empresas estrangeiras (/en/foreign-companies-brazil/ e três serviços, dicionário `PAGES`), chamada na home em inglês, sitemap e llms.txt. Rodar depois do round11 | `<!--enx-->`, `<style id="enx">` |
 | após round11 | `round12.py <repo>` | Caixa "Resposta curta" nos artigos (textos em `_dados/respostas.py`), trilha estruturada nas homes de idioma e na política, tempo de leitura dos cards | `<div class="resp">` |
+| após artigos_dados | `artigos_empresa.py <repo>` | 11 artigos de direito empresarial, com texto em `_dados/artigos_empresa.py` e `artigos_empresa2.py` (marcação simples: `##`, `- `, `1. **passo**`, tabelas com `|`, `AD`, `BAIXAR|url|nome|nota`) | página do artigo |
+| após artigos_empresa | `round13.py <repo>` | Calculadoras, arquivos para baixar e exemplos nos artigos antigos; estilo em `assets/r13.css` e `r13.js` | `<!--r13:nome-->` |
+| só quando mudar texto ou alíquota | `modelos.py <repo>` | Modelos em Word e planilha de preço em `/baixar/` (pede python-docx, openpyxl e LibreOffice) | não se aplica |
 | último | `paleta.py <repo>` | Padrão único de cores: 26 cores oficiais (`PALETA`), troca as quase iguais (`MAPA`). `--fontes` ajusta também os geradores. Página nova usa só essas cores; o `qa_estatico.py` acusa qualquer outra | — |
 | — | `qa_estatico.py <repo>` | Cores fora da paleta, links, âncoras, ids, JSON-LD, title, description, canonical, h1 e sitemap. Tem de terminar com 0 achados antes de publicar | — |
 
-Ordem completa: `boletim → round5 → diagnostico → round6 → round7 → round8 → cursos_gratuitos → artigos_dados → round9 → round10 → round11 → round12 → idiomas → en_empresas → paleta → qa_estatico`. Setores: o conteúdo próprio de cada um fica em `_dados/setores.py`; ao mudar, atualize `REV` em `round6.py`. Artigo novo: incluir o slug em `PRINCIPAL`, em `_dados/temas_site.py`, para entrar no tema certo.
+Ordem completa: `boletim → round5 → diagnostico → round6 → round7 → round8 → cursos_gratuitos → artigos_dados → artigos_empresa → round13 → round9 → round10 → round11 → round12 → idiomas → en_empresas → paleta → qa_estatico`. Setores: o conteúdo próprio de cada um fica em `_dados/setores.py`; ao mudar, atualize `REV` em `round6.py`. Artigo novo: incluir o slug em `PRINCIPAL`, em `_dados/temas_site.py`, para entrar no tema certo.
 
 Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 

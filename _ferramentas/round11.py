@@ -8,7 +8,7 @@
 - "Continue lendo" no fim da leitura: próximo item da trilha do tema, três sugestões,
   perguntas ligadas e etiquetas.
 - /problemas-da-empresa/, /temas/ e /temas/<tema>/, /mapa-do-site/ (com busca) e 404.html.
-- Os 66 problemas (_dados/problemas.py) entram nas páginas das áreas.
+- Os 84 problemas (_dados/problemas.py) entram nas páginas das áreas.
 - Filtro por tema em /artigos/, blocos na home, sitemap.xml, llms.txt e assets/busca.json.
 
 Dados: _dados/temas_site.py e _dados/problemas.py. Idempotente: remove os próprios blocos
@@ -40,12 +40,12 @@ GRUPOS = {"industria": "Indústria", "alimentacao": "Alimentação e bebidas", "
           "comercio": "Comércio", "saude": "Saúde", "tecnologia": "Tecnologia e comunicação", "educacao": "Educação", "financeiro": "Financeiro e seguros", "transporte": "Transporte e logística", "pessoais": "Serviços pessoais e lazer", "agro": "Agro"}
 PROB_GRUPO = {  # dúvidas que mais aparecem em cada grupo de setores
     "industria": ["fornecedor-falhou", "tributos-atrasados", "nota-com-cbs-e-ibs", "controle-de-ponto"], "alimentacao": ["ponto-comercial", "alvara-e-licencas", "controle-de-ponto", "formar-preco"],
-    "imoveis": ["itbi-na-holding", "rescindir-antes-do-prazo", "reajuste-por-causa-da-cbs", "limitar-indenizacao"], "servicos": ["contratar-pj", "cliente-nao-paga", "reajuste-por-causa-da-cbs", "acao-trabalhista"],
+    "imoveis": ["comprador-desistiu", "corretagem-sem-pagamento", "inquilino-nao-paga", "defeito-depois-da-entrega"], "servicos": ["contratar-pj", "cliente-nao-paga", "reajuste-por-causa-da-cbs", "acao-trabalhista"],
     "profissoes": ["simples-ou-lucro-presumido", "socio-quer-sair", "pro-labore-ou-lucro", "cliente-nao-paga"], "comercio": ["reclamacao-de-produto", "arrependimento-de-compra", "vende-e-nao-sobra", "ponto-comercial"],
     "saude": ["vazamento-de-dados", "limitar-indenizacao", "contratar-pj", "socio-quer-sair"], "tecnologia": ["dono-do-software", "vazamento-de-dados", "contratar-pj", "receber-investidor"],
     "educacao": ["rescindir-antes-do-prazo", "imagens-e-ia", "cameras-na-empresa", "contratar-pj"], "financeiro": ["vazamento-de-dados", "lista-de-contatos", "limitar-indenizacao", "seguradora-negou"],
     "transporte": ["acidente-com-veiculo", "seguradora-negou", "controle-de-ponto", "contratar-pj"], "pessoais": ["contratar-pj", "reclamacao-de-produto", "avaliacao-negativa", "ponto-comercial"],
-    "agro": ["nota-com-cbs-e-ibs", "falecimento-de-socio", "quando-a-holding-vale", "divida-com-banco"]}
+    "agro": ["safra-frustrada", "arrendamento-ou-parceria", "cpr-sem-entrega", "sucessao-na-fazenda"]}
 FERRAMENTAS = [("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), ("/glossario-reforma-tributaria/", "Glossário da reforma"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/exemplo-de-parecer/", "Exemplo de parecer")]
 WA_NUM = "https://wa.me/5543991560185?text="
 WA_SVG = r8.WA_ICO.replace('class="ico8"', 'width="30" height="30"')
@@ -222,7 +222,7 @@ def mapa_lateral(C):
         return "<ul>" + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in xs) + "</ul>"
     ed = sorted((k for k in C.values() if k.tipo == "boletim"), key=lambda k: k.url, reverse=True)[:4]
     s = [("Artigos por tema", [(f'/temas/{t["slug"]}/', t["curto"]) for t in TEMAS] + [("/artigos/", "Todos os artigos")]),
-         ("Problemas da empresa", [("/problemas-da-empresa/", "Ver as 66 respostas")] + [(f"/problemas-da-empresa/#{a}", AREA[a]["curto"]) for a in PROBLEMAS]),
+         ("Problemas da empresa", [("/problemas-da-empresa/", "Ver as 84 respostas")] + [(f"/problemas-da-empresa/#{a}", AREA[a]["curto"]) for a in PROBLEMAS]),
          ("Áreas de atuação", [(f'/areas-de-atuacao/{a["slug"]}/', a["nome"]) for a in r7.ORD]),
          ("Setores", [(f'/reforma-tributaria-por-setor/{n["slug"]}/', n["nome"]) for n in NICHOS[:8]] + [("/reforma-tributaria-por-setor/", "Ver os 100 setores")]),
          ("Ferramentas gratuitas", FERRAMENTAS),
@@ -308,13 +308,18 @@ def base_html(b):
     return "; ".join(f'<a href="{LEIS[k][1]}" target="_blank" rel="noopener">{esc(LEIS[k][0])}</a>{", " + esc(d) if d else ""}' for k, d in b)
 
 
+TEMA_AREA = {"lgpd-e-compliance": "LGPD e compliance", "consultoria-tributaria": "tributos", "societario-e-governanca": "sociedades", "trabalhista-preventivo": "relações de trabalho",
+             "contabilidade-consultiva-e-financas": "contabilidade e finanças", "negocios-imobiliarios": "negócios imobiliários", "direito-rural-e-agronegocio": "negócios rurais", "marcas-e-propriedade-intelectual": "marcas e software",
+             "reestruturacao-e-credito": "dívidas e crédito"}
+
+
 def problemas_area(s):
     a = AREA[s]
-    h = f'<section class="prb11"><h2 id="problemas">Problemas mais comuns em {esc(a["curto"]) if s == "lgpd-e-compliance" else esc(a["curto"].lower())} e como resolver</h2>'
+    h = f'<section class="prb11"><h2 id="problemas">Problemas mais comuns em {TEMA_AREA.get(s) or esc(a["curto"].lower())} e como resolver</h2>'
     for i, q, r, d, ps, b in PROBLEMAS[s]:
         h += (f'<article><h3 id="{i}">{esc(q)}</h3><p class="rs11">{esc(r)}</p><p>{esc(d)}</p><p class="qf11">O que fazer agora</p><ol>' + "".join(f"<li>{esc(x)}</li>" for x in ps)
               + f'</ol><p class="bl11">Base legal: {base_html(b)}.</p></article>')
-    return bl(h + '<p><a href="/problemas-da-empresa/">Ver os 66 problemas, em todas as áreas →</a></p></section>')
+    return bl(h + '<p><a href="/problemas-da-empresa/">Ver os 84 problemas, em todas as áreas →</a></p></section>')
 
 
 # ---------- páginas novas ----------
@@ -377,9 +382,9 @@ def pg_problemas():
         c += f'</div><p class="ar11"><a href="/areas-de-atuacao/{s}/">Conhecer a área {esc(AREA[s]["nome"])} →</a></p></section>'
     c += '</div><p class="vz11" hidden>Nenhuma resposta com esse termo. Tente uma palavra mais simples ou <a href="' + r5.wa("Olá, Soléo! Não achei a minha dúvida na central de problemas do site.") + '" target="_blank" rel="noopener">mande a pergunta pelo WhatsApp</a>.</p>'
     c += cta("Olá, Soléo! Li a central de problemas da empresa e quero falar sobre o meu caso.", "O seu problema não está na lista?")
-    grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 66 dúvidas respondidas | Soléo",
-          desc="Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 66 problemas de empresa com resposta direta e passo a passo.",
-          h1="Problemas da empresa: respostas diretas para 66 situações", lead="Escolha a área ou digite uma palavra. Cada resposta leva ao passo a passo, com os prazos e a base legal.",
+    grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 84 dúvidas respondidas | Soléo",
+          desc="Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 84 problemas de empresa com resposta direta e passo a passo.",
+          h1="Problemas da empresa: respostas diretas para 84 situações", lead="Escolha a área ou digite uma palavra. Cada resposta leva ao passo a passo, com os prazos e a base legal.",
           corpo=c, crumbs=[("Início", "/")], ld_extra=lista_ld([(plink(i)[0], PROB[i][1][1]) for i in PROB]))
 
 
@@ -394,7 +399,7 @@ def pg_temas(C):
         n = len({*t["trilha"], *t["mais"]}) + len(t["problemas"])
         m = sum(C[u].min for u in t["trilha"])
         cards += f'<li><a href="/temas/{t["slug"]}/"><b>{esc(t["nome"])}</b><span>{esc(t["desc"])}</span><em>{n} conteúdos · trilha de {m} min →</em></a></li>'
-    c = f'<ul class="tm11">{cards}</ul><h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 66 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá, Soléo! Estou lendo os temas do site e quero falar sobre a minha empresa.")
+    c = f'<ul class="tm11">{cards}</ul><h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá, Soléo! Estou lendo os temas do site e quero falar sobre a minha empresa.")
     grava("/temas/", "0.8", title="Temas para empresários: 13 trilhas de leitura | Soléo", desc="Treze trilhas de leitura para empresários: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão, na ordem certa.",
           h1="Temas: escolha por onde começar", lead="Cada tema reúne artigos, respostas rápidas, ferramentas e setores, na ordem em que faz sentido ler.", corpo=c, crumbs=[("Início", "/")],
           ld_extra=lista_ld([(f'/temas/{t["slug"]}/', t["nome"]) for t in TEMAS]))
@@ -435,7 +440,7 @@ def pg_mapa(C):
          '<h2>Setores</h2><p><a href="/reforma-tributaria-por-setor/">Ver o ranking dos 100 setores mais afetados pela reforma →</a></p><div class="mp11">'
          + "".join(f"<section><h3>{esc(nm)}</h3>" + ul(sorted(((f'/reforma-tributaria-por-setor/{n["slug"]}/', n["nome"]) for n in NICHOS if n["grupo"] == g), key=lambda x: ascii_(x[1]))) + "</section>" for g, nm in GRUPOS.items()) + "</div>")
     grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página do site da Soléo: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.",
-          h1="Mapa do site", lead="Busque por palavra ou navegue por seção. São mais de 170 páginas e 66 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
+          h1="Mapa do site", lead="Busque por palavra ou navegue por seção. São mais de 170 páginas e 84 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
 
 
 def pg_404():
@@ -445,7 +450,7 @@ def pg_404():
                        '<form class="bus11 g" role="search" action="/mapa-do-site/" method="get"><label for="q404">Buscar no site</label><div><input id="q404" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal"><button type="submit">Buscar</button></div></form>'
                        '<h2>Páginas mais procuradas</h2><ul class="tm11 esq11">'
                        + "".join(f'<li><a href="{u}"><b>{t}</b><span>{d}</span></a></li>' for u, t, d in [
-                           ("/problemas-da-empresa/", "Problemas da empresa", "66 respostas diretas, com passo a passo."), ("/temas/", "Temas", "Trilhas de leitura por assunto."), ("/reforma-tributaria-por-setor/", "Seu setor na reforma", "Os 100 negócios mais afetados."),
+                           ("/problemas-da-empresa/", "Problemas da empresa", "84 respostas diretas, com passo a passo."), ("/temas/", "Temas", "Trilhas de leitura por assunto."), ("/reforma-tributaria-por-setor/", "Seu setor na reforma", "Os 100 negócios mais afetados."),
                            ("/simulador-cbs-ibs/", "Simulador de CBS e IBS", "Teste preço e crédito com os seus números."), ("/aulas/", "Aulas gratuitas", "Agenda e inscrição."), ("/servicos/", "Serviços", "Como a consultoria funciona.")])
                        + "</ul>", [("Início", "/")], {}, HOJE), encoding="utf-8")
     r8.patch(f)
@@ -459,11 +464,11 @@ def pg_404():
 # ---------- home, /artigos/, sitemap, llms, busca ----------
 def home(t):
     ids = ["cliente-nao-paga", "socio-quer-sair", "contratar-pj", "tributos-atrasados", "vende-e-nao-sobra", "usam-minha-marca"]
-    h = ('<section class="hm11"><div class="wrap"><h2>Qual é o problema da sua empresa?</h2><p>Respostas diretas para 66 situações, com passo a passo e base legal.</p>'
+    h = ('<section class="hm11"><div class="wrap"><h2>Qual é o problema da sua empresa?</h2><p>Respostas diretas para 84 situações, com passo a passo e base legal.</p>'
          '<form class="bus11 g" role="search" action="/mapa-do-site/" method="get"><label for="qh11">Buscar no site</label><div><input id="qh11" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal, restaurante"><button type="submit">Buscar</button></div></form><ul class="duv11">'
          + "".join(f'<li><a href="{plink(i)[0]}">{esc(PROB[i][1][1])}</a></li>' for i in ids)
          + '</ul><p class="tags11">' + "".join(f'<a href="/temas/{x["slug"]}/">{esc(x["curto"])}</a>' for x in TEMAS)
-         + '</p><p><a class="more" href="/problemas-da-empresa/">Ver os 66 problemas →</a></p></div></section>')
+         + '</p><p><a class="more" href="/problemas-da-empresa/">Ver os 84 problemas →</a></p></div></section>')
     # menu da home igual ao das páginas internas (mantém os marcadores dos outros scripts)
     mk = {"/servicos/": " data-r5", "/aulas/": " data-r5", "/areas-de-atuacao/": " data-r7", "/reforma-tributaria-por-setor/": " data-r6", "/boletim/": " data-nl-nav"}
     nav = "".join(f'          <a class="lk" href="{u}"{mk.get(u, "")}>{n}</a>\n' for n, u in r8.NAV)

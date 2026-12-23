@@ -33,6 +33,8 @@
 - [Consumer Litigation Defense in Brazil for Companies](https://www.soleoconsultoria.com.br/en/consumer-litigation-defense-brazil/): Defense for foreign companies in Brazilian consumer lawsuits, high-volume portfolios and agency proceedings, with reporting in English.
 - [Legal Representative in Brazil for Foreign Companies](https://www.soleoconsultoria.com.br/en/brazil-legal-representative/): When a foreign company needs a legal representative in Brazil, which documents to prepare, and how registration and market entry work.
 - [Brazil Import Documents and Customs Defense](https://www.soleoconsultoria.com.br/en/brazil-import-customs-defense/): Import documents, importer contracts and defense against customs fines, holds and seizure of goods in Brazil, with support in English.
+- [Business insights](https://www.soleoconsultoria.com.br/en/insights/): Economic research, country data and business history explained for companies that sell, hire or invest in Brazil, with sources and practical steps.
+- [Estudios y datos](https://www.soleoconsultoria.com.br/es/estudios/): Investigación económica, datos de países e historia empresarial explicados para quien vende, contrata o invierte en Brasil, con fuentes y pasos prácticos.
 - [Brazil tax reform consulting for companies](https://www.soleoconsultoria.com.br/en/brazil-tax-reform-consulting/): service page in English.
 - [Consultoría sobre la Reforma Tributaria de Brasil](https://www.soleoconsultoria.com.br/es/consultoria-reforma-tributaria-brasil/): página de servicio en español.
 
@@ -53,6 +55,10 @@
 - [Reforma Tributária para prestadores de serviços: guia](https://www.soleoconsultoria.com.br/temas/prestadores-de-servicos/): Serviços têm pouco crédito e muita folha. Veja reduções de 30% e 60%, a escolha do regime, o contrato e o preço para clientes empresas e pessoas físicas.
 - [Abrir, organizar e gerir a empresa: guia de leitura](https://www.soleoconsultoria.com.br/temas/abrir-e-organizar/): Tipo de empresa, MEI, alvará, certidões, contrato social, licitação e rotina: o que resolver primeiro para a empresa funcionar sem depender do dono.
 - [Mapa do site e busca](https://www.soleoconsultoria.com.br/mapa-do-site/): Encontre qualquer página do site da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.
+
+## Economia
+- [Índices econômicos de hoje](https://www.soleoconsultoria.com.br/indices-economicos/): dólar, Selic, CDI, IPCA, INPC, IGP-M, INCC, petróleo, combustíveis, boi, soja, milho, imóveis, desemprego e FIPE, com data e fonte oficial. Dados em https://www.soleoconsultoria.com.br/dados/indices.json
+- [Oportunidades](https://www.soleoconsultoria.com.br/oportunidades/): leilões públicos com proposta aberta, preços em alta e em baixa e movimento da bolsa.
 
 ## Artigos
 - [Adiamento da reforma tributária: CBS e IBS em março de 2027](https://www.soleoconsultoria.com.br/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/): CBS, IBS e Imposto Seletivo passaram para 1º/3/2027. Veja o que está decidido, o que depende do STF, o que vale em janeiro e como preparar a empresa.

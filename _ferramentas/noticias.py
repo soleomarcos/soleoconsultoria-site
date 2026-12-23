@@ -53,7 +53,7 @@ def numeros():
             un = " p.p." if x.get("variacao_tipo") == "pp" else "%"
             var = f"{'+' if x['variacao'] > 0 else ''}{num(x['variacao'])}{un} {x.get('variacao_periodo', '')}".strip()
         out.append({"nome": nome, "valor": pre + num(x["valor"], casas) + suf, "variacao": var,
-                    "data": date.fromisoformat(x["data"]).strftime("%d/%m/%Y"), **({"fonte_nome": x["fonte"]} if isinstance(x.get("fonte"), str) else {})})
+                    "data": date.fromisoformat(x["data"]).strftime("%m/%Y" if k in ("ipca", "igpm") else "%d/%m/%Y"), **({"fonte_nome": x["fonte"]} if isinstance(x.get("fonte"), str) else {})})
     return out
 
 

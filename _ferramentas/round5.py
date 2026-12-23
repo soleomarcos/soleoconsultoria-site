@@ -126,7 +126,7 @@ TPL = re.sub(
     TPL,
     flags=re.S,
 )
-TPL = re.sub(r"<!--(r11|pt14|bl15)-->.*?<!--/\1-->", "", TPL, flags=re.S)
+TPL = re.sub(r"<!--(r11|ix|pt14|bl15)-->.*?<!--/\1-->", "", TPL, flags=re.S)
 TPL = re.sub(r'<footer class="ft8" data-r8>', "<footer>", TPL)
 FAVICONS = re.search(r'(<link rel="icon".*?apple-touch-icon"[^>]*>)', TPL, re.S).group(
     1

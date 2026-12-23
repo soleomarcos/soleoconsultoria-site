@@ -30,7 +30,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add dados indices-economicos/index.html oportunidades/index.html
+          git add dados indices-economicos/index.html oportunidades/index.html licitacoes-abertas/index.html
           if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

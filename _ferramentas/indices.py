@@ -19,6 +19,8 @@ from pathlib import Path
 SO_DADOS = "--dados" in sys.argv  # os geradores importados reescrevem sys.argv
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import round11 as r11  # noqa: E402
+from agenda_info import FIXOS, IBGE_AGENDA, IBGE_URL, SERASA  # noqa: E402
+from licitacoes_setores import OUTROS, SETORES  # noqa: E402
 from indices_info import CUIDADOS, FAIXA, GRUPOS, HOME, IDIOMA, INFO, LATERAL, PORTAIS, SUF  # noqa: E402
 
 r5, r8 = r11.r5, r11.r8
@@ -26,6 +28,7 @@ ROOT, SITE, esc = r5.ROOT, r5.SITE, lambda s: html.escape(str(s))
 D = json.loads((ROOT / "dados/indices.json").read_text(encoding="utf-8"))
 IX = D["indices"]
 MES = "jan fev mar abr mai jun jul ago set out nov dez".split()
+MES_LONGO = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 MES_L = {"en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), "es": "ene feb mar abr may jun jul ago sep oct nov dic".split()}
 PG = "/indices-economicos/"
 
@@ -207,16 +210,52 @@ def grava(cam, title, desc, h1, lead, corpo, faq):
     f.write_text(t, encoding="utf-8")
 
 
+SEM = "seg ter qua qui sex sáb dom".split()
+
+
+def agenda(dias=60, n=12):
+    hoje = D["atualizado"][:10]
+    fim = (dt.date.fromisoformat(hoje) + dt.timedelta(days=dias)).isoformat()
+    L = [(d, h, a, b, f, u) for d, h, a, b, f, u in FIXOS]
+    for x in D.get("agenda") or []:
+        a, b = IBGE_AGENDA[x["k"]]
+        r = f" de {MES_LONGO[int(x['ref'][5:]) - 1]}" if x["ref"] and "trimestre" not in a and "safra" not in a else ""
+        L.append((x["d"], f"{x['h']}h", a.replace(", a prévia da inflação", "") + r + (", a prévia da inflação" if "prévia" in a else ""), b, "IBGE", IBGE_URL))
+    L = sorted(x for x in L if hoje <= x[0] <= fim)[:n]
+    if not L:
+        return ""
+    li = ""
+    for d, h, a, b, f, u in L:
+        q = dt.date.fromisoformat(d)
+        li += (f'<li data-dia="{d}"><time datetime="{d}"><b>{q.day}</b><span>{MES[q.month - 1]}</span><em>{SEM[q.weekday()]}</em></time>'
+               f'<div><b>{a}</b><p>{b}</p><p class="o">{h + " · " if h else ""}<a href="{u}" target="_blank" rel="noopener">{f}</a></p></div></li>')
+    return ('<h2 id="agenda">Agenda econômica</h2><p>Os próximos anúncios que podem mudar juros, preços e contratos. Horário de Brasília.</p>'
+            f'<ul class="ixag">{li}</ul><p>O Banco Central também publica as previsões do mercado, no relatório Focus, toda segunda-feira. As datas podem mudar; confira na fonte.</p>')
+
+
+def termometro():
+    S = SERASA
+    m = max(v for _, v in S["setores"])
+    c = "".join(f'<div class="bl"><p class="ixn1">{a}</p><p><b>{b}</b></p><p>{c}</p></div>' for a, b, c in S["numeros"])
+    sec = "".join(f'<li><span>{a}</span><span class="br"><i class="u" style="width:{v / m * 100:.1f}%"></i></span><b>{num(v, 1)}%</b></li>' for a, v in S["setores"])
+    return (f'<h2 id="empresas">Termômetro das empresas</h2><p>Quantas empresas estão com dívida negativada no Brasil, segundo a Serasa Experian. Dados de {S["mes"]}.</p>'
+            f'<div class="bls q4">{c}</div><div class="ix2 tm"><figure class="ixd um"><figcaption><b>Em que setor elas estão</b><span>Parte das empresas com dívida negativada</span></figcaption><ul>{sec}</ul>'
+            f'<p>{S["rj"]}</p><p><a class="ixb" href="{S["url"]}" target="_blank" rel="noopener">Abrir na fonte: Serasa Experian</a></p></figure>' + (cartao("inadimplencia") if "inadimplencia" in IX else "") + "</div>"
+            '<p>Se a sua empresa vende a prazo, vale rever limite de crédito, garantias e cobrança. Se está com dívida, renegociar antes da execução costuma custar menos. '
+            'Leia <a href="/artigos/cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/">como cobrar o cliente que não pagou</a> e conheça a área de <a href="/areas-de-atuacao/reestruturacao-e-credito/">reestruturação e crédito</a>.</p>')
+
+
 def pg_indices():
-    menu = "".join(f'<a href="#{i}">{n}</a>' for i, n in [("ao-vivo", "Ao vivo")] + [(g[0], g[1]) for g in GRUPOS] + [("previsoes", "Previsões"), ("fipe", "Tabela FIPE"), ("reajuste", "Calcular reajuste")])
+    menu = "".join(f'<a href="#{i}">{n}</a>' for i, n in [("ao-vivo", "Ao vivo"), ("agenda", "Agenda")] + [(g[0], g[1]) for g in GRUPOS] + [("empresas", "Empresas"), ("previsoes", "Previsões"), ("fipe", "Tabela FIPE"), ("reajuste", "Calcular reajuste")])
     c = f'<p class="ixa">Última coleta: {atual()} (horário de Brasília).</p><nav class="ixn" aria-label="Nesta página">{menu}</nav>'
     c += ('<section id="ativo" hidden><h2>Gráfico do ativo</h2><div class="alvo"></div><p class="lk"></p></section>'
           '<h2 id="ao-vivo">Bolsa, câmbio e commodities ao vivo</h2><p>Toque em um ativo para ver o gráfico. As cotações da B3 e da Nasdaq têm atraso de cerca de 15 minutos; as de câmbio são em tempo real.</p>'
           + visao(660) + '<p class="ixs">Páginas oficiais: <a href="https://www.b3.com.br/pt_br/market-data-e-indices/" target="_blank" rel="noopener">B3</a><a href="https://www.nasdaq.com/market-activity" target="_blank" rel="noopener">Nasdaq</a>'
           '<a href="https://www.cepea.org.br/br/indicador/boi-gordo.aspx" target="_blank" rel="noopener">Cepea, boi gordo</a><a href="https://www.cepea.org.br/br/indicador/soja.aspx" target="_blank" rel="noopener">Cepea, soja</a></p>')
+    c += agenda()
     for i, n, d, ks in GRUPOS:
         c += f'<section class="ixs2"><h2 id="{i}">{n}</h2><p>{d}</p><div class="ixcs">' + "".join(cartao(k) for k in ks if k in IX) + "</div></section>"
-    c += expectativas() + fipe()
+    c += termometro() + expectativas() + fipe()
     op = "".join(f'<option value="{IX[k]["valor"]}">{INFO[k][1].replace(" 12 meses", "")} ({num(IX[k]["valor"], 2)}%, até {data(k)})</option>' for k in ("ipca", "igpm", "inpc", "incc") if k in IX)
     c += ('<h2 id="reajuste">Calcule o reajuste do seu contrato</h2><p>Informe o valor atual e o índice que está no contrato. A conta aplica o acumulado de 12 meses mais recente.</p>'
           f'<form class="ixr" id="ixr"><label>Valor atual (R$)<input name="v" inputmode="decimal" placeholder="Ex.: 5.000,00" autocomplete="off"></label><label>Índice<select name="i">{op}</select></label><button type="submit">Calcular</button><output role="status"></output></form>'
@@ -327,7 +366,7 @@ def ano12():
 def pg_oportunidades():
     n, lista = leiloes()
     h = lambda ex: tv("hotlists", 420, {"exchange": ex, "dateRange": "1D", "showChart": False, "showSymbolLogo": True, "largeChartUrl": GRAF})
-    c = ('<nav class="ixn" aria-label="Nesta página"><a href="#leiloes">Leilões públicos</a><a href="#portais">Portais oficiais</a><a href="#antes">Antes do lance</a><a href="#precos">Preços em alta e em baixa</a><a href="#bolsa">Bolsa hoje</a></nav>'
+    c = ('<nav class="ixn" aria-label="Nesta página"><a href="#leiloes">Leilões públicos</a><a href="#portais">Portais oficiais</a><a href="#antes">Antes do lance</a><a href="#precos">Preços em alta e em baixa</a><a href="#bolsa">Bolsa hoje</a><a href="/licitacoes-abertas/">Licitações abertas</a></nav>'
          f'<h2 id="leiloes">Leilões públicos com proposta aberta</h2><p>Editais de União, estados e municípios publicados no Portal Nacional de Contratações Públicas (PNCP), em ordem de prazo. Última coleta: {atual()}.</p>{lista}'
          '<h2 id="portais">Portais oficiais de leilão</h2><p>Estes endereços são do governo ou de banco público. Desconfie de página que imita um deles e pede depósito para conta de pessoa física.</p><ul class="ixp">'
          + "".join(f'<li><a href="{u}" target="_blank" rel="noopener"><b>{a}</b></a><p>{d}</p></li>' for a, u, d in PORTAIS)
@@ -337,7 +376,7 @@ def pg_oportunidades():
          + '<h2 id="precos">O que subiu e o que caiu</h2><p>Quem compra, estoca ou transporta pode antecipar ou adiar uma decisão olhando este quadro.</p>' + ano12()
          + '<h2 id="bolsa">Ações em alta e em baixa hoje</h2><p>Escolha entre mais negociadas, maiores altas e maiores baixas. Toque na ação para ver o gráfico. As cotações têm atraso de cerca de 15 minutos.</p>'
          f'<div class="ix2"><section><h3>Bolsa brasileira (B3)</h3>{h("BMFBOVESPA")}</section><section><h3>Nasdaq</h3>{h("NASDAQ")}</section></div>'
-         f'<p>Veja também os <a href="{PG}">índices econômicos de hoje</a>.</p>'
+         f'<p>Veja também os <a href="{PG}">índices econômicos de hoje</a> e as <a href="/licitacoes-abertas/">licitações abertas por setor</a>.</p>'
          '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai de segunda a sábado.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
     grava("/oportunidades/", "Oportunidades: leilões públicos e preços em alta e baixa", "Leilões de imóveis, veículos e máquinas com proposta aberta em órgãos públicos, preços em alta e em baixa e ações do dia na B3 e na Nasdaq.",
           "Oportunidades para a sua empresa", "Leilões públicos com proposta aberta, preços que subiram ou caíram e o movimento da bolsa, sempre com o link oficial.", c, [
@@ -347,17 +386,52 @@ def pg_oportunidades():
           ])
 
 
+def pg_licitacoes():
+    J = json.loads((ROOT / "dados/licitacoes.json").read_text(encoding="utf-8"))
+    q = dt.datetime.fromisoformat(J["atualizado"])
+    tot, ST = num(J["total"], 0), [(k, a, b) for k, a, b, *_ in SETORES] + [OUTROS]
+    pri = ST[0][0]
+    L = json.loads((ROOT / f"dados/licitacoes/{pri}.json").read_text(encoding="utf-8"))
+    li = ""
+    for x in [x for x in L if x["f"] > J["atualizado"][:16]][:12]:
+        f = dt.datetime.fromisoformat(x["f"])
+        v = f'<span>Valor estimado: R$ {num(x["v"], 0)}</span>' if x["v"] else ""
+        li += (f'<li><a href="https://pncp.gov.br/app/editais/{x["l"]}" target="_blank" rel="noopener"><b>{esc(x["t"])}</b></a><p><span>{esc(x["o"])}</span><span>{esc(x["c"])}, {x["u"]}</span></p>'
+               f'<p class="k"><span>Propostas até {f:%d/%m/%Y}, {f.hour}h{f.minute:02d}</span>{v}</p></li>')
+    bt = "".join(f'<button type="button" data-s="{k}" aria-pressed="{"true" if k == pri else "false"}"><b>{a}</b><span>{b}</span><em>{num(J["setores"].get(k, 0), 0)}</em></button>' for k, a, b in ST if J["setores"].get(k))
+    c = (f'<p class="ixa">{tot} editais com proposta aberta em {q:%d/%m/%Y}, às {q.hour}h{q.minute:02d}.</p>'
+         f'<h2 id="setores">Escolha o que a sua empresa vende</h2><div class="ixls" role="group" aria-label="Setor">{bt}</div>'
+         f'<div class="ixo" id="ixli" data-v="{J["atualizado"][:16]}"><h2 id="lista" tabindex="-1">Editais abertos: {ST[0][1]}</h2><div class="fl"><label>Buscar<input type="search" placeholder="Ex.: pavimentação, notebook, merenda" autocomplete="off"></label><label>Estado<select><option value="">Todos</option>'
+         + "".join(f"<option>{u}</option>" for u in J["ufs"]) + f'</select></label></div><p class="ct" role="status"></p><ul>{li}</ul><button type="button" class="ixb mais" hidden>Mostrar mais editais</button></div>'
+         '<p>A página mostra até oito editais por estado em cada setor, os de maior valor estimado com prazo de pelo menos dois dias. O setor é definido pelas palavras do objeto. A lista completa está no <a href="https://pncp.gov.br/app/editais" target="_blank" rel="noopener">Portal Nacional de Contratações Públicas</a>.</p>'
+         '<h2 id="antes">Antes de enviar a proposta</h2><ol class="ixq"><li><b>Leia o edital e o termo de referência.</b> O resumo desta página não traz exigências, prazos de entrega nem multas.</li>'
+         '<li><b>Confira os documentos.</b> Certidões, balanço e atestados de capacidade técnica precisam estar válidos na data da sessão.</li>'
+         '<li><b>Calcule o preço com todos os custos.</b> Entram impostos, frete, prazo de pagamento e reajuste. Proposta que não se sustenta gera multa e pode impedir a empresa de contratar com o governo.</li>'
+         '<li><b>Fique atento ao prazo de impugnação.</b> Erro no edital pode ser questionado até três dias úteis antes da abertura das propostas (Lei 14.133/2021, art. 164).</li></ol>'
+         '<p>É a primeira vez? Veja <a href="/artigos/como-participar-de-licitacao-mei-pequena-empresa/">como participar de licitação sendo MEI ou pequena empresa</a> e o que fazemos em <a href="/areas-de-atuacao/licitacoes-e-contratos-publicos/">licitações e contratos públicos</a>.</p>'
+         + cta("Olá! Vi um edital na página de licitações e quero avaliar se a minha empresa pode participar.", "Encontrou um edital para a sua empresa?",
+               "Envie o link. Avaliamos as exigências, os documentos e os riscos do contrato antes da proposta. A triagem e a primeira reunião não têm custo.")
+         + '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai de segunda a sábado.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
+    grava("/licitacoes-abertas/", "Licitações abertas por setor e estado", "Editais de pregão e concorrência com proposta aberta em todo o Brasil, separados por setor e estado, com prazo, valor estimado e link do edital oficial.",
+          "Licitações abertas por setor", "Editais de prefeituras, estados e União para quem quer vender ao governo, com prazo, valor estimado e o link oficial.", c, [
+              ("De onde vêm os editais?", "Do Portal Nacional de Contratações Públicas (PNCP), onde os órgãos publicam as compras feitas pela Lei 14.133/2021. A lista reúne pregões e concorrências eletrônicos e é atualizada uma vez por dia."),
+              ("Pequena empresa tem vantagem em licitação?", "Tem. A Lei Complementar 123/2006 prevê desempate a favor da micro e pequena empresa, prazo maior para regularizar certidão fiscal e itens de até R$ 80 mil exclusivos para elas. O edital mostra o que vale em cada caso."),
+              ("Quanto custa participar?", "Consultar e enviar proposta no PNCP e no Compras.gov.br não custa nada. Algumas plataformas privadas usadas por prefeituras cobram taxa do fornecedor; o edital informa qual é o sistema."),
+          ])
+
+
 def patch_listas():
     p = ROOT / "sitemap.xml"
     s = p.read_text(encoding="utf-8")
-    for u in (PG, "/oportunidades/"):
+    for u in (PG, "/oportunidades/", "/licitacoes-abertas/"):
         s = re.sub(rf"<url><loc>{re.escape(SITE + u)}</loc>.*?</url>\n?", "", s, flags=re.S)
         s = s.replace("</urlset>", f"<url><loc>{SITE}{u}</loc><lastmod>{D['atualizado'][:10]}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>\n</urlset>")
     p.write_text(s, encoding="utf-8")
     p = ROOT / "llms.txt"
     t = re.sub(r"\n## Economia\n.*?(?=\n## )", "", p.read_text(encoding="utf-8"), flags=re.S)
     b = (f"\n## Economia\n- [Índices econômicos de hoje]({SITE}{PG}): dólar, Selic, CDI, IPCA, INPC, IGP-M, INCC, petróleo, combustíveis, boi, soja, milho, imóveis, desemprego e FIPE, com data e fonte oficial. Dados em {SITE}/dados/indices.json\n"
-         f"- [Oportunidades]({SITE}/oportunidades/): leilões públicos com proposta aberta, preços em alta e em baixa e movimento da bolsa.\n")
+         f"- [Oportunidades]({SITE}/oportunidades/): leilões públicos com proposta aberta, preços em alta e em baixa e movimento da bolsa.\n"
+         f"- [Licitações abertas por setor]({SITE}/licitacoes-abertas/): editais de pregão e concorrência com proposta aberta, por setor e estado, com link do PNCP.\n")
     p.write_text(t.replace("\n## Artigos\n", b + "\n## Artigos\n", 1), encoding="utf-8")
 
 
@@ -383,6 +457,7 @@ def homes_e_artigos():
 if __name__ == "__main__":
     pg_indices()
     pg_oportunidades()
+    pg_licitacoes()
     if not SO_DADOS:
         patch_listas()
-        print("indices: 4 homes,", homes_e_artigos(), "laterais, 2 páginas")
+        print("indices: 4 homes,", homes_e_artigos(), "laterais, 3 páginas")

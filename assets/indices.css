@@ -43,3 +43,15 @@ main .ixq li{margin:0 0 12px}
 @media(max-width:1099px){.ixl a[data-ix]{font-size:16px;padding:11px 0}.lat11 .ixl a b{font-size:16px}}
 .ixg .v{white-space:nowrap}.ixg i{display:inline-block}
 @media(min-width:981px){.eco:has(.eco-n *){row-gap:0}.eco:has(.eco-n *)>.eco-i,.eco:has(.eco-n *) .ixh{display:contents}.eco:has(.eco-n *) .ixg{align-self:start}.eco:has(.eco-n *) .ixh>:not(.ixg){grid-column:1/-1}}
+/* agenda, termômetro e licitações */
+main .ixag{list-style:none;margin:16px 0;padding:0 20px;background:#fff;border:1px solid #cbd5e1;border-radius:8px}.ixag li{display:grid;grid-template-columns:64px 1fr;gap:18px;margin:0;padding:16px 0;border-top:1px solid #e5e7eb}.ixag li:first-child{border-top:0}
+.ixag time{text-align:center;color:#0b1d40;line-height:1.2}.ixag time b{display:block;font:600 26px/1.1 Inter,system-ui,sans-serif}.ixag time span,.ixag time em{font-size:14px;font-style:normal;color:#4b5563}.ixag time span::after{content:", "}
+.ixag div>b{font-weight:600;color:#0b1d40}.ixag p{margin:3px 0 0;font-size:15.5px;line-height:1.5;text-align:left}.ixag .o{font-size:14.5px;color:#4b5563}.ixag .o a{display:inline-block;padding:4px 0}
+main .bls .bl p{margin:0;text-align:left;font-size:15.5px}main .bls .bl .ixn1{font:600 26px/1.25 Inter,system-ui,sans-serif;color:#0b1d40;margin:0 0 6px}
+.tm{align-items:stretch}.tm .ixd{margin:0}.um .br{background:none}.um .br .u{left:0;background:#132a55;border-radius:0 4px 4px 0}
+.ixls{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:16px 0 30px}.ixls button{display:grid;grid-template-columns:1fr auto;gap:2px 12px;text-align:left;background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:14px 16px;cursor:pointer;font:400 14.5px/1.4 Inter,system-ui,sans-serif;color:#4b5563}
+.ixls b{font-weight:600;font-size:16px;color:#0b1d40}.ixls span{grid-column:1}.ixls em{grid-column:2;grid-row:1;font-style:normal;font-weight:600;color:#0b1d40;font-variant-numeric:tabular-nums}.ixls button:hover{border-color:#86662c}.ixls [aria-pressed=true]{background:#0b1d40;border-color:#0b1d40;color:#cbd5e1}.ixls [aria-pressed=true] b,.ixls [aria-pressed=true] em{color:#fff}
+#lista{scroll-margin-top:96px}#lista:focus{outline:0}
+@media(max-width:760px){.ixls{grid-template-columns:minmax(0,1fr)}.ixls button{padding:12px 14px}}
+.ixls button{align-content:start;grid-template-rows:auto auto}main .ixag div>b{display:block;text-align:left;line-height:1.4}
+@media(min-width:981px){html main .bls.q4{grid-template-columns:repeat(4,1fr)}main .ixag{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.ixag li:nth-child(2){border-top:0}}

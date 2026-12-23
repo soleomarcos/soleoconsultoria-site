@@ -1,0 +1,40 @@
+name: Atualizar licitações abertas
+
+# 5h50 de Brasília, uma vez por dia. A leitura do PNCP leva de 5 a 10 minutos.
+on:
+  schedule:
+    - cron: "50 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+# mesma fila da coleta de índices, para uma não atropelar o commit da outra
+concurrency:
+  group: indices
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet openpyxl
+      - name: Ler os editais
+        run: python3 _ferramentas/coleta_licitacoes.py .
+      - name: Atualizar as páginas
+        run: python3 _ferramentas/indices.py . --dados
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add dados indices-economicos/index.html oportunidades/index.html licitacoes-abertas/index.html
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Atualiza licitações abertas"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"

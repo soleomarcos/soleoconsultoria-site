@@ -1,0 +1,2099 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Soleo Consultoria Empresarial//Calendario 2027//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendário empresarial 2027
+BEGIN:VEVENT
+UID:657a9ad842466235-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Confraternização Universal
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df5b4cd37b0fee2e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Salários de dezembro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de dezembro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1407f0e6785de352-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:EFD-Contribuições de novembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Contribuições de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d871e9c0526acf6b-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:EFD-Reinf de dezembro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f58df3e341aa0881-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:DAS do Simples e do MEI de dezembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4af3bd50df82825-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:FGTS e INSS da folha de dezembro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b37658ea924b5b55-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:PIS e Cofins de dezembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PIS e Cofins de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a518e16c8e79a3f2-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 26 e 27/01. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c6afa17dc323408-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:DCTFWeb de dezembro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b480248402f0993-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:IRPJ e CSLL do 4º trimestre de 2026: quota única ou primeira qu
+ ota
+DESCRIPTION:Lucro Presumido e Lucro Real trimestral. Confirme a data com 
+ o seu contador. https://www.soleoconsultoria.com.br/calendario-empresari
+ al-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRPJ e CSLL do 4º trimestre de 2026: quota única ou primeir
+ a quota
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43c9bf87639faaa9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Fim do prazo do edital da PGFN para negociar dívida ativa
+DESCRIPTION:Edital PGDAU 6/2026\, até as 19h. Confirme a data com o seu 
+ contador. https://www.soleoconsultoria.com.br/calendario-empresarial-202
+ 7/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fim do prazo do edital da PGFN para negociar dívida ativa
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:171a307030581e12-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Salários de janeiro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de janeiro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7bb7dce1e592ee-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Carnaval (segunda-feira)
+DESCRIPTION:Não é feriado nacional. Confira a lei da sua cidade e a con
+ venção coletiva. https://www.soleoconsultoria.com.br/calendario-empres
+ arial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d913f0947e57b89-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval (terça-feira)
+DESCRIPTION:Não é feriado nacional. Confira a lei da sua cidade e a con
+ venção coletiva. https://www.soleoconsultoria.com.br/calendario-empres
+ arial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d52115d807d2e52-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:EFD-Reinf de janeiro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1320a73c6116185-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:EFD-Contribuições de dezembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Contribuições de dezembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:174f2e6e71056129-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:FGTS e INSS da folha de janeiro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ecdec5e9723b077-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:DAS do Simples e do MEI de janeiro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c7928c866f2dd01a-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:PIS e Cofins de janeiro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PIS e Cofins de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe257b9b0a3cdffd-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:DCTFWeb de janeiro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81dd15b7019dfdc4-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Dimob e Dmed
+DESCRIPTION:Imobiliárias\, construtoras e serviços de saúde. Confirme 
+ a data com o seu contador. https://www.soleoconsultoria.com.br/calendari
+ o-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dimob e Dmed
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd605be235193c6-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Informe de rendimentos: entrega a funcionários e sócios
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Informe de rendimentos: entrega a funcionários e sócios
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2e773c1a67b6df0-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último dia do PIS e da Cofins
+DESCRIPTION:Feche preço\, sistema e contratos para a virada. Confirme a 
+ data com o seu contador. https://www.soleoconsultoria.com.br/calendario-
+ empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia do PIS e da Cofins
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa18bc2d3328e43-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Começa a cobrança da CBS
+DESCRIPTION:Data do acordo homologado no STF em 21/12/2026. Falta a confi
+ rmação do plenário. Confirme a data com o seu contador. https://www.s
+ oleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Começa a cobrança da CBS
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7a8671e73350945-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Simples: abre a opção por CBS e IBS fora do DAS
+DESCRIPTION:Vale para o segundo semestre de 2027. Confirme a data com o s
+ eu contador. https://www.soleoconsultoria.com.br/calendario-empresarial-
+ 2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simples: abre a opção por CBS e IBS fora do DAS
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3babada4aae2e0-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Salários de fevereiro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de fevereiro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7f2d6fcc2af2d91f-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:EFD-Contribuições de janeiro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Contribuições de janeiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f90d7cf90dee3d7-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:EFD-Reinf de fevereiro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:caab903f3c60cd9e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Dia do Consumidor
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46a14964860409f0-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 16 e 17/03. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c55fab665458373e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:FGTS e INSS da folha de fevereiro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36c4d7958a3acac5-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:DAS do Simples e do MEI de fevereiro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff6b37e9b66b6dc-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:PIS e Cofins de fevereiro
+DESCRIPTION:Último pagamento antes da CBS. Confirme a data com o seu con
+ tador. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PIS e Cofins de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3be617efd364d17d-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Paixão de Cristo
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d85274fba76d082-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Páscoa
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9061daa2a61e5bb4-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:DCTFWeb de fevereiro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f09f711d2d1d5364-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Ajuste anual do IRPJ e da CSLL de 2026
+DESCRIPTION:Lucro Real anual. Confirme a data com o seu contador. https:/
+ /www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ajuste anual do IRPJ e da CSLL de 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eef25d578eb42c80-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Defis de 2026
+DESCRIPTION:Declaração anual das empresas do Simples. Confirme a data c
+ om o seu contador. https://www.soleoconsultoria.com.br/calendario-empres
+ arial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Defis de 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17a8d5323940d679-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Simples: último dia da opção por CBS e IBS fora do DAS
+DESCRIPTION:Vale a partir de 1º de julho. Confirme a data com o seu cont
+ ador. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simples: último dia da opção por CBS e IBS fora do DAS
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:584ed52aeaec16e9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Salários de março: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de março: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2db525f52193561-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:EFD-Contribuições de fevereiro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Contribuições de fevereiro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:380768d3e5ec3fe6-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:EFD-Reinf de março
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de março
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a8034c1b1d37321e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:DAS do Simples e do MEI de março
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de março
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a442994a5fe64e7-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:FGTS e INSS da folha de março
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de março
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17645d7bb8ba838e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Tiradentes
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ff12bbcb5b16ffb-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 27 e 28/04. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3beb877e91e0813-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:DCTFWeb de março
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de março
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aecd2cfce0c32d79-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:IRPJ e CSLL do 1º trimestre: quota única ou primeira quota
+DESCRIPTION:Lucro Presumido e Lucro Real trimestral. Confirme a data com 
+ o seu contador. https://www.soleoconsultoria.com.br/calendario-empresari
+ al-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRPJ e CSLL do 1º trimestre: quota única ou primeira quota
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc6b179bcd6d83dd-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Aprovação das contas de 2026 pelos sócios
+DESCRIPTION:Até quatro meses depois do fim do exercício\, com ata. Conf
+ irme a data com o seu contador. https://www.soleoconsultoria.com.br/cale
+ ndario-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aprovação das contas de 2026 pelos sócios
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03f4e60077755403-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:CBS de março: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS de março: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f1cc2782990603-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:IBS de março
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IBS de março
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b40b3fe9686ade64-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Dia do Trabalho
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19e558c3063cbca1-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Salários de abril: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de abril: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ecece7c268410ff-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Dia das Mães
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5351b7b10d73c525-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:EFD-Reinf de abril
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de abril
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aca8341a01a3b5a9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:DAS do Simples e do MEI de abril
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de abril
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c65a58cf66f8afe-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:FGTS e INSS da folha de abril
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de abril
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33055abd88eb55cc-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Não é feriado nacional. Confira a lei da sua cidade e a con
+ venção coletiva. https://www.soleoconsultoria.com.br/calendario-empres
+ arial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:686a35135a75e33d-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:DCTFWeb de abril
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de abril
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8cd3c588707045c8-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Declaração anual do MEI
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaração anual do MEI
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f02c2bb6b68bd3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:CBS de março: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS de março: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6ea647555b7aa084-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:CBS e IBS de abril: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de abril: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ee5e217dcfc7b3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Salários de maio: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Cai em um sábado: pro
+ grame o pagamento para sexta. Confirme a data com o seu contador. https:
+ //www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de maio: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4f3ed5ffa1c1f04-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Dia dos Namorados
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b81526f980e01f40-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:EFD-Reinf de maio
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de maio
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:26dbaaee9cc3c958-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 15 e 16/06. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2bf4cc0cd136cf-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:FGTS e INSS da folha de maio
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de maio
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c026e37e1f739fd3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:DAS do Simples e do MEI de maio
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de maio
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1d37ccf84c5df23-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:DCTFWeb de maio
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de maio
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5a6f5fdcac71490-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ECD de 2026
+DESCRIPTION:Escrituração contábil digital. Confirme a data com o seu c
+ ontador. https://www.soleoconsultoria.com.br/calendario-empresarial-2027
+ /
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECD de 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6baf15c9cae63463-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:CBS e IBS de abril: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de abril: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf76bfac3a029e31-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:CBS e IBS de maio: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de maio: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:841b7e8aeff3f8b0-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Salários de junho: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de junho: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1559fd441d1a422f-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:EFD-Reinf de junho
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de junho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a95fd9fa6e9e38f2-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:DAS do Simples e do MEI de junho
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de junho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a798195da8259dba-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:FGTS e INSS da folha de junho
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de junho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa4d48cd25cab5f9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:DCTFWeb de junho
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de junho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:171c36c872d4da26-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:IRPJ e CSLL do 2º trimestre: quota única ou primeira quota
+DESCRIPTION:Lucro Presumido e Lucro Real trimestral. Confirme a data com 
+ o seu contador. https://www.soleoconsultoria.com.br/calendario-empresari
+ al-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRPJ e CSLL do 2º trimestre: quota única ou primeira quota
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cac1375d01285879-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:ECF de 2026
+DESCRIPTION:Escrituração contábil fiscal. Confirme a data com o seu co
+ ntador. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Sócios e declarações
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECF de 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6456926b5a21b8cf-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:CBS e IBS de junho: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de junho: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:391cc4a73288efb2-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:CBS e IBS de maio: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de maio: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb1788c445225e3c-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 3 e 4/08. A decisão sai no fim da tarde. https:/
+ /www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a19b0a07c0ee507e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Salários de julho: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de julho: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0ae93b3318bd02-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Dia dos Pais
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a9eac990fa58b33-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:CBS e IBS de junho: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de junho: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e977b212324aaec-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:EFD-Reinf de julho
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de julho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d512f7794b8b6833-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:DAS do Simples e do MEI de julho
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de julho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d62529152800272-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:FGTS e INSS da folha de julho
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de julho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa3f2a44d901f49-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:DCTFWeb de julho
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de julho
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e8c6eed15a23e20-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:CBS e IBS de julho: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de julho: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:883e7b6ba7f480fb-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Simples: abre a opção por CBS e IBS fora do DAS para 2028
+DESCRIPTION:Vale para o primeiro semestre de 2028. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simples: abre a opção por CBS e IBS fora do DAS para 2028
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c8f0e765528c6e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Salários de agosto: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de agosto: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:763551fa5ff2421e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Independência do Brasil
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76ade044851820cb-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:EFD-Reinf de agosto
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de agosto
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2763db7157aba3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:CBS e IBS de julho: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de julho: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f714ffe6fb56a4-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:DAS do Simples e do MEI de agosto
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de agosto
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94720de12d883750-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:FGTS e INSS da folha de agosto
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de agosto
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c718e6912da8f53b-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 21 e 22/09. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50d3f87b60b3ef81-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:DCTFWeb de agosto
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de agosto
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9039758e5b663154-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:CBS e IBS de agosto: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de agosto: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:840f08348b8dd67f-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Simples: último dia da opção por CBS e IBS fora do DAS para 20
+ 28
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simples: último dia da opção por CBS e IBS fora do DAS par
+ a 2028
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:601fe68883644b43-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Salários de setembro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de setembro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d85ff9ae7df1d5-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Dia das Crianças
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c152c4db1a65cdc-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Nossa Senhora Aparecida
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e91286f2a70b28-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:EFD-Reinf de setembro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de setembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42ab05caaed92e64-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:CBS e IBS de agosto: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de agosto: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36399ed3b8920024-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:DAS do Simples e do MEI de setembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de setembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e15115e5d881fcd-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:FGTS e INSS da folha de setembro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de setembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c62162229d41212-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 26 e 27/10. A decisão sai no fim da tarde. https
+ ://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f36d48786e85d75-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:DCTFWeb de setembro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de setembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3c5758a82cd41a-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:IRPJ e CSLL do 3º trimestre: quota única ou primeira quota
+DESCRIPTION:Lucro Presumido e Lucro Real trimestral. Confirme a data com 
+ o seu contador. https://www.soleoconsultoria.com.br/calendario-empresari
+ al-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IRPJ e CSLL do 3º trimestre: quota única ou primeira quota
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79306ac5627da96e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:CBS e IBS de setembro: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de setembro: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afa4c0745c1f4fa9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Finados
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:007c234469e7584e-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Salários de outubro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Cai em um sábado: pro
+ grame o pagamento para sexta. Confirme a data com o seu contador. https:
+ //www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de outubro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72bbf4492da40723-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:CBS e IBS de setembro: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de setembro: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dab87cc2a0f142b2-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Proclamação da República
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b409ff891eb7a951-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:EFD-Reinf de outubro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de outubro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d189061bada950d-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:FGTS e INSS da folha de outubro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de outubro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b628876ffb0bdf2-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Consciência Negra
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:482bf08884bea27c-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:DAS do Simples e do MEI de outubro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de outubro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6bbc1dec2414154-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15997c18202983a3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:https://www.soleoconsultoria.com.br/calendario-empresarial-20
+ 27/
+CATEGORIES:Comércio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:683b5c204ccb425f-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:DCTFWeb de outubro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de outubro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6525b42f707f2753-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:13º salário: último dia da primeira parcela
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:13º salário: último dia da primeira parcela
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e29b5fba95fa68-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:CBS e IBS de outubro: valor estimado
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de outubro: valor estimado
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5ade1fd68d27dd9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Salários de novembro: último dia para pagar
+DESCRIPTION:Quinto dia útil\, contando o sábado. Confirme a data com o 
+ seu contador. https://www.soleoconsultoria.com.br/calendario-empresarial
+ -2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salários de novembro: último dia para pagar
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31a8748365732aab-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Copom decide a taxa Selic
+DESCRIPTION:Reunião de 7 e 8/12. A decisão sai no fim da tarde. https:/
+ /www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Juros
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:658fab528999b524-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:EFD-Reinf de novembro
+DESCRIPTION:Retenções informadas pela empresa. Confirme a data com o se
+ u contador. https://www.soleoconsultoria.com.br/calendario-empresarial-2
+ 027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFD-Reinf de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d74f92683f4a2f9-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:CBS e IBS de outubro: saldo
+DESCRIPTION:Diferença entre o valor estimado e o apurado. Confirme a dat
+ a com o seu contador. https://www.soleoconsultoria.com.br/calendario-emp
+ resarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de outubro: saldo
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb634a0ea06dfd32-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:DAS do Simples e do MEI de novembro
+DESCRIPTION:Confirme a data com o seu contador. https://www.soleoconsulto
+ ria.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAS do Simples e do MEI de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8205effcde5ddb85-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:13º salário: último dia da segunda parcela
+DESCRIPTION:Vence no mesmo dia o INSS do 13º. Confirme a data com o seu 
+ contador. https://www.soleoconsultoria.com.br/calendario-empresarial-202
+ 7/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:13º salário: último dia da segunda parcela
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a05d0ed6bf53935b-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:FGTS e INSS da folha de novembro
+DESCRIPTION:Vence no mesmo dia o imposto de renda retido na fonte. Confir
+ me a data com o seu contador. https://www.soleoconsultoria.com.br/calend
+ ario-empresarial-2027/
+CATEGORIES:Equipe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FGTS e INSS da folha de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11201ff08daa5be3-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Natal
+DESCRIPTION:Feriado nacional. https://www.soleoconsultoria.com.br/calenda
+ rio-empresarial-2027/
+CATEGORIES:Feriados
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24c13662b6ec8b69-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:DCTFWeb de novembro
+DESCRIPTION:Vence no mesmo dia o IRPJ e a CSLL de quem paga por estimativ
+ a mensal. Confirme a data com o seu contador. https://www.soleoconsultor
+ ia.com.br/calendario-empresarial-2027/
+CATEGORIES:Impostos
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DCTFWeb de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a56a2c4839f73df-2027@soleoconsultoria.com.br
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:CBS e IBS de novembro
+DESCRIPTION:Empresas no regime regular. Confirme a data com o seu contado
+ r. https://www.soleoconsultoria.com.br/calendario-empresarial-2027/
+CATEGORIES:Reforma e Simples
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBS e IBS de novembro
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

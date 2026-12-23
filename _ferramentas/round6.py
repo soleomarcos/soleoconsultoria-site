@@ -789,7 +789,7 @@ def page_hub():
         '<h2 id="citar">Como citar e reutilizar</h2>'
         f"<p>A tabela é livre para uso com crédito (licença CC BY 4.0). Citação sugerida: <b>Soléo Consultoria Empresarial. Índice de impacto da Reforma Tributária: 100 setores. Dezembro de 2026. {HUB_URL}</b></p>"
         f'<p><a href="{HUB_URL}{CSV_PUB}" download>Baixar os 100 setores em CSV</a>, com posição, tratamento, CNAEs, estabelecimentos ativos, Simples, MEI e as quatro notas. Fonte primária: <a href="https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj" rel="noopener" target="_blank">base CNPJ aberta da Receita Federal</a>.</p>'
-        + '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Mande o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
+        + '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Envie o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
         f'<a class="btn" href="{wa("Olá! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/servicos/">Ver serviços →</a></section>'
         + r5.faq_html(faq)

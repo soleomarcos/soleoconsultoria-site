@@ -381,7 +381,7 @@ def pg_problemas():
         for i, q, r, *_ in ps:
             c += f'<article data-i><h3><a href="/areas-de-atuacao/{s}/#{i}">{esc(q)}</a></h3><p>{esc(r)}</p><a class="mais11" href="/areas-de-atuacao/{s}/#{i}" aria-label="Passo a passo: {esc(q)}">Ver passo a passo e base legal →</a></article>'
         c += f'</div><p class="ar11"><a href="/areas-de-atuacao/{s}/">Conhecer a área {esc(AREA[s]["nome"])} →</a></p></section>'
-    c += '</div><p class="vz11" hidden>Nenhuma resposta com esse termo. Tente uma palavra mais simples ou <a href="' + r5.wa("Olá! Não achei a minha dúvida na central de problemas do site.") + '" target="_blank" rel="noopener">mande a pergunta pelo WhatsApp</a>.</p>'
+    c += '</div><p class="vz11" hidden>Nenhuma resposta com esse termo. Tente uma palavra mais simples ou <a href="' + r5.wa("Olá! Não achei a minha dúvida na central de problemas do site.") + '" target="_blank" rel="noopener">envie a pergunta pelo WhatsApp</a>.</p>'
     c += cta("Olá! Li a central de problemas da empresa e quero falar sobre o meu caso.", "O seu problema não está na lista?")
     grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 84 dúvidas respondidas",
           desc="Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 84 problemas de empresa com resposta direta e passo a passo.",

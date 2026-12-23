@@ -135,13 +135,13 @@ HOLD["body"] = (
     + "<h2>O que a holding resolve e o que ela não resolve</h2>"
     "<table><thead><tr><th>Objetivo</th><th>A holding ajuda?</th><th>Por quê</th></tr></thead><tbody>"
     "<tr><td>Evitar inventário</td><td>Sim, para as quotas doadas</td><td>O que continuar no nome dos pais vai a inventário.</td></tr>"
-    "<tr><td>Evitar briga entre herdeiros</td><td>Sim</td><td>As regras ficam no contrato social e no acordo de sócios, escritas antes do conflito.</td></tr>"
+    "<tr><td>Evitar conflito entre herdeiros</td><td>Sim</td><td>As regras ficam no contrato social e no acordo de sócios, escritas antes do conflito.</td></tr>"
     "<tr><td>Pagar menos ITCMD</td><td>Não mais pela base contábil</td><td>A LC 227/2026 manda usar o valor de mercado das quotas.</td></tr>"
     "<tr><td>Pagar menos imposto no aluguel</td><td>Depende da conta</td><td>Pessoa física paga até 27,5% de IR. Na holding entram IRPJ, CSLL, CBS e IBS, e os dividendos acima de R$ 50 mil por mês têm retenção.</td></tr>"
     "<tr><td>Proteger de dívidas</td><td>Não como blindagem</td><td>Transferência para fugir de credor pode ser anulada.</td></tr></tbody></table>"
     "<h2>O que mudou em 2026 e o que vale em 2027</h2>"
     "<h3>ITCMD: valor de mercado e alíquota progressiva</h3>"
-    "<p>A LC 227/2026, publicada em janeiro, regulamentou o ITCMD depois da Emenda 132. Os pontos que mexem com a holding:</p><ul>"
+    "<p>A LC 227/2026, publicada em janeiro, regulamentou o ITCMD depois da Emenda 132. Os pontos que afetam a holding:</p><ul>"
     "<li><b>Alíquota progressiva obrigatória</b> em todos os estados, com teto de 8% fixado pelo Senado.</li>"
     "<li><b>Base de cálculo das quotas:</b> valor de mercado, apurado por método técnico como o fluxo de caixa descontado. O mínimo é o patrimônio líquido com ativos e passivos ajustados a valor de mercado. Acaba a doação pelo valor contábil dos imóveis.</li>"
     "<li><b>Doações sucessivas</b> entre as mesmas pessoas podem ser somadas dentro de um prazo que cada estado vai definir, para aplicar a faixa progressiva sobre o total.</li>"
@@ -167,13 +167,13 @@ HOLD["body"] = (
     "<li>Misturar a conta da holding com a dos sócios.</li>"
     "<li>Esperar a lei do estado sem fazer a conta do ITCMD antes e depois.</li></ol>"
     + pitch(
-        "Antes de abrir qualquer empresa, a gente faz a conta com e sem a holding e mostra as duas para a família."
+        "Antes de abrir qualquer empresa, fazemos a conta com e sem a holding e mostramos as duas para a família."
     )
     + f'<p>Veja também a área de {a}/areas-de-atuacao/holding-e-sucessao/">holding familiar e sucessão patrimonial</a> e o que a reforma muda para {a}/reforma-tributaria-por-setor/holdings/">holdings e participações</a>.</p>'
     + r5.ad("6022356477")
     + cta(
         "Olá! Li o artigo sobre holding familiar e quero entender se faz sentido para a minha família.",
-        "Quer saber se a holding faz sentido para o seu patrimônio? Mande uma mensagem com os bens e os herdeiros envolvidos.",
+        "Quer saber se a holding faz sentido para o seu patrimônio? Envie uma mensagem com os bens e os herdeiros envolvidos.",
     )
 )
 HOLD["leia"] = [
@@ -299,7 +299,7 @@ MARCA["body"] = (
     + r5.ad("6022356477")
     + cta(
         "Olá! Li o artigo sobre registro de marca no INPI e quero registrar a marca da minha empresa.",
-        "Quer registrar a marca da sua empresa? Mande o nome, o logotipo e o que a empresa vende.",
+        "Quer registrar a marca da sua empresa? Envie o nome, o logotipo e o que a empresa vende.",
     )
 )
 MARCA["leia"] = [
@@ -405,12 +405,12 @@ RT27["body"] = (
     f'<li><b>Simples</b>Simular DAS e regime regular antes de a janela abrir. O {a}/simulador-cbs-ibs/">simulador de CBS e IBS</a> ajuda na primeira conta.</li></ol>'
     + f'<p>O que vem depois, de 2028 a 2033, está no {a}/artigos/cronograma-reforma-tributaria-2026-2033/">cronograma da reforma ano a ano</a>. O efeito por atividade está em {a}/reforma-tributaria-por-setor/">reforma tributária por setor</a>.</p>'
     + pitch(
-        "Em março mudam o preço, o contrato, o sistema e o caixa, tudo junto. A gente revisa os quatro com você antes, para o erro não aparecer na primeira nota."
+        "Em março mudam o preço, o contrato, o sistema e o caixa, tudo junto. Revisamos os quatro com você antes, para o erro não aparecer na primeira nota."
     )
     + r5.ad("6022356477")
     + cta(
         "Olá! Li o artigo sobre a reforma tributária em 2027 e quero preparar a minha empresa para março.",
-        "Quer chegar a 1º de março com preço, contratos e sistema prontos? Mande uma mensagem com a atividade da empresa.",
+        "Quer chegar a 1º de março com preço, contratos e sistema prontos? Envie uma mensagem com a atividade da empresa.",
     )
 )
 RT27["leia"] = [
@@ -490,7 +490,7 @@ PLAN = dict(
 PLAN["body"] = (
     '<div class="resp"><p><b>Resposta curta:</b> em 2027 o planejamento tributário precisa ser refeito do zero. Mudam o tributo sobre a venda (CBS no lugar de PIS e Cofins), a tributação dos dividendos e a presunção do lucro presumido acima de R$ 5 milhões. As principais escolhas do ano vencem entre janeiro e abril.</p></div>'
     "<h2>O que é planejamento tributário</h2>"
-    "<p>É escolher, antes de a operação acontecer, o caminho legal que gera menos imposto. Entram aí o regime, o jeito de pagar os sócios, a estrutura da empresa e até o fornecedor que dá crédito. Esconder receita ou criar operação de fachada é outra coisa, e a Receita pode desconsiderar. Para o planejamento ficar de pé, a operação precisa ter motivo real e estar documentada.</p>"
+    "<p>É escolher, antes de a operação acontecer, o caminho legal que gera menos imposto. Entram aí o regime, a forma de pagar os sócios, a estrutura da empresa e até o fornecedor que dá crédito. Esconder receita ou criar operação de fachada é outra coisa, e a Receita pode desconsiderar. Para o planejamento ficar de pé, a operação precisa ter motivo real e estar documentada.</p>"
     "<h2>Por que 2027 é diferente</h2><ul>"
     f"<li><b>CBS no lugar de PIS e Cofins</b> a partir de 1º de março, com crédito amplo nas compras ({ADIAMENTO}entenda a data</a>).</li>"
     "<li><b>Dividendos tributados</b> acima de R$ 50 mil por mês para a mesma pessoa, pela Lei 15.270/2025, desde janeiro de 2026.</li>"
@@ -525,7 +525,7 @@ PLAN["body"] = (
     + r5.ad("6022356477")
     + cta(
         "Olá! Li o artigo sobre planejamento tributário para 2027 e quero revisar o regime da minha empresa.",
-        "Quer fazer o planejamento tributário de 2027 antes das datas de opção? Mande uma mensagem com o regime e o faturamento.",
+        "Quer fazer o planejamento tributário de 2027 antes das datas de opção? Envie uma mensagem com o regime e o faturamento.",
     )
 )
 PLAN["leia"] = [
@@ -637,7 +637,7 @@ PIX["body"] = (
     + r5.ad("6022356477")
     + cta(
         "Olá! Li o artigo sobre Pix e reforma tributária e quero entender o efeito do split payment no caixa da minha empresa.",
-        "Quer medir o efeito do split payment no caixa da sua empresa? Mande uma mensagem com a forma de recebimento.",
+        "Quer medir o efeito do split payment no caixa da sua empresa? Envie uma mensagem com a forma de recebimento.",
     )
 )
 PIX["leia"] = [

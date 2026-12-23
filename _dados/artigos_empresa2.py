@@ -9,7 +9,7 @@ ARTIGOS = [
 dict(slug="saida-de-socio-como-calcular-haveres", chip=("contratos", "Societário"), crumb="Saída de sócio",
  title="Saída de sócio: como calcular quanto ele recebe",
  h1="Saída de sócio: como calcular o valor da parte dele e pagar sem quebrar a empresa",
- desc="Como funciona a retirada de sócio: aviso de 60 dias, balanço de determinação, exemplo de cálculo dos haveres, prazo de 90 dias e cláusulas que evitam a briga.",
+ desc="Como funciona a retirada de sócio: aviso de 60 dias, balanço de determinação, exemplo de cálculo dos haveres, prazo de 90 dias e cláusulas que evitam o conflito.",
  alt="Quebra-cabeça de quatro peças com uma peça se afastando", llms="aviso, critério legal de cálculo, exemplo numérico, prazo de pagamento e cláusulas para o contrato social.",
  curta="o sócio avisa com 60 dias de antecedência e recebe o valor real da sua parte, apurado em balanço especial na data da saída, e não o valor escrito no contrato social. Se nada estiver combinado, a empresa paga em dinheiro, em 90 dias.",
  corpo="""
@@ -63,8 +63,8 @@ Sem acordo, o pagamento é em dinheiro, em 90 dias depois de apurado o valor. No
 
 Se a saída for por falecimento, o cálculo é o mesmo, mas quem recebe são os herdeiros. A [holding familiar](/artigos/holding-familiar-o-que-e-como-funciona/) é uma das formas de preparar essa passagem.
 """,
- pitch="A gente calcula a saída antes de alguém assinar. O parecer mostra o valor pelos critérios possíveis, o imposto de cada caminho e uma proposta de parcelas que a empresa aguenta.",
- msg="Olá! Li o artigo sobre saída de sócio e quero organizar a minha sociedade.", chamada="Há um sócio saindo ou querendo sair? Mande o número de sócios, os percentuais e o que o contrato social diz.",
+ pitch="Calculamos a saída antes de alguém assinar. O parecer mostra o valor pelos critérios possíveis, o imposto de cada caminho e uma proposta de parcelas que a empresa aguenta.",
+ msg="Olá! Li o artigo sobre saída de sócio e quero organizar a minha sociedade.", chamada="Há um sócio saindo ou querendo sair? Envie o número de sócios, os percentuais e o que o contrato social diz.",
  faq=[("O sócio pode sair sem a concordância dos outros?", "Pode, na sociedade por prazo indeterminado, com aviso de 60 dias. A concordância só é necessária para vender as quotas a alguém de fora, se o contrato exigir."),
   ("O sócio que sai paga imposto?", "Paga imposto de renda sobre o ganho de capital, de 15% a 22,5%, calculado entre o que recebe e o custo das quotas na declaração."),
   ("Sócio que não colocou dinheiro recebe algo?", "Recebe, se tem quotas integralizadas. O que conta é o percentual no contrato social, salvo prova de que o capital prometido não foi pago."),
@@ -134,7 +134,7 @@ Contrato assinado pelo devedor e por duas testemunhas pode ser cobrado direto po
 Antes de entregar a prazo, consulte o crédito, defina um limite para aquele cliente e tenha um documento que valha na cobrança. O [prazo de recebimento custa dinheiro](/artigos/financiamento-ou-capital-de-giro-custo-total/) mesmo quando todos pagam em dia. Quando atrasam, custa a sua margem.
 """,
  pitch="Começamos pelo que já está vencido, para o dinheiro voltar logo. Depois acertamos o contrato, o calendário de cobrança e o limite de crédito, para a carteira não encher de novo.",
- msg="Olá! Li o artigo sobre cobrança e tenho clientes em atraso na minha empresa.", chamada="Tem valores vencidos há mais de 30 dias? Mande o total, a quantidade de clientes e o documento que você tem de cada um.",
+ msg="Olá! Li o artigo sobre cobrança e tenho clientes em atraso na minha empresa.", chamada="Tem valores vencidos há mais de 30 dias? Envie o total, a quantidade de clientes e o documento que você tem de cada um.",
  faq=[("Notificação extrajudicial tem valor legal?", "Tem. Ela prova que o devedor foi avisado, fixa a data da cobrança e, em alguns contratos, é condição para rescindir. Mas não obriga a pagar: se ele não responder, siga para o protesto ou a cobrança judicial."),
   ("Posso mandar a notificação por WhatsApp?", "Pode, e é melhor quando o contrato indica o número como canal oficial. Guarde a conversa com a confirmação de leitura."),
   ("Posso parar de prestar o serviço por falta de pagamento?", "Em regra, sim, se o contrato prevê ou se o pagamento era a obrigação do cliente naquele momento. Avise por escrito, com prazo."),
@@ -192,7 +192,7 @@ Nas vendas entre empresas, dá para limitar a indenização em contrato. Com o c
 Além das regras acima, o cliente tem sete dias para desistir da compra sem dar motivo, com devolução total, inclusive do frete. Desistência não é defeito: controle os dois números separados, porque um fala da descrição do produto e o outro, da qualidade.
 """,
  pitch="Montamos o protocolo de atendimento, revisamos o contrato com o fornecedor para deixar claro quem paga a troca e vemos se o seguro cobre o resto.",
- msg="Olá! Li o artigo sobre produto com defeito e quero organizar a política de trocas e garantias da empresa.", chamada="Quantas trocas a empresa fez no último trimestre, e quem pagou? Mande os números e o tipo de produto.",
+ msg="Olá! Li o artigo sobre produto com defeito e quero organizar a política de trocas e garantias da empresa.", chamada="Quantas trocas a empresa fez no último trimestre, e quem pagou? Envie os números e o tipo de produto.",
  faq=[("A loja é obrigada a trocar o produto na hora?", "Em regra, não. Ela tem 30 dias para resolver o defeito. A troca imediata vale para produto essencial, quando o conserto compromete a qualidade ou quando a própria loja prometeu."),
   ("Quem paga o frete da devolução por defeito?", "O fornecedor. O consumidor não pode ter custo para exercer a garantia legal."),
   ("Produto de mostruário ou com desconto tem garantia?", "Tem garantia legal. O que não se pode reclamar depois é do defeito que foi informado por escrito antes da venda."),
@@ -254,7 +254,7 @@ Inventário de riscos, plano de ação e critérios usados, datados e assinados,
 Um afastamento por transtorno mental reconhecido como do trabalho traz estabilidade de doze meses na volta, depósito de FGTS durante a licença e risco de indenização. Some o substituto e o tempo da chefia. Para uma empresa de vinte pessoas, um caso por ano costuma custar mais do que o programa inteiro.
 """,
  pitch="Olhamos os afastamentos, a hora extra e a rotina de cada setor, junto com o técnico de segurança da empresa, e montamos o inventário e o plano de ação.",
- msg="Olá! Li o artigo sobre a NR-1 e quero preparar a minha empresa antes de março.", chamada="Quantos empregados a empresa tem e quantos se afastaram neste ano? Mande os números e a atividade.",
+ msg="Olá! Li o artigo sobre a NR-1 e quero preparar a minha empresa antes de março.", chamada="Quantos empregados a empresa tem e quantos se afastaram neste ano? Envie os números e a atividade.",
  faq=[("As multas da NR-1 estão valendo?", "As ligadas aos riscos psicossociais estão suspensas pelo STF até março de 2027. As demais exigências da norma continuam sujeitas a autuação."),
   ("Empresa pequena precisa cumprir a NR-1?", "Precisa, se tem empregado. Parte das micro e pequenas é dispensada do PGR, mas não da avaliação ergonômica preliminar nem da prevenção."),
   ("É obrigatório contratar psicólogo?", "Não. A empresa define um responsável com conhecimento técnico adequado. Um psicólogo do trabalho pode ajudar, mas a norma não exige."),
@@ -317,7 +317,7 @@ Na Justiça, as turmas do STJ ainda divergem. Em 2025, a Terceira Turma decidiu 
 A dispensa de nomear encarregado, que vale para boa parte das pequenas, não dispensa nada dessa lista. O restante da preparação está na área de [LGPD e compliance](/areas-de-atuacao/lgpd-e-compliance/).
 """,
  pitch="Em poucas semanas dá para levantar os dados, acertar os acessos, revisar o contrato com os fornecedores e testar um plano de resposta. É bem melhor do que fazer isso no dia do vazamento.",
- msg="Olá! Li o artigo sobre vazamento de dados e quero preparar a minha empresa.", chamada="Aconteceu um incidente ou quer se preparar? Mande o tipo de dado que a empresa guarda e quantas pessoas há na base.",
+ msg="Olá! Li o artigo sobre vazamento de dados e quero preparar a minha empresa.", chamada="Aconteceu um incidente ou quer se preparar? Envie o tipo de dado que a empresa guarda e quantas pessoas há na base.",
  faq=[("Qual é o prazo para avisar a ANPD?", "Três dias úteis a partir do conhecimento de que dados pessoais foram afetados, contados em dobro para agentes de pequeno porte."),
   ("Preciso avisar os clientes ou só a ANPD?", "Os dois, quando há risco ou dano relevante. O aviso às pessoas deve ser individual sempre que possível."),
   ("Se o vazamento foi no sistema do fornecedor, quem responde?", "A empresa que coleta os dados responde perante os clientes e depois pode cobrar do fornecedor. Por isso o contrato deve prever prazo de aviso e responsabilidade."),
@@ -332,7 +332,7 @@ dict(slug="distrato-imovel-na-planta-quanto-devolver", chip=("preco", "Imobiliá
  alt="Prédio em construção com um contrato rasgado e moedas voltando", llms="percentuais da Lei 13.786/2018, exemplo de cálculo, prazos de devolução, atraso de obra e loteamento.",
  curta="se o comprador desiste, a construtora desconta a corretagem e uma multa de até 25% do que foi pago, ou de até 50% com patrimônio de afetação. O saldo é devolvido em 180 dias depois do distrato ou em 30 dias depois do habite-se, conforme o caso.",
  corpo="""
-Quase sempre o comprador perdeu renda, o banco negou o financiamento ou a obra atrasou. Nos dois primeiros quem paga a multa é o comprador, e no terceiro é a construtora. São contas diferentes, e muita briga na Justiça começa porque alguém misturou as duas.
+Quase sempre o comprador perdeu renda, o banco negou o financiamento ou a obra atrasou. Nos dois primeiros quem paga a multa é o comprador, e no terceiro é a construtora. São contas diferentes, e muita disputa na Justiça começa porque alguém misturou as duas.
 
 ## A conta quando o comprador desiste
 | Item | Sem patrimônio de afetação | Com patrimônio de afetação |
@@ -383,7 +383,7 @@ No loteamento, a multa e as despesas ficam limitadas a 10% do valor atualizado d
 Alongar as parcelas, trocar por unidade menor ou suspender a cobrança por alguns meses costuma custar menos do que devolver dinheiro e revender. A construtora evita a saída de caixa e o comprador não perde a multa. Para os contratos novos, vale rever a minuta junto com a [mudança de imposto na venda de imóveis](/artigos/reforma-tributaria-aluguel-venda-imoveis/).
 """,
  pitch="Calculamos quanto é devido, comparamos com o custo de renegociar e corrigimos a minuta, para você não ter de refazer essa conta no próximo distrato.",
- msg="Olá! Li o artigo sobre distrato de imóvel na planta e quero revisar os contratos da minha empresa.", chamada="Tem distratos em aberto ou contratos antigos em uso? Mande a quantidade de unidades e a data da minuta.",
+ msg="Olá! Li o artigo sobre distrato de imóvel na planta e quero revisar os contratos da minha empresa.", chamada="Tem distratos em aberto ou contratos antigos em uso? Envie a quantidade de unidades e a data da minuta.",
  faq=[("A construtora pode ficar com 50% do valor pago?", "Só quando o empreendimento tem patrimônio de afetação, e a multa precisa estar no contrato. Fora disso, o teto é de 25%."),
   ("O financiamento foi negado. Há multa?", "Em regra, sim, porque o risco do crédito costuma ser do comprador. O contrato pode prever saída diferente, e a prova de promessa do vendedor muda o resultado."),
   ("A corretagem é devolvida?", "Na desistência do comprador, não, se o valor foi informado de forma clara. No arrependimento em sete dias e no atraso da construtora, ela entra na devolução."),
@@ -426,15 +426,15 @@ Por isso vale colocar os dois para conversar antes do prazo. Melhor descobrir em
 ## Recebi um auto de infração. Quanto tempo tenho?
 Na Receita Federal, o prazo é de **20 dias úteis** para intimações feitas desde 14 de janeiro de 2026. Se você leu em algum lugar que são 30 dias, o texto é da regra antiga. A contagem para entre 20 de dezembro e 20 de janeiro. Estados e municípios têm regras próprias, então confira o prazo na notificação.
 
-Anote o dia em que a empresa recebeu o auto e mande o documento inteiro, com anexos, para o contador e para o advogado. Peça ao contador as declarações e notas daquele período. E, antes de pagar ou parcelar, pergunte aos dois se vale a pena contestar.
+Anote o dia em que a empresa recebeu o auto e envie o documento inteiro, com anexos, para o contador e para o advogado. Peça ao contador as declarações e notas daquele período. E, antes de pagar ou parcelar, pergunte aos dois se vale a pena contestar.
 
 ## Os dois podem trabalhar juntos?
-Podem, e para a empresa costuma ser mais simples. Você deixa de levar recado de um para o outro, e todo mundo olha para os mesmos números. Na Soléo Consultoria Empresarial, [é assim que trabalhamos](/parceiros/): o contador da empresa recebe o parecer e pode participar da reunião de entrega.
+Podem, e para a empresa costuma ser mais simples. Os dois partem dos mesmos números, e você não precisa repetir a informação para cada um. Na Soléo Consultoria Empresarial, [é assim que trabalhamos](/parceiros/): o contador da empresa recebe o parecer e pode participar da reunião de entrega.
 
 ## Três perguntas para a próxima conversa com o seu contador
 - Você já fez a conta de como a minha empresa fica com CBS e IBS?
 - Tem algum contrato meu que preocupa você?
-- O que eu preciso mandar para fecharmos isso antes de março?
+- O que eu preciso enviar para concluirmos isso antes de março?
 """,
  pitch="Você fica com o seu contador, e nós trabalhamos com ele.",
  msg="Olá! Li o artigo sobre contador e advogado tributarista e quero falar sobre a minha empresa.", chamada="Alguma resposta do seu contador deixou dúvida? Traga para a primeira reunião.",

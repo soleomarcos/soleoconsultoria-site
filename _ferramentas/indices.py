@@ -16,6 +16,7 @@ import re
 import sys
 from pathlib import Path
 
+SO_DADOS = "--dados" in sys.argv  # os geradores importados reescrevem sys.argv
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import round11 as r11  # noqa: E402
 from indices_info import CUIDADOS, FAIXA, GRUPOS, HOME, IDIOMA, INFO, LATERAL, PORTAIS, SUF  # noqa: E402
@@ -376,6 +377,6 @@ def homes_e_artigos():
 if __name__ == "__main__":
     pg_indices()
     pg_oportunidades()
-    if "--dados" not in sys.argv:
+    if not SO_DADOS:
         patch_listas()
         print("indices: 4 homes,", homes_e_artigos(), "laterais, 2 páginas")

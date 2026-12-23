@@ -72,9 +72,11 @@ def itens(e):
 def bloco_home(e, xs):
     m, menores = xs[0], xs[1:5]
     li = "".join(f'<li><a href="{esc(x["url"])}"><span>{esc(x["selo"])}</span>{esc(x["titulo"])}</a></li>' for x in menores)
+    muda = "".join(f"<li>{esc(x)}</li>" for x in e.get("o_que_muda", []))
+    muda = f'<div class="nt-e"><h4>{B.MUDA}</h4><ul>{muda}</ul></div>' if muda else ""
     return (f'<div class="nth"><h3>Notícias do dia</h3><p class="nt-d"><time datetime="{e["data"]}">{B.extenso(e["data"]).capitalize()}</time></p>'
-            f'<a class="nt-m" href="{esc(m["url"])}"><span>{esc(m["selo"])}</span><b>{esc(m["titulo"])}</b><em>{esc(m["resumo"])}</em></a>'
-            f'<ul>{li}</ul><p class="nt-l"><a href="/boletim/{e["slug"]}/">Ler a edição completa</a> <a href="/boletim/#inscrever">Receber por e-mail</a></p></div>')
+            f'<a class="nt-m" href="{esc(m["url"])}"><span>{esc(m["selo"])}</span><b>{esc(m["titulo"])}</b><em>{esc(m["resumo"])}</em></a>{muda}'
+            f'<ul class="nt-o">{li}</ul><p class="nt-l"><a href="/boletim/{e["slug"]}/">Ler a edição completa</a> <a href="/boletim/#inscrever">Receber por e-mail</a></p></div>')
 
 
 def versao(nome):
@@ -87,7 +89,7 @@ def main():
         return
     e = B.load(ROOT)[-1]
     xs = itens(e)
-    d = {"data": e["data"], "edicao": f"/boletim/{e['slug']}/", "itens": [{k: x[k] for k in ("selo", "titulo", "url")} for x in xs[:5]]}
+    d = {"data": e["data"], "edicao": f"/boletim/{e['slug']}/", "o_que_muda": e.get("o_que_muda", []), "itens": [{k: x[k] for k in ("selo", "titulo", "url")} for x in xs[:5]]}
     (ROOT / "boletim/noticias.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     css = f'<!--r11--><!--nt--><link rel="stylesheet" href="/assets/noticias.css?v={versao("noticias.css")}"><!--/nt--><!--/r11-->'
     js = f'<!--r11--><!--nt--><script defer src="/assets/noticias.js?v={versao("noticias.js")}"></script><!--/nt--><!--/r11-->'

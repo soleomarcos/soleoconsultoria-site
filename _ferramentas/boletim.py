@@ -227,7 +227,7 @@ CSS = """<style id="nl-css">
 .nm{list-style:none;margin:14px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 main .nm li{background:#fff;border:1px solid var(--line);border-top:3px solid #c89f54;border-radius:6px;padding:12px 14px;margin:0;display:flex;flex-direction:column;gap:2px;text-align:left}
 .nm span{font-size:14px;color:var(--muted)}.nm b{font-size:20px;line-height:1.25;color:var(--navy);font-variant-numeric:tabular-nums}.nm small{font-size:13px;color:var(--muted)}
-.op{border-left:4px solid #132a55;background:#e6ecf7;border-radius:0 6px 6px 0;padding:14px 18px;margin:12px 0}.op p{margin:0 0 6px}.op .q{font-size:15px;margin:0;text-align:left}
+#muda{margin-top:0}.op{border-left:4px solid #132a55;background:#e6ecf7;border-radius:0 6px 6px 0;padding:14px 18px;margin:12px 0}.op p{margin:0 0 6px}.op .q{font-size:15px;margin:0;text-align:left}
 .an{border-top:2px solid var(--line);margin-top:34px;padding-top:22px}.an h2{margin-top:0}
 .hs{background:#fbf7ec;border:1px solid #ead7a6;border-radius:6px;padding:22px 24px;margin:34px 0}.hs h2{margin-top:0}
 .ed-hoje{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:22px 0 0;padding:0}
@@ -356,6 +356,9 @@ def semanal(e):
     return e.get("tipo") == "semana"
 
 
+MUDA = "O que muda para a sua empresa"
+
+
 def noticiario(e):
     """Edição de segunda a sexta no formato de noticiário econômico ("tipo": "noticiario")."""
     return e.get("tipo") == "noticiario"
@@ -424,6 +427,7 @@ def words(e):
         + [n["resumo"] + " " + n.get("impacto", "") for n in e["noticias"]]
         + [o["texto"] for o in e.get("opinioes", [])]
         + [e.get("historia", {}).get("html", "")]
+        + e.get("o_que_muda", [])
     )
     return len(strip_tags(t).split())
 
@@ -442,7 +446,7 @@ def qa(e):
         n["titulo"] + " " + n["resumo"] + " " + n.get("impacto", "")
         for n in e["noticias"]
     ]
-    blobs += [o["texto"] for o in e.get("opinioes", [])]
+    blobs += [o["texto"] for o in e.get("opinioes", [])] + e.get("o_que_muda", [])
     blobs += [e["historia"]["titulo"] + " " + e["historia"]["html"]] if e.get("historia") else []
     blobs += [a["o_que"] for a in e.get("agenda", [])]
     hits = sorted(
@@ -488,6 +492,8 @@ def qa_noticiario(e):
             erros.append("notícia sem efeito para a empresa: " + n["titulo"][:50])
         if (dt(e["data"]) - dt(n["data"])).days not in range(0, 5):
             erros.append(f"notícia com data fora dos últimos 4 dias ({n['data']}): " + n["titulo"][:50])
+    if len(e.get("o_que_muda", [])) != 3 or any(len(x) > 160 for x in e["o_que_muda"]):
+        erros.append('"o_que_muda" precisa de 3 frases de até 160 caracteres')
     if not e.get("opinioes"):
         erros.append("falta a opinião de economista")
     for o in e.get("opinioes", []):
@@ -506,6 +512,14 @@ def por_editoria(e):
     ordem = list(EDITORIAS)
     resto = sorted(range(1, len(e["noticias"])), key=lambda i: ordem.index(e["noticias"][i]["editoria"]))
     return [0] + resto
+
+
+def muda_html(e):
+    """Efeito prático da manchete, em três frases. A home mostra as mesmas (noticias.py)."""
+    if not e.get("o_que_muda"):
+        return ""
+    li = "".join(f"<li>{esc(x)}</li>" for x in e["o_que_muda"])
+    return f'<section class="resp" aria-labelledby="muda"><h2 id="muda">{MUDA}</h2><ul>{li}</ul></section>'
 
 
 def numeros_html(e):
@@ -678,6 +692,7 @@ def edition_page(e, prev, nxt, cfg, parts):
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {br(e["data"])} · {mins} min de leitura</p>'
         f'<p class="lead">{esc(e["artigo"]["lead"])}</p>'
         + (f'<div class="resp"><p><b>Atenção:</b> {e["aviso"]}</p></div>' if e.get("aviso") else "")
+        + muda_html(e)
         + f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
         + miolo
         + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às {HORA}, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, o resumo da semana. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
@@ -883,7 +898,9 @@ def email_html(e):
             for x in e["_semana"]
         ) + "</table>"
     if noticiario(e):
-        previa = ""
+        previa = email_kick(MUDA) + '<ul style="margin:0 0 18px;padding:0 0 0 20px;font:15px/1.6 Arial,sans-serif;color:#1f2937">' + "".join(
+            f'<li style="margin:0 0 6px">{esc(x)}</li>' for x in e["o_que_muda"]
+        ) + "</ul>"
     botao = f'<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">{rot["botao"]} →</a></td></tr></table>'
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"><meta name="robots" content="noindex"><title>{esc(e["assunto"])}</title></head>
 <body style="margin:0;padding:0;background:#f4ead6">
@@ -957,6 +974,7 @@ def email_text(e):
         "",
         e["artigo"]["lead"],
         "",
+        *([MUDA.upper(), *("- " + x for x in e["o_que_muda"]), ""] if e.get("o_que_muda") else []),
         *(f"{dia_curto(x['data'])}: {x['titulo']}{nota(e, x, ' (Atualização: ', ')')} {SITE}/boletim/{x['slug']}/" for x in e.get("_semana", [])),
         *([""] if semanal(e) else []),
         f"{rotulos(e)['botao']}: {url}",

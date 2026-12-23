@@ -65,6 +65,7 @@ def leia(*cards):
 # ---------------------------------------------------------------- 1. holding familiar
 HOLD = dict(
     slug="holding-familiar-o-que-e-como-funciona",
+    atual="23/12/2026",
     chip=("consult", "Holding"),
     min=9,
     crumb="Holding familiar",
@@ -84,7 +85,7 @@ HOLD = dict(
         ),
         (
             "Quanto custa abrir uma holding familiar?",
-            "Depende do número de bens, do estado e dos impostos da operação. Entram na conta: registro na junta comercial, ITBI quando a imunidade não se aplica, ITCMD na doação das quotas, imposto de renda se os bens forem transferidos acima do valor declarado, e a contabilidade mensal da nova empresa.",
+            "Depende do número de bens, do estado e dos impostos da operação. Entram na conta: registro na junta comercial, ITBI sobre o valor que passar do capital integralizado, ITCMD na doação das quotas, imposto de renda se os bens forem transferidos acima do valor declarado, e a contabilidade mensal da nova empresa.",
         ),
         (
             "Holding familiar protege o patrimônio de dívidas?",
@@ -126,7 +127,7 @@ HOLD["body"] = (
     '<h2>Como funciona, passo a passo</h2><ol class="passos">'
     "<li><b>Diagnóstico do patrimônio e dos objetivos</b>Lista de bens, estado de cada um, dívidas, herdeiros, regime de casamento e o que a família quer resolver: sucessão, aluguel, empresa operacional ou tudo junto.</li>"
     "<li><b>Contrato social com regras de família</b>Tipo de sociedade, administração, quórum para vender imóvel, entrada de cônjuges, saída de herdeiro e distribuição de lucros.</li>"
-    "<li><b>Transferência dos bens (integralização)</b>Os imóveis entram pelo valor da declaração de imposto de renda ou por valor maior, com efeito no ganho de capital. O ITBI pode ter imunidade, que a Constituição afasta quando a atividade preponderante da empresa é imobiliária. O STF limita a imunidade ao valor do capital integralizado (Tema 796).</li>"
+    "<li><b>Transferência dos bens (integralização)</b>Os imóveis entram pelo valor da declaração de imposto de renda ou por valor maior, com efeito no ganho de capital. O ITBI não incide sobre o valor usado para formar o capital, e em 19/10/2026 o STF decidiu que isso vale também para empresa de atividade imobiliária (Tema 1.348). O que exceder o capital integralizado paga imposto (Tema 796), e a operação simulada perde a proteção.</li>"
     "<li><b>Doação das quotas</b>Com reserva de usufruto e cláusulas de inalienabilidade, impenhorabilidade, incomunicabilidade e reversão. É aqui que o ITCMD é pago.</li>"
     "<li><b>Acordo de sócios e governança</b>Regras para decisões, conflitos, prestação de contas e entrada da próxima geração na gestão.</li>"
     "<li><b>Rotina contábil e fiscal</b>A holding é uma empresa: tem contabilidade, declarações e, se aluga imóveis, emite nota e recolhe tributos.</li></ol>"
@@ -160,7 +161,7 @@ HOLD["body"] = (
     "<li>O único objetivo é escapar de dívidas.</li>"
     "<li>Ninguém na família vai manter a rotina de empresa: contas separadas, atas e contabilidade em dia.</li></ul>"
     "<h2>Erros comuns</h2><ol>"
-    "<li>Transferir imóveis sem verificar se a imunidade do ITBI se aplica.</li>"
+    "<li>Integralizar imóveis por valor acima do capital e pagar ITBI sobre a diferença.</li>"
     "<li>Doar quotas sem cláusulas de usufruto, inalienabilidade e reversão.</li>"
     "<li>Usar contrato social padrão, sem regras de família.</li>"
     "<li>Misturar a conta da holding com a dos sócios.</li>"
@@ -328,6 +329,7 @@ MARCA["leia"] = [
 # ---------------------------------------------------------------- 3. reforma 2027
 RT27 = dict(
     slug="reforma-tributaria-2027-o-que-muda",
+    atual="23/12/2026",
     chip=("consult", "Reforma Tributária"),
     min=7,
     crumb="Reforma tributária 2027",
@@ -355,6 +357,7 @@ RT27 = dict(
         ),
     ],
     fontes=[
+        ("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade", "Simples Nacional 2027: novos prazos (Receita Federal)"),
         (
             "https://www.mobills.com.br/noticias/receita-explica-se-o-pix-vai-ser-taxado-em-2027/",
             "Receita explica o split payment e a primeira fase (18/12/2026)",
@@ -374,7 +377,7 @@ RT27["body"] = (
     f"<p>A data de 1º de março vem de acordo homologado no STF em 21/12/2026, que ainda depende de confirmação do plenário. O que está decidido e os cenários possíveis estão no artigo sobre o {ADIAMENTO}adiamento da reforma</a>. Este guia mostra o ano inteiro, do ponto de vista de quem toca a empresa.</p>"
     "<h2>2027, mês a mês</h2>"
     "<table><thead><tr><th>Quando</th><th>O que acontece</th><th>O que a empresa faz</th></tr></thead><tbody>"
-    "<tr><td>Janeiro</td><td>Regras de 2026: PIS, Cofins, IPI, ICMS e ISS. CBS e IBS em teste, com 0,9% e 0,1% só informados na nota.</td><td>Escolher o regime do imposto de renda; quem quer entrar no Simples tem até o último dia útil do mês.</td></tr>"
+    "<tr><td>Janeiro</td><td>Regras de 2026: PIS, Cofins, IPI, ICMS e ISS. CBS e IBS em teste, com 0,9% e 0,1% só informados na nota.</td><td>Escolher lucro presumido ou real, que se define no primeiro pagamento do ano. O prazo para entrar no Simples em 2027 terminou em 15/10/2026.</td></tr>"
     "<tr><td>Fevereiro</td><td>Último mês com PIS e Cofins.</td><td>Tabela de preço de março pronta, sistema reprogramado, cadastro de produtos revisado.</td></tr>"
     "<tr><td>1º de março</td><td>CBS a 10,4% no lugar de PIS e Cofins. IBS a 0,1%. IPI zero, salvo Zona Franca. Imposto Seletivo começa.</td><td>Emitir nota com CBS e IBS, aplicar o preço novo, registrar os créditos das compras.</td></tr>"
     "<tr><td>1º a 31 de março</td><td>Janela para a empresa do Simples escolher recolher CBS e IBS fora do DAS no segundo semestre.</td><td>Fazer a conta com os clientes que são empresas e pedem crédito.</td></tr>"
@@ -437,6 +440,7 @@ RT27["leia"] = [
 # ---------------------------------------------------------------- 4. planejamento tributário
 PLAN = dict(
     slug="planejamento-tributario-2027-empresas",
+    atual="23/12/2026",
     chip=("consult", "Tributário"),
     min=8,
     crumb="Planejamento tributário 2027",
@@ -452,7 +456,7 @@ PLAN = dict(
         ),
         (
             "Quando fazer o planejamento tributário de 2027?",
-            "Agora. A opção pelo Simples Nacional vai até o último dia útil de janeiro, a CBS começa em 1º de março e a opção pelo lucro presumido ou real é feita com o primeiro pagamento do ano. Depois dessas datas, a escolha vale para o ano inteiro.",
+            "Agora. A opção pelo lucro presumido ou real é feita com o primeiro pagamento do ano e vale para o ano inteiro. A CBS começa em 1º de março. O prazo para entrar no Simples Nacional em 2027 já terminou, em 15 de outubro de 2026; quem está no Simples decide de 1º a 31 de março se recolhe CBS e IBS fora do DAS.",
         ),
         (
             "Lucro presumido ainda compensa em 2027?",
@@ -464,6 +468,7 @@ PLAN = dict(
         ),
     ],
     fontes=[
+        ("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade", "Simples Nacional 2027: novos prazos (Receita Federal)"),
         (
             "https://www.contabeis.com.br/noticias/75261/lucro-presumido-tera-aumento-de-10-na-base-do-irpj-e-csll-em-2026/",
             "Lucro presumido terá aumento de 10% na base do IRPJ e da CSLL (Contábeis)",
@@ -503,7 +508,7 @@ PLAN["body"] = (
     f'<li><b>Tratamento do setor</b>Verificar se a atividade tem redução de 30%, 60% ou alíquota zero em {a}/reforma-tributaria-por-setor/">reforma tributária por setor</a>.</li></ol>'
     "<h2>Calendário das escolhas de 2027</h2>"
     "<table><thead><tr><th>Prazo</th><th>Decisão</th></tr></thead><tbody>"
-    "<tr><td>Último dia útil de janeiro</td><td>Opção pelo Simples Nacional para 2027.</td></tr>"
+    "<tr><td>Encerrado em 15/10/2026</td><td>Entrada no Simples Nacional para 2027. A opção saiu de janeiro e passou para o ano anterior.</td></tr>"
     "<tr><td>Até 28 de fevereiro</td><td>Preço, contratos e sistema prontos para a CBS.</td></tr>"
     "<tr><td>1º a 31 de março</td><td>Empresa do Simples escolhe recolher CBS e IBS fora do DAS no segundo semestre.</td></tr>"
     "<tr><td>Primeiro pagamento do ano</td><td>Lucro presumido ou lucro real: a opção vale para o ano inteiro.</td></tr>"
@@ -692,7 +697,7 @@ def page(x):
     }
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/artigos/">Artigos</a> › {esc(x["crumb"])}</nav><article>'
-        f'<h1>{esc(x["h1"])}</h1><p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {REV_BR} · {x["min"]} min de leitura</p>'
+        f'<h1>{esc(x["h1"])}</h1><p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {REV_BR}{" · Atualizado em " + x["atual"] if x.get("atual") else ""} · {x["min"]} min de leitura</p>'
         + r5.cover(slug, x["alt"])
         + f'<p class="lead">{esc(x["desc"])}</p>'
         + x["body"]

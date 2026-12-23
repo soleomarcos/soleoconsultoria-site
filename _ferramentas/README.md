@@ -17,6 +17,11 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | — | `covers_r5.py <pasta>` | Capas das páginas da rodada 5 (Chrome headless, sem Playwright) | — |
 | — | `aliquota_2027.py <repo>` | CBS 2027: troca a estimativa do TCU (11,3%) pela alíquota aprovada pelo Senado (10,5%, cobrada a 10,4%) em PT, EN e ES, inclusive no simulador | — |
 | — | `audit_local.py` | Auditoria de todas as páginas em 390px e 1440px: contraste AA, alvos de toque, erros de JS, imagens quebradas, rolagem lateral | — |
+| — | `aprofundar.py <repo>` | Revisão de conteúdo de 23/12/2026 (17 páginas): correções, tabelas e exemplos. Pontual; não precisa rodar de novo | — |
+| último | `round11.py <repo>` | Permanência: menu lateral, índice no celular, "Continue lendo" por tema, central /problemas-da-empresa/, /temas/, /mapa-do-site/ com busca, 404, botão do WhatsApp com balão, convite do boletim, filtros e textos justificados (`assets/r11.css` e `r11.js`). Conteúdo em `_dados/problemas.py` e `_dados/temas_site.py` | `<!--r11-->` |
+| — | `qa_estatico.py <repo>` | Links, âncoras, ids, JSON-LD, title, description, canonical, h1 e sitemap. Tem de terminar com 0 achados antes de publicar | — |
+
+Ordem completa: `boletim → round5 → diagnostico → round6 → round7 → round8 → cursos_gratuitos → artigos_dados → round9 → round10 → round11 → qa_estatico`. Artigo novo: incluir o slug em `PRINCIPAL`, em `_dados/temas_site.py`, para entrar no tema certo.
 
 Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 

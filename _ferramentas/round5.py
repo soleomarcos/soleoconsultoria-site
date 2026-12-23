@@ -106,6 +106,7 @@ TPL = re.sub(
     TPL,
     flags=re.S,
 )
+TPL = re.sub(r"<!--r11-->.*?<!--/r11-->", "", TPL, flags=re.S)
 TPL = re.sub(r'<footer class="ft8" data-r8>', "<footer>", TPL)
 FAVICONS = re.search(r'(<link rel="icon".*?apple-touch-icon"[^>]*>)', TPL, re.S).group(
     1
@@ -329,7 +330,7 @@ def ev_html(a, passada=False):
 # (volume de busca, CPC, dificuldade e prazo legal). Ver _dados/temas_build.py.
 TEMAS_PROPOSTOS = [
     ("Simples Nacional: a decisão de 1 a 31 de março de 2027", "Buscas com intenção de agir (\"opção pelo Simples Nacional 2027\", \"tabela 2027\") e o prazo mais próximo do calendário.", "Simples Nacional 2027"),
-    ("Planejamento tributário para 2027 com IBS e CBS", "3.600 buscas por mês, clique entre os mais caros da área e nenhuma página do site sobre o tema ainda.", "Planejamento tributário 2027"),
+    ("Planejamento tributário para 2027 com IBS e CBS", "3.600 buscas por mês. Já temos um guia com as oito decisões para revisar antes de março; a aula mostra a conta com números de empresa.", "Planejamento tributário 2027"),
     ("Nota fiscal com IBS e CBS: CST e cClassTrib na prática", "Tema de baixa concorrência e muita dúvida operacional de fiscal e contabilidade.", "Nota fiscal, CST e cClassTrib"),
     ("Split payment e capital de giro", "O tema mais buscado da reforma, com mais de 60 mil buscas por mês.", "Split payment e caixa"),
 ]

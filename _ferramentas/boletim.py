@@ -537,7 +537,7 @@ def edition_page(e, prev, nxt, cfg, parts):
         head + ADS_JS,
         header,
         footer,
-        title=f'{e["titulo"]} | {NOME}',
+        title=e.get("title_seo") or e["titulo"],
         desc=e["descricao"],
         canonical=url,
         og_type="article",

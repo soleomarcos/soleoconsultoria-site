@@ -141,7 +141,7 @@ AREAS = [
   title="Consultoria trabalhista preventiva e NR-1 | Soléo",
   desc="Passivo trabalhista, NR-1 e riscos psicossociais, jornada, terceirização, PLR e relação com o sindicato: consultoria preventiva com folha e rotina em ordem.",
   h1="Trabalhista preventivo: menos passivo, NR-1 em dia",
-  lead="A Justiça do Trabalho recebeu 5,2 milhões de novas ações em 2025. Desde maio de 2026, a NR-1 também exige que a empresa avalie riscos psicossociais, e a fiscalização já pode multar.",
+  lead="A Justiça do Trabalho recebeu 5,2 milhões de novas ações em 2025. Desde maio de 2026, a NR-1 também exige que a empresa avalie riscos psicossociais. As multas estão suspensas pelo STF até março de 2027.",
   nota=dict(demanda=10, urgencia=8, espaco=4, aderencia=7, recorrencia=9),
   kpis=[("5,2 mi", "novas ações trabalhistas em 2025 (+6,5%)", "judit"), ("2 a 7 m", "duração média de uma ação trabalhista", "judit"), ("26/5/2026", "vigência da NR-1 com riscos psicossociais", "nr1")],
   contexto=["O passivo trabalhista se forma no dia a dia: jornada sem controle, horas extras pagas por fora, terceirizado que recebe ordem direta, metas sem critério. Quando a ação chega, o custo já está feito.",

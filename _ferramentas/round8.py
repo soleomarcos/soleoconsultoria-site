@@ -24,7 +24,7 @@ import round5 as r5  # noqa: E402
 ROOT, SITE, esc, wa = r5.ROOT, r5.SITE, r5.esc, r5.wa
 FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
 WIDE = ("aulas", "servicos", "diagnostico-empresarial", "monte-seu-pacote", "areas-de-atuacao", "reforma-tributaria-por-setor", "artigos", "boletim", "glossario-reforma-tributaria", "simulador-cbs-ibs")
-NAV = [("Serviços", "/servicos/"), ("Áreas", "/areas-de-atuacao/"), ("Setores", "/reforma-tributaria-por-setor/"),
+NAV = [("Problemas", "/problemas-da-empresa/"), ("Serviços", "/servicos/"), ("Áreas", "/areas-de-atuacao/"), ("Setores", "/reforma-tributaria-por-setor/"),
        ("Aulas", "/aulas/"), ("Artigos", "/artigos/"), ("Boletim", "/boletim/"), ("Simulador", "/simulador-cbs-ibs/"), ("Sobre", "/sobre/")]
 WA_MSG = "Olá, Soléo! Gostaria de agendar um atendimento para a minha empresa."
 WA_ICO = '<svg class="ico8" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>'
@@ -40,7 +40,7 @@ header.hd8 .w8{display:flex;align-items:center;justify-content:space-between;gap
 .hd8 .brand8 span{font-family:"Playfair Display",Georgia,serif;font-size:20px;color:#fff;line-height:1.1;white-space:nowrap}
 .hd8 nav{display:flex;align-items:center}
 .hd8 nav a.lk{color:#d1d5db;text-decoration:none;font-size:14.5px;margin-left:18px;position:relative;padding:4px 0;font-weight:500}
-.hd8 nav a.lk::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .25s}
+.hd8 nav a.lk{margin-left:15px}.hd8 nav a.lk::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .25s}
 .hd8 nav a.lk:hover,.hd8 nav a.lk.on{color:#fff}.hd8 nav a.lk:hover::after,.hd8 nav a.lk.on::after{width:100%}
 .btn8{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--navy)!important;font-weight:600;text-decoration:none!important;padding:15px 26px;border-radius:var(--r);font-size:16px;border:2px solid var(--gold);transition:transform .2s,box-shadow .2s,background .2s;line-height:1.2}
 .btn8:hover{background:#d8b371;transform:translateY(-2px);box-shadow:0 8px 20px rgba(200,159,84,.35)}
@@ -136,11 +136,11 @@ def footer():
         '<p class="legal">Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ 68.804.940/0001-77 · © 2026</p></div>'
         '<div><h3>Atuação</h3><ul><li><a href="/servicos/">Serviços</a></li><li><a href="/areas-de-atuacao/">Áreas de atuação</a></li>'
         '<li><a href="/reforma-tributaria-por-setor/">Reforma Tributária por setor</a></li><li><a href="/diagnostico-empresarial/">Diagnóstico empresarial</a></li><li><a href="/monte-seu-pacote/">Monte seu pacote</a></li><li><a href="/aulas/">Aulas</a></li></ul></div>'
-        '<div><h3>Conteúdo</h3><ul><li><a href="/artigos/">Artigos</a></li><li><a href="/boletim/">Boletim diário</a></li><li><a href="/simulador-cbs-ibs/">Simulador de CBS e IBS</a></li>'
+        '<div><h3>Conteúdo</h3><ul><li><a href="/problemas-da-empresa/">Problemas da empresa</a></li><li><a href="/temas/">Temas</a></li><li><a href="/artigos/">Artigos</a></li><li><a href="/boletim/">Boletim diário</a></li><li><a href="/simulador-cbs-ibs/">Simulador de CBS e IBS</a></li>'
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
         '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/sobre/">Sobre Marcos Soléo</a></li>'
-        '<li><a href="/politica-de-privacidade/">Privacidade</a></li></ul></div>'
+        '<li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
         "</div></footer>"
     )
 
@@ -168,6 +168,9 @@ def hero(rel, m):
             "/areas-de-atuacao/": "Áreas de atuação",
             "/reforma-tributaria-por-setor/": "Índice Soléo · dados da Receita Federal",
             "/artigos/": "Artigos",
+            "/problemas-da-empresa/": "Central de respostas · 11 áreas",
+            "/temas/": "Tema · trilha de leitura",
+            "/mapa-do-site/": "Busca e navegação",
             "/glossario-reforma-tributaria/": "Glossário",
             "/simulador-cbs-ibs/": "Ferramenta gratuita",
             "/sobre/": "Quem conduz o atendimento",

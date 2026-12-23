@@ -16,6 +16,7 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | — | `cursos_gratuitos.py <repo>` | Artigo dos 10 cursos gratuitos (lista `CURSOS`), card, sitemap e llms.txt. Rodar depois do round8 e antes do round9 (comentários) | `<style id="cursos">` |
 | — | `covers_r5.py <pasta>` | Capas das páginas da rodada 5 (Chrome headless, sem Playwright) | — |
 | — | `aliquota_2027.py <repo>` | CBS 2027: troca a estimativa do TCU (11,3%) pela alíquota aprovada pelo Senado (10,5%, cobrada a 10,4%) em PT, EN e ES, inclusive no simulador | — |
+| — | `indexnow.py` | Avisa Bing e outros buscadores (IndexNow) das páginas novas ou alteradas. Roda sozinho a cada publicação (`.github/workflows/indexnow.yml`). Não apagar o `.txt` de 32 caracteres da raiz: é a chave | — |
 | — | `audit_local.py` | Auditoria de todas as páginas em 390px e 1440px: contraste AA, alvos de toque, erros de JS, imagens quebradas, rolagem lateral | — |
 | — | `aprofundar.py <repo>` | Revisão de conteúdo de 23/12/2026 (17 páginas): correções, tabelas e exemplos. Pontual; não precisa rodar de novo | — |
 | último | `round11.py <repo>` | Permanência: menu lateral, índice no celular, "Continue lendo" por tema, central /problemas-da-empresa/, /temas/, /mapa-do-site/ com busca, 404, botão do WhatsApp com balão, convite do boletim, filtros e textos justificados (`assets/r11.css` e `r11.js`). Conteúdo em `_dados/problemas.py` e `_dados/temas_site.py` | `<!--r11-->` |

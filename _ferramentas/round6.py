@@ -634,7 +634,7 @@ def page_nicho(n):
         + "</ul></section>"
         + f'<section class="cta6"><h2>{esc(n["dor"])}</h2><p>Conte o seu caso em uma triagem rápida pelo WhatsApp. '
         f"Você recebe o caminho para a sua empresa e, se fizer sentido, uma proposta com escopo e prazo.</p>"
-        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_setor">Falar com a Soléo no WhatsApp</a>{aula}</section>'
+        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_setor">Fale conosco no WhatsApp</a>{aula}</section>'
         + r5.faq_html(faq)
         + r5.ad("6022356477")
         + f"<h2>Para ler a seguir</h2><ul>{leitura(n)}</ul>"
@@ -701,7 +701,7 @@ def page_hub():
         ),
         (
             "O meu negócio não está na lista. E agora?",
-            f"Fale com a Soléo pelo WhatsApp {r5.WA_TXT}. A análise vale para qualquer atividade, e a lista cresce com os pedidos que recebemos.",
+            f"Fale conosco pelo WhatsApp {r5.WA_TXT}. A análise vale para qualquer atividade, e a lista cresce com os pedidos que recebemos.",
         ),
     ]
     itens = [
@@ -797,9 +797,9 @@ def page_hub():
         "Cada CNAE conta em um só setor. Variação da carga e complexidade são notas atribuídas pela Soléo com base na lei, e o índice é um retrato comparativo, não um cálculo de imposto. "
         'Para a conta da sua empresa, use o <a href="'
         + SITE
-        + '/simulador-cbs-ibs/">simulador</a> ou fale com a Soléo.</p>'
+        + '/simulador-cbs-ibs/">simulador</a> ou fale conosco.</p>'
         '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Mande o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
-        f'<a class="btn" href="{wa("Olá, Soléo! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Falar com a Soléo no WhatsApp</a>'
+        f'<a class="btn" href="{wa("Olá, Soléo! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/servicos/">Ver serviços →</a></section>'
         + r5.faq_html(faq)
         + r5.ad("6022356477")

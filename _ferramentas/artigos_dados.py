@@ -39,7 +39,7 @@ def pitch(tema):
 def cta(msg, txt):
     return (
         f'<div class="cta"><p>{txt}</p><a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_artigo">'
-        "Falar com a Soléo no WhatsApp</a></div>"
+        "Fale conosco no WhatsApp</a></div>"
     )
 
 

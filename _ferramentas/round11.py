@@ -281,7 +281,7 @@ def lateral(g, C, itens):
 
 # ---------- WhatsApp e arquivos comuns ----------
 LING = {"pt": ("Fale diretamente conosco", "Abrir conversa no WhatsApp com a Soléo", "Fechar aviso", "Olá, Soléo! Estou no site{x} e quero falar sobre a minha empresa."),
-        "en": ("Talk to us directly", "Open a WhatsApp chat with Soléo", "Close message", "Hello, Soléo! I am on your website{x} and would like to talk about my company."),
+        "en": ("Talk to us directly", "Open a WhatsApp chat with us", "Close message", "Hello, Soléo! I am on your website{x} and would like to talk about my company."),
         "es": ("Hable directamente con nosotros", "Abrir chat de WhatsApp con Soléo", "Cerrar aviso", "¡Hola, Soléo! Estoy en el sitio{x} y quiero hablar sobre mi empresa."),
         "pt-pt": ("Fale diretamente connosco", "Abrir conversa no WhatsApp com a Soléo", "Fechar aviso", "Olá, Soléo! Estou no site{x} e quero falar sobre a minha empresa.")}
 
@@ -325,7 +325,7 @@ def cta(msg, titulo="Quer resolver isso com quem faz a conta e o contrato juntos
         d = r5.parse(a["inicio"])
         aula = f' Se preferir começar aprendendo, a próxima aula gratuita é em {d:%d/%m}, às {d:%H}h: <a href="/aulas/">{esc(a["titulo"])}</a>.'
     return (f'<section class="cta6"><h2>{esc(titulo)}</h2><p>Conte o caso em uma triagem rápida pelo WhatsApp. O jurídico, o contábil e o administrativo analisam juntos e você recebe o primeiro passo.{aula}</p>'
-            f'<a class="btn" href="{r5.wa(msg)}" target="_blank" rel="noopener">Falar com a Soléo no WhatsApp</a> <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico gratuito →</a></section>')
+            f'<a class="btn" href="{r5.wa(msg)}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a> <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico gratuito →</a></section>')
 
 
 def monta(caminho, title, desc, h1, lead, corpo, crumbs, ld_extra, data):

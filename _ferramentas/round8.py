@@ -188,7 +188,7 @@ def hero(rel, m):
     else:
         ctas = (f'<a class="btn8" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a>'
                 + ('<a class="btn8 ol" href="/areas-de-atuacao/">Ver áreas de atuação</a>' if sec in ("/servicos/", "/aulas/") else
-                   f'<a class="btn8 wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Falar no WhatsApp</a>'))
+                   f'<a class="btn8 wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Fale conosco no WhatsApp</a>'))
         if m.group("cover"):
             side = f'<div class="side8 cov">{m.group("cover")}</div>'
     if sec in ("/servicos/",) and not side:

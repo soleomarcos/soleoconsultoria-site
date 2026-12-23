@@ -1,4 +1,4 @@
-/* Calculadoras dos artigos: custo efetivo do crédito (data-calc="cet") e DAS x regime regular (data-calc="das"). */
+/* Calculadoras dos artigos: custo efetivo do crédito (data-calc="cet") e DAS x regime regular (data-calc="das") e custo de um empregado (data-calc="clt"). */
 (function(){
 var R=function(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})},P=function(v){return (v*100).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%'};
 function n(f,k){var v=parseFloat(String(f.elements[k].value).replace(',','.'));return isFinite(v)&&v>0?v:0}
@@ -28,7 +28,14 @@ function das(f){
  var A=v-v*e-c*1.105,liq=b*v*(1-p)+(1-b)*v/(1+al),deb=liq*al,cr=c*.105,d2=liq*(e-p),B=liq-d2-c,dif=B-A,hl=['Sobra depois de tributos e compras',R(A),R(B)];hl.hl=1;
  var m=Math.abs(dif)<v*.002?'Os dois caminhos empatam. Decida pelo que os seus clientes empresas pedem e pelo custo de apurar mais dois tributos.':(dif>0?'Recolher por fora deixa ':'Ficar no DAS deixa ')+R(Math.abs(dif))+' a mais por mês, antes do custo de apuração.';
  return linhas(['','Tudo no DAS','CBS e IBS por fora'],[['Alíquota efetiva do DAS',P(e),P(e-p)],['DAS do mês',R(v*e),R(d2)],['CBS e IBS destacados','não há',R(deb)],['Crédito das suas compras','não há',R(cr)],['CBS e IBS a recolher por fora','não há',deb>=cr?R(deb-cr):'crédito de '+R(cr-deb)],['Crédito que o cliente empresa recebe',R(b*v*p),R(b*v*(1-p)*al)],hl])+'<p class="v">'+m+'</p>'}
-var F={cet:cet,das:das};
+/* Custo médio mensal de um empregado (página /calculadora-custo-funcionario/); a mesma conta está em ferramentas_empresa.py */
+function clt(f){
+ var s=n(f,'sal'),g=f.elements.reg.value,c=s/12,t=s/36,b=s+c+t,fg=b*.08,i=g=='s'?0:b*.2,ra=g=='s'?0:b*n(f,'rat')*n(f,'fap')/100,te=g=='p'?b*n(f,'ter')/100:0,mu=f.elements.mul.value=='1'?fg*.4:0,vt=Math.max(0,n(f,'vt')-s*.06),be=vt+n(f,'vr')+n(f,'out'),m=n(f,'mar')/100;
+ if(!s)return '<p class="v">Informe o salário.</p>';
+ var T=b+fg+i+ra+te+mu+be,q=function(v){return P(v/s)},l=[['Salário bruto',R(s),q(s)],['13º salário',R(c),q(c)],['Terço de férias',R(t),q(t)],['FGTS',R(fg),q(fg)]],h=['Custo médio por mês',R(T),q(T)];h.hl=1;
+ if(i)l.push(['INSS da empresa',R(i),q(i)],['RAT com FAP',R(ra),q(ra)]);if(te)l.push(['Terceiros',R(te),q(te)]);if(mu)l.push(['Reserva para a multa do FGTS',R(mu),q(mu)]);if(be)l.push(['Benefícios e outros custos',R(be),q(be)]);l.push(h);
+ return linhas(['','Por mês','Do salário'],l)+'<p class="v">Em um ano, são '+R(T*12)+'.'+(m>0&&m<=1?' Com margem de '+P(m)+', a empresa precisa vender '+R(T/m)+' a mais por mês para pagar essa contratação.':'')+'</p>'}
+var F={cet:cet,das:das,clt:clt};
 [].forEach.call(document.querySelectorAll('form[data-calc]'),function(f){var o=f.querySelector('.r'),u=0,go=function(){o.innerHTML=F[f.dataset.calc](f)};
  f.addEventListener('submit',function(e){e.preventDefault()});f.addEventListener('input',function(){go();if(!u&&window.gtag){u=1;gtag('event','calculadora',{nome:f.dataset.calc})}});go()});
 })();

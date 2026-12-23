@@ -20,6 +20,9 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "_dados"))
+from indices_info import INFO  # noqa: E402
+
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 BRT = dt.timezone(dt.timedelta(hours=-3))
 AGORA = dt.datetime.now(BRT)
@@ -243,7 +246,7 @@ def main():
                 falhas[k] = e
                 v = velho["indices"].get(k)
             if v:
-                novo[k] = v
+                novo[k] = {**v, "fonte": INFO[k][6][0]}
     try:
         fp = fipe(velho.get("fipe", {}))
     except Exception as e:

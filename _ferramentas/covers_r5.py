@@ -72,6 +72,20 @@ S["servicos-pacotes"] = (
 )
 
 
+S["contador-ou-advogado-tributarista-qual-a-diferenca"] = (
+    "consult",
+    "Balança com uma calculadora de um lado e um documento do outro",
+    f"""
+<g filter="url(#sh)"><rect x="592" y="120" width="16" height="370" rx="8" fill="url(#gold)"/><rect x="490" y="480" width="220" height="22" rx="11" fill="url(#gold)"/>
+<rect x="300" y="150" width="600" height="16" rx="8" fill="url(#gold)"/><circle cx="600" cy="130" r="24" fill="url(#gold)"/>
+<rect x="215" y="420" width="190" height="16" rx="8" fill="url(#gold)"/><rect x="795" y="420" width="190" height="16" rx="8" fill="url(#gold)"/>
+<path d="M310 160 L225 420 M310 160 L395 420 M890 160 L805 420 M890 160 L975 420" stroke="{GOLD}" stroke-width="5" fill="none"/></g>
+<g filter="url(#sh)"><rect x="245" y="235" width="130" height="185" rx="12" fill="url(#cream)"/><rect x="262" y="252" width="96" height="36" rx="5" fill="{INK}" opacity=".85"/>
+{''.join(f'<rect x="{262 + (i % 3)*35}" y="{304 + (i // 3)*36}" width="26" height="26" rx="5" fill="{INK}" opacity=".3"/>' for i in range(9))}</g>
+{doc(825, 235, 130, 185, 3)}""",
+)
+
+
 S["reforma-tributaria-por-setor"] = (
     "rt",
     "Ranking em barras dos setores mais afetados, com selo de 100",

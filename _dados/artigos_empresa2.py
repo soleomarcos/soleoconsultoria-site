@@ -390,4 +390,58 @@ Alongar as parcelas, trocar por unidade menor ou suspender a cobrança por algun
   ("A regra vale para contratos antigos?", "A Lei 13.786 é de 27 de dezembro de 2018. Contratos anteriores seguem o entendimento dos tribunais da época, que costuma admitir retenção de 10% a 25%.")],
  fontes=[(P + "_ato2015-2018/2018/lei/l13786.htm", "Lei 13.786/2018 (distrato)"), (P + "leis/l4591.htm", "Lei 4.591/1964 (incorporações)"), ("https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/26082025-Prazo-para-pedir-restituicao-de-corretagem-por-atraso-na-entrega-do-imovel-e-de-dez-anos--define-Segunda-Secao.aspx", "STJ, corretagem e atraso na entrega (26/8/2025)")],
  leia=["reforma-tributaria-aluguel-venda-imoveis", "contrato-de-arrendamento-rural-modelo-e-regras", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
+
+dict(slug="contador-ou-advogado-tributarista-qual-a-diferenca", chip=("consult", "Gestão"), crumb="Contador ou advogado",
+ title="Contador ou advogado tributarista: qual a diferença?",
+ h1="Contador ou advogado tributarista: quem chamar primeiro?",
+ desc="Chegou uma cobrança ou uma dúvida de imposto e você não sabe quem chamar? Veja o que cada um resolve, com exemplos e o prazo atual para se defender.",
+ alt="Balança com uma calculadora de um lado e um documento do outro", llms="o que cada um resolve, tabela por situação, exemplo do Simples em março de 2027 e prazo de defesa de 20 dias úteis.",
+ curta="o contador calcula, registra e declara os impostos. O advogado tributarista interpreta a lei e defende a empresa. Se a dúvida é quanto pagar, comece pelo contador. Se você acha que a cobrança está errada, chame os dois.",
+ corpo="""
+Quando aparece um problema de imposto, quase todo dono de empresa liga para o contador. É natural: em uma pesquisa do Sebrae divulgada pelo conselho de contabilidade de São Paulo em 2023, 53% dos empresários disseram usar informações dele para decidir, e imposto era o assunto mais procurado.
+
+Muitas vezes, essa ligação resolve. Em outras, a resposta depende de um contrato que o contador nunca viu ou de uma discussão que já virou processo. Aí ele precisa de companhia.
+
+## Quem chamar em cada situação
+| O que aconteceu | Comece por | Chame também |
+| Uma guia, declaração ou nota saiu errada | Contador | Advogado, se já houver cobrança |
+| Preciso escolher entre Simples e regime regular | Contador | Consultor ou advogado, para ler os contratos |
+| Tenho um contrato longo que não fala de imposto | Consultor ou advogado | Contador, para calcular o efeito no preço |
+| Recebi um auto de infração | Advogado | Contador, que tem os documentos |
+| Um sócio vai entrar ou sair | Consultor ou advogado | Contador, para o balanço |
+| Vou comprar ou vender um imóvel da empresa | Contador e advogado | Corretor, para o preço e a negociação |
+| A obra ficou mais cara que o combinado | Engenheiro, para medir | Advogado, para o contrato |
+
+AD
+
+## Um exemplo para março de 2027
+Imagine uma empresa de manutenção no Simples que atende indústrias. Entre 1º e 31 de março de 2027, ela precisa decidir se vai recolher IBS e CBS pelo [regime regular](/artigos/reforma-tributaria-simples-nacional-o-que-muda/) no segundo semestre.
+
+O contador sabe quanto ela fatura, o que compra e quanto vende para outras empresas. Com isso, faz a conta. Só que a conta parte de um preço, e o preço está preso em contratos. Se eles não permitem reajuste quando o imposto muda, a opção que parecia melhor na planilha pode sair cara.
+
+Pegue um contrato de R$ 10 mil por mês, só como exemplo. Se o imposto sobre ele subir R$ 500 e o preço não puder mudar, são R$ 3 mil a menos na margem em seis meses.
+
+Por isso vale colocar os dois para conversar antes do prazo. Melhor descobrir em fevereiro que o [contrato não deixa reajustar](/artigos/contratos-longo-prazo-reforma-tributaria-clausulas/) do que em julho, com a opção já feita.
+
+## Recebi um auto de infração. Quanto tempo tenho?
+Na Receita Federal, o prazo é de **20 dias úteis** para intimações feitas desde 14 de janeiro de 2026. Se você leu em algum lugar que são 30 dias, o texto é da regra antiga. A contagem para entre 20 de dezembro e 20 de janeiro. Estados e municípios têm regras próprias, então confira o prazo na notificação.
+
+Anote o dia em que a empresa recebeu o auto e mande o documento inteiro, com anexos, para o contador e para o advogado. Peça ao contador as declarações e notas daquele período. E, antes de pagar ou parcelar, pergunte aos dois se vale a pena contestar.
+
+## Os dois podem trabalhar juntos?
+Podem, e para a empresa costuma ser mais simples. Você deixa de levar recado de um para o outro, e todo mundo olha para os mesmos números. Na Soléo Consultoria Empresarial, [é assim que trabalhamos](/parceiros/): o contador da empresa recebe o parecer e pode participar da reunião de entrega.
+
+## Três perguntas para a próxima conversa com o seu contador
+- Você já fez a conta de como a minha empresa fica com CBS e IBS?
+- Tem algum contrato meu que preocupa você?
+- O que eu preciso mandar para fecharmos isso antes de março?
+""",
+ pitch="Você fica com o seu contador, e nós trabalhamos com ele.",
+ msg="Olá! Li o artigo sobre contador e advogado tributarista e quero falar sobre a minha empresa.", chamada="Alguma resposta do seu contador deixou dúvida? Traga para a primeira reunião.",
+ faq=[("Preciso trocar de contador para contratar uma consultoria?", "Não. A consultoria trabalha com o contador que já atende a empresa, e a contabilidade continua com ele."),
+  ("Quem escolhe entre o Simples e o regime regular?", "Quem decide é o dono da empresa. O contador faz a conta, e o consultor ou o advogado lê os contratos para ver se o preço pode mudar."),
+  ("Recebi uma cobrança. Pago ou contesto?", "Antes de pagar ou parcelar, mostre o documento ao contador e ao advogado. Na Receita Federal, o prazo de defesa de um auto de infração é de 20 dias úteis.")],
+ fontes=[("https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/piloto-da-reforma-tributaria/perguntas-e-respostas-prazos-processuais-v1.pdf", "Receita Federal, perguntas e respostas sobre prazos processuais"),
+  ("https://jornalcontabil.com.br/noticia/53-dos-empresarios-utilizam-informacoes-dos-contadores-para-tomar-decisoes-em-seus-negocios/", "Jornal Contábil, com dados do Sebrae e do CRCSP")],
+ leia=["planejamento-tributario-2027-empresas", "contratos-longo-prazo-reforma-tributaria-clausulas", "consultoria-reforma-tributaria-para-empresas"]),
 ]

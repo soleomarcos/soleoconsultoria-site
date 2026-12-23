@@ -198,7 +198,7 @@ def page(d, outro):
         f'<h1>{d["h1"]}</h1><p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {d["pub_br"]} · {d["leitura"]} de leitura</p>'
         + r5.cover(slug, d["alt"]) + f'<p class="lead">{d["lead"]}</p>' + d["corpo"]()
         + "<h2>Como a Soléo Consultoria Empresarial ajuda</h2>"
-        "<p>Reunimos consultoria jurídica, contábil e administrativa no mesmo atendimento, em conjunto com o contador que já cuida da operação. No setor rural, isso significa olhar juntos a nota, o contrato, o crédito e a organização da família.</p>"
+        "<p>Reunimos consultoria jurídica, contábil e administrativa no mesmo atendimento, em conjunto com o contador que já cuida da operação. No setor rural, isso significa analisar em conjunto a nota, o contrato, o crédito e a organização da família.</p>"
         f'<p>Veja também as páginas para {A}/reforma-tributaria-por-setor/produtores-rurais-pj/">produtores rurais</a>, {A}/reforma-tributaria-por-setor/cooperativas-agro/">cooperativas</a>, {A}/reforma-tributaria-por-setor/laticinios/">laticínios</a> e {A}/reforma-tributaria-por-setor/frigorificos/">frigoríficos</a>.</p>'
         + r5.ad("6022356477") + r5.faq_html(d["faq"])
         + f'<div class="cta"><h2>{d["cta_h"]}</h2><p>{d["cta_p"]} A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso. O parecer vem por proposta, depois dessa conversa.</p>'

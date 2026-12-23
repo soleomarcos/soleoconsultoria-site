@@ -35,7 +35,7 @@ PALETA = {
     "#6b7280": "borda de campo de formulário",
     "#4b5563": "texto secundário",
     "#1f2937": "texto",
-    "#e6ecf7": "azul claro: etiquetas e fundo informativo",
+    "#e9eef8": "azul claro: fundo das páginas, etiquetas e fundo informativo",
     # sinais (só para estado, nunca como enfeite)
     "#1a7a43": "verde WhatsApp e confirmação",
     "#15693a": "verde escuro: texto de confirmação",
@@ -61,7 +61,7 @@ for oficial, trocas in {
     "#f1f5f9": "f3f5f9 eef1f6 e9edf5",
     "#6b7280": "8b93a1 5b6a88 b9c0cd",
     "#1f2937": "374151",
-    "#e6ecf7": "e6ebf5 dcf1ec e6f4f1 f6e1e8 ebe8fb",
+    "#e9eef8": "e6ecf7 e6ebf5 dcf1ec e6f4f1 f6e1e8 ebe8fb",
     "#1a7a43": "1f8f4e 23a35a 3fbf74",
     "#15693a": "14532d 1d5e40 136035",
     "#e6f4ec": "e3f3e8 dff1e6 dcfce7",

@@ -160,7 +160,7 @@ EXTRA_CSS = """<style id="r5">
 .ev .serie{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#132a55;margin:0 0 6px}
 .ev .quando{font-weight:600;margin:4px 0}.ev ul{padding-left:20px;margin:8px 0 14px}
 .ev.past{border-style:dashed}.ev.past .dt{background:#4b5563}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#e6ecf7;color:#0b1d40;margin-left:6px;vertical-align:middle}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#e9eef8;color:#0b1d40;margin-left:6px;vertical-align:middle}
 @media(max-width:560px){.ev{grid-template-columns:1fr}.ev .dt{display:flex;gap:10px;align-items:baseline;justify-content:center}.ev .dt b{font-size:28px}}
 </style>"""
 
@@ -932,7 +932,7 @@ def patch_home():
         h = h.replace('<section class="alt" id="economia">', bar + '<section class="alt" id="economia">', 1)
     css = (
         '<style id="r5-home">.r5bar{background:#132a55;text-align:center;font-size:15px;line-height:1.4}'
-        ".r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e6ecf7}"
+        ".r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e9eef8}"
         ".r5bar u{color:#fff;font-weight:700;margin-left:6px}"
         ".fmt .more{display:inline-block;margin-top:8px;padding:10px 0;font-weight:700;color:var(--gold-deep,#86662c)}</style>"
     )

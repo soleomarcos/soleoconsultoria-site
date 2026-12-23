@@ -1,9 +1,9 @@
 /* Padrão único de bloco do site. Carregado por último em todas as páginas por _ferramentas/blocos.py.
-   Bloco: fundo branco, contorno de 1px #cbd5e1, canto de 8px, respiro de 20px, distância de 20px entre blocos.
+   Bloco: fundo branco sobre página #e9eef8, sombra visível em repouso (--bs; botões --bb), contorno de 1px #cbd5e1, canto de 8px, respiro de 20px, distância de 20px entre blocos.
    Lista dentro do bloco: divisor de 1px #e5e7eb, sem divisor no último item.
    Destaque: contorno azul. Filete colorido à esquerda só quando a cor tem significado (carga do setor, resposta curta, aviso).
    Bloco novo: usar class="bl" (bloco) dentro de class="bls" (grade de blocos). */
-:root{--bl:1px solid #cbd5e1;--br:8px;--bg:20px;--bs:0 1px 2px rgba(11,29,64,.06)}
+:root{--bl:1px solid #cbd5e1;--br:8px;--bg:20px;--bs:0 1px 2px rgba(11,29,64,.12),0 6px 16px rgba(11,29,64,.13);--bs2:0 2px 4px rgba(11,29,64,.14),0 14px 30px rgba(11,29,64,.22);--bb:0 1px 2px rgba(11,29,64,.22),0 4px 10px rgba(11,29,64,.2);--fundo:#e9eef8}
 html .bls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--bg);list-style:none;margin:20px 0;padding:0}
 
 /* 1. bloco */
@@ -33,7 +33,7 @@ html p.imp,html p.ef{border:0;border-radius:4px;background:#fbf7ec;padding:12px 
 
 /* estados */
 html .r7home .ar a:hover,html .r7home ol li a:hover,html .r6home li a:hover,html .gcards a:hover,html .cards a.card:hover,html .cards11>a:hover,html a.prox11:hover,
-html .ests>a.est:hover,html .rel li>a:hover,html .tm11 li>a:hover,html a.bl:hover{border-color:#86662c;box-shadow:0 6px 18px rgba(11,29,64,.12);transform:none}
+html .ests>a.est:hover,html .rel li>a:hover,html .tm11 li>a:hover,html a.bl:hover{border-color:#86662c;box-shadow:var(--bs2);transform:none}
 
 /* 2. distâncias iguais entre blocos */
 html .formats,html .vant,html .who,html .flow,html .tri,html .ag,html .kpis,html .gcards,html .cards,html .cards11,html .ests,html .gr11,html .ent{gap:var(--bg)}
@@ -48,19 +48,32 @@ html main>section[id],html body #inicio~section{scroll-margin-top:90px}
 html #duvidas>.wrap{max-width:var(--max,1160px)!important}
 html .vant{margin-top:28px}
 html .who>div h3{margin-top:0}
-html .nth{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px;box-sizing:border-box;height:100%}
-html .nth ul li:nth-last-child(-n+1) a{padding-bottom:0}
+html .nth .nt-m,html .nth .nt-o li,html .nth .nt-e,html .lat11 .ntl li{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);box-sizing:border-box}
+html .nth .nt-m{padding:20px;border-top:4px solid #c89f54;margin:0 0 var(--bg)}
+html .nth .nt-e{background:#f4ead6;border-color:#ead7a6;border-left:4px solid #c89f54}
+html .nth .nt-o{gap:var(--bg)}html .nth .nt-o a{padding:14px 16px 16px;height:100%;box-sizing:border-box}
+html .nth .nt-o li:hover,html .nth .nt-m:hover,html .lat11 .ntl li:hover{border-color:#86662c;box-shadow:var(--bs2)}
+html .lat11 .ntl ul{display:grid;gap:10px;margin:10px 0 0}html .lat11 .ntl li>a{padding:11px 13px}
 html .eco:not(:has(.eco-i>*)){grid-template-columns:minmax(0,1fr)}
 html .eco:not(:has(.eco-i>*)) .nth{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 36px;grid-template-rows:auto auto 1fr auto}
 html .eco:not(:has(.eco-i>*)) .nth>*{grid-column:1}
-html .eco:not(:has(.eco-i>*)) .nth>ul{grid-column:2;grid-row:1/5;grid-template-columns:minmax(0,1fr);align-content:start;border-left:1px solid #e5e7eb;padding-left:36px}
-html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child{border-top:0}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child a{padding-top:0}
+html .eco:not(:has(.eco-i>*)) .nth>ul{grid-column:2;grid-row:1/5;grid-template-columns:minmax(0,1fr);align-content:start;}
 
-html .duo{gap:var(--bg)}html .duo>*{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px;box-sizing:border-box}
+html #sobre .duo{gap:var(--bg);align-items:stretch}
+html #sobre .duo>.about{display:block;border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:28px;box-sizing:border-box}
+html #sobre .duo .about>img{float:left;width:112px;height:112px;margin:4px 22px 12px 0}
+html #sobre .duo .about>div{display:contents}html #sobre .duo .about p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+html #sobre .duo .cred{clear:both;padding-top:8px}html #sobre .duo .cred li:last-child{border-bottom:0}
 html .fmt p,html .vant p,html .stage p,html .stage li,html .tri li,html .tri p,html .ag li,html .ent p,html .kpis p,html .bl p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 
-html .ixg{border:var(--bl);border-radius:var(--br);overflow:hidden;background:#e5e7eb;box-shadow:var(--bs)}
+html .ixg{gap:12px;border:0;background:none}
+html .ixg a{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}html .ixg a:hover{border-color:#86662c;box-shadow:var(--bs2)}
 @media(min-width:981px){html .eco:has(.eco-n *):has(.eco-i *){row-gap:24px;align-items:stretch}}
+
+/* cabeçalho e cotações presos no topo; a página rola por baixo (--topo é a altura do cabeçalho, medida em indices.js) */
+html nav.ixf{position:sticky;top:var(--topo,75px);z-index:49;box-shadow:0 6px 16px rgba(11,29,64,.18)}
+html:has(nav.ixf){scroll-padding-top:calc(var(--topo,75px) + 44px)}
+html:has(nav.ixf) main>section[id],html:has(nav.ixf) body #inicio~section{scroll-margin-top:0}
 
 /* 4. menu lateral: cada grupo em um bloco */
 html .lat11 .st11>*{border:var(--bl);border-radius:var(--br);background:#fff;padding:16px;margin:0 0 16px;box-sizing:border-box}
@@ -69,15 +82,51 @@ html .lat11 ul,html .lat11 .toc11 ol{border:0}
 html .lat11 .st11 li:last-child>a,html .lat11 .map11 details:last-child{border-bottom:0;padding-bottom:0}
 html .lat11 .st11 .toc11 li a{border-left:2px solid #e5e7eb;margin-left:0}html .lat11 .st11 .toc11 li a.on{border-left-color:#c89f54}
 
+html .lat11 .st11>*{box-shadow:var(--bs)}
+
+/* 4b. fundo do site: azul-claro, para o bloco branco se destacar */
+html body,html body #inicio~section:not(.dark):not(.hm11),html body main section.r7home#areas,html body main>section:not([class]),html body main>section.alt{background-color:var(--fundo)}
+html .mc14,html .ul14,html .nt14,html .sc14>section,html .ctam,html .resp,html .baixar,html .ixr,html .cta,html article.ev,html .exemplo,html main .doc{box-shadow:var(--bs)}
+
+/* 4d. capa de /artigos/ e perfis: cada notícia, artigo e pessoa no seu bloco */
+html section.nt14{background:none;border:0;box-shadow:none;padding:0;margin:8px 0 var(--bg)}
+html .nt14 ul{gap:16px}html .nt14 ul li,html .nt14 ul li:first-child{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:0}
+html .nt14 li a{padding:16px;height:100%;box-sizing:border-box}
+html .ul14 ul,html .sc14 ul{display:grid;gap:10px;margin-top:14px}
+html .ul14 ul li,html .sc14 ul li,html .ul14 ul li:last-child,html .sc14 ul li:last-child{border:var(--bl);border-radius:6px;background:#f1f5f9;box-shadow:0 1px 3px rgba(11,29,64,.14)}
+html .ul14 ul li a,html .sc14 ul li a,html .ul14 ul li:last-child a,html .sc14 ul li:last-child a{padding:12px 14px}
+html .nt14 li:hover,html .ul14 ul li:hover,html .sc14 ul li:hover{border-color:#86662c;box-shadow:var(--bs2)}
+html main.m8 section.perfil{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px!important;margin:0 0 var(--bg)}
+
+/* 4e. blocos que giram: passar o mouse, tocar ou Enter; as duas faces têm a mesma altura */
+html .pains{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--bg);overflow:visible;margin:24px 0 0;padding:0}
+html .pains .pain{height:100%;min-height:170px;perspective:1100px;cursor:pointer;flex:none;opacity:1}
+html .pains .in{display:grid!important;height:100%;min-height:170px;transform-style:preserve-3d!important;transition:transform .6s cubic-bezier(.3,.7,.3,1)}
+html .pains .fa,html .pains .ba{position:static;grid-area:1/1;box-sizing:border-box;padding:22px;border-radius:var(--br);backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;box-shadow:var(--bs)}
+html .pains .fa{border:var(--bl);border-left:4px solid #c89f54;transform:rotateY(0)}html .pains .fa small{display:block!important}
+html .pains .ba{border:1px solid #0b1d40;transform:rotateY(180deg)!important}
+html .pains .pain .in{transform:none!important}
+html .pains .pain.flip .in,html .pains .pain:focus-visible:not(.flip) .in{transform:rotateY(180deg)!important}
+@media(hover:hover){html .pains .pain:hover .in{transform:rotateY(180deg)!important}}
+html .pains .pain:focus-visible{outline:3px solid #1d5fd1;outline-offset:4px;border-radius:var(--br)}
+@media(max-width:980px){html .pains{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){html .pains{grid-template-columns:minmax(0,1fr)}html .pains .pain,html .pains .in{min-height:140px}}
+@media(prefers-reduced-motion:reduce){html .pains .in{transition:none}}
+
+/* 4c. botões: cor, contorno e sombra em repouso */
+html .btn,html .btn8,html .bt11,html .btn-gold,html .btn2,html .ixb,html .bt12 button,html .ctas a,html .ctam a,html .nlb11,html .ch button,html .topic,html .go,html .nm li,html .fab,html main form button,html .tags11>a:not(.td11),html .in10>a,html .years>button,html .ch11>button,html .ixn>a,html .ixnl>button,html .ixs>a,html .baixar>a,html .nl-last,html .toc>a,html .actions>button{box-shadow:var(--bb)}
+html .btn:hover,html .btn8:hover,html .bt11:hover,html .btn-gold:hover,html .btn2:hover,html .ixb:hover,html .bt12 button:hover,html .ctas a:hover,html .ctam a:hover,html .nlb11:hover,html .ch button:hover,html .topic:hover{box-shadow:var(--bs2)}
+html .btn:active,html .btn8:active,html .bt11:active,html .ixb:active{box-shadow:0 1px 2px rgba(11,29,64,.3)}
+
 /* 5. tabelas com contorno, na largura do texto */
-html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:#fff}
+html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}
 
 @media(min-width:760px){html main.m8 article table,html main.m8>table{display:table;width:100%;border-radius:0}}
 
 /* 6. anúncio só ocupa espaço quando existe */
 html .ad:not(:has(ins[data-ad-status="filled"])){min-height:0;height:0;margin:0;overflow:hidden}
 
-@media(max-width:980px){html .eco:not(:has(.eco-i>*)) .nth{display:block}html .eco:not(:has(.eco-i>*)) .nth>ul{border-left:0;padding-left:0}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child{border-top:1px solid #cbd5e1}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child a{padding-top:12px}}
-@media(max-width:620px){:root{--bg:14px}html .formats{display:grid!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
-html .nth,html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:18px}html .bl,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html .vant>div,html .who>div{padding:16px}}
+@media(max-width:980px){html .eco:not(:has(.eco-i>*)) .nth{display:block}}
+@media(max-width:620px){:root{--bg:14px}html #sobre .duo>.about{padding:18px}html #sobre .duo .about>img{width:84px;height:84px;margin:2px 16px 10px 0}html .formats{display:grid!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
+html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:18px}html .bl,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html .vant>div,html .who>div{padding:16px}}
 @media print{html .bl,html .prb11>article{box-shadow:none}}

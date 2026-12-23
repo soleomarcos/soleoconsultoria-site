@@ -60,8 +60,8 @@ AULAS = [
     },
     {
         "id": "reforma-no-campo-2027-02-17",
-        "serie": "Reforma no Campo · Ed. 1",
-        "titulo": "Reforma no campo: as decisões antes de 1º de março",
+        "serie": "Reforma Tributária · Agro · Ed. 1",
+        "titulo": "Impactos da Reforma Tributária no Produtor Rural: as decisões antes de 1º de março",
         "inicio": "2027-02-17T14:00:00-03:00",
         "fim": "2027-02-17T15:30:00-03:00",
         "quando": "Quarta, 17 de fevereiro de 2027, das 14h às 15h30 (Brasília)",
@@ -74,7 +74,7 @@ AULAS = [
             "Arrendamento e parceria com CBS e IBS",
         ],
         # sem formulário próprio ainda: a inscrição cai no WhatsApp com três campos. Trocar por inscricao_url quando existir.
-        "inscricao_txt": "Olá! Quero participar da aula de 17/02 (Reforma no campo). Meu nome é: | Meu e-mail para receber o link: | Sou (contador, comprador ou produtor):",
+        "inscricao_txt": "Olá! Quero participar da aula de 17/02 (Reforma Tributária no Produtor Rural). Meu nome é: | Meu e-mail para receber o link: | Sou (contador, comprador ou produtor):",
         "botao": "Quero participar da aula",
         "imagem": f"{SITE}/img/capas/aulas.jpg",
     },

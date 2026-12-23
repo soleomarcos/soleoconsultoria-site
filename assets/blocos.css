@@ -1,0 +1,83 @@
+/* Padrão único de bloco do site. Carregado por último em todas as páginas por _ferramentas/blocos.py.
+   Bloco: fundo branco, contorno de 1px #cbd5e1, canto de 8px, respiro de 20px, distância de 20px entre blocos.
+   Lista dentro do bloco: divisor de 1px #e5e7eb, sem divisor no último item.
+   Destaque: contorno azul. Filete colorido à esquerda só quando a cor tem significado (carga do setor, resposta curta, aviso).
+   Bloco novo: usar class="bl" (bloco) dentro de class="bls" (grade de blocos). */
+:root{--bl:1px solid #cbd5e1;--br:8px;--bg:20px;--bs:0 1px 2px rgba(11,29,64,.06)}
+html .bls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--bg);list-style:none;margin:20px 0;padding:0}
+
+/* 1. bloco */
+html .bl,
+html .formats .fmt,html .vant>div,html .who>div,html .flow .stage,html .fronts .front,html div.ypanel,
+html .kpis>div,html .tri>div,html ul.ag>li,html .ent>div,html section.pk>article,html section.pk>article.hl,html main section.ofr,
+html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html nav.ed-toc,
+html .faq details,html section.faq>details,html #duvidas details,
+html .ixcs>.ixc,html .ixd,html main .ixo li,html .ixp li,html form.sim,html .in9>form,html .nl-wrap>.nl-card,html .nl-feat>div,html main .band6,
+html .r7home .ar a,html .r7home ol li a,html .r6home li a,html .gcards li>a,html .gcards a,
+html .cards>a.card,html .cards a.card,html .cards11>a,html a.prox11,html .ests>a.est,html .rel li>a,html .tm11 li>a,html .nl-prev li>a,
+html .setores li>a,html li[class^="c-"]>a,html ol.top10>li{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}
+html .bl,html .formats .fmt,html .vant>div,html .who>div,html .kpis>div,html .tri>div,html ul.ag>li,html .ent>div,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw{padding:20px}
+html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:24px}
+html .flow .stage,html .fronts .front{overflow:hidden}
+html .flow .stage.par{background:#0b1d40;border-color:#0b1d40}
+html section.pk>article.hl,html .bl.dest{border-color:#0b1d40;box-shadow:0 0 0 1px #0b1d40}
+
+/* cor com significado: carga do setor, resposta curta, aviso */
+html li[class^="c-"]>a,html ol.top10>li{border-left-width:4px}
+html li.c-cheia>a,html ol.top10>li.c-cheia{border-left-color:#8a0e22}
+html li.c-red>a,html ol.top10>li.c-red{border-left-color:#c89f54}
+html li.c-esp>a,html ol.top10>li.c-esp{border-left-color:#0b1d40}
+html li.c-zero>a,html ol.top10>li.c-zero{border-left-color:#1a7a43}
+html .resp,html .baixar{border:var(--bl);border-left:4px solid #c89f54;border-radius:var(--br)}
+html p.imp,html p.ef{border:0;border-radius:4px;background:#fbf7ec;padding:12px 16px}
+
+/* estados */
+html .r7home .ar a:hover,html .r7home ol li a:hover,html .r6home li a:hover,html .gcards a:hover,html .cards a.card:hover,html .cards11>a:hover,html a.prox11:hover,
+html .ests>a.est:hover,html .rel li>a:hover,html .tm11 li>a:hover,html a.bl:hover{border-color:#86662c;box-shadow:0 6px 18px rgba(11,29,64,.12);transform:none}
+
+/* 2. distâncias iguais entre blocos */
+html .formats,html .vant,html .who,html .flow,html .tri,html .ag,html .kpis,html .gcards,html .cards,html .cards11,html .ests,html .gr11,html .ent{gap:var(--bg)}
+html .prb11>article+article,html article.dec+article.dec,html .radar>article.nw+article.nw,html section.pk>article+article{margin-top:var(--bg)}
+html .faq details+details,html #duvidas details+details{margin-top:10px}
+html .faq details,html #duvidas details{padding:4px 18px;margin-bottom:0}
+html .prb11>article>:last-child,html article.dec>:last-child,html .bl>:last-child,html .vant>div>:last-child{margin-bottom:0}
+html .prb11>article h3{margin-top:0}
+
+/* 3. página inicial: tudo na mesma coluna e com a mesma altura de faixa */
+html main>section[id],html body #inicio~section{scroll-margin-top:90px}
+html #duvidas>.wrap{max-width:var(--max,1160px)!important}
+html .vant{margin-top:28px}
+html .who>div h3{margin-top:0}
+html .nth{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px;box-sizing:border-box;height:100%}
+html .nth ul li:nth-last-child(-n+1) a{padding-bottom:0}
+html .eco:not(:has(.eco-i>*)){grid-template-columns:minmax(0,1fr)}
+html .eco:not(:has(.eco-i>*)) .nth{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 36px;grid-template-rows:auto auto 1fr auto}
+html .eco:not(:has(.eco-i>*)) .nth>*{grid-column:1}
+html .eco:not(:has(.eco-i>*)) .nth>ul{grid-column:2;grid-row:1/5;grid-template-columns:minmax(0,1fr);align-content:start;border-left:1px solid #e5e7eb;padding-left:36px}
+html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child{border-top:0}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child a{padding-top:0}
+
+html .duo{gap:var(--bg)}html .duo>*{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px;box-sizing:border-box}
+html .fmt p,html .vant p,html .stage p,html .stage li,html .tri li,html .tri p,html .ag li,html .ent p,html .kpis p,html .bl p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+
+html .ixg{border:var(--bl);border-radius:var(--br);overflow:hidden;background:#e5e7eb;box-shadow:var(--bs)}
+@media(min-width:981px){html .eco:has(.eco-n *):has(.eco-i *){row-gap:24px;align-items:stretch}}
+
+/* 4. menu lateral: cada grupo em um bloco */
+html .lat11 .st11>*{border:var(--bl);border-radius:var(--br);background:#fff;padding:16px;margin:0 0 16px;box-sizing:border-box}
+html .lat11 .st11>*:empty{display:none}
+html .lat11 ul,html .lat11 .toc11 ol{border:0}
+html .lat11 .st11 li:last-child>a,html .lat11 .map11 details:last-child{border-bottom:0;padding-bottom:0}
+html .lat11 .st11 .toc11 li a{border-left:2px solid #e5e7eb;margin-left:0}html .lat11 .st11 .toc11 li a.on{border-left-color:#c89f54}
+
+/* 5. tabelas com contorno, na largura do texto */
+html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:#fff}
+
+@media(min-width:760px){html main.m8 article table,html main.m8>table{display:table;width:100%;border-radius:0}}
+
+/* 6. anúncio só ocupa espaço quando existe */
+html .ad:not(:has(ins[data-ad-status="filled"])){min-height:0;height:0;margin:0;overflow:hidden}
+
+@media(max-width:980px){html .eco:not(:has(.eco-i>*)) .nth{display:block}html .eco:not(:has(.eco-i>*)) .nth>ul{border-left:0;padding-left:0}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child{border-top:1px solid #cbd5e1}html .eco:not(:has(.eco-i>*)) .nth>ul li:first-child a{padding-top:12px}}
+@media(max-width:620px){:root{--bg:14px}html .formats{display:grid!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
+html .nth,html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:18px}html .bl,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html .vant>div,html .who>div{padding:16px}}
+@media print{html .bl,html .prb11>article{box-shadow:none}}

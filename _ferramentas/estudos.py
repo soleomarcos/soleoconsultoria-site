@@ -170,12 +170,9 @@ def decisoes():
 
 
 def link_artigos():
-    """Chamada da seção no alto de /artigos/ (refeita a cada rodada)."""
+    """A capa de /artigos/ (portal.py) já leva às seções; aqui só sai a chamada antiga."""
     p = ROOT / "artigos/index.html"
     h = re.sub(r"<!--est-->.*?<!--/est-->", "", p.read_text(encoding="utf-8"), flags=re.S)
-    m = '<div class="cards" style="margin-top:26px">'
-    assert m in h
-    h = h.replace(m, f'<!--est--><p>Prefere começar por um estudo? Veja <a href="{SEC}">{NOME}</a>, com pesquisas aplicadas à empresa, e <a href="{DEC}">Decisões e economia</a>, com o efeito das decisões da Justiça no custo da empresa.</p><!--/est-->' + m, 1)
     p.write_text(h, encoding="utf-8")
 
 

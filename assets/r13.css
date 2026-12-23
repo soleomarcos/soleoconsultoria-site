@@ -11,3 +11,5 @@
 .calc .r tr.hl td{background:#f4ead6;font-weight:700}.calc .v{margin:14px 0 0;background:#fbf7ec;border-left:4px solid #c89f54;border-radius:6px;padding:12px 14px;text-align:left}
 .calc :focus-visible,.baixar :focus-visible{outline:3px solid #86662c;outline-offset:2px}
 @media(max-width:480px){.calc{padding:16px 14px}.calc .r table{font-size:14px}.calc .r th,.calc .r td{padding:8px 6px}.baixar a{width:100%;text-align:center;box-sizing:border-box}}
+.xml{background:#0b1220;color:#e6ecf7;border-radius:8px;padding:16px 18px;margin:16px 0 22px;overflow-x:auto;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-align:left;white-space:pre;hyphens:none}
+.xml code{background:none;color:inherit;font:inherit;padding:0}

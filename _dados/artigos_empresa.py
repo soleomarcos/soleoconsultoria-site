@@ -187,6 +187,11 @@ Quem simplesmente abandona o endereço fica em situação pior. A Súmula 435 do
 
 O débito pode ser parcelado ou negociado antes ou depois da baixa. Em geral, compensa fazer antes: a empresa ainda tem receita, certificado digital e contador. Se a conta não fecha, compare com a [recuperação judicial](/artigos/recuperacao-judicial-o-que-e-como-funciona/) e com a negociação direta.
 
+### MEI: veja antes se a dívida foi perdoada
+A LC 238/2026 perdoou a contribuição mensal ao INSS do MEI vencida até 13 de outubro de 2026, inscrita ou não em dívida ativa, parcelada ou não. A baixa é automática, em 1º de janeiro de 2027, sem pedido. Quem discute o débito na Justiça precisa desistir da ação.
+
+O perdão tem uma condição: pagar em dia as contribuições de janeiro a junho de 2027, nos meses em que ainda for MEI. Quem atrasa perde o benefício. ICMS e ISS que vinham na mesma guia continuam devidos, e o que já foi pago não é devolvido.
+
 ## O que guardar, e por quanto tempo
 Guarde notas, livros e comprovantes de tributos por pelo menos cinco anos, contados do ano seguinte ao do fato. Documentos de empregados pedem mais: a prova de tempo de serviço e de exposição a risco pode ser exigida décadas depois. Combine no distrato quem fica com a pasta.
 """,
@@ -196,7 +201,7 @@ Guarde notas, livros e comprovantes de tributos por pelo menos cinco anos, conta
   ("Quanto tempo leva a baixa?", "O registro na Junta costuma sair em poucos dias úteis quando os documentos estão corretos. Para micro e pequenas empresas, a lei dá até 60 dias para os órgãos efetivarem a baixa nos cadastros."),
   ("Posso abrir outra empresa depois?", "Pode. Débitos da empresa antiga podem dificultar crédito e o enquadramento no Simples de empresas com os mesmos sócios, por isso vale regularizar antes."),
   ("Dá para reabrir um CNPJ baixado?", "Em regra, não. A baixa a pedido é definitiva, e a volta da atividade pede um CNPJ novo. Se há chance de retomar, estude a suspensão.")],
- fontes=[LC123, CC, ("https://mistrelloassessoria.com.br/insights/como-dar-baixa-no-cnpj-encerrar-empresa/", "Como dar baixa no CNPJ em 2026, prazos e declarações (Mistrello)"), (P + "leis/l8934.htm", "Lei 8.934/1994 (Registro de Empresas)")],
+ fontes=[LC123, CC, ("https://mistrelloassessoria.com.br/insights/como-dar-baixa-no-cnpj-encerrar-empresa/", "Como dar baixa no CNPJ em 2026, prazos e declarações (Mistrello)"), (P + "leis/l8934.htm", "Lei 8.934/1994 (Registro de Empresas)"), ("https://fenacon.org.br/noticias/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-microempreendedor-individual/", "Perdão de dívidas do MEI, Portaria RFB/PGFN 740/2026 (Fenacon)")],
  leia=["recuperacao-judicial-o-que-e-como-funciona", "saida-de-socio-como-calcular-haveres", "reforma-tributaria-simples-nacional-o-que-muda"]),
 
 dict(slug="como-participar-de-licitacao-mei-pequena-empresa", chip=("tool", "Licitações"), crumb="Como participar de licitação",

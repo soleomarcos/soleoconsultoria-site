@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rodada 13: calculadoras, arquivos para baixar e exemplos nos artigos antigos.
 Uso: python3 _ferramentas/round13.py .   (depois de artigos_empresa e antes do round9; idempotente)
-Cada bloco fica entre <!--r13:nome--> e <!--/r13:nome-->; mudar o texto aqui e rodar de novo troca o bloco.
+A ordem é artigos_empresa → round13 → round9. Cada bloco fica entre <!--r13:nome--> e <!--/r13:nome-->; mudar o texto aqui e rodar de novo troca o bloco.
 Estilo e script ficam em /assets/r13.css e /assets/r13.js, carregados só nas páginas que usam.
 """
 import hashlib
@@ -82,6 +82,98 @@ def regimes():
             "<p>Os números são hipotéticos e mostram o método. Troque receita, folha, margem e tipo de cliente antes de decidir.</p>")
 
 
+def xml(t):
+    return '<pre class="xml" tabindex="0"><code>' + html.escape(t.strip("\n"), quote=False) + "</code></pre>"
+
+
+ATO12 = "https://cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+CORRIGE = ('<h2>Como corrigir uma nota de 2026</h2><p>A correção depende do erro. A regra está no <a href="' + ATO12 + '" target="_blank" rel="noopener">Ato Conjunto RFB/CGIBS 12/2026</a>, em vigor desde 14 de dezembro.</p>'
+ + tab(("O que aconteceu", "O que fazer na NF-e", "O que fazer na NFS-e"), [
+   ("Nota emitida sem CBS e IBS, ou com valor menor", "NF-e complementar, que cita a chave da nota original", "Nota substituta, que cancela a anterior"),
+   ("CBS e IBS destacados a mais", "NF-e de crédito, que cita a nota original. O comprador pode precisar registrar o aceite", "Nota substituta"),
+   ("Código CST ou cClassTrib errado", "Complementar ou de crédito, conforme o tributo fique maior ou menor. Corrija o cadastro antes da próxima venda", "Nota substituta"),
+   ("Venda que não aconteceu", "Cancelamento em até 24 horas da autorização", "Cancelamento, no prazo do município"),
+   ("Mercadoria devolvida", "Nota de devolução ou de crédito", "Não se aplica")])
+ + "<p>A carta de correção não serve para base, alíquota ou valor de tributo. E não cancele nota de operação que aconteceu só para emitir outra.</p>"
+ "<h3>Quanto custa cancelar errado</h3><p>A LC 227/2026 criou multas próprias para o cancelamento. Em 2026, elas são calculadas sobre 18% do valor da operação (6% da CBS e 12% do IBS). Em uma nota de R$ 10.000:</p>"
+ + tab(("Situação", "Conta", "Multa"), [("Cancelar depois de a operação ter ocorrido", "10.000 × 18% × 66%", "R$ 1.188,00"), ("Cancelar fora do prazo", "10.000 × 18% × 33%", "R$ 594,00")])
+ + "<p>Há uma saída para os fatos de 2026: a empresa autuada por falha nas obrigações de CBS e IBS é intimada e tem 60 dias para corrigir. Quem corrige no prazo fica sem a multa (art. 348, §§ 3º e 4º, da LC 214/2025).</p>"
+ "<h3>Por onde começar</h3><ol><li>Peça ao sistema a lista das notas emitidas desde agosto sem CST ou cClassTrib.</li><li>Separe por causa: cadastro, regra do sistema ou digitação.</li><li>Corrija o cadastro primeiro, para o erro não continuar.</li><li>Regularize as notas de clientes que tomam crédito e as de maior valor.</li><li>Guarde a relação do que foi corrigido e quando.</li></ol>")
+
+XML = ("<h2>Exemplo de XML: como o grupo aparece na nota</h2><p>Item de R$ 1.000,00 na NF-e, com as alíquotas que valem a partir de 1º de março de 2027. O grupo fica dentro dos impostos de cada item.</p><h3>Venda comum, alíquota cheia</h3>"
+ + xml("""
+<IBSCBS>
+  <CST>000</CST>
+  <cClassTrib>000001</cClassTrib>
+  <gIBSCBS>
+    <vBC>1000.00</vBC>
+    <gIBSUF>
+      <pIBSUF>0.0500</pIBSUF>
+      <vIBSUF>0.50</vIBSUF>
+    </gIBSUF>
+    <gIBSMun>
+      <pIBSMun>0.0500</pIBSMun>
+      <vIBSMun>0.50</vIBSMun>
+    </gIBSMun>
+    <vIBS>1.00</vIBS>
+    <gCBS>
+      <pCBS>10.4000</pCBS>
+      <vCBS>104.00</vCBS>
+    </gCBS>
+  </gIBSCBS>
+</IBSCBS>""")
+ + "<h3>Alimento com redução de 60%</h3><p>Muda o código e entra o grupo de redução, com a alíquota efetiva. Só a parte da CBS, para comparar:</p>"
+ + xml("""
+<CST>200</CST>
+<cClassTrib>200034</cClassTrib>
+...
+<gCBS>
+  <pCBS>10.4000</pCBS>
+  <gRed>
+    <pRedAliq>60.0000</pRedAliq>
+    <pAliqEfet>4.1600</pAliqEfet>
+  </gRed>
+  <vCBS>41.60</vCBS>
+</gCBS>""")
+ + "<h3>O que conferir no seu arquivo</h3><ul><li><b>vBC:</b> a base não inclui o ICMS, o ISS, o PIS, a Cofins nem a própria CBS e o IBS.</li><li><b>pCBS:</b> até 28 de fevereiro de 2027, 0,9. Depois, 10,4. A alíquota cheia continua no campo mesmo quando há redução.</li>"
+ "<li><b>cClassTrib:</b> os três primeiros números repetem o CST.</li><li><b>IBS em 2026:</b> 0,1 no campo do estado e zero no do município.</li></ul>"
+ "<p>Na NFS-e nacional, quem emite informa o CST, o cClassTrib e o código da operação (cIndOp), e o sistema calcula os valores. Por isso, em serviço, o erro quase sempre está no código escolhido.</p>")
+
+def alug():
+    al = .105 * .3
+    pf = 9000 * .275 - 908.73
+    cbs = 3 * (3000 - 600) * al
+    ir = 9000 * (.32 * .15 + .32 * .09)
+    c = lambda v: "R$ " + f"{v:,.2f}".replace(",", "x").replace(".", ",").replace("x", ".")
+    quatro = 4 * (6000 - 600) * al
+    return ("<h2>Exemplo: três imóveis alugados</h2><p>Família com três apartamentos alugados para moradia, a R$ 3.000 cada um: R$ 9.000 por mês e R$ 108 mil por ano. Compare o imposto mensal a partir de março de 2027:</p>"
+            + tab(("", "Pessoa física", "Holding no lucro presumido"), [
+              ("CBS e IBS", "Não paga: são três imóveis e a receita fica abaixo do limite", f"3 × (3.000 − 600) × 3,15% = {c(cbs)}"),
+              ("Imposto de renda e CSLL", f"9.000 × 27,5% − 908,73 = {c(pf)}", f"9.000 × 7,68% = {c(ir)}"),
+              ("<b>Total por mês</b>", f"<b>{c(pf)}</b>", f"<b>{c(cbs + ir)}</b>")]).replace('<th scope="col"></th>', '<th scope="col" aria-label="Item"></th>')
+            + f"<p>A holding economiza {c(pf - cbs - ir)} por mês, antes do contador, do ITBI, do cartório e da declaração da empresa. Se esses custos somam R$ 700 por mês, a economia some. A conta da pessoa física não inclui deduções nem outras rendas, que mudam o resultado.</p>"
+            f"<h3>E se houver um quarto imóvel?</h3><p>Com quatro apartamentos a R$ 6.000, a receita vai a R$ 288 mil por ano. A pessoa física passa os dois limites, de mais de três imóveis e mais de R$ 240 mil corrigidos pelo IPCA, e vira contribuinte no ano seguinte: 4 × (6.000 − 600) × 3,15% = {c(quatro)} por mês de CBS e IBS, além do imposto de renda. "
+            "Se a receita do próprio ano passar do limite em mais de 20%, a cobrança começa no mesmo ano (art. 251, § 2º). Nesse ponto, vale refazer a comparação com a <a href=\"" + SITE + "/artigos/holding-familiar-o-que-e-como-funciona/\">holding familiar</a>.</p>")
+
+
+PARECER = ('<h2 id="exemplo-contratos">Segundo exemplo: contratos</h2><p>O mesmo formato serve para temas fora dos tributos. Este parecer também é fictício.</p><div class="doc">'
+ "<h2>Parecer: Empresa Modelo Manutenção Ltda. (fictícia)</h2><p><b>Perfil informado na triagem e na reunião:</b> manutenção de ar-condicionado para comércio e condomínios, Simples Nacional, faturamento mensal de R$ 180 mil, 42 contratos ativos e 14 empregados. Procurou a consultoria depois de um cliente cancelar com três meses de atraso e outro cobrar o prejuízo de um vazamento.</p>"
+ '<h3>1. Necessidades parametrizadas</h3><div class="tblw"><table><tr><th>Tema</th><th>Situação encontrada</th><th>Efeito esperado</th><th>Urgência</th></tr>'
+ "<tr><td>Cobrança</td><td>31 dos 42 contratos não têm multa nem juros. Atraso médio de 38 dias.</td><td>R$ 54 mil vencidos sem encargo definido.</td><td>Alta</td></tr>"
+ "<tr><td>Responsabilidade</td><td>Nenhum contrato limita a indenização ou descreve o que está fora do serviço.</td><td>Um vazamento pode custar mais do que o contrato rende em um ano.</td><td>Alta</td></tr>"
+ "<tr><td>Rescisão</td><td>Aviso prévio só em 9 contratos.</td><td>Perda de receita sem tempo de realocar a equipe.</td><td>Média</td></tr>"
+ "<tr><td>Reajuste</td><td>Índice previsto, mas não aplicado há dois anos em 17 contratos.</td><td>Margem menor a cada dissídio.</td><td>Média</td></tr></table></div>"
+ "<h3>2. Soluções possíveis</h3><ul><li><b>Contratos:</b> (a) modelo único para os novos e aditivo para os 12 maiores; ou (b) troca de todos na renovação, em até 12 meses.</li>"
+ "<li><b>Cobrança:</b> calendário de cobrança com data para mensagem, notificação e protesto, e suspensão do atendimento depois de 30 dias, com aviso.</li>"
+ "<li><b>Risco:</b> limite de indenização igual ao valor anual do contrato para danos entre empresas, relatório com fotos a cada visita e seguro de responsabilidade civil.</li></ul>"
+ "<h3>3. Medidas por prioridade</h3><ol><li>Notificar os clientes com mais de 15 dias de atraso (primeira semana).</li><li>Adotar o modelo novo em toda proposta (até 15 dias).</li><li>Assinar aditivo com os 12 contratos maiores, que somam 68% da receita (até 60 dias).</li><li>Cotar o seguro com três corretoras (até 45 dias).</li><li>Aplicar o reajuste em atraso daqui para a frente, com aviso de 30 dias (próximo vencimento).</li></ol>"
+ '<h3>4. Quanto vale cada medida</h3><div class="tblw"><table><tr><th>Medida</th><th>Conta</th><th>Valor</th></tr>'
+ "<tr><td>Reajuste daqui para a frente</td><td>17 contratos, R$ 61 mil por mês × 4,5%</td><td>R$ 2.745 por mês</td></tr>"
+ "<tr><td>Multa e juros nos contratos novos</td><td>R$ 54 mil vencidos × (10% + 1% ao mês, por 38 dias)</td><td>R$ 6.084</td></tr>"
+ "<tr><td>Atraso médio de 38 para 15 dias</td><td>R$ 180 mil ÷ 30 × 23 dias</td><td>R$ 138 mil a mais no caixa</td></tr></table></div>"
+ "<p>A cobrança vem primeiro porque não custa nada e devolve caixa no mesmo mês. O contrato novo evita que o atraso se repita.</p><p><i>Base legal consultada: Código Civil, arts. 389, 406, 408 a 416, 473 e 944. O limite de indenização não vale para o consumidor pessoa física (CDC, arts. 25 e 51). Os números são da empresa fictícia.</i></p></div>")
+
+
 A = "artigos/{}/index.html".format
 BLOCOS = [  # página, nome, âncora (o bloco entra antes dela), conteúdo, usa script
  (A("financiamento-ou-capital-de-giro-custo-total"), "cet", '<h2 id="checklist-de-decisao">', CET, True),
@@ -94,6 +186,10 @@ BLOCOS = [  # página, nome, âncora (o bloco entra antes dela), conteúdo, usa 
   "e a nota fica em R$ 10.596,09. Os exemplos deste guia usam a conta simples, sem ICMS e ISS; a planilha para baixar já faz o desconto.</p>", False),
  (A("contratos-longo-prazo-reforma-tributaria-clausulas"), "aditivo", '<h2 id="contratos-que-merecem-prioridade">',
   baixar("/baixar/modelo-aditivo-cbs-ibs.docx", "Modelo de aditivo de CBS e IBS (Word)", "Oito cláusulas, com opção para cliente que toma crédito e para cliente que não toma."), False),
+ (A("cbs-e-ibs-2026-ano-de-teste"), "corrige", '<h2 id="o-que-vem-em-2027">', CORRIGE, False),
+ (A("cbs-e-ibs-na-nota-fiscal-campos-cst"), "xml", '<h2 id="como-se-preparar">', XML, False),
+ (A("reforma-tributaria-aluguel-venda-imoveis"), "tres", '<h2 id="venda-construcao-e-incorporacao">', alug(), False),
+ ("exemplo-de-parecer/index.html", "contratos", "<p>Quer um parecer para a sua empresa?", PARECER, False),
 ]
 
 
@@ -111,8 +207,9 @@ def main():
         ini, fim = f"<!--r13:{nome}-->", f"<!--/r13:{nome}-->"
         bloco = ini + re.sub(r"<h2>(.*?)</h2>", lambda m: f'<h2 id="{ancora(m[1])}">{m[1]}</h2>', corpo) + fim
         t = re.sub(re.escape(ini) + ".*?" + re.escape(fim), "", t, flags=re.S)
-        assert t.count(anc) == 1, (rel, anc)
-        paginas[rel] = t.replace(anc, bloco + anc)
+        i = posicao(t, anc)
+        assert i >= 0, (rel, anc)
+        paginas[rel] = t[:i] + bloco + t[i:]
         if js:
             scripts.add(rel)
     sm = ROOT / "sitemap.xml"
@@ -131,7 +228,18 @@ def main():
     if b not in t:
         assert a in t
         p.write_text(t.replace(a, b, 1), encoding="utf-8")
-    print(len(paginas), "artigos com blocos da rodada 13")
+    print(len(paginas), "páginas com blocos da rodada 13")
+
+
+def posicao(t, anc):
+    """Onde começa a âncora. O id dos títulos só entra no round11: sem ele, compara pelo texto do h2."""
+    if t.count(anc) == 1:
+        return t.index(anc)
+    alvo = re.search(r'id="([^"]+)"', anc)
+    for m in re.finditer(r"<h2[^>]*>(.*?)</h2>", t, re.S) if alvo else ():
+        if ancora(re.sub(r"<[^>]+>", "", m[1])) == alvo[1]:
+            return m.start()
+    return -1
 
 
 def ancora(s):

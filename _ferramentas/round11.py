@@ -308,9 +308,14 @@ def base_html(b):
     return "; ".join(f'<a href="{LEIS[k][1]}" target="_blank" rel="noopener">{esc(LEIS[k][0])}</a>{", " + esc(d) if d else ""}' for k, d in b)
 
 
+TEMA_AREA = {"lgpd-e-compliance": "LGPD e compliance", "consultoria-tributaria": "tributos", "societario-e-governanca": "sociedades", "trabalhista-preventivo": "relações de trabalho",
+             "contabilidade-consultiva-e-financas": "contabilidade e finanças", "negocios-imobiliarios": "negócios imobiliários", "direito-rural-e-agronegocio": "negócios rurais", "marcas-e-propriedade-intelectual": "marcas e software",
+             "reestruturacao-e-credito": "dívidas e crédito"}
+
+
 def problemas_area(s):
     a = AREA[s]
-    h = f'<section class="prb11"><h2 id="problemas">Problemas mais comuns em {esc(a["curto"]) if s == "lgpd-e-compliance" else esc(a["curto"].lower())} e como resolver</h2>'
+    h = f'<section class="prb11"><h2 id="problemas">Problemas mais comuns em {TEMA_AREA.get(s) or esc(a["curto"].lower())} e como resolver</h2>'
     for i, q, r, d, ps, b in PROBLEMAS[s]:
         h += (f'<article><h3 id="{i}">{esc(q)}</h3><p class="rs11">{esc(r)}</p><p>{esc(d)}</p><p class="qf11">O que fazer agora</p><ol>' + "".join(f"<li>{esc(x)}</li>" for x in ps)
               + f'</ol><p class="bl11">Base legal: {base_html(b)}.</p></article>')

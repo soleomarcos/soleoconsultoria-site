@@ -82,6 +82,7 @@ body:has(.tray.show) .wa11{transform:translateY(-74px)}
 
 /* Textos justificados (pedido de 23/12/2026) */
 main p,main li,main dd,.cont11 .prox11 .tx11>span,.cmt9 li p,.ft8 p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3;overflow-wrap:break-word}
+main li :is(h2,h3,h4){text-align:left;hyphens:manual;-webkit-hyphens:manual}
 main .hero8 p.lead,.hero8 p.lead{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 /* listas de links, menus, etiquetas e cartões estreitos ficam à esquerda: justificar linha curta abre buracos */
 main .lat11 li,main .tocm11 li,main .sug11 li,main .duv11 li,main .mp11 li,main .bs11 li,main .cards11,main .tags11,main .ct11,main .meta,main .crumbs,main .kk11,main .eyebrow,main .kicker,main .ctas,main .rel li,main .src li,main .fontes li,main .tm11 li,main .tr11 li,main .tm11 a>*,main .aut p,main .autores p,main th,main td,main td p,main td li,main form p,main label{text-align:left;hyphens:manual;-webkit-hyphens:manual}

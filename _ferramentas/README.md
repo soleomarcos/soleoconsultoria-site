@@ -13,6 +13,7 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | 5 | `round4.py <repo>` | Auditoria SearchFit: titles das homes, h4→h3 no rodapé, links contextuais, links entre idiomas, ordem e lastmod do sitemap, dateModified, favicon (.ico + PNG 48/96/192, gerados de `brasao.png`) | `class="see"`, `favicon-192.png` |
 | 6 | `round5.py <repo>` | Páginas /servicos/, /aulas/ (agenda com Event), /monte-seu-pacote/ e o guia de imóveis; menu, faixa da próxima aula na home, sitemap e llms.txt. **A agenda fica na lista `AULAS`**: acrescente a aula e rode de novo | `data-r5`, `<style id="r5">` |
 | — | `diagnostico.py <repo>` | Página /diagnostico-empresarial/ (16 perguntas, lista `FRENTES`), sitemap e llms.txt. Rodar depois do round5 e antes do round8 | `id="diag"` |
+| — | `parceiros.py <repo>` | Página /parceiros/ (trabalho com o contador do cliente e parceiros), sitemap e llms.txt. Rodar depois do diagnostico e antes do round6 | `id="contadores"` |
 | — | `cursos_gratuitos.py <repo>` | Artigo dos 10 cursos gratuitos (lista `CURSOS`), card, sitemap e llms.txt. Rodar depois do round8 e antes do round9 (comentários) | `<style id="cursos">` |
 | — | `covers_r5.py <pasta>` | Capas das páginas da rodada 5 (Chrome headless, sem Playwright) | — |
 | — | `aliquota_2027.py <repo>` | CBS 2027: troca a estimativa do TCU (11,3%) pela alíquota aprovada pelo Senado (10,5%, cobrada a 10,4%) em PT, EN e ES, inclusive no simulador | — |
@@ -30,7 +31,7 @@ Os HTML publicados são a fonte de verdade. Estes scripts aplicam patches sobre 
 | último | `paleta.py <repo>` | Padrão único de cores: 26 cores oficiais (`PALETA`), troca as quase iguais (`MAPA`). `--fontes` ajusta também os geradores. Página nova usa só essas cores; o `qa_estatico.py` acusa qualquer outra | — |
 | — | `qa_estatico.py <repo>` | Cores fora da paleta, links, âncoras, ids, JSON-LD, title, description, canonical, h1 e sitemap. Tem de terminar com 0 achados antes de publicar | — |
 
-Ordem completa: `boletim → round5 → diagnostico → round6 → round7 → round8 → cursos_gratuitos → artigos_dados → artigos_empresa → round13 → round9 → round10 → round11 → round12 → idiomas → en_empresas → paleta → qa_estatico`. Setores: o conteúdo próprio de cada um fica em `_dados/setores.py`; ao mudar, atualize `REV` em `round6.py`. Artigo novo: incluir o slug em `PRINCIPAL`, em `_dados/temas_site.py`, para entrar no tema certo.
+Ordem completa: `boletim → round5 → diagnostico → parceiros → round6 → round7 → round8 → cursos_gratuitos → artigos_dados → artigos_empresa → round13 → round9 → round10 → round11 → round12 → idiomas → en_empresas → paleta → qa_estatico`. Setores: o conteúdo próprio de cada um fica em `_dados/setores.py`; ao mudar, atualize `REV` em `round6.py`. Artigo novo: incluir o slug em `PRINCIPAL`, em `_dados/temas_site.py`, para entrar no tema certo.
 
 Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 

@@ -239,9 +239,15 @@
 <url><loc>https://www.soleoconsultoria.com.br/artigos/holding-familiar-o-que-e-como-funciona/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.soleoconsultoria.com.br/img/capas/holding-familiar-o-que-e-como-funciona.jpg</image:loc></image:image></url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-23-transacao-tributaria-prazo-30-dezembro/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/</loc>

@@ -1,0 +1,124 @@
+{
+ "data": "2026-12-23",
+ "slug": "2026-12-23-transacao-tributaria-prazo-30-dezembro",
+ "tema": "Regularização tributária",
+ "titulo": "Transação tributária na Receita acaba em 30/12: como decidir em uma semana se vale aderir",
+ "descricao": "Editais 9 e 10 da Receita Federal aceitam adesão até 30/12/2026, com descontos e prazo longo. Veja quem pode aderir, as condições e o checklist da semana.",
+ "assunto": "Receita: acordo com desconto só até 30/12",
+ "preheader": "Quem pode aderir, quanto cai e o que a empresa abre mão. E mais: salário mínimo de 2027, ISS sem IBS e CBS e folga em feriado.",
+ "artigo": {
+  "lead": "Empresas que discutem autuações na Receita Federal têm até 30 de dezembro de 2026 para aderir a dois acordos com condições especiais, os Editais 9 e 10. Há reduções que chegam a 70% do débito em alguns casos e parcelamento de até 135 meses. Em troca, a empresa desiste da discussão e reconhece o débito. A decisão precisa ser tomada nesta semana, com conta feita e documentos à mão.",
+  "secoes": [
+   {
+    "h2": "Qual edital serve para a sua empresa",
+    "html": "<p>O primeiro passo é saber onde o débito está: em discussão na Receita Federal ou já inscrito na Procuradoria-Geral da Fazenda Nacional (PGFN). Cada situação tem regra e prazo próprios.</p><table><thead><tr><th>Edital</th><th>Para quem</th><th>Prazo</th></tr></thead><tbody><tr><td>Receita, nº 9</td><td>Pessoas físicas e jurídicas com débito em discussão administrativa de até R$ 50 milhões por contencioso</td><td>30/12/2026, até 23h59</td></tr><tr><td>Receita, nº 10</td><td>Pessoa física, MEI, empresário individual, microempresa e empresa de pequeno porte, até 60 salários mínimos por caso</td><td>30/12/2026, até 20h59</td></tr><tr><td>PGFN, nº 6</td><td>Débitos já inscritos na União, até R$ 45 milhões por contribuinte</td><td>29/1/2027, até 19h</td></tr></tbody></table><p>Os horários são de Brasília. Débitos do Simples Nacional não entram no Edital 9, com exceção das multas por atraso em obrigação acessória.</p>"
+   },
+   {
+    "h2": "Quanto cai e em quantas parcelas",
+    "html": "<p>No <strong>Edital 9</strong>, o desconto alcança juros, multas e encargos e depende da capacidade de pagamento calculada para a empresa:</p><ul><li><strong>Créditos irrecuperáveis ou de difícil recuperação:</strong> redução limitada a 65% do valor de cada crédito, com entrada de 5% ou 10% e saldo em até 115 parcelas.</li><li><strong>Microempresa, empresa de pequeno porte, cooperativa e outros perfis listados:</strong> limite de 70%, entrada de 5% e saldo em até 135 parcelas.</li><li><strong>Créditos de alta ou média recuperação:</strong> sem desconto, com entrada de 10% e saldo em até 74 parcelas.</li><li><strong>Contribuições sobre a folha:</strong> prazo menor, com saldo em até 50 parcelas.</li></ul><p>No <strong>Edital 10</strong>, o desconto depende só do prazo escolhido:</p><table><thead><tr><th>Parcelas</th><th>Desconto</th></tr></thead><tbody><tr><td>Até 12</td><td>50%</td></tr><tr><td>Até 24</td><td>40%</td></tr><tr><td>Até 36</td><td>35%</td></tr><tr><td>Até 55</td><td>30%</td></tr></tbody></table><p>No Edital 9, as parcelas são corrigidas pela Selic, mais 1% no mês do pagamento. A simulação deve considerar a parcela corrigida, e não só a primeira.</p>"
+   },
+   {
+    "h2": "O que a empresa entrega em troca",
+    "html": "<ul><li><strong>Desiste da discussão.</strong> A adesão encerra impugnações e recursos sobre os débitos incluídos e implica reconhecê-los de forma irrevogável. A desistência só produz efeito com o deferimento do pedido.</li><li><strong>Inclui o caso inteiro.</strong> No Edital 9, não é possível escolher só parte dos débitos do mesmo caso.</li><li><strong>Mantém as garantias.</strong> Bens já arrolados ou dados em garantia continuam vinculados, e depósitos são convertidos em pagamento.</li><li><strong>Assume o risco de rescisão.</strong> Três parcelas seguidas ou seis alternadas em atraso podem cancelar o acordo. O saldo volta sem os descontos, e a empresa fica dois anos sem poder fazer nova transação.</li></ul>"
+   },
+   {
+    "h2": "Quando aderir e quando esperar",
+    "html": "<p>O desconto, sozinho, não decide. Três perguntas ajudam:</p><ol><li><strong>Qual é a chance real de ganhar a discussão?</strong> Tese com precedente favorável vale mais do que o desconto. Tese já rejeitada em decisões vinculantes tende a favorecer o acordo.</li><li><strong>A parcela cabe no caixa?</strong> Teste o valor contra um mês fraco. A CBS está prevista para começar em 1º de março de 2027, o que também muda o fluxo de pagamentos no período.</li><li><strong>O débito trava algo hoje?</strong> Crédito bancário, licitação e venda da empresa costumam exigir regularidade fiscal.</li></ol><p>Se o valor já está inscrito na PGFN, há mais tempo: o Edital 6 vai até 29 de janeiro. Perder o prazo da Receita não fecha todas as portas, mas a Portaria RFB 767/2026 restringiu a negociação individual a casos a partir de R$ 1 milhão. Nossa área de <a href=\"/areas-de-atuacao/reestruturacao-e-credito/\">reestruturação e crédito</a> explica como essa comparação é feita.</p>"
+   },
+   {
+    "h2": "Cuidado com o calendário do fim do ano",
+    "html": "<p>O acordo depende do pagamento da primeira parcela até o último dia útil do mês da adesão. Quem aderir agora paga ainda em dezembro. Como o atendimento bancário é reduzido no fim do ano, o mais seguro é gerar o Darf e pagar no mesmo dia do pedido.</p><p>O caminho também muda. No Edital 9, o pedido é feito no Portal de Serviços da Receita, por requerimento digital com documentos. No Edital 10, a adesão é feita na área de negociações do mesmo portal, com escolha dos débitos na tela.</p>"
+   },
+   {
+    "h2": "Checklist até 30 de dezembro",
+    "html": "<ol><li>Listar os débitos federais e separar o que está em discussão na Receita do que já está inscrito na PGFN.</li><li>Verificar o valor de cada caso e o edital em que ele se encaixa.</li><li>Consultar a capacidade de pagamento no portal Regularize e guardar o comprovante, exigido no Edital 9.</li><li>Simular entrada, parcelas e correção com o caixa do primeiro semestre de 2027.</li><li>Avaliar por escrito a chance de êxito de cada discussão antes de desistir dela.</li><li>Se for usar prejuízo fiscal, pedir já a certificação contábil.</li><li>Protocolar com folga, pagar a primeira parcela em dezembro e arquivar os comprovantes.</li></ol>"
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "tribunal": "TJSP",
+   "tema": "ISS, IBS e CBS",
+   "data": "2026-12-21",
+   "titulo": "Liminar em São Paulo retira IBS e CBS da base do ISS de uma consultoria",
+   "resumo": "O desembargador Rezende Silveira, da 15ª Câmara de Direito Público, autorizou uma empresa de consultoria a recolher o ISS da capital paulista sem incluir IBS e CBS na base de cálculo (agravo 2293670-69.2026.8.26.0000). Para ele, é sustentável que esses tributos não se confundam com o preço do serviço. O mérito ainda será julgado.",
+   "impacto": "Vale só para a empresa que pediu. Prestadores de serviço devem conferir como o sistema calcula o ISS e medir a diferença, porque a discussão tende a crescer quando a cobrança da CBS começar.",
+   "fonte": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "TST",
+   "tema": "Dispensa e estabilidade",
+   "data": "2026-12-21",
+   "titulo": "Dispensa a sete meses da estabilidade pré-aposentadoria é anulada",
+   "resumo": "Por unanimidade, a SDI-1 mandou reintegrar um bancário com mais de 32 anos de casa (Emb-RR-335-21.2022.5.17.0011). Segundo o TST, presume-se que a dispensa sem justa causa busca impedir a estabilidade prevista em norma coletiva quando ocorre a menos de 12 meses da aquisição desse direito. O banco pagará os salários desde a dispensa.",
+   "impacto": "Antes de desligar alguém perto da aposentadoria, confira a convenção coletiva e conte também os 12 meses anteriores ao início da estabilidade.",
+   "fonte": "https://www.migalhas.com.br/quentes/470995/tst-manda-reintegrar-bancario-demitido-a-sete-meses-da-estabilidade",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "TRT-5",
+   "tema": "Jornada 5x2",
+   "data": "2026-12-21",
+   "titulo": "Supermercado não pode montar escala para a folga cair no Natal e no Ano-Novo",
+   "resumo": "Em decisão de urgência, a 32ª Vara do Trabalho de Salvador mandou uma rede de supermercados corrigir as escalas e garantir dois descansos semanais, sem lançar feriado não trabalhado como débito no banco de horas. A coincidência entre folga e feriado só é aceita quando resulta de escala regular, com critérios objetivos. A multa é de R$ 1,5 mil por empregado e por semana, até R$ 300 mil.",
+   "impacto": "A decisão é provisória e atinge uma só rede, mas serve de alerta ao comércio. Revise as escalas desta e da próxima semana e guarde o critério usado para defini-las.",
+   "fonte": "https://www.migalhas.com.br/quentes/470958/escala-5x2-juiz-limita-uso-de-natal-e-ano-novo-como-folga-remunerada",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "Governo Federal",
+   "tema": "Folha de pagamento",
+   "data": "2026-12-22",
+   "titulo": "Salário mínimo de 2027 deve ser de R$ 1.743, à espera do decreto",
+   "resumo": "O Ministério do Planejamento informou o valor de R$ 1.743 a partir de janeiro, alta de R$ 122 sobre os atuais R$ 1.621. O número só se torna oficial com o decreto presidencial, previsto para 23/12. Até o fechamento desta edição, não localizamos a publicação.",
+   "impacto": "Simule a folha de janeiro com o novo valor, incluindo encargos, pró-labore no piso e contratos atrelados ao mínimo. Só atualize o sistema depois da publicação do decreto.",
+   "fonte": "https://exame.com/brasil/salario-minimo-de-2027-quando-sai-o-valor-oficial-e-quais-beneficios-serao-reajustados/",
+   "fonte_nome": "Exame"
+  },
+  {
+   "tribunal": "STJ",
+   "tema": "Custo de recorrer",
+   "data": "2026-12-22",
+   "titulo": "Recorrer ao STJ passa a custar 2% do valor da causa em 1º de janeiro",
+   "resumo": "A Lei 15.498/2026, regulamentada pela Resolução STJ/GP 52/2026, troca a taxa fixa de R$ 270,12 do recurso especial por 2% do valor atualizado da causa. O mínimo será de R$ 1.325,45 e o máximo, de R$ 107.332,80.",
+   "impacto": "Em uma causa de R$ 1 milhão, o custo do recurso sobe para R$ 20 mil. Inclua esse valor na conta ao comparar acordo e continuidade da discussão judicial.",
+   "fonte": "https://www.migalhas.com.br/quentes/471042/recurso-especial-no-stj-tera-custas-de-ate-r-107-mil-em-2027",
+   "fonte_nome": "Migalhas"
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "Receita Federal · Contencioso Geral, Edital nº 9/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/transacao-tributaria/contencioso-geral"
+  },
+  {
+   "nome": "Receita Federal · Prazo de adesão prorrogado até 30 de dezembro",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
+  },
+  {
+   "nome": "Receita Federal · Dois novos editais de negociação",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/transacao-tributaria-2026-receita-federal-publica-dois-novos-editais-de-negociacao-de-debitos-em-contencioso-administrativo"
+  },
+  {
+   "nome": "LegisWeb · Edital de Transação por Adesão RFB nº 9/2026",
+   "url": "https://www.legisweb.com.br/legislacao/?id=498244"
+  },
+  {
+   "nome": "Atlas Público · Portaria RFB 742/2026 e horários de adesão",
+   "url": "https://atlaspublico.com.br/noticias/receita-federal-prorroga-para-30-de-dezembro-o-prazo-de-96848"
+  },
+  {
+   "nome": "PGFN · Edital nº 6/2026, prorrogado pelo Edital nº 10/2026",
+   "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"
+  },
+  {
+   "nome": "Sarkis Angelo · Transação da PGFN reaberta até 29/1/2027",
+   "url": "https://www.sarkisangelo.com.br/guias/transacao-pgfn-prorrogada-edital-10-2026/"
+  },
+  {
+   "nome": "Barbieri · Portaria RFB 767/2026",
+   "url": "https://www.barbieriadvogados.com/portaria-rfb-767-2026-transacao-tributaria/"
+  }
+ ]
+}

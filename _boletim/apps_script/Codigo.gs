@@ -149,7 +149,7 @@ function enviarConfirmacao_(email, nome, token) {
   var ola = nome ? 'Olá, ' + nome.split(' ')[0] + '.' : 'Olá.';
   var html = moldura_(
     '<p style="margin:0 0 14px;font:16px/1.6 Arial,sans-serif;color:#1f2937">' + ola + '</p>' +
-    '<p style="margin:0 0 18px;font:16px/1.6 Arial,sans-serif;color:#1f2937">Confirme sua inscrição no <b>Boletim Empresarial Diário</b> para receber, todo dia às 7h, um artigo de direito empresarial e o radar dos tribunais.</p>' +
+    '<p style="margin:0 0 18px;font:16px/1.6 Arial,sans-serif;color:#1f2937">Confirme sua inscrição no <b>Boletim Empresarial Diário</b> para receber às 7h, de segunda a sexta, um artigo de direito empresarial e o radar dos tribunais. No sábado, chega o resumo da semana.</p>' +
     botao_(url, 'Confirmar inscrição') +
     '<p style="margin:18px 0 0;font:13px/1.6 Arial,sans-serif;color:#6b7280">Se você não pediu a inscrição, ignore este e-mail.</p>');
   GmailApp.sendEmail(email, 'Confirme sua inscrição no Boletim Empresarial Diário',

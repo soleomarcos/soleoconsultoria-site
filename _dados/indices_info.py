@@ -36,6 +36,8 @@ INFO = {
     "milho": ("Milho, saca de 60 kg no Paraná", "Milho (PR)", "R$ ", "", 2, "s", CONAB, "Preço recebido pelo produtor. Pesa na ração de aves, suínos e gado confinado."),
     "imoveis": ("Preço de imóveis residenciais, variação em 12 meses", "Imóveis 12 meses", "", "%", 2, "m", ("Banco Central, IVG-R", "https://dadosabertos.bcb.gov.br/dataset/21340-indice-de-valores-de-garantia-de-imoveis-residenciais-financiados-ivg-r"),
                 "Mede o valor dos imóveis financiados nas regiões metropolitanas. Ajuda a avaliar compra, venda e garantia."),
+    "inadimplencia": ("Empréstimos de empresas com atraso acima de 90 dias", "Atraso no crédito", "", "%", 2, "m", (BCB, "https://dadosabertos.bcb.gov.br/dataset/21086-inadimplencia-da-carteira-de-credito-com-recursos-livres---pessoas-juridicas---total"),
+                      "Parte do crédito livre a empresas que está em atraso. Quando sobe, o banco empresta menos e cobra mais."),
     "desemprego": ("Taxa de desemprego", "Desemprego", "", "%", 1, "t", (IBGE, "https://www.ibge.gov.br/explica/desemprego.php"),
                    "Taxa baixa indica disputa por mão de obra, com salário e rotatividade maiores."),
 }

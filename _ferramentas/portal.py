@@ -86,13 +86,13 @@ def menu(A):
     # oito grupos aprovados pelo Marcos em 23/12; grupo ou item sem página não aparece
     g = [
         ["Notícias", 1, ([["Economia hoje", "/#economia"]] if eco else []) + ok([("Boletim diário", "/boletim/"), ("Tribunais e leis", "/decisoes-e-economia/")])],
-        ["Indicadores", 0, ok([("Painel de índices", "/indices-economicos/")])],
+        ["Indicadores", 0, ok([("Painel de índices", "/indices-economicos/"), ("Agenda econômica", "/indices-economicos/#agenda")])],
         ["Artigos", 1, ok([("Manchete e últimas", "/artigos/"), ("Negócios em Dados", "/negocios-em-dados/")])
          + [[n, f"/artigos/#{i}"] for i, n, _ in SECOES if i in sec and i not in ("dados", "colunas", "pessoas")]
          + ok([("Trilhas por tema", "/temas/"), ("84 problemas da empresa", "/problemas-da-empresa/")])],
         ["Colunas", 0, f("colunas")],
         ["Pessoas e empresas", 0, f("pessoas")],
-        ["Oportunidades", 0, ok([("Bolsa e leilões públicos", "/oportunidades/")])],
+        ["Oportunidades", 0, ok([("Bolsa e leilões públicos", "/oportunidades/"), ("Licitações abertas", "/licitacoes-abertas/")])],
         ["Setores", 0, [["Todos os 100 setores", "/reforma-tributaria-por-setor/"]] + [[n["nome"], f"/reforma-tributaria-por-setor/{n['slug']}/"] for n in RANK[:10]]],
         ["Ferramentas", 0, ok([("Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("Diagnóstico empresarial", "/diagnostico-empresarial/"), ("Custo de um funcionário", "/calculadora-custo-funcionario/"), ("Calendário empresarial 2027", "/calendario-empresarial-2027/"), ("Monte seu pacote", "/monte-seu-pacote/"), ("Glossário", "/glossario-reforma-tributaria/"), ("Mapa do site", "/mapa-do-site/")])],
         ["A consultoria", 2, ok([("Serviços", "/servicos/"), ("Áreas de atuação", "/areas-de-atuacao/"), ("Aulas", "/aulas/"), ("Parceiros", "/parceiros/"), ("Sobre", "/sobre/")])],

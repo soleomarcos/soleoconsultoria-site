@@ -171,7 +171,7 @@ def hero(rel, m):
             "/areas-de-atuacao/": "Áreas de atuação",
             "/reforma-tributaria-por-setor/": "Índice Soléo · dados da Receita Federal",
             "/artigos/": "Artigos",
-            "/problemas-da-empresa/": "Central de respostas · 11 áreas",
+            "/problemas-da-empresa/": "Central de respostas · 14 áreas",
             "/temas/": "Tema · trilha de leitura",
             "/mapa-do-site/": "Busca e navegação",
             "/glossario-reforma-tributaria/": "Glossário",

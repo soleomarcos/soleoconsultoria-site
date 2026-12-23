@@ -98,8 +98,8 @@ TEMAS = [
   intro=["Imóvel ganhou regime próprio na reforma, com redução de 50% na venda e na construção e de 70% no aluguel. Quem tem poucos imóveis pode ficar de fora; quem vive deles precisa rever contrato, preço e estrutura.",
          "Leia o guia de aluguel e venda, veja a página do seu tipo de negócio e, se os imóveis são da família, compare com a holding. O STF decidiu em outubro de 2026 que o ITBI não incide sobre o imóvel usado para formar o capital."],
   trilha=[A+"reforma-tributaria-aluguel-venda-imoveis/", S+"imobiliarias-e-corretores/", S+"locacao-de-imoveis-proprios/", S+"construtoras/", A+"holding-familiar-o-que-e-como-funciona/"],
-  mais=[S+"incorporadoras/", S+"compra-e-venda-de-imoveis-e-loteadoras/", S+"administradoras-de-imoveis-e-condominios/", S+"obras-de-infraestrutura/", S+"instalacoes-e-reformas/", S+"coworking-e-escritorios/", S+"holdings/", AUL],
-  problemas=["ponto-comercial", "itbi-na-holding", "quando-a-holding-vale", "alvara-e-licencas"]),
+  mais=[S+"incorporadoras/", S+"compra-e-venda-de-imoveis-e-loteadoras/", S+"administradoras-de-imoveis-e-condominios/", S+"obras-de-infraestrutura/", S+"instalacoes-e-reformas/", S+"coworking-e-escritorios/", S+"holdings/", R+"negocios-imobiliarios/", R+"direito-rural-e-agronegocio/", AUL],
+  problemas=["ponto-comercial", "comprador-desistiu", "inquilino-nao-paga", "itbi-na-holding", "retomar-terra-arrendada"]),
  dict(slug="prestadores-de-servicos", nome="Prestadores de serviços", curto="Serviços",
   title="Reforma Tributária para prestadores de serviços: guia | Soléo",
   desc="Serviços têm pouco crédito e muita folha. Veja reduções de 30% e 60%, a escolha do regime, o contrato e o preço para clientes empresas e pessoas físicas.",
@@ -114,8 +114,8 @@ TEMAS = [
   intro=["Entre abrir o CNPJ e ter uma empresa organizada há um caminho que quase ninguém ensina: escolher o tipo certo, tirar as licenças, manter certidões em dia e transformar o que está na cabeça do dono em rotina.",
          "Se você não sabe por onde começar, responda ao diagnóstico de 16 perguntas. Ele aponta as três prioridades da sua empresa e o primeiro passo de cada uma."],
   trilha=[DIA, R+"gestao-administrativa-e-processos/", R+"contabilidade-consultiva-e-financas/", A+"cursos-gratuitos-reforma-tributaria-gestao/"],
-  mais=[R+"societario-e-governanca/", "/servicos/", "/monte-seu-pacote/", PAR],
-  problemas=["tipo-de-empresa", "certidao-negativa", "alvara-e-licencas", "vender-para-o-governo", "tudo-depende-de-mim", "alterar-contrato-social"]),
+  mais=[R+"societario-e-governanca/", R+"licitacoes-e-contratos-publicos/", "/servicos/", "/monte-seu-pacote/", PAR],
+  problemas=["tipo-de-empresa", "certidao-negativa", "alvara-e-licencas", "vender-para-o-governo", "dispensa-de-licitacao", "licitacao-so-para-pequenas", "tudo-depende-de-mim", "alterar-contrato-social"]),
 ]
 
 # tema principal, quando a página está em mais de um
@@ -125,7 +125,7 @@ PRINCIPAL = {
  A+"financiamento-ou-capital-de-giro-custo-total/": "caixa-credito-e-dividas", A+"split-payment-reforma-tributaria-quando-comeca/": "credito-e-nota-fiscal",
  A+"reforma-tributaria-aluguel-venda-imoveis/": "imoveis", A+"reforma-tributaria-postos-de-combustiveis/": "preco-e-margem",
  R+"consultoria-tributaria/": "simples-nacional-e-regimes", R+"responsabilidade-civil/": "clientes-e-responsabilidade", R+"contabilidade-consultiva-e-financas/": "preco-e-margem",
- R+"gestao-administrativa-e-processos/": "abrir-e-organizar", R+"lgpd-e-compliance/": "marca-software-e-dados", DIA: "abrir-e-organizar",
+ R+"gestao-administrativa-e-processos/": "abrir-e-organizar", R+"negocios-imobiliarios/": "imoveis", R+"direito-rural-e-agronegocio/": "imoveis", R+"licitacoes-e-contratos-publicos/": "abrir-e-organizar", R+"lgpd-e-compliance/": "marca-software-e-dados", DIA: "abrir-e-organizar",
  S+"holdings/": "imoveis", A+"cursos-gratuitos-reforma-tributaria-gestao/": "abrir-e-organizar", SIM: "preco-e-margem",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

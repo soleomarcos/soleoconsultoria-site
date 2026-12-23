@@ -5,8 +5,8 @@
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
 
-- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma no Imóvel (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
-- [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Reforma no imóvel: as decisões até 31 de março.
+- [Serviços](https://www.soleoconsultoria.com.br/servicos/): pacotes de consultoria: primeira conversa sem custo, Projeto Reforma Tributária nos Imóveis (imobiliárias, corretoras, construtoras), projeto Contratos e Riscos (revisão de contratos e de responsabilidade civil), retaguarda técnica para escritórios contábeis, aulas fechadas, pareceres e contratos.
+- [Aulas](https://www.soleoconsultoria.com.br/aulas/): agenda de aulas online e gratuitas sobre a Reforma Tributária. Próxima: 13/01/2027, 14h, Impactos da Reforma Tributária nos Imóveis: as decisões até 31 de março.
 - [Diagnóstico empresarial](https://www.soleoconsultoria.com.br/diagnostico-empresarial/): 16 perguntas sobre contratos, riscos, sócios, tributos, finanças e equipe, com as três prioridades da empresa e o primeiro passo de cada uma. Gratuito e sem cadastro.
 - [Seu contador e parceiros](https://www.soleoconsultoria.com.br/parceiros/): a empresa mantém o contador que já tem. A consultoria trabalha com ele e indica contadores e profissionais de outras áreas quando o caso pede.
 - [Monte seu pacote](https://www.soleoconsultoria.com.br/monte-seu-pacote/): o visitante escolhe temas da reforma (split payment, IBS e CBS, planejamento tributário, Simples 2027, imóveis, nota fiscal, preço e contratos, crédito, setor), o formato (material, aula, trilha, parecer, acompanhamento), o perfil e o prazo, e envia o pedido pelo WhatsApp.
@@ -48,7 +48,7 @@
 - [Reforma Tributária nos imóveis: guia de leitura](https://www.soleoconsultoria.com.br/temas/imoveis/): CBS e IBS no aluguel, na venda e na construção, holding de imóveis, ITBI, ponto comercial e as decisões de imobiliárias e construtoras até março.
 - [Reforma Tributária para prestadores de serviços: guia](https://www.soleoconsultoria.com.br/temas/prestadores-de-servicos/): Serviços têm pouco crédito e muita folha. Veja reduções de 30% e 60%, a escolha do regime, o contrato e o preço para clientes empresas e pessoas físicas.
 - [Abrir, organizar e gerir a empresa: guia de leitura](https://www.soleoconsultoria.com.br/temas/abrir-e-organizar/): Tipo de empresa, MEI, alvará, certidões, contrato social, licitação e rotina: o que resolver primeiro para a empresa funcionar sem depender do dono.
-- [Mapa do site e busca](https://www.soleoconsultoria.com.br/mapa-do-site/): Encontre qualquer página do site da Soléo: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.
+- [Mapa do site e busca](https://www.soleoconsultoria.com.br/mapa-do-site/): Encontre qualquer página do site da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.
 
 ## Artigos
 - [Adiamento da reforma tributária: CBS e IBS em março de 2027](https://www.soleoconsultoria.com.br/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/): CBS, IBS e Imposto Seletivo passaram para 1º/3/2027. Veja o que está decidido, o que depende do STF, o que vale em janeiro e como preparar a empresa.
@@ -87,7 +87,7 @@
 - [10 cursos gratuitos para empresários: reforma tributária, caixa e gestão](https://www.soleoconsultoria.com.br/artigos/cursos-gratuitos-reforma-tributaria-gestao/): lista comentada com carga horária, público e sequência por perfil.
 
 ## Reforma Tributária por setor
-- [Os 100 negócios mais afetados pela Reforma Tributária](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/): ranking pelo Índice Soléo de impacto (carga 40%, exposição 20%, complexidade 20%, porte 20%), com dados da base CNPJ da Receita Federal (dezembro de 2026).
+- [Os 100 negócios mais afetados pela Reforma Tributária](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/): ranking pelo Índice de impacto da Soléo Consultoria Empresarial (carga 40%, exposição 20%, complexidade 20%, porte 20%), com dados da base CNPJ da Receita Federal (dezembro de 2026).
 - [1º Incorporadoras](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/incorporadoras/): Regime específico de bens imóveis; 197.460 estabelecimentos ativos; 0% no Simples.
 - [2º Indústria de bebidas](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/industria-de-bebidas/): Alíquota padrão + Imposto Seletivo; 9.725 estabelecimentos ativos; 62% no Simples.
 - [3º Terceirização e fornecimento de mão de obra](https://www.soleoconsultoria.com.br/reforma-tributaria-por-setor/terceirizacao-de-mao-de-obra/): Alíquota padrão; 15.315 estabelecimentos ativos; 34% no Simples.

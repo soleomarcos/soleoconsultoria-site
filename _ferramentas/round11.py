@@ -281,10 +281,10 @@ def lateral(g, C, itens):
 
 
 # ---------- WhatsApp e arquivos comuns ----------
-LING = {"pt": ("Fale diretamente conosco", "Abrir conversa no WhatsApp com a Soléo", "Fechar aviso", "Olá, Soléo! Estou no site{x} e quero falar sobre a minha empresa."),
-        "en": ("Talk to us directly", "Open a WhatsApp chat with us", "Close message", "Hello, Soléo! I am on your website{x} and would like to talk about my company."),
-        "es": ("Hable directamente con nosotros", "Abrir chat de WhatsApp con Soléo", "Cerrar aviso", "¡Hola, Soléo! Estoy en el sitio{x} y quiero hablar sobre mi empresa."),
-        "pt-pt": ("Fale diretamente connosco", "Abrir conversa no WhatsApp com a Soléo", "Fechar aviso", "Olá, Soléo! Estou no site{x} e quero falar sobre a minha empresa.")}
+LING = {"pt": ("Fale diretamente conosco", "Abrir conversa no WhatsApp com a Soléo Consultoria Empresarial", "Fechar aviso", "Olá! Estou no site{x} e quero falar sobre a minha empresa."),
+        "en": ("Talk to us directly", "Open a WhatsApp chat with us", "Close message", "Hello! I am on your website{x} and would like to talk about my company."),
+        "es": ("Hable directamente con nosotros", "Abrir chat de WhatsApp con Soléo Consultoría Empresarial", "Cerrar aviso", "¡Hola! Estoy en el sitio{x} y quiero hablar sobre mi empresa."),
+        "pt-pt": ("Fale diretamente connosco", "Abrir conversa no WhatsApp com a Soléo Consultoria Empresarial", "Fechar aviso", "Olá! Estou no site{x} e quero falar sobre a minha empresa.")}
 
 
 def whats(lang, titulo):
@@ -330,7 +330,7 @@ def cta(msg, titulo="Quer resolver isso com quem faz a conta e o contrato juntos
         a = r5.PROXIMAS[0]
         d = r5.parse(a["inicio"])
         aula = f' Se preferir começar aprendendo, a próxima aula gratuita é em {d:%d/%m}, às {d:%H}h: <a href="/aulas/">{esc(a["titulo"])}</a>.'
-    return (f'<section class="cta6"><h2>{esc(titulo)}</h2><p>Conte o caso em uma triagem rápida pelo WhatsApp. O jurídico, o contábil e o administrativo analisam juntos e você recebe o primeiro passo.{aula}</p>'
+    return (f'<section class="cta6"><h2>{esc(titulo)}</h2><p>Conte o caso em uma triagem rápida pelo WhatsApp. O jurídico, o contábil e o administrativo olham juntos e dizem por onde começar.{aula}</p>'
             f'<a class="btn" href="{r5.wa(msg)}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a> <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico gratuito →</a></section>')
 
 
@@ -381,11 +381,11 @@ def pg_problemas():
         for i, q, r, *_ in ps:
             c += f'<article data-i><h3><a href="/areas-de-atuacao/{s}/#{i}">{esc(q)}</a></h3><p>{esc(r)}</p><a class="mais11" href="/areas-de-atuacao/{s}/#{i}" aria-label="Passo a passo: {esc(q)}">Ver passo a passo e base legal →</a></article>'
         c += f'</div><p class="ar11"><a href="/areas-de-atuacao/{s}/">Conhecer a área {esc(AREA[s]["nome"])} →</a></p></section>'
-    c += '</div><p class="vz11" hidden>Nenhuma resposta com esse termo. Tente uma palavra mais simples ou <a href="' + r5.wa("Olá, Soléo! Não achei a minha dúvida na central de problemas do site.") + '" target="_blank" rel="noopener">mande a pergunta pelo WhatsApp</a>.</p>'
-    c += cta("Olá, Soléo! Li a central de problemas da empresa e quero falar sobre o meu caso.", "O seu problema não está na lista?")
-    grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 84 dúvidas respondidas | Soléo",
+    c += '</div><p class="vz11" hidden>Nenhuma resposta com esse termo. Tente uma palavra mais simples ou <a href="' + r5.wa("Olá! Não achei a minha dúvida na central de problemas do site.") + '" target="_blank" rel="noopener">mande a pergunta pelo WhatsApp</a>.</p>'
+    c += cta("Olá! Li a central de problemas da empresa e quero falar sobre o meu caso.", "O seu problema não está na lista?")
+    grava("/problemas-da-empresa/", "0.9", title="Problemas da empresa: 84 dúvidas respondidas",
           desc="Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 84 problemas de empresa com resposta direta e passo a passo.",
-          h1="Problemas da empresa: respostas diretas para 84 situações", lead="Escolha a área ou digite uma palavra. Cada resposta leva ao passo a passo, com os prazos e a base legal.",
+          h1="Problemas da empresa: respostas diretas para 84 situações", lead="Escolha a área ou digite uma palavra. A resposta vem em duas linhas, e o link leva ao passo a passo, com prazo e base legal.",
           corpo=c, crumbs=[("Início", "/")], ld_extra=lista_ld([(plink(i)[0], PROB[i][1][1]) for i in PROB]))
 
 
@@ -400,9 +400,9 @@ def pg_temas(C):
         n = len({*t["trilha"], *t["mais"]}) + len(t["problemas"])
         m = sum(C[u].min for u in t["trilha"])
         cards += f'<li><a href="/temas/{t["slug"]}/"><b>{esc(t["nome"])}</b><span>{esc(t["desc"])}</span><em>{n} conteúdos · trilha de {m} min →</em></a></li>'
-    c = f'<ul class="tm11">{cards}</ul><h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá, Soléo! Estou lendo os temas do site e quero falar sobre a minha empresa.")
-    grava("/temas/", "0.8", title="Temas para empresários: 13 trilhas de leitura | Soléo", desc="Treze trilhas de leitura para empresários: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão, na ordem certa.",
-          h1="Temas: escolha por onde começar", lead="Cada tema reúne artigos, respostas rápidas, ferramentas e setores, na ordem em que faz sentido ler.", corpo=c, crumbs=[("Início", "/")],
+    c = f'<ul class="tm11">{cards}</ul><h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá! Estou lendo os temas do site e quero falar sobre a minha empresa.")
+    grava("/temas/", "0.8", title="Temas para empresários: 13 trilhas de leitura", desc="Treze trilhas de leitura para empresários: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão, na ordem certa.",
+          h1="Temas: escolha por onde começar", lead="Escolha o assunto que está tirando o seu sono e leia de cima para baixo. Em cada tema estão os artigos, as respostas rápidas, as ferramentas e os setores ligados a ele.", corpo=c, crumbs=[("Início", "/")],
           ld_extra=lista_ld([(f'/temas/{t["slug"]}/', t["nome"]) for t in TEMAS]))
     for x, t in enumerate(TEMAS):
         tr = [C[u] for u in t["trilha"]]
@@ -419,7 +419,7 @@ def pg_temas(C):
         c += "</div>"
         if mais or novos:
             c += '<h2>Aprofunde</h2><ul class="tr11 sm">' + "".join(item(k) for k in mais + novos) + "</ul>"
-        c += cta(f'Olá, Soléo! Estou lendo sobre {t["nome"].lower()} no site e quero falar sobre a minha empresa.')
+        c += cta(f'Olá! Estou lendo sobre {t["nome"].lower()} no site e quero falar sobre a minha empresa.')
         prox = TEMAS[(x + 1) % len(TEMAS)]
         c += '<h2>Outros temas</h2><p class="tags11">' + "".join(f'<a href="/temas/{o["slug"]}/">{esc(o["curto"])}</a>' for o in TEMAS if o is not t) + f'</p><p><a href="/temas/{prox["slug"]}/">Próximo tema: {esc(prox["nome"])} →</a></p>'
         grava(f'/temas/{t["slug"]}/', "0.7", title=t["title"], desc=t["desc"], h1=t["nome"], lead=t["desc"], corpo=c, crumbs=[("Início", "/"), ("Temas", "/temas/")],
@@ -440,7 +440,7 @@ def pg_mapa(C):
          '<div class="mp11">' + "".join(f"<section><h2>{esc(t)}</h2>{ul(x)}</section>" for t, x in sec) + "</div>"
          '<h2>Setores</h2><p><a href="/reforma-tributaria-por-setor/">Ver o ranking dos 100 setores mais afetados pela reforma →</a></p><div class="mp11">'
          + "".join(f"<section><h3>{esc(nm)}</h3>" + ul(sorted(((f'/reforma-tributaria-por-setor/{n["slug"]}/', n["nome"]) for n in NICHOS if n["grupo"] == g), key=lambda x: ascii_(x[1]))) + "</section>" for g, nm in GRUPOS.items()) + "</div>")
-    grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página do site da Soléo: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.",
+    grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página do site da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.",
           h1="Mapa do site", lead="Busque por palavra ou navegue por seção. São mais de 170 páginas e 84 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
 
 

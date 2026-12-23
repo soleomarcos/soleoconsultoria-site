@@ -22,7 +22,7 @@ dict(slug="pro-labore-o-que-e-como-calcular", chip=("consult", "Finanças"), cru
  alt="Duas pilhas de moedas separadas por uma linha: pró-labore e lucro", llms="conceito, INSS e IR em 2026, exemplos calculados e retenção de 10% nos lucros.",
  curta="pró-labore é o pagamento pelo trabalho do sócio na empresa. Em 2026 ele paga 11% de INSS, até o teto, e imposto de renda acima de R$ 5 mil por mês. O lucro é outra coisa: remunera o capital, depende de balanço e tem retenção de 10% quando passa de R$ 50 mil no mês.",
  corpo="""
-O dono que tira dinheiro do caixa quando precisa está usando a mesma conta para três coisas diferentes: o salário dele, o lucro da empresa e o imposto que ainda vai vencer. O pró-labore existe para separar a primeira. É um valor fixo, pago todo mês ao sócio que trabalha, e entra no custo da empresa como qualquer outra remuneração.
+Se você tira dinheiro do caixa quando precisa, está misturando o seu salário, o lucro da empresa e o imposto que ainda vai vencer. O pró-labore serve para separar o salário do resto. É um valor fixo, pago todo mês ao sócio que trabalha, e entra no custo da empresa como qualquer outra remuneração.
 
 ## Pró-labore, lucro e adiantamento
 | O que é | Quando se paga | Imposto |
@@ -59,7 +59,7 @@ AD
 ## O que mudou com a tributação dos lucros
 Desde 2026, a Lei 15.270/2025 manda reter 10% de imposto de renda quando a mesma empresa paga à mesma pessoa mais de R$ 50 mil de lucros no mês. A retenção é sobre o total do mês, e não só sobre o que passou. Quem recebe R$ 50 mil em maio e R$ 50 mil em junho não tem retenção. Quem recebe R$ 100 mil de uma vez em junho deixa R$ 10 mil na fonte. No fim do ano, quem soma mais de R$ 600 mil de renda ainda passa pela conta do imposto mínimo, que abate o que já foi retido.
 
-O planejamento ficou simples de explicar e fácil de esquecer: calendário de distribuição, por sócio e por empresa, feito em janeiro. Se a empresa tem mais de um sócio, veja também [como organizar entrada, saída e retiradas](/areas-de-atuacao/societario-e-governanca/).
+Faça em janeiro um calendário de distribuição por sócio e por empresa. É simples, e muita gente só lembra em dezembro. Se a empresa tem mais de um sócio, veja também [como organizar entrada, saída e retiradas](/areas-de-atuacao/societario-e-governanca/).
 
 ## Erros que aparecem na fiscalização
 - Pagar a escola dos filhos e o cartão pessoal pela conta da empresa e lançar tudo como lucro.
@@ -67,7 +67,7 @@ O planejamento ficou simples de explicar e fácil de esquecer: calendário de di
 - Fixar o pró-labore em um salário mínimo quando o sócio trabalha em tempo integral e retira dez vezes mais como lucro.
 - Dividir o lucro fora da proporção das quotas sem previsão no contrato social.
 """,
- pitch="A retirada certa depende do regime da empresa, da folha, do caixa e do contrato social. Olhar só um deles é o que faz o sócio pagar imposto a mais ou receber cobrança depois.",
+ pitch="Para dizer quanto você pode tirar, olhamos o regime, a folha, o caixa e o contrato social. Se faltar um deles, você corre o risco de pagar imposto a mais ou de ser cobrado depois.",
  msg="Olá! Li o artigo sobre pró-labore e quero definir as retiradas dos sócios para 2027.", chamada="Quer saber qual combinação de pró-labore e lucro custa menos na sua empresa? Mande o regime, a folha e o valor que retira hoje.",
  faq=[("Pró-labore é obrigatório?", "Para o sócio que trabalha na empresa, a Receita entende que sim. O sócio que só investe não recebe pró-labore, recebe lucro."),
   ("Qual é o valor mínimo do pró-labore?", "Um salário mínimo, que é também a base mínima de contribuição ao INSS. O valor deve ser compatível com a função exercida."),
@@ -86,7 +86,7 @@ dict(slug="recuperacao-judicial-o-que-e-como-funciona", chip=("credito", "Reestr
 Em 2025, 2.466 empresas entraram em recuperação judicial, o maior número da série da Serasa Experian. No primeiro semestre de 2026 houve 435 pedidos, 14,5% menos que um ano antes, mas a própria Serasa não vê uma queda consistente. O que os números não mostram é quantas chegaram tarde: quando o pedido é feito com a folha atrasada e o estoque vazio, sobra pouco para recuperar.
 
 ## O que é recuperação judicial
-É um acordo coletivo supervisionado por um juiz. A empresa mostra as contas, explica por que entrou em crise e propõe como vai pagar. Os credores votam. Se aprovarem, o plano substitui os contratos antigos: prazos, descontos e juros passam a ser os do plano. A empresa continua sob o comando dos donos, fiscalizada por um administrador judicial.
+É um acordo com todos os credores de uma vez, com um juiz acompanhando. A empresa mostra as contas, explica por que entrou em crise e propõe como vai pagar. Os credores votam. Se aprovarem, o plano substitui os contratos antigos: prazos, descontos e juros passam a ser os do plano. A empresa continua sob o comando dos donos, fiscalizada por um administrador judicial.
 
 Falência é o caminho oposto: a atividade para, os bens são vendidos e o dinheiro paga os credores na ordem da lei. Uma recuperação que não cumpre o plano pode virar falência.
 
@@ -125,7 +125,7 @@ Até a aprovação do plano, a empresa não pode distribuir lucros aos sócios.
 Micro e pequenas empresas podem apresentar um plano especial: até 36 parcelas mensais iguais, com juros pela Selic e primeira parcela em até 180 dias do pedido. Não há assembleia, e a remuneração do administrador judicial é limitada a 2% dos valores envolvidos, contra 5% nas demais.
 
 ## Quando não vale a pena
-- **A operação dá prejuízo.** O plano parcela o passado, e não conserta margem. Antes, reveja [preço e custo](/artigos/como-precificar-com-cbs-e-ibs/).
+- **A operação dá prejuízo.** O plano só parcela o que já ficou para trás. Se a margem continua ruim, a dívida volta. Antes, reveja [preço e custo](/artigos/como-precificar-com-cbs-e-ibs/).
 - **A dívida é quase toda tributária.** A transação com a Receita e a PGFN resolve mais e custa menos.
 - **São poucos credores.** Negociação direta ou recuperação extrajudicial, que vale para o grupo todo com a adesão de mais da metade dos créditos, chega ao mesmo lugar com menos exposição.
 - **O dono garantiu tudo com aval.** A recuperação da empresa não impede a cobrança do avalista.
@@ -133,7 +133,7 @@ Micro e pequenas empresas podem apresentar um plano especial: até 36 parcelas m
 ## Um teste rápido antes de decidir
 Projete o caixa de 13 semanas sem pagar nenhuma dívida antiga. Se ainda assim faltar dinheiro, o problema está na operação. Se sobrar, divida a sobra mensal pela dívida que entraria no plano: o resultado mostra em quantos anos ela se paga e se há proposta possível.
 """,
- pitch="A decisão mistura contrato, contabilidade e caixa. O trabalho começa com o mapa das dívidas por garantia e com a projeção de caixa, e só então se compara negociação direta, extrajudicial e judicial.",
+ pitch="Primeiro separamos as dívidas por garantia e projetamos o caixa. Só depois comparamos negociar direto, fazer uma extrajudicial ou entrar com a judicial.",
  msg="Olá! Li o artigo sobre recuperação judicial e quero avaliar as dívidas da minha empresa.", chamada="As dívidas passaram do que o caixa aguenta? Mande o total, os principais credores e o faturamento mensal.",
  faq=[("Quanto tempo dura uma recuperação judicial?", "Do pedido à votação do plano costuma passar de seis meses a mais de um ano. Depois de aprovada, a supervisão do juiz vai até dois anos, e os pagamentos seguem pelo prazo do plano."),
   ("Empresa em recuperação judicial pode participar de licitação?", "Pode, se demonstrar capacidade econômica para cumprir o contrato. O edital não deve excluir a empresa só porque está em recuperação, conforme decisões do STJ e do TCU."),
@@ -149,7 +149,7 @@ dict(slug="como-dar-baixa-no-cnpj-encerrar-empresa", chip=("tool", "Gestão"), c
  alt="Porta de loja com placa de fechado e uma lista de etapas concluídas", llms="ordem das etapas, declarações por regime, custos e responsabilidade dos sócios pelas dívidas.",
  curta="a baixa pode ser pedida mesmo com tributos em aberto, e a Junta não cobra pelo registro do encerramento. Mas a dívida não some: passa a ser cobrada dos sócios e administradores. Antes do pedido, rescinda contratos de trabalho, dê destino ao estoque e levante os débitos.",
  corpo="""
-Fechar as portas é fácil. O que dá trabalho é o que fica: declaração que ninguém entregou, multa que cresce todo mês, empregado sem rescisão, sócio com nome no cadastro de devedores anos depois. Só em 2026, 3,1 milhões de estabelecimentos foram baixados no Brasil. Os que fecharam bem seguiram uma ordem.
+Só em 2026, 3,1 milhões de estabelecimentos foram baixados no Brasil. Fechar a porta é fácil. Difícil é descobrir, anos depois, que faltou entregar uma declaração, que a multa cresceu todo mês e que o nome do sócio foi parar no cadastro de devedores. Para isso não acontecer, siga a ordem.
 
 ## Antes de fechar, compare três saídas
 | Saída | Quando faz sentido | O que observar |
@@ -195,7 +195,7 @@ O perdão tem uma condição: pagar em dia as contribuições de janeiro a junho
 ## O que guardar, e por quanto tempo
 Guarde notas, livros e comprovantes de tributos por pelo menos cinco anos, contados do ano seguinte ao do fato. Documentos de empregados pedem mais: a prova de tempo de serviço e de exposição a risco pode ser exigida décadas depois. Combine no distrato quem fica com a pasta.
 """,
- pitch="O encerramento junta trabalhista, tributário, contrato e contabilidade no mesmo mês. A ordem das etapas define quanto se paga e o que sobra para os sócios.",
+ pitch="Para fechar, você resolve empregado, imposto, contrato e balanço no mesmo mês. Se a ordem está errada, paga mais e sobra menos para os sócios.",
  msg="Olá! Li o artigo sobre baixa no CNPJ e quero encerrar a minha empresa em ordem.", chamada="Pensando em fechar? Mande o tipo de empresa, se há empregados e se existem débitos.",
  faq=[("Posso dar baixa no CNPJ com dívidas?", "Pode. A baixa não depende de quitação, mas a dívida passa a ser cobrada do titular, dos sócios e dos administradores."),
   ("Quanto tempo leva a baixa?", "O registro na Junta costuma sair em poucos dias úteis quando os documentos estão corretos. Para micro e pequenas empresas, a lei dá até 60 dias para os órgãos efetivarem a baixa nos cadastros."),
@@ -211,7 +211,7 @@ dict(slug="como-participar-de-licitacao-mei-pequena-empresa", chip=("tool", "Lic
  alt="Prédio público com colunas ao lado de um envelope de proposta e um selo de verificado", llms="cadastros, documentos, vantagens legais, limite de licitação exclusiva em 2027, preço e recebimento.",
  curta="MEI, micro e pequena empresa podem participar de qualquer licitação e têm vantagens: empate com proposta até 10% maior, cinco dias úteis para regularizar certidão e compras só para elas. Comece pelas dispensas do seu município, com cadastro no SICAF e no portal da prefeitura.",
  corpo="""
-Em 2025, o poder público comprou cerca de R$ 1 trilhão, em mais de um milhão de contratações. Micro e pequenas empresas venderam R$ 272,6 bilhões, e os MEIs, R$ 12 bilhões. Boa parte são compras pequenas, de prefeitura e escola, com pouca disputa. Falta fornecedor com documento em dia.
+Em 2025, o poder público comprou cerca de R$ 1 trilhão, em mais de um milhão de contratações. Micro e pequenas empresas venderam R$ 272,6 bilhões, e os MEIs, R$ 12 bilhões. Boa parte são compras pequenas, de prefeitura e de escola, em que pouca gente disputa porque não tem o documento em dia.
 
 ## O que muda em 2027
 A LC 238/2026 aumentou a faixa reservada às pequenas. A partir de 1º de janeiro de 2027:
@@ -249,9 +249,9 @@ Contrato público costuma pagar depois da entrega e da conferência. Se a compra
 Se o pagamento atrasar mais de dois meses da emissão da nota, a lei permite suspender o serviço ou pedir o fim do contrato. Faça isso por escrito.
 
 ## Os erros que geram punição
-Vencer e não assinar, entregar fora do prazo ou apresentar declaração falsa gera processo. A multa vai de 0,5% a 30% do contrato, e a empresa pode ficar até três anos impedida de vender para aquele ente. Por isso o conselho mais útil é também o mais simples: não ganhe o que você não consegue entregar.
+Vencer e não assinar, entregar fora do prazo ou apresentar declaração falsa gera processo. A multa vai de 0,5% a 30% do contrato, e a empresa pode ficar até três anos impedida de vender para aquele ente. Então não ganhe o que você não consegue entregar.
 """,
- pitch="Vender para o governo exige documento, preço e contrato no mesmo passo. O trabalho começa pelo kit de habilitação e pela planilha de preço mínimo, e segue até o recebimento.",
+ pitch="Primeiro montamos com você a pasta de habilitação e a planilha com o menor preço que dá para oferecer. Depois acompanhamos a disputa, o contrato e o recebimento.",
  msg="Olá! Li o artigo sobre licitação e quero preparar a minha empresa para vender ao poder público.", chamada="Quer participar da primeira licitação em 2027? Mande o que a empresa vende, a cidade e o porte.",
  faq=[("MEI pode participar de licitação?", "Pode, em qualquer modalidade, com as mesmas vantagens da micro e pequena empresa. A partir de 2027, também pode haver licitação só para MEI."),
   ("Precisa pagar para participar?", "O SICAF e o PNCP são gratuitos. Alguns portais privados usados por prefeituras cobram pelo acesso ou pela disputa: confira no edital."),
@@ -267,7 +267,7 @@ dict(slug="contrato-de-arrendamento-rural-modelo-e-regras", chip=("contratos", "
  alt="Lavoura em faixas com um contrato assinado e uma chave de porteira", llms="modelo em Word, prazo mínimo, preço, renovação, preferência na compra e comparação com a parceria.",
  curta="o contrato de arrendamento rural precisa de prazo mínimo de três anos para lavoura temporária e cinco para permanente, preço em dinheiro e regra para benfeitorias. Para retomar a terra, o dono avisa com seis meses. Baixe o modelo em Word e adapte ao seu caso.",
  corpo="""
-Terra arrendada na palavra funciona até o primeiro desacordo. Então os dois lados descobrem que o contrato existia, sim, e que boa parte das regras já estava pronta no Estatuto da Terra, mesmo sem ninguém ter assinado nada. Escrever serve para escolher o que a lei deixa escolher e para não prometer o que ela proíbe.
+Terra arrendada na palavra vai bem até o primeiro desacordo. Aí os dois descobrem que o contrato existia, mesmo sem papel, e que o Estatuto da Terra já trazia boa parte das regras. Colocando por escrito, vocês combinam o que a lei deixa combinar e não prometem o que ela proíbe.
 
 BAIXAR|/baixar/modelo-contrato-arrendamento-rural.docx|Modelo de contrato de arrendamento rural (Word)|14 cláusulas, com os campos para preencher em destaque.
 
@@ -296,7 +296,7 @@ AD
 | Imposto de renda do dono pessoa física | Como aluguel, até 27,5% | Como atividade rural, com base de até 20% da receita |
 | CBS e IBS | Como locação, com redução de 70%, se o dono for contribuinte | Cada parceiro segue a regra do produtor rural |
 
-A diferença de imposto explica por que tanta parceria é, na prática, arrendamento. Se o contrato garante valor fixo ao dono, chova ou não, a Receita pode tratar como aluguel e cobrar a diferença com multa. O nome do contrato não muda o que ele é.
+Por causa dessa diferença de imposto, muito arrendamento leva o nome de parceria. Mas, se o dono recebe valor fixo, chova ou não, a Receita pode tratar como aluguel e cobrar a diferença com multa, seja qual for o nome no papel.
 
 ## Como preencher o modelo
 1. **Identifique a área** Matrícula, CCIR, CAR e um croqui com a parte arrendada. "A parte de baixo da fazenda" não identifica nada.
@@ -311,7 +311,7 @@ A diferença de imposto explica por que tanta parceria é, na prática, arrendam
 ## Quem arrenda paga CBS e IBS em 2027?
 O dono pessoa física só entra como contribuinte se, no ano anterior, teve receita acima de R$ 240 mil com locação e arrendamento e mais de três imóveis nessa situação. Empresa e holding pagam, com redução de 70%: em 2027, cerca de 3,15% sobre o valor. Veja a conta completa em [CBS e IBS no aluguel e na venda de imóveis](/artigos/reforma-tributaria-aluguel-venda-imoveis/).
 """,
- pitch="Um contrato rural decide prazo, imposto e sucessão ao mesmo tempo. A revisão compara arrendamento e parceria com os números da propriedade e deixa o documento pronto para assinar.",
+ pitch="A gente compara arrendamento e parceria com os números da sua propriedade, vê o efeito no imposto e na sucessão e entrega o contrato pronto para assinar.",
  msg="Olá! Li o artigo sobre arrendamento rural e quero revisar o contrato da minha área.", chamada="Vai arrendar, renovar ou retomar a terra? Mande a cidade, a cultura, a área e a data do contrato.",
  faq=[("Contrato de arrendamento rural precisa de registro?", "Não para valer entre as partes. O registro protege contra terceiros e costuma ser pedido pelo banco para liberar custeio."),
   ("Qual é o prazo mínimo do arrendamento rural?", "Três anos para lavoura temporária, cinco para lavoura permanente e pecuária de grande porte e sete para exploração florestal."),

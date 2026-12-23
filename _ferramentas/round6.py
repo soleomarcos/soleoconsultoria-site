@@ -378,7 +378,7 @@ def kpis(n):
     ufs = ", ".join(n["top_uf"])
     return (
         '<div class="kpis">'
-        f'<div><b>{n["pos"]}º</b><span>de 100 no Índice Soléo de impacto ({str(n["indice"]).replace(".", ",")} de 100)</span></div>'
+        f'<div><b>{n["pos"]}º</b><span>de 100 no Índice de impacto da Soléo Consultoria Empresarial ({str(n["indice"]).replace(".", ",")} de 100)</span></div>'
         f'<div><b>{br(n["ativos"])}</b><span>estabelecimentos ativos no Brasil</span></div>'
         f'<div><b>{pct(n["p_simples"])}</b><span>das empresas no Simples Nacional (MEI: {pct(n["p_mei"])})</span></div>'
         f'<div><b>{br(n["novos_3a"])}</b><span>abertos desde janeiro de 2024</span></div>'
@@ -513,15 +513,16 @@ def page_nicho(n):
     url = n["url"]
     reg = REGIMES[n["regime"]]
     cands = [
-        f"Reforma Tributária para {nm}: o que muda em 2027 | Soléo",
-        f"Reforma Tributária: {nm} em 2027 | Soléo",
-        f"Reforma Tributária: {nm} | Soléo",
+        f"Reforma Tributária para {nm}: o que muda em 2027",
+        f"Reforma Tributária: {nm} em 2027",
         f"Reforma Tributária: {nm}",
         f"{nm}: Reforma Tributária",
     ]
     curto = re.split(r" \(| e |, ", nm)[0]
-    cands += [f"Reforma Tributária: {curto} em 2027 | Soléo", f"Reforma Tributária: {curto} | Soléo"]
+    cands += [f"Reforma Tributária: {curto} em 2027", f"Reforma Tributária: {curto}"]
     title = next((c for c in cands if len(c) <= 60), cands[-1])
+    if len(title) <= 38:
+        title += " | Soléo Consultoria Empresarial"
     fim = f"{n['pos']}º entre os 100 mais afetados."
     desc = next(d for d in (
         f"{nm} na Reforma Tributária: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos, Simples e o que fazer até março. {fim}",
@@ -570,7 +571,7 @@ def page_nicho(n):
             r5.faq_ld(faq),
         ],
     }
-    msg = f"Olá, Soléo! Tenho um negócio de {low(nm)} e quero entender o impacto da Reforma Tributária. (página do setor, {n['pos']}º)"
+    msg = f"Olá! Tenho um negócio de {low(nm)} e quero entender o impacto da Reforma Tributária. (página do setor, {n['pos']}º)"
     prox = r5.PROXIMAS[0] if r5.PROXIMAS else None
     aula = ""
     if prox:
@@ -662,13 +663,13 @@ def ncat(c):
 
 def page_hub():
     url = HUB_URL
-    title = "100 negócios mais afetados pela Reforma Tributária | Soléo"
+    title = "100 negócios mais afetados pela Reforma Tributária"
     desc = "Ranking dos 100 negócios mais afetados pela Reforma Tributária, com dados da Receita Federal: tratamento na LC 214, empresas ativas e o que fazer."
     tot = sum(n["ativos"] for n in RANK)
     faq = [
         (
             "Quais são os negócios mais afetados pela Reforma Tributária?",
-            "Pelo Índice Soléo de impacto, os dez primeiros são "
+            "Pelo Índice de impacto da Soléo Consultoria Empresarial, os dez primeiros são "
             + ", ".join(low(n["nome"]) for n in RANK[:10])
             + ". A lista completa, com os 100, está nesta página.",
         ),
@@ -713,7 +714,7 @@ def page_hub():
             },
             {
                 "@type": "Dataset",
-                "name": "Índice Soléo de impacto da Reforma Tributária por setor",
+                "name": "Índice de impacto da Reforma Tributária por setor",
                 "description": "100 negócios com tratamento na LC 214/2025, estabelecimentos ativos, Simples, MEI e índice de impacto.",
                 "creator": {"@id": f"{SITE}/#org"},
                 "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -768,28 +769,28 @@ def page_hub():
         + "".join(row(n) for n in RANK)
         + '</tbody></table></div><p class="note" id="vazio" hidden>Nenhum setor com esse nome. <a href="'
         + wa(
-            "Olá, Soléo! Meu setor não está na lista dos 100. Quero entender o impacto da Reforma Tributária."
+            "Olá! Meu setor não está na lista dos 100. Quero entender o impacto da Reforma Tributária."
         )
         + '" target="_blank" rel="noopener">Conte o seu pelo WhatsApp</a>.</p>'
         '<div class="band6"><h2>Os 100 por grupo</h2>'
         + por_grupo
         + "</div>"
-        + '<h2 id="metodo">Como o Índice Soléo de impacto é calculado</h2>'
+        + '<h2 id="metodo">Como o índice de impacto é calculado</h2>'
         "<p>Cada negócio recebe uma nota de 0 a 100, pela soma ponderada de quatro critérios de 0 a 10:</p><ul>"
         "<li><b>Variação da carga (40%).</b> Tratamento do setor na LC 214/2025 (alíquota padrão, reduções de 30%, 40%, 60% ou 100%, alíquota zero, regimes específicos e Imposto Seletivo) e peso dos insumos que geram crédito na estrutura de custos típica.</li>"
         "<li><b>Exposição das empresas (20%).</b> Parcela fora do Simples Nacional, que sente a mudança diretamente, somada à parcela do Simples que vende para empresas e sofre pressão pelo crédito (o MEI, que segue com valor fixo mensal, conta com peso menor). As parcelas no Simples e no MEI vêm da Receita Federal.</li>"
         "<li><b>Complexidade da transição (20%).</b> Regime específico, várias alíquotas no mesmo caixa, contratos longos, estoque e split payment.</li>"
         "<li><b>Porte do setor (20%).</b> Logaritmo do número de estabelecimentos ativos com a atividade principal do setor.</li></ul>"
         f"<p>Os números de empresas vêm da base CNPJ aberta da Receita Federal ({RELEASE}): estabelecimentos com situação cadastral ativa, pela CNAE principal, cruzados com o cadastro do Simples Nacional e do MEI. "
-        "Cada CNAE conta em um só setor. Variação da carga e complexidade são notas atribuídas pela Soléo com base na lei, e o índice é um retrato comparativo, não um cálculo de imposto. "
+        "Cada CNAE conta em um só setor. Variação da carga e complexidade são notas atribuídas pela Soléo Consultoria Empresarial com base na lei, e o índice é um retrato comparativo, não um cálculo de imposto. "
         'Para a conta da sua empresa, use o <a href="'
         + SITE
         + '/simulador-cbs-ibs/">simulador</a> ou fale conosco.</p>'
         '<h2 id="citar">Como citar e reutilizar</h2>'
-        f"<p>A tabela é livre para uso com crédito (licença CC BY 4.0). Citação sugerida: <b>Soléo Consultoria Empresarial. Índice Soléo de impacto da Reforma Tributária: 100 setores. Dezembro de 2026. {HUB_URL}</b></p>"
+        f"<p>A tabela é livre para uso com crédito (licença CC BY 4.0). Citação sugerida: <b>Soléo Consultoria Empresarial. Índice de impacto da Reforma Tributária: 100 setores. Dezembro de 2026. {HUB_URL}</b></p>"
         f'<p><a href="{HUB_URL}{CSV_PUB}" download>Baixar os 100 setores em CSV</a>, com posição, tratamento, CNAEs, estabelecimentos ativos, Simples, MEI e as quatro notas. Fonte primária: <a href="https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj" rel="noopener" target="_blank">base CNPJ aberta da Receita Federal</a>.</p>'
         + '<section class="cta6"><h2>O seu setor está na lista. E a sua empresa?</h2><p>Mande o seu caso pelo WhatsApp: em uma triagem rápida você recebe o caminho para 2027 e, se fizer sentido, uma proposta com escopo e prazo.</p>'
-        f'<a class="btn" href="{wa("Olá, Soléo! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Fale conosco no WhatsApp</a>'
+        f'<a class="btn" href="{wa("Olá! Vi a lista dos 100 negócios mais afetados pela Reforma Tributária e quero entender o impacto na minha empresa.")}" target="_blank" rel="noopener" data-ev="wa_setores">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/servicos/">Ver serviços →</a></section>'
         + r5.faq_html(faq)
         + r5.ad("6022356477")
@@ -927,7 +928,7 @@ def patch_llms():
         for n in RANK
     ]
     t = t.rstrip("\n") + (
-        f"\n\n## Reforma Tributária por setor\n- [Os 100 negócios mais afetados pela Reforma Tributária]({HUB_URL}): ranking pelo Índice Soléo de impacto "
+        f"\n\n## Reforma Tributária por setor\n- [Os 100 negócios mais afetados pela Reforma Tributária]({HUB_URL}): ranking pelo Índice de impacto da Soléo Consultoria Empresarial "
         f"(carga 40%, exposição 20%, complexidade 20%, porte 20%), com dados da base CNPJ da Receita Federal ({RELEASE}).\n"
         + "\n".join(linhas)
         + "\n"

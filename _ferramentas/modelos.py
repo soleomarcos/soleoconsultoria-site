@@ -60,9 +60,9 @@ class Doc:
             h.element.rPr.rFonts.attrib.pop(qn(a), None)
         h.paragraph_format.space_before = Pt(12); h.paragraph_format.space_after = Pt(4); h.paragraph_format.keep_with_next = True
         f = s.footer.paragraphs[0]; f.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        runs(f, f"Modelo gratuito da Soléo Consultoria · {SITE} · versão de 23/12/2026", size=8, cor=RGBColor(0x4B, 0x55, 0x63))
+        runs(f, f"Modelo gratuito da Soléo Consultoria Empresarial · {SITE} · versão de 23/12/2026", size=8, cor=RGBColor(0x4B, 0x55, 0x63))
         c = d.core_properties
-        c.title, c.author, c.language, c.created, c.modified, c.last_modified_by, c.comments = titulo, "Soléo Consultoria", "pt-BR", DATA, DATA, "Soléo Consultoria", ""
+        c.title, c.author, c.language, c.created, c.modified, c.last_modified_by, c.comments = titulo, "Soléo Consultoria Empresarial", "pt-BR", DATA, DATA, "Soléo Consultoria Empresarial", ""
 
     @staticmethod
     def _lang():
@@ -238,7 +238,7 @@ def planilha():
     navy, ent, cinza = PatternFill("solid", fgColor="0B1F3A"), PatternFill("solid", fgColor="FBF7EC"), PatternFill("solid", fgColor="F3F4F6")
     fio = Border(*[Side(style="thin", color="D1D5DB")] * 4)
     w["A1"] = "Planilha de preço com CBS e IBS em 2027"; w["A1"].font = Font(name="Calibri", size=16, bold=True, color="0B1F3A")
-    w["A2"] = f"Preencha só as células de fundo claro. O resto se calcula sozinho. Soléo Consultoria · {SITE}"
+    w["A2"] = f"Preencha só as células de fundo claro. O resto se calcula sozinho. Soléo Consultoria Empresarial · {SITE}"
     w["A4"], w["B4"] = "Alíquota cheia de CBS e IBS", 0.105
     w["A5"], w["B5"] = "PIS e Cofins embutidos nas suas compras", 0.0365
     w["D4"] = "10,4% de CBS e 0,1% de IBS a partir de 1º de março de 2027. Atualize todo dezembro."
@@ -274,7 +274,7 @@ def planilha():
         c = w.cell(H, i, t); c.fill = navy; c.font = Font(name="Calibri", bold=True, color="FFFFFF"); c.alignment = Alignment(wrap_text=True, horizontal="center", vertical="center"); c.border = fio
         w.column_dimensions[L(i)].width = lg
         if obs:
-            c.comment = Comment(obs, "Soléo Consultoria", width=260, height=90)
+            c.comment = Comment(obs, "Soléo Consultoria Empresarial", width=260, height=90)
     w.row_dimensions[H].height = 78
     EX = [("Exemplo: serviço, lucro presumido", "Empresa com crédito", 10000, .0365, .05, 1500, 0, 5000, 0), ("Exemplo: comércio, lucro real", "Sem crédito", 10000, .0925, .18, 5500, .0925, 500, 0), ("Exemplo: engenharia, redução de 30%", "Empresa com crédito", 10000, .0365, .05, 1000, 0, 5500, .3)]
     for n in range(30):
@@ -315,7 +315,7 @@ def planilha():
     for i, t in enumerate(T, 1):
         c = g.cell(i, 1, t); c.alignment = Alignment(wrap_text=True, vertical="top")
         c.font = Font(name="Calibri", size=14, bold=True, color="0B1F3A") if t in ("Como usar", "O que a conta considera") else Font(name="Calibri", size=11)
-    p = wb.properties; p.creator = p.lastModifiedBy = "Soléo Consultoria"; p.title = "Planilha de preço com CBS e IBS em 2027"; p.created = p.modified = DATA
+    p = wb.properties; p.creator = p.lastModifiedBy = "Soléo Consultoria Empresarial"; p.title = "Planilha de preço com CBS e IBS em 2027"; p.created = p.modified = DATA
     # passa pelo LibreOffice para gravar os resultados das fórmulas: sem isso, o celular mostra as células vazias
     import subprocess
     import tempfile

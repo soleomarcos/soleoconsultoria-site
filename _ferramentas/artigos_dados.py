@@ -28,7 +28,7 @@ CSS = """<style id="artd">.prox{display:grid;grid-template-columns:repeat(auto-f
 
 def pitch(tema):
     return (
-        f"<h2>Como a Soléo ajuda</h2><p>{tema} A Soléo faz consultoria jurídica, contábil e administrativa no mesmo atendimento, em conjunto com o contador que já cuida da empresa.</p>"
+        f"<h2>Como podemos ajudar</h2><p>{tema} Na Soléo Consultoria Empresarial, o jurídico, o contábil e o administrativo olham o caso na mesma conversa, e o seu contador participa.</p>"
         '<div class="prox"><div><h3>Para empresas e famílias empresárias</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 50 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
         f'{a}/servicos/">Ver os serviços para empresas</a></div>'
         "<div><h3>Para escritórios contábeis</h3><p>Retaguarda técnica mensal, com canal para dúvidas, nota técnica por caso e reunião de atualização. O cliente continua sendo do escritório.</p>"
@@ -89,7 +89,7 @@ HOLD = dict(
         ),
         (
             "Holding familiar protege o patrimônio de dívidas?",
-            "Não funciona como blindagem. Se a transferência for feita para fugir de credores, ela pode ser anulada como fraude, e a Justiça pode alcançar os bens da holding pela desconsideração da personalidade jurídica. A proteção real vem das cláusulas na doação e da separação entre os bens e a operação da empresa.",
+            "Não funciona como blindagem. Se a transferência for feita para fugir de credores, ela pode ser anulada como fraude, e a Justiça pode alcançar os bens da holding pela desconsideração da personalidade jurídica. O que protege de verdade são as cláusulas da doação e manter os bens separados da operação da empresa.",
         ),
         (
             "Qual a diferença entre holding familiar e holding patrimonial?",
@@ -122,7 +122,7 @@ HOLD = dict(
 HOLD["body"] = (
     '<div class="resp"><p><b>Resposta curta:</b> holding familiar é uma empresa que fica com os bens da família. Os pais transferem imóveis e participações para ela, recebem quotas e doam as quotas aos filhos, em geral com usufruto. Serve para organizar a sucessão e a administração. Desde a LC 227/2026, não serve mais para reduzir a base do ITCMD.</p></div>'
     "<h2>O que é holding familiar</h2>"
-    "<p>Holding vem do inglês <i>to hold</i>, segurar. É uma sociedade, quase sempre limitada, cujo patrimônio são os bens da família: imóveis, quotas de outras empresas, aplicações. Em vez de cada imóvel estar no nome de uma pessoa, todos ficam na empresa, e a família passa a ter quotas dela.</p>"
+    "<p>Holding vem do inglês <i>to hold</i>, segurar. É uma empresa, quase sempre limitada, que guarda os bens da família, como imóveis, quotas de outras empresas e aplicações. Em vez de cada imóvel estar no nome de uma pessoa, todos ficam na empresa, e a família passa a ter quotas dela.</p>"
     "<p>A partir daí, a sucessão deixa de ser feita imóvel por imóvel. Os pais doam as quotas aos herdeiros enquanto estão vivos, definem no contrato social quem administra e em quais condições alguém pode vender a sua parte. O que foi doado em vida não entra em inventário.</p>"
     '<h2>Como funciona, passo a passo</h2><ol class="passos">'
     "<li><b>Diagnóstico do patrimônio e dos objetivos</b>Lista de bens, estado de cada um, dívidas, herdeiros, regime de casamento e o que a família quer resolver: sucessão, aluguel, empresa operacional ou tudo junto.</li>"
@@ -167,7 +167,7 @@ HOLD["body"] = (
     "<li>Misturar a conta da holding com a dos sócios.</li>"
     "<li>Esperar a lei do estado sem fazer a conta do ITCMD antes e depois.</li></ol>"
     + pitch(
-        "A holding junta direito societário, sucessão, imposto e contabilidade: a decisão sai melhor quando as quatro áreas olham o mesmo caso."
+        "Antes de abrir qualquer empresa, a gente faz a conta com e sem a holding e mostra as duas para a família."
     )
     + f'<p>Veja também a área de {a}/areas-de-atuacao/holding-e-sucessao/">holding familiar e sucessão patrimonial</a> e o que a reforma muda para {a}/reforma-tributaria-por-setor/holdings/">holdings e participações</a>.</p>'
     + r5.ad("6022356477")
@@ -291,9 +291,9 @@ MARCA["body"] = (
     "<li><b>Não acompanhar a RPI.</b> Uma exigência sem resposta no prazo arquiva o pedido.</li>"
     "<li><b>Deixar de usar a marca.</b> Depois de 5 anos sem uso, ela pode ser declarada caduca.</li></ol>"
     "<h2>Depois do registro</h2>"
-    f'<p>A marca é um ativo: pode ser licenciada, cedida, dada em garantia e entra no valor da empresa numa venda. Para isso, os contratos de licença, franquia e cessão precisam ser bem redigidos e, em vários casos, anotados no INPI. Veja a área de {a}/areas-de-atuacao/contratos-empresariais/">contratos empresariais</a>.</p>'
+    f'<p>Você pode licenciar a marca, vender, dar em garantia, e ela conta no valor da empresa numa venda. Mas capriche no contrato de licença, de franquia ou de cessão, que em vários casos ainda precisa ser anotado no INPI. Veja a área de {a}/areas-de-atuacao/contratos-empresariais/">contratos empresariais</a>.</p>'
     + pitch(
-        "O registro é a parte visível. Antes dele vêm a busca e a escolha da classe; depois, os contratos que fazem a marca render."
+        "Fazemos a busca, escolhemos a classe, acompanhamos o pedido e, com o registro na mão, cuidamos dos contratos de licença e franquia."
     )
     + f'<p>Veja a área de {a}/areas-de-atuacao/marcas-e-propriedade-intelectual/">marcas e propriedade intelectual</a>.</p>'
     + r5.ad("6022356477")
@@ -405,7 +405,7 @@ RT27["body"] = (
     f'<li><b>Simples</b>Simular DAS e regime regular antes de a janela abrir. O {a}/simulador-cbs-ibs/">simulador de CBS e IBS</a> ajuda na primeira conta.</li></ol>'
     + f'<p>O que vem depois, de 2028 a 2033, está no {a}/artigos/cronograma-reforma-tributaria-2026-2033/">cronograma da reforma ano a ano</a>. O efeito por atividade está em {a}/reforma-tributaria-por-setor/">reforma tributária por setor</a>.</p>'
     + pitch(
-        "Preço, contrato, sistema e caixa mudam ao mesmo tempo em março. Quando a mesma equipe olha as quatro frentes, a empresa não descobre o problema na primeira nota."
+        "Em março mudam o preço, o contrato, o sistema e o caixa, tudo junto. A gente revisa os quatro com você antes, para o erro não aparecer na primeira nota."
     )
     + r5.ad("6022356477")
     + cta(
@@ -490,7 +490,7 @@ PLAN = dict(
 PLAN["body"] = (
     '<div class="resp"><p><b>Resposta curta:</b> em 2027 o planejamento tributário precisa ser refeito do zero. Mudam o tributo sobre a venda (CBS no lugar de PIS e Cofins), a tributação dos dividendos e a presunção do lucro presumido acima de R$ 5 milhões. As principais escolhas do ano vencem entre janeiro e abril.</p></div>'
     "<h2>O que é planejamento tributário</h2>"
-    "<p>É escolher, antes de a operação acontecer, o caminho legal que gera menos imposto: o regime, a forma de remunerar os sócios, a estrutura da empresa, o fornecedor que dá crédito. Não é esconder receita nem criar operação de fachada. O planejamento que se sustenta tem propósito real e está documentado.</p>"
+    "<p>É escolher, antes de a operação acontecer, o caminho legal que gera menos imposto. Entram aí o regime, o jeito de pagar os sócios, a estrutura da empresa e até o fornecedor que dá crédito. Esconder receita ou criar operação de fachada é outra coisa, e a Receita pode desconsiderar. Para o planejamento ficar de pé, a operação precisa ter motivo real e estar documentada.</p>"
     "<h2>Por que 2027 é diferente</h2><ul>"
     f"<li><b>CBS no lugar de PIS e Cofins</b> a partir de 1º de março, com crédito amplo nas compras ({ADIAMENTO}entenda a data</a>).</li>"
     "<li><b>Dividendos tributados</b> acima de R$ 50 mil por mês para a mesma pessoa, pela Lei 15.270/2025, desde janeiro de 2026.</li>"
@@ -519,7 +519,7 @@ PLAN["body"] = (
     "<li>Escolher, documentar o motivo e definir quem acompanha.</li>"
     "<li>Revisar no meio do ano, com a nota fiscal nova e o split payment.</li></ol>"
     + pitch(
-        "Planejamento tributário bom junta o contábil (os números), o jurídico (o que a lei permite e os contratos) e o administrativo (o que a empresa consegue executar)."
+        "O contábil traz os números, o jurídico diz o que a lei permite e o administrativo avisa o que a equipe consegue mesmo cumprir."
     )
     + f'<p>Veja a área de {a}/areas-de-atuacao/consultoria-tributaria/">consultoria tributária</a>.</p>'
     + r5.ad("6022356477")
@@ -612,7 +612,7 @@ PIX["body"] = (
     + r5.ad("2386684593")
     + "<h2>Como funciona o split payment</h2>"
     "<p>Hoje a empresa vende, recebe o valor cheio e paga os tributos no mês seguinte. Com o split payment, o banco, a instituição de pagamento ou a maquininha separa a parte da CBS e do IBS no momento em que o dinheiro entra e repassa ao governo. A empresa recebe o valor líquido.</p>"
-    "<p>O imposto é o mesmo. O que muda é o prazo: o dinheiro do tributo deixa de ficar no caixa da empresa por algumas semanas. Para quem usa esse dinheiro como capital de giro, a diferença aparece.</p>"
+    "<p>Você paga o mesmo imposto, só que antes. O dinheiro do tributo, que hoje fica algumas semanas no caixa da empresa, sai na hora. Se você usa esse dinheiro para girar, vai sentir.</p>"
     f'<p>Os detalhes e o efeito no caixa estão no artigo sobre {a}/artigos/split-payment-reforma-tributaria-quando-comeca/">split payment: quando começa</a>.</p>'
     "<h2>Calendário</h2>"
     "<table><thead><tr><th>Quando</th><th>O que acontece</th></tr></thead><tbody>"
@@ -631,7 +631,7 @@ PIX["body"] = (
     "<li>Perguntar ao banco e à maquininha como vão operar o split payment.</li>"
     "<li>Projetar o caixa sem o dinheiro do imposto, a partir da fase que valer para a empresa.</li></ol>"
     + pitch(
-        "Split payment é assunto de caixa, de contrato com o banco e de rotina fiscal ao mesmo tempo."
+        "Fazemos a projeção do seu caixa com o imposto saindo na hora e conferimos o que o banco e a maquininha vão cobrar para operar assim."
     )
     + f'<p>Veja a área de {a}/areas-de-atuacao/contabilidade-consultiva-e-financas/">contabilidade consultiva e gestão financeira</a>.</p>'
     + r5.ad("6022356477")

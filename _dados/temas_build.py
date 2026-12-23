@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Base de temas da Soléo: palavras-chave do Google Brasil (Ubersuggest, 21/12/2026),
+"""Base de temas da Soléo Consultoria Empresarial: palavras-chave do Google Brasil (Ubersuggest, 21/12/2026),
 agrupadas por tema, com volume mensal, CPC (R$), concorrência paga, dificuldade (SD),
 intenção e cobertura no site. Gera keywords.csv, temas.csv e temas.json.
 Uso: python3 temas_build.py <pasta-saida>

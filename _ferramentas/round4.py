@@ -12,10 +12,10 @@ def sub(p,old,new,count=1):
     wr(p,s.replace(old,new,count)); log.append(f'ok {p}')
 
 # 1. titles das homes (og/twitter junto)
-T={'index.html':('Soléo Consultoria Empresarial | Reforma Tributária no Brasil','Consultoria em Reforma Tributária, contratos e crédito | Soléo'),
- 'pt-pt/index.html':('Soléo Consultoria Empresarial | Reforma Tributária no Brasil','Reforma Tributária no Brasil: consultoria e contratos | Soléo'),
- 'en/index.html':('Soléo Business Consulting | Brazil Tax Reform Advisory','Brazil Tax Reform Consulting, Contracts and Credit | Soléo'),
- 'es/index.html':('Soléo Consultoría Empresarial | Reforma Tributaria en Brasil','Consultoría en Reforma Tributaria, contratos y crédito | Soléo')}
+T={'index.html':('Soléo Consultoria Empresarial | Reforma Tributária no Brasil','Consultoria em Reforma Tributária, contratos e crédito'),
+ 'pt-pt/index.html':('Soléo Consultoria Empresarial | Reforma Tributária no Brasil','Reforma Tributária no Brasil: consultoria e contratos'),
+ 'en/index.html':('Soléo Business Consulting | Brazil Tax Reform Advisory','Brazil Tax Reform Consulting, Contracts and Credit'),
+ 'es/index.html':('Soléo Consultoría Empresarial | Reforma Tributaria en Brasil','Consultoría en Reforma Tributaria, contratos y crédito')}
 for p,(o,n) in T.items():
     s=rd(p)
     if o in s: wr(p,s.replace(o,n)); log.append('title '+p)
@@ -32,7 +32,7 @@ s=rd(A); o='Consultoria em Reforma Tributária: quando contratar'; n='Como contr
 if o in s: wr(A,s.replace(o,n)); log.append('artigo titulo')
 s=rd(A)
 if 'class="see"' not in s:
-    wr(A,s.replace('<section class="src">',f'<p class="see">Para conhecer o atendimento completo, veja a página de <a href="{B}/">consultoria em Reforma Tributária</a> da Soléo e use o <a href="{B}/simulador-cbs-ibs/">simulador de CBS e IBS</a>.</p><section class="src">',1)); log.append('artigo link home')
+    wr(A,s.replace('<section class="src">',f'<p class="see">Para conhecer o atendimento completo, veja a página de <a href="{B}/">consultoria em Reforma Tributária</a> da Soléo Consultoria Empresarial e use o <a href="{B}/simulador-cbs-ibs/">simulador de CBS e IBS</a>.</p><section class="src">',1)); log.append('artigo link home')
 
 # 4. links contextuais entre artigos
 F=f'<a href="{B}/artigos/financiamento-ou-capital-de-giro-custo-total/">financiamento ou capital de giro: como comparar o custo</a>'

@@ -12,7 +12,7 @@ import round5 as r5  # noqa: E402
 ROOT, SITE, esc, wa = r5.ROOT, r5.SITE, r5.esc, r5.wa
 URL = f"{SITE}/parceiros/"
 ART = f"{SITE}/artigos/contador-ou-advogado-tributarista-qual-a-diferenca/"
-TITLE = "Consultoria empresarial com o seu contador | Soléo Consultoria"
+TITLE = "Consultoria com o seu contador | Soléo Consultoria Empresarial"
 DESC = "Você não precisa trocar de contador. A Soléo Consultoria Empresarial trabalha com quem já cuida da sua empresa e indica parceiros quando falta alguém."
 MSG = "Olá! Li a página sobre o trabalho com o contador e quero falar sobre a minha empresa."
 MSG_CONT = "Olá! Sou contador e quero falar sobre a minha carteira de clientes."

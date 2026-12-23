@@ -13,7 +13,7 @@ dict(slug="saida-de-socio-como-calcular-haveres", chip=("contratos", "Societári
  alt="Quebra-cabeça de quatro peças com uma peça se afastando", llms="aviso, critério legal de cálculo, exemplo numérico, prazo de pagamento e cláusulas para o contrato social.",
  curta="o sócio avisa com 60 dias de antecedência e recebe o valor real da sua parte, apurado em balanço especial na data da saída, e não o valor escrito no contrato social. Se nada estiver combinado, a empresa paga em dinheiro, em 90 dias.",
  corpo="""
-Sociedade quase nunca termina por causa de dinheiro, mas quase sempre emperra nele. Um sócio acha que a empresa vale o que ele sonhou; o outro, o que está no contrato social. Os dois erram. A lei tem um método, e ele só se aplica quando os sócios não combinaram outro.
+Os sócios até concordam em se separar. O que emperra é o preço. Um acha que a empresa vale o que ele sonhou, e o outro, o que está no contrato social. Os dois erram. A lei tem um método de cálculo, que só vale quando os sócios não combinaram outro.
 
 ## Três formas de sair
 | Forma | Quem paga | Efeito no caixa da empresa |
@@ -63,7 +63,7 @@ Sem acordo, o pagamento é em dinheiro, em 90 dias depois de apurado o valor. No
 
 Se a saída for por falecimento, o cálculo é o mesmo, mas quem recebe são os herdeiros. A [holding familiar](/artigos/holding-familiar-o-que-e-como-funciona/) é uma das formas de preparar essa passagem.
 """,
- pitch="A saída de um sócio é contrato, balanço, imposto e caixa ao mesmo tempo. O parecer mostra o valor pelos critérios possíveis, o imposto de cada caminho e uma proposta de parcelas que a empresa aguenta.",
+ pitch="A gente calcula a saída antes de alguém assinar. O parecer mostra o valor pelos critérios possíveis, o imposto de cada caminho e uma proposta de parcelas que a empresa aguenta.",
  msg="Olá! Li o artigo sobre saída de sócio e quero organizar a minha sociedade.", chamada="Há um sócio saindo ou querendo sair? Mande o número de sócios, os percentuais e o que o contrato social diz.",
  faq=[("O sócio pode sair sem a concordância dos outros?", "Pode, na sociedade por prazo indeterminado, com aviso de 60 dias. A concordância só é necessária para vender as quotas a alguém de fora, se o contrato exigir."),
   ("O sócio que sai paga imposto?", "Paga imposto de renda sobre o ganho de capital, de 15% a 22,5%, calculado entre o que recebe e o custo das quotas na declaração."),
@@ -79,7 +79,7 @@ dict(slug="cliente-nao-pagou-como-cobrar-notificacao-extrajudicial", chip=("cred
  alt="Fatura vencida com carimbo e um calendário de cobrança", llms="calendário de cobrança, modelo de notificação em Word, cálculo de encargos, protesto e prazos de prescrição.",
  curta="cobre em até três dias, notifique por escrito em 15 e proteste em 30. Quanto mais velho o débito, menor a chance de receber. Baixe o modelo de notificação, preencha valor, origem e prazo, e envie com prova de recebimento.",
  corpo="""
-A maior parte dos calotes não começa como calote. Começa como um atraso que ninguém cobrou. O cliente que deve a três fornecedores paga primeiro quem pergunta, e a empresa que espera noventa dias para "não ficar chata" entra na fila atrás de todo mundo.
+Muito calote começa como um atraso que ninguém cobrou. O cliente que deve para três fornecedores paga primeiro quem pergunta. Se você espera noventa dias para não ficar chato, entra na fila atrás dos outros dois.
 
 BAIXAR|/baixar/modelo-notificacao-extrajudicial-cobranca.docx|Modelo de notificação extrajudicial de cobrança (Word)|Uma página, com valor, origem da dívida, prazo e consequência.
 
@@ -92,7 +92,7 @@ BAIXAR|/baixar/modelo-notificacao-extrajudicial-cobranca.docx|Modelo de notifica
 | 30 dias | Protesto e suspensão de novas vendas a prazo | Firme |
 | 45 a 60 dias | Acordo assinado ou cobrança judicial | Definitivo |
 
-Escreva o calendário, dê a alguém a tarefa e siga. A régua funciona porque trata todos do mesmo jeito.
+Escreva o calendário, diga quem é o responsável e cumpra. Funciona porque ninguém precisa decidir, a cada atraso, se cobra ou não.
 
 ## Quanto cobrar de multa e juros
 Vale o que está no contrato. Entre empresas, multa de até 10% e juros de 1% ao mês são comuns. Em venda a consumidor com crédito ou financiamento, a multa é limitada a 2%. Sem nada combinado, a lei manda corrigir pelo IPCA e somar juros pela taxa legal, que é a Selic menos o IPCA.
@@ -104,7 +104,7 @@ Vale o que está no contrato. Entre empresas, multa de até 10% e juros de 1% ao
 | Juros de 1% ao mês | 10.000 × 2% | R$ 200,00 |
 | **Total, antes da correção** | | **R$ 11.200,00** |
 
-Mostre a conta aberta. O devedor que entende o número negocia; o que recebe só o total discute.
+Mostre a conta aberta. Quando o devedor entende o número, ele negocia. Se recebe só o total, discute.
 
 AD
 
@@ -131,9 +131,9 @@ O cartório avisa o devedor, que tem três dias úteis para pagar. Se não paga,
 Contrato assinado pelo devedor e por duas testemunhas pode ser cobrado direto por execução. No contrato eletrônico, as testemunhas são dispensadas quando a plataforma de assinatura garante a integridade. Micro e pequenas empresas podem usar o Juizado Especial para valores de até 40 salários mínimos.
 
 ## Para não repetir
-Venda a prazo pede três coisas antes da entrega: consulta de crédito, limite por cliente e um documento que valha na cobrança. O [prazo de recebimento custa dinheiro](/artigos/financiamento-ou-capital-de-giro-custo-total/) mesmo quando todos pagam em dia. Quando atrasam, custa a sua margem.
+Antes de entregar a prazo, consulte o crédito, defina um limite para aquele cliente e tenha um documento que valha na cobrança. O [prazo de recebimento custa dinheiro](/artigos/financiamento-ou-capital-de-giro-custo-total/) mesmo quando todos pagam em dia. Quando atrasam, custa a sua margem.
 """,
- pitch="A cobrança que funciona junta contrato que vale na Justiça, régua de cobrança e limite de crédito. O trabalho começa pela carteira vencida e termina com a rotina que evita a próxima.",
+ pitch="Começamos pelo que já está vencido, para o dinheiro voltar logo. Depois acertamos o contrato, o calendário de cobrança e o limite de crédito, para a carteira não encher de novo.",
  msg="Olá! Li o artigo sobre cobrança e tenho clientes em atraso na minha empresa.", chamada="Tem valores vencidos há mais de 30 dias? Mande o total, a quantidade de clientes e o documento que você tem de cada um.",
  faq=[("Notificação extrajudicial tem valor legal?", "Tem. Ela prova que o devedor foi avisado, fixa a data da cobrança e, em alguns contratos, é condição para rescindir. Mas não obriga a pagar: se ele não responder, siga para o protesto ou a cobrança judicial."),
   ("Posso mandar a notificação por WhatsApp?", "Pode, e é melhor quando o contrato indica o número como canal oficial. Guarde a conversa com a confirmação de leitura."),
@@ -180,7 +180,7 @@ Atenda a pessoa, preserve o produto e avise a seguradora antes de reconhecer qua
 Se a empresa descobre depois da venda que o produto oferece perigo, precisa avisar as autoridades e os consumidores. É o recall. Ele vale também para o importador pequeno, que perante a lei ocupa o lugar do fabricante.
 
 ## Como a loja cobra do fabricante
-Quem pagou ao consumidor pode cobrar de quem causou o defeito, em processo próprio ou no mesmo depois de paga a indenização. Na prática, a cobrança depende do contrato de fornecimento. Três cláusulas resolvem quase tudo:
+Quem pagou ao consumidor pode cobrar de quem causou o defeito, em processo próprio ou no mesmo depois de paga a indenização. Para cobrar de verdade, você depende do contrato de fornecimento. Confira se o seu tem estas três cláusulas:
 
 - **Garantia e prazo de resposta** do fornecedor para casos de defeito.
 - **Reembolso** de troca, frete e indenização, com lista de documentos.
@@ -191,7 +191,7 @@ Nas vendas entre empresas, dá para limitar a indenização em contrato. Com o c
 ## Quem vende pela internet
 Além das regras acima, o cliente tem sete dias para desistir da compra sem dar motivo, com devolução total, inclusive do frete. Desistência não é defeito: controle os dois números separados, porque um fala da descrição do produto e o outro, da qualidade.
 """,
- pitch="Reclamação de produto passa por atendimento, contrato com o fornecedor, seguro e provisão no caixa. O trabalho organiza o protocolo e acerta com o fornecedor quem paga a conta.",
+ pitch="Montamos o protocolo de atendimento, revisamos o contrato com o fornecedor para deixar claro quem paga a troca e vemos se o seguro cobre o resto.",
  msg="Olá! Li o artigo sobre produto com defeito e quero organizar a política de trocas e garantias da empresa.", chamada="Quantas trocas a empresa fez no último trimestre, e quem pagou? Mande os números e o tipo de produto.",
  faq=[("A loja é obrigada a trocar o produto na hora?", "Em regra, não. Ela tem 30 dias para resolver o defeito. A troca imediata vale para produto essencial, quando o conserto compromete a qualidade ou quando a própria loja prometeu."),
   ("Quem paga o frete da devolução por defeito?", "O fornecedor. O consumidor não pode ter custo para exercer a garantia legal."),
@@ -207,13 +207,13 @@ dict(slug="nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer", chip=("cons
  alt="Prancheta com lista de riscos ao lado de um calendário de março de 2027", llms="situação no STF, quem precisa de PGR e AEP, documentos, exemplos de medidas e plano de 60 dias.",
  curta="a obrigação de avaliar riscos como assédio, sobrecarga e metas abusivas está em vigor. O que está suspenso, até março de 2027, são as multas. Toda empresa com empregado precisa da avaliação ergonômica preliminar; o PGR é dispensado para parte das pequenas.",
  corpo="""
-A norma mudou, as multas começaram e pararam duas vezes, e muita empresa concluiu que não precisa fazer nada. É a leitura mais cara. A suspensão alcança a punição administrativa. A indenização por assédio, a doença reconhecida como do trabalho e o afastamento continuam chegando pela Justiça e pelo INSS.
+A norma mudou, as multas começaram e pararam duas vezes, e muita empresa concluiu que não precisa fazer nada. Essa conclusão pode sair cara. O STF suspendeu só a punição administrativa. A indenização por assédio, a doença reconhecida como do trabalho e o afastamento continuam chegando pela Justiça e pelo INSS.
 
 ## O que está valendo hoje
 Em 17 de dezembro de 2026, o ministro André Mendonça, do STF, prorrogou por mais 90 dias a suspensão das penalidades ligadas aos riscos psicossociais, contados de 23 de dezembro. O prazo vai até março de 2027 e pode ser renovado. Enquanto isso, os auditores orientam, mas não multam por esses itens. A NR-1 e as demais normas continuam em vigor.
 
 ## O que são riscos psicossociais
-São fatores da organização do trabalho que podem adoecer as pessoas. Não se trata de avaliar a vida pessoal nem a saúde mental de ninguém, e sim o trabalho.
+São fatores da organização do trabalho que podem adoecer as pessoas. A avaliação olha para o trabalho. A vida pessoal e a saúde mental de cada um ficam de fora.
 
 | Fator | Como aparece na empresa pequena |
 | Sobrecarga | Uma pessoa faz o trabalho de duas desde a última demissão |
@@ -253,7 +253,7 @@ Inventário de riscos, plano de ação e critérios usados, datados e assinados,
 ## Quanto custa não fazer
 Um afastamento por transtorno mental reconhecido como do trabalho traz estabilidade de doze meses na volta, depósito de FGTS durante a licença e risco de indenização. Some o substituto e o tempo da chefia. Para uma empresa de vinte pessoas, um caso por ano costuma custar mais do que o programa inteiro.
 """,
- pitch="A NR-1 é gestão, não só papel. O trabalho junta a regra trabalhista, os números de afastamento e hora extra e a rotina de cada setor, em conjunto com o técnico de segurança da empresa.",
+ pitch="Olhamos os afastamentos, a hora extra e a rotina de cada setor, junto com o técnico de segurança da empresa, e montamos o inventário e o plano de ação.",
  msg="Olá! Li o artigo sobre a NR-1 e quero preparar a minha empresa antes de março.", chamada="Quantos empregados a empresa tem e quantos se afastaram neste ano? Mande os números e a atividade.",
  faq=[("As multas da NR-1 estão valendo?", "As ligadas aos riscos psicossociais estão suspensas pelo STF até março de 2027. As demais exigências da norma continuam sujeitas a autuação."),
   ("Empresa pequena precisa cumprir a NR-1?", "Precisa, se tem empregado. Parte das micro e pequenas é dispensada do PGR, mas não da avaliação ergonômica preliminar nem da prevenção."),
@@ -269,7 +269,7 @@ dict(slug="vazamento-de-dados-o-que-fazer-lgpd", chip=("tool", "LGPD"), crumb="V
  alt="Cadeado aberto com dados saindo e um relógio marcando três dias", llms="roteiro por hora, critérios para comunicar, prazos da ANPD, multas e registro do incidente.",
  curta="contenha o acesso, descubra o que vazou e decida se há risco relevante para as pessoas. Se houver, avise a ANPD e os titulares em três dias úteis, prazo que é contado em dobro para a pequena empresa. Avisar ou não, registre o incidente e guarde por cinco anos.",
  corpo="""
-Na pequena empresa, o vazamento raramente parece filme de hacker. É a planilha de clientes enviada ao e-mail errado, o WhatsApp da loja clonado, o ex-funcionário que ainda tem a senha, o notebook furtado. As primeiras horas decidem se aquilo será um susto ou um processo.
+Na pequena empresa, o vazamento raramente parece filme de hacker. É a planilha de clientes enviada ao e-mail errado, o WhatsApp da loja clonado, o ex-funcionário que ainda tem a senha, o notebook furtado. O que você faz nas primeiras horas pesa muito no que vem depois.
 
 ## O que conta como incidente
 Qualquer acesso, perda, alteração ou divulgação não autorizada de dado pessoal. Não precisa ter má-fé nem dano provado. Papel também conta: a pasta de currículos no lixo é um incidente.
@@ -316,7 +316,7 @@ Na Justiça, as turmas do STJ ainda divergem. Em 2025, a Terceira Turma decidiu 
 
 A dispensa de nomear encarregado, que vale para boa parte das pequenas, não dispensa nada dessa lista. O restante da preparação está na área de [LGPD e compliance](/areas-de-atuacao/lgpd-e-compliance/).
 """,
- pitch="Um incidente envolve direito, tecnologia, atendimento e contrato com fornecedor. A preparação cabe em poucas semanas: mapa de dados, acessos, contratos e um plano de resposta testado.",
+ pitch="Em poucas semanas dá para levantar os dados, acertar os acessos, revisar o contrato com os fornecedores e testar um plano de resposta. É bem melhor do que fazer isso no dia do vazamento.",
  msg="Olá! Li o artigo sobre vazamento de dados e quero preparar a minha empresa.", chamada="Aconteceu um incidente ou quer se preparar? Mande o tipo de dado que a empresa guarda e quantas pessoas há na base.",
  faq=[("Qual é o prazo para avisar a ANPD?", "Três dias úteis a partir do conhecimento de que dados pessoais foram afetados, contados em dobro para agentes de pequeno porte."),
   ("Preciso avisar os clientes ou só a ANPD?", "Os dois, quando há risco ou dano relevante. O aviso às pessoas deve ser individual sempre que possível."),
@@ -332,7 +332,7 @@ dict(slug="distrato-imovel-na-planta-quanto-devolver", chip=("preco", "Imobiliá
  alt="Prédio em construção com um contrato rasgado e moedas voltando", llms="percentuais da Lei 13.786/2018, exemplo de cálculo, prazos de devolução, atraso de obra e loteamento.",
  curta="se o comprador desiste, a construtora desconta a corretagem e uma multa de até 25% do que foi pago, ou de até 50% com patrimônio de afetação. O saldo é devolvido em 180 dias depois do distrato ou em 30 dias depois do habite-se, conforme o caso.",
  corpo="""
-A desistência chega por três motivos: o comprador perdeu renda, o banco negou o financiamento ou a obra atrasou. Os dois primeiros seguem uma conta. O terceiro segue outra, em que quem paga é a construtora. Misturar os casos é o que leva a maioria dos distratos para a Justiça.
+Quase sempre o comprador perdeu renda, o banco negou o financiamento ou a obra atrasou. Nos dois primeiros quem paga a multa é o comprador, e no terceiro é a construtora. São contas diferentes, e muita briga na Justiça começa porque alguém misturou as duas.
 
 ## A conta quando o comprador desiste
 | Item | Sem patrimônio de afetação | Com patrimônio de afetação |
@@ -382,7 +382,7 @@ No loteamento, a multa e as despesas ficam limitadas a 10% do valor atualizado d
 ## Antes do distrato, tente estas três
 Alongar as parcelas, trocar por unidade menor ou suspender a cobrança por alguns meses costuma custar menos do que devolver dinheiro e revender. A construtora evita a saída de caixa e o comprador não perde a multa. Para os contratos novos, vale rever a minuta junto com a [mudança de imposto na venda de imóveis](/artigos/reforma-tributaria-aluguel-venda-imoveis/).
 """,
- pitch="Distrato é contrato, caixa e imposto. O trabalho calcula o que é devido, compara com a renegociação e ajusta a minuta para que o próximo caso já venha com a conta pronta.",
+ pitch="Calculamos quanto é devido, comparamos com o custo de renegociar e corrigimos a minuta, para você não ter de refazer essa conta no próximo distrato.",
  msg="Olá! Li o artigo sobre distrato de imóvel na planta e quero revisar os contratos da minha empresa.", chamada="Tem distratos em aberto ou contratos antigos em uso? Mande a quantidade de unidades e a data da minuta.",
  faq=[("A construtora pode ficar com 50% do valor pago?", "Só quando o empreendimento tem patrimônio de afetação, e a multa precisa estar no contrato. Fora disso, o teto é de 25%."),
   ("O financiamento foi negado. Há multa?", "Em regra, sim, porque o risco do crédito costuma ser do comprador. O contrato pode prever saída diferente, e a prova de promessa do vendedor muda o resultado."),

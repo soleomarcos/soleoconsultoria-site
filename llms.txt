@@ -17,7 +17,6 @@
 
 ## Contato
 - WhatsApp: (43) 99156-0185
-- WhatsApp (alternativo): (43) 99156-0185
 - E-mail: atendimento@soleoconsultoria.com.br
 - Responsável: Marcos Soléo, consultor empresarial
 - Identificação: Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO, CNPJ 68.804.940/0001-77
@@ -27,6 +26,24 @@
 - [Glossário da Reforma Tributária](https://www.soleoconsultoria.com.br/glossario-reforma-tributaria/): mais de 30 termos (CBS, IBS, split payment, CST, alíquota de referência, Simples híbrido).
 - [Brazil tax reform consulting for companies](https://www.soleoconsultoria.com.br/en/brazil-tax-reform-consulting/): service page in English.
 - [Consultoría sobre la Reforma Tributaria de Brasil](https://www.soleoconsultoria.com.br/es/consultoria-reforma-tributaria-brasil/): página de servicio en español.
+
+## Temas e problemas da empresa
+- [Problemas da empresa: 66 dúvidas respondidas](https://www.soleoconsultoria.com.br/problemas-da-empresa/): Sócio que quer sair, cliente que não paga, justa causa, dívida com banco, marca copiada: 66 problemas de empresa com resposta direta e passo a passo.
+- [Temas para empresários: 13 trilhas de leitura](https://www.soleoconsultoria.com.br/temas/): Treze trilhas de leitura para empresários: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão, na ordem certa.
+- [Reforma Tributária em 2027: por onde começar](https://www.soleoconsultoria.com.br/temas/reforma-tributaria-2027/): Guia de leitura sobre a Reforma Tributária em 2027: o que são CBS e IBS, datas, alíquotas, adiamento para março e o que fazer em cada mês.
+- [Crédito de CBS e IBS e nota fiscal: guia de leitura](https://www.soleoconsultoria.com.br/temas/credito-e-nota-fiscal/): Como funciona o crédito de CBS e IBS, quais despesas geram crédito, o que muda na nota fiscal, os códigos CST e cClassTrib e o split payment.
+- [Preço, margem e lucro: guia para empresas](https://www.soleoconsultoria.com.br/temas/preco-e-margem/): Como formar preço com CBS e IBS, calcular margem, dar desconto sem perder lucro e descobrir por que a empresa vende bem e o dinheiro não sobra.
+- [Contratos empresariais: guia de leitura](https://www.soleoconsultoria.com.br/temas/contratos/): Cobrança, multa, rescisão, reajuste, repasse de CBS e IBS e ponto comercial: o que ler para revisar os contratos da empresa.
+- [Simples Nacional ou lucro presumido: guia de leitura](https://www.soleoconsultoria.com.br/temas/simples-nacional-e-regimes/): Como escolher o regime tributário para 2027, o que muda no Simples com CBS e IBS, limite do MEI, exclusão do Simples e planejamento tributário.
+- [Caixa, crédito e dívidas da empresa: guia de leitura](https://www.soleoconsultoria.com.br/temas/caixa-credito-e-dividas/): Capital de giro, custo efetivo total, renegociação com banco, transação tributária, bloqueio de conta e recuperação: o que ler antes de decidir.
+- [Sócios, holding familiar e sucessão: guia de leitura](https://www.soleoconsultoria.com.br/temas/socios-e-sucessao/): Contrato social, saída de sócio, distribuição de lucros, holding familiar, ITBI, doação de quotas e o que acontece com a empresa na sucessão.
+- [Equipe e relações de trabalho: guia para empresas](https://www.soleoconsultoria.com.br/temas/equipe-e-trabalho/): Contratação de PJ, ponto, horas extras, justa causa, acordo de demissão, NR-1 e ação trabalhista: respostas diretas para quem emprega.
+- [Direito do consumidor para empresas: guia de leitura](https://www.soleoconsultoria.com.br/temas/clientes-e-responsabilidade/): Troca, devolução, arrependimento, acidente com veículo, avaliação falsa, seguro negado e limite de indenização: o que a empresa deve e não deve fazer.
+- [Marca, software e LGPD: guia de leitura para empresas](https://www.soleoconsultoria.com.br/temas/marca-software-e-dados/): Registro de marca no INPI, dono do software e do logotipo, segredo comercial, franquia, imagens com IA, vazamento de dados e LGPD na prática.
+- [Reforma Tributária nos imóveis: guia de leitura](https://www.soleoconsultoria.com.br/temas/imoveis/): CBS e IBS no aluguel, na venda e na construção, holding de imóveis, ITBI, ponto comercial e as decisões de imobiliárias e construtoras até março.
+- [Reforma Tributária para prestadores de serviços: guia](https://www.soleoconsultoria.com.br/temas/prestadores-de-servicos/): Serviços têm pouco crédito e muita folha. Veja reduções de 30% e 60%, a escolha do regime, o contrato e o preço para clientes empresas e pessoas físicas.
+- [Abrir, organizar e gerir a empresa: guia de leitura](https://www.soleoconsultoria.com.br/temas/abrir-e-organizar/): Tipo de empresa, MEI, alvará, certidões, contrato social, licitação e rotina: o que resolver primeiro para a empresa funcionar sem depender do dono.
+- [Mapa do site e busca](https://www.soleoconsultoria.com.br/mapa-do-site/): Encontre qualquer página do site da Soléo: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.
 
 ## Artigos
 - [Adiamento da reforma tributária: CBS e IBS em março de 2027](https://www.soleoconsultoria.com.br/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/): CBS, IBS e Imposto Seletivo passaram para 1º/3/2027. Veja o que está decidido, o que depende do STF, o que vale em janeiro e como preparar a empresa.

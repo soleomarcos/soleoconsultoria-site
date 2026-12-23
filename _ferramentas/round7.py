@@ -123,7 +123,7 @@ def page_area(a):
         + "".join(f"<div><b>{esc(e)}</b>{esc(d)}</div>" for e, d in a["entregas"]) + "</div></section>"
         + f'<section class="cta6"><h2>Quer saber por onde começar em {esc(a["curto"].lower())}?</h2><p>Conte o seu caso em uma triagem rápida pelo WhatsApp. '
         "Você recebe o caminho para a sua empresa e, se fizer sentido, uma proposta com escopo e prazo.</p>"
-        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_area">Falar com a Soléo no WhatsApp</a>'
+        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_area">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/monte-seu-pacote/">Ou monte o seu pacote →</a></section>'
         + r5.faq_html(faq)
         + "<h2>Para ler a seguir</h2><ul>" + "".join(f"<li>{lk(u, t)}</li>" for u, t in a["links"]) + "</ul>"
@@ -212,7 +212,7 @@ def page_hub():
         "<div><h3>Contábil</h3><p>Calcula o efeito de cada decisão no imposto, na margem e no caixa.</p></div>"
         "<div><h3>Administrativo</h3><p>Transforma a decisão em rotina: prazos, notas, cadastros e processos.</p></div></div>"
         f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem. Indicamos a área e o primeiro passo.</p>'
-        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_areas">Falar com a Soléo no WhatsApp</a>'
+        f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_areas">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico de 16 perguntas →</a></section>'
         "<h2>Como a prioridade foi calculada</h2>"
         "<p>Cada área recebeu cinco notas de 0 a 10: <b>demanda</b> (empresas atingidas e volume de buscas no Google), <b>urgência</b> (prazo ou norma nova até 2027), "

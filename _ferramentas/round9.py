@@ -46,7 +46,7 @@ CSS = """<style id="r9">
 
 SEC = f"""<section class="cmt9" id="comentarios" aria-labelledby="cmt9-t" data-r9><div class="in9">
 <h2 id="cmt9-t">Comentários e dúvidas</h2>
-<p class="sub9">Conte a sua dúvida ou como o tema afeta a sua empresa. Os comentários são publicados depois de uma revisão, e as dúvidas de interesse geral recebem resposta da Soléo aqui mesmo. Para analisar o caso da sua empresa, <a href="{WA}" target="_blank" rel="noopener">fale com a Soléo no WhatsApp</a>.</p>
+<p class="sub9">Conte a sua dúvida ou como o tema afeta a sua empresa. Os comentários são publicados depois de uma revisão, e as dúvidas de interesse geral recebem resposta da Soléo aqui mesmo. Para analisar o caso da sua empresa, <a href="{WA}" target="_blank" rel="noopener">fale conosco no WhatsApp</a>.</p>
 <ol id="cmt9-l" aria-live="polite"></ol><p class="vz9" id="cmt9-v" hidden>Ainda não há comentários nesta página. Envie a primeira dúvida pelo formulário abaixo.</p>
 <form id="cmt9-f" novalidate>
 <div class="g9"><label>Nome<input type="text" name="nome" required maxlength="80" autocomplete="name"></label>
@@ -70,8 +70,8 @@ F.addEventListener("submit",function(ev){ev.preventDefault();var d=new FormData(
 if(!F.checkValidity()){var bad=F.querySelector(":invalid");S.className="st9 er";S.textContent=M[bad.name]||"Confira os campos.";bad.focus();return}
 d.append("p",P);d.append("t",String(Date.now()-t0));b.disabled=!0;S.className="st9";S.textContent="Enviando…";
 fetch(A,{method:"POST",body:new URLSearchParams(d)}).then(function(r){return r.json()}).then(function(j){b.disabled=!1;
-if(j&&j.ok){F.reset();S.className="st9 ok";S.textContent="Comentário recebido. Ele aparece aqui depois da revisão."}else{S.className="st9 er";S.textContent=M[j&&j.erro]||"Não foi possível enviar agora. Tente de novo em alguns minutos ou fale com a Soléo no WhatsApp."}})
-.catch(function(){b.disabled=!1;S.className="st9 er";S.textContent="Não foi possível enviar agora. Tente de novo em alguns minutos ou fale com a Soléo no WhatsApp."})})})();</script>""" % API
+if(j&&j.ok){F.reset();S.className="st9 ok";S.textContent="Comentário recebido. Ele aparece aqui depois da revisão."}else{S.className="st9 er";S.textContent=M[j&&j.erro]||"Não foi possível enviar agora. Tente de novo em alguns minutos ou fale conosco no WhatsApp."}})
+.catch(function(){b.disabled=!1;S.className="st9 er";S.textContent="Não foi possível enviar agora. Tente de novo em alguns minutos ou fale conosco no WhatsApp."})})})();</script>""" % API
 
 
 def alvo(rel):

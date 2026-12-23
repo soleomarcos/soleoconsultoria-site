@@ -134,6 +134,22 @@ PRINCIPAL = {
  R+"consultoria-tributaria/": "simples-nacional-e-regimes", R+"responsabilidade-civil/": "clientes-e-responsabilidade", R+"contabilidade-consultiva-e-financas/": "preco-e-margem",
  R+"gestao-administrativa-e-processos/": "abrir-e-organizar", R+"negocios-imobiliarios/": "imoveis", R+"direito-rural-e-agronegocio/": "imoveis", R+"licitacoes-e-contratos-publicos/": "abrir-e-organizar", R+"lgpd-e-compliance/": "marca-software-e-dados", DIA: "abrir-e-organizar",
  S+"holdings/": "imoveis", A+"cursos-gratuitos-reforma-tributaria-gestao/": "abrir-e-organizar", SIM: "preco-e-margem",
+ # Negócios em Dados (estudos.py)
+ "/negocios-em-dados/": "abrir-e-organizar", "/decisoes-e-economia/": "caixa-credito-e-dividas",
+ A+"imposto-das-janelas-limites-tributarios-empresa/": "simples-nacional-e-regimes",
+ A+"preco-ou-volume-1-por-cento-lucro-operacional/": "preco-e-margem",
+ A+"tempo-para-cobrar-contrato-na-justica-por-estado/": "contratos",
+ A+"produtividade-agropecuaria-brasil-por-bioma/": "imoveis",
+ A+"pratica-de-gestao-produtividade-estudo-fabricas/": "abrir-e-organizar",
+ A+"sucessao-familiar-desempenho-da-empresa-estudo/": "socios-e-sucessao",
+ A+"custo-de-vazamento-de-dados-brasil-2026/": "marca-software-e-dados",
+ A+"vender-para-o-governo-faz-empresa-crescer-estudo/": "prestadores-de-servicos",
+ A+"primeira-marca-registrada-bass-valor-da-marca/": "marca-software-e-dados",
+ A+"controle-de-aluguel-sao-francisco-efeitos/": "imoveis",
+ A+"lei-de-falencias-justica-lenta-custo-do-credito/": "caixa-credito-e-dividas",
+ A+"assumir-o-erro-reduz-processos-estudo-michigan/": "clientes-e-responsabilidade",
+ A+"origem-da-sociedade-limitada-ltda-no-brasil/": "socios-e-sucessao",
+ A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA
 SETOR_TEMA = {"imoveis": "imoveis", "red30": "prestadores-de-servicos"}

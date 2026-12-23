@@ -1,0 +1,100 @@
+[
+ {
+  "data": "2027-01-05",
+  "area": "contabilidade-consultiva-e-financas",
+  "tema": "Quantos dias de caixa a empresa aguenta: o dado de 597 mil empresas",
+  "base": "JPMorgan Chase Institute; Coface Brasil",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-06",
+  "area": "consultoria-tributaria",
+  "tema": "Nota Fiscal Paulista: o que aconteceu com a receita declarada",
+  "base": "estudo de Joana Naritomi",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-07",
+  "area": "societario-e-governanca",
+  "tema": "A idade média de quem funda empresas que crescem",
+  "base": "Azoulay e coautores",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-08",
+  "area": "gestao-administrativa-e-processos",
+  "tema": "Quantas empresas chegam a cinco anos no Brasil",
+  "base": "Sebrae 2026",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-11",
+  "area": "responsabilidade-civil",
+  "tema": "Quanto uma estrela na avaliação vale em faturamento",
+  "base": "Michael Luca, Harvard",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-12",
+  "area": "contratos-empresariais",
+  "tema": "Split payment na Europa: o efeito no caixa das empresas",
+  "base": "Comissão Europeia",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-13",
+  "area": "negocios-imobiliarios",
+  "tema": "As 25 cidades que somam um terço do PIB (convite para a aula do dia)",
+  "base": "IBGE",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-14",
+  "area": "trabalhista-preventivo",
+  "tema": "Satisfação e vendas: o estudo com a central de atendimento da BT",
+  "base": "Bellet, De Neve e Ward",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-15",
+  "area": "holding-e-sucessao",
+  "tema": "As empresas mais antigas do mundo e como passaram de geração",
+  "base": "dados do Japão",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-18",
+  "area": "direito-rural-e-agronegocio",
+  "tema": "A produtividade agrícola mundial perdeu velocidade",
+  "base": "USDA",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-19",
+  "area": "licitacoes-e-contratos-publicos",
+  "tema": "Desperdício em compras públicas: o estudo italiano",
+  "base": "Bandiera, Prat e Valletti",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-20",
+  "area": "marcas-e-propriedade-intelectual",
+  "tema": "Muitas opções vendem menos? O que as pesquisas dizem hoje",
+  "base": "Iyengar e Lepper; metanálise",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-21",
+  "area": "lgpd-e-compliance",
+  "tema": "Uma frase na carta de cobrança: o teste do fisco britânico",
+  "base": "Hallsworth e coautores",
+  "situacao": "pautado"
+ },
+ {
+  "data": "2027-01-22",
+  "area": "reestruturacao-e-credito",
+  "tema": "Empresas brasileiras no Paraguai: o que os números mostram",
+  "base": "Ministério da Indústria do Paraguai",
+  "situacao": "pautado"
+ }
+]

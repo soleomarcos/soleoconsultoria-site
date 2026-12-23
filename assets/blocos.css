@@ -114,7 +114,7 @@ html .pains .pain:focus-visible{outline:3px solid #1d5fd1;outline-offset:4px;bor
 @media(prefers-reduced-motion:reduce){html .pains .in{transition:none}}
 
 /* 4c. botões: cor, contorno e sombra em repouso */
-html .btn,html .btn8,html .bt11,html .btn-gold,html .btn2,html .ixb,html .bt12 button,html .ctas a,html .ctam a,html .nlb11,html .ch button,html .topic,html .go,html .nm li,html .fab,html main form button,html .tags11>a:not(.td11),html .in10>a,html .years>button,html .ch11>button,html .ixn>a,html .ixnl>button,html .ixs>a,html .baixar>a,html .nl-last,html .toc>a,html .actions>button{box-shadow:var(--bb)}
+html .btn,html .btn8,html .bt11,html .btn-gold,html .btn2,html .ixb,html .bt12 button,html .ctas a,html .ctam a,html .nlb11,html .ch button,html .topic,html .go,html .nm li,html .fab,html main form button,html ul.ixag,html .fc>button,html .tags11>a:not(.td11),html .in10>a,html .years>button,html .ch11>button,html .ixn>a,html .ixnl>button,html .ixs>a,html .baixar>a,html .nl-last,html .toc>a,html .actions>button{box-shadow:var(--bb)}
 html .btn:hover,html .btn8:hover,html .bt11:hover,html .btn-gold:hover,html .btn2:hover,html .ixb:hover,html .bt12 button:hover,html .ctas a:hover,html .ctam a:hover,html .nlb11:hover,html .ch button:hover,html .topic:hover{box-shadow:var(--bs2)}
 html .btn:active,html .btn8:active,html .bt11:active,html .ixb:active{box-shadow:0 1px 2px rgba(11,29,64,.3)}
 

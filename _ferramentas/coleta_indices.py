@@ -145,10 +145,24 @@ def conab(produto, classe, uf, fator):
 
 
 def ipea(cod, dias=400):
-    d = js(f"https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='{cod}')", espera=90)["value"]
+    d = js(f"https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='{cod}')", espera=40, tentativas=2)["value"]
     lim = (HOJE - dt.timedelta(days=dias)).isoformat()
     s = [(x["VALDATA"][:10], round(x["VALVALOR"], 2)) for x in d if x["VALVALOR"] is not None and x["VALDATA"][:10] >= lim]
     return item(sorted(s), "pct", "no dia")
+
+
+def brent():
+    """Brent da EIA: pelo Ipeadata e, se ele não responder (o servidor do GitHub fica sem resposta), pelo FRED."""
+    try:
+        return ipea("EIA366_PBRENT366")
+    except Exception as e:
+        print("Ipeadata sem resposta, usando o FRED:", type(e).__name__)
+    ini = HOJE - dt.timedelta(days=400)
+    t = baixa(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd={ini}").decode()
+    s = [(a, float(v)) for a, v in list(csv.reader(io.StringIO(t)))[1:] if v not in ("", ".")]
+    if not s:
+        raise ValueError("FRED sem dados do Brent")
+    return item(s, "pct", "no dia")
 
 
 COLETA = {
@@ -170,7 +184,7 @@ COLETA = {
     "etanol": lambda: anp("ETANOL HIDRATADO"),
     "diesel": lambda: anp("OLEO DIESEL S10"),
     "gas": lambda: anp("GLP"),
-    "petroleo": lambda: ipea("EIA366_PBRENT366"),
+    "petroleo": brent,
 }
 
 
@@ -245,6 +259,8 @@ def main():
             if e:
                 falhas[k] = e
                 v = velho["indices"].get(k)
+            elif v and v["data"] < velho["indices"].get(k, v)["data"]:  # fonte de reserva mais atrasada: fica o número mais novo
+                v = velho["indices"][k]
             if v:
                 novo[k] = {**v, "fonte": INFO[k][6][0]}
     try:

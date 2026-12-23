@@ -25,7 +25,7 @@ INFO = {
               "É a cotação oficial usada em contratos e na contabilidade. Afeta insumo importado, frete e o preço de quem exporta."),
     "euro": ("Euro, venda (PTAX)", "Euro", "R$ ", "", 4, "d", COTA,
              "Afeta máquinas, peças e serviços contratados na Europa."),
-    "petroleo": ("Petróleo Brent, barril", "Petróleo", "US$ ", "", 2, "d", ("Ipeadata, com dados da EIA", "http://www.ipeadata.gov.br/"),
+    "petroleo": ("Petróleo Brent, barril", "Petróleo", "US$ ", "", 2, "d", ("EIA, agência de energia dos EUA", "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"),
                  "É a referência internacional do combustível. A alta chega depois ao diesel, ao frete e à embalagem."),
     "gasolina": ("Gasolina comum, litro", "Gasolina", "R$ ", "", 2, "s", ANP, "Preço médio nos postos do Brasil. Entra no custo da equipe externa e das entregas."),
     "etanol": ("Etanol, litro", "Etanol", "R$ ", "", 2, "s", ANP, "Preço médio nos postos do Brasil. Compare com a gasolina antes de abastecer a frota flex."),

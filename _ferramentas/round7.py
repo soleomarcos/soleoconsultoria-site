@@ -263,10 +263,10 @@ def patch_nav():
 
 
 def bloco_areas(cls):
-    li = "".join(f'<li><a href="/{HUB}/{a["slug"]}/">{esc(a["nome"])}</a></li>' for a in ORD)
+    li = "".join(f'<li><a href="/{HUB}/{a["slug"]}/">{esc(a["nome"]).replace("NR-1", '<span style="white-space:nowrap">NR-1</span>')}</a></li>' for a in ORD)
     return (
         f'<section class="{cls}" data-r7><div class="wrap"><h2>Áreas de atuação</h2>'
-        "<p>Além da Reforma Tributária: consultoria jurídica, contábil e administrativa em catorze áreas do direito empresarial.</p>"
+        "<p>Atendemos catorze áreas do direito empresarial. A página de cada uma traz os problemas mais comuns e o que fazer primeiro.</p>"
         f'<ol>{li}</ol><p><a class="more" href="/{HUB}/">Ver todas as áreas e por onde começar →</a></p></div></section>\n      '
     )
 
@@ -282,10 +282,8 @@ def patch_home():
         ".r7home .more{font-weight:700}</style>"
     )
     h = h.replace("</head>", css + "</head>", 1)
-    i = h.find('<section class="r6home"')
-    if i < 0:
-        m = re.search(r'<section[^>]*id="guias"', h)
-        i = m.start() if m else h.find("<footer>")
+    # logo depois dos formatos de atendimento, antes das vantagens
+    i = h.index('<section class="alt" id="vantagens"')
     h = h[:i] + bloco_areas("r7home") + h[i:]
     p.write_text(h, encoding="utf-8")
     print("home: bloco áreas")

@@ -2,7 +2,14 @@
 (function () {
   "use strict";
   var d = document, w = window, $ = function (s, c) { return (c || d).querySelector(s); }, $$ = function (s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); };
-  var DIA = 864e5, P = location.pathname, pt = !/^\/(en|es|pt-pt)\//.test(P);
+  var DIA = 864e5, P = location.pathname, lg = (/^\/(en|es|pt-pt)\//.exec(P) || [0, "pt"])[1];
+  /* textos do convite do boletim, por idioma */
+  var N = {
+    pt: { x: "Fechar convite", h: "O que mudou hoje para a sua empresa", p: "De segunda a sábado, às 7h: imposto, trabalho e contratos, com o que fazer em cada caso. No sábado, o resumo da semana. É gratuito.", e: "E-mail", n: "Nome (opcional)", c: "Quero receber o boletim e li a", pp: "Política de Privacidade", b: "Receber o boletim", nao: "Agora não", ee: "Confira o e-mail.", ec: "Marque a autorização para receber o boletim.", en: "Enviando…", ok: "Quase lá. Enviamos um e-mail para você confirmar a inscrição. Se não chegar em alguns minutos, veja a caixa de spam.", f: "Fechar", er: "Não foi possível enviar agora. Tente de novo em alguns minutos." },
+    "pt-pt": { x: "Fechar convite", h: "O que mudou hoje para as empresas no Brasil", p: "De segunda a sábado, às 7h de Brasília: impostos, trabalho e contratos, com o que fazer em cada caso. Ao sábado, o resumo da semana. É gratuito.", e: "E-mail", n: "Nome (opcional)", c: "Quero receber o boletim e li a", pp: "Política de Privacidade", b: "Receber o boletim", nao: "Agora não", ee: "Verifique o e-mail.", ec: "Assinale a autorização para receber o boletim.", en: "A enviar…", ok: "Quase pronto. Enviámos um e-mail para confirmar a inscrição. Se não chegar dentro de alguns minutos, veja a pasta de spam.", f: "Fechar", er: "Não foi possível enviar agora. Tente novamente dentro de alguns minutos." },
+    en: { x: "Close invitation", h: "What changed today for companies in Brazil", p: "Monday to Saturday, 7 am Brasília time: taxes, labor and contracts, with what to do in each case. It is free and written in Portuguese, a good fit for your team in Brazil.", e: "Email", n: "Name (optional)", c: "I want to receive the bulletin and have read the", pp: "Privacy Policy (in Portuguese)", b: "Get the bulletin", nao: "Not now", ee: "Please check the email address.", ec: "Please tick the box to receive the bulletin.", en: "Sending…", ok: "Almost done. We sent an email in Portuguese with a button to confirm your subscription. If it does not arrive in a few minutes, check your spam folder.", f: "Close", er: "We could not send it now. Please try again in a few minutes.", fl: "Prefer English? Tell us what you need" },
+    es: { x: "Cerrar invitación", h: "Qué cambió hoy para las empresas en Brasil", p: "De lunes a sábado, a las 7 h de Brasilia: impuestos, trabajo y contratos, con qué hacer en cada caso. Es gratuito y está escrito en portugués, útil para su equipo en Brasil.", e: "Correo electrónico", n: "Nombre (opcional)", c: "Quiero recibir el boletín y leí la", pp: "Política de Privacidad (en portugués)", b: "Recibir el boletín", nao: "Ahora no", ee: "Revise el correo electrónico.", ec: "Marque la autorización para recibir el boletín.", en: "Enviando…", ok: "Casi listo. Le enviamos un correo en portugués con un botón para confirmar la suscripción. Si no llega en unos minutos, revise el correo no deseado.", f: "Cerrar", er: "No fue posible enviar ahora. Intente de nuevo en unos minutos.", fl: "¿Prefiere español? Cuéntenos qué necesita" }
+  }[lg];
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function ev(n, p) { if (w.gtag) w.gtag("event", n, p || {}); }
@@ -105,28 +112,27 @@
   /* ---- convite do boletim ----
      Abre sozinho só em página de conteúdo, depois de 40 s na página e metade da leitura
      (ou 20 s e um terço, da terceira página em diante). Fechou: 30 dias sem repetir. Inscreveu: nunca mais. */
-  if (!pt) return;
   var URLN = "https://script.google.com/macros/s/AKfycbzDZl4RAbxwoZYTDowiIbuvhYfi_hbofojuKNJVtQ1KF8DND2FNuq3EN9UuxnH04R5c/exec", cx = null, antes = null;
   function cria() {
     cx = d.createElement("div"); cx.className = "nl11"; cx.setAttribute("role", "dialog"); cx.setAttribute("aria-labelledby", "nl11-t");
-    cx.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="nl11-t">O que mudou hoje para a sua empresa</h2><p>De segunda a sábado, às 7h: imposto, trabalho e contratos, com o que fazer em cada caso. No sábado, o resumo da semana. É gratuito.</p>' +
-      '<form novalidate><label>E-mail<input type="email" name="email" required autocomplete="email"></label><label>Nome (opcional)<input type="text" name="nome" autocomplete="name"></label><input class="hp11" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="origem" value="popup">' +
-      '<label class="ck11"><input type="checkbox" name="aceite" value="sim" required><span>Quero receber o boletim e li a <a href="/politica-de-privacidade/">Política de Privacidade</a>.</span></label><button type="submit" class="ev11">Receber o boletim</button><p class="ms11" role="status"></p></form><button type="button" class="nao11">Agora não</button>';
+    cx.innerHTML = '<button type="button" class="x11" aria-label="' + N.x + '">×</button><h2 id="nl11-t">' + N.h + '</h2><p>' + N.p + '</p>' +
+      '<form novalidate><label>' + N.e + '<input type="email" name="email" required autocomplete="email"></label><label>' + N.n + '<input type="text" name="nome" autocomplete="name"></label><input class="hp11" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="origem" value="popup' + (lg === "pt" ? "" : "-" + lg) + '">' +
+      '<label class="ck11"><input type="checkbox" name="aceite" value="sim" required><span>' + N.c + ' <a href="/politica-de-privacidade/">' + N.pp + '</a>.</span></label><button type="submit" class="ev11">' + N.b + '</button><p class="ms11" role="status"></p></form>' + (N.fl ? '<button type="button" class="nao11 fl11" data-in12>' + N.fl + "</button>" : "") + '<button type="button" class="nao11 nn11">' + N.nao + '</button>';
     d.body.appendChild(cx);
     var f = $("form", cx), m = $(".ms11", cx);
-    $(".x11", cx).addEventListener("click", fecha); $(".nao11", cx).addEventListener("click", fecha);
+    $(".x11", cx).addEventListener("click", fecha); $$(".nao11", cx).forEach(function (b) { b.addEventListener("click", function () { fecha(); if (b.hasAttribute("data-in12") && !w.soleo12) location.hash = "contact"; }); });
     f.addEventListener("submit", function (e) {
       e.preventDefault();
       if (f.website.value) return;
       m.className = "ms11 er";
-      if (!f.email.validity.valid || !f.email.value) { m.textContent = "Confira o e-mail."; f.email.focus(); return; }
-      if (!f.aceite.checked) { m.textContent = "Marque a autorização para receber o boletim."; f.aceite.focus(); return; }
-      var b = $(".ev11", cx); b.disabled = true; b.textContent = "Enviando…"; m.textContent = "";
+      if (!f.email.validity.valid || !f.email.value) { m.textContent = N.ee; f.email.focus(); return; }
+      if (!f.aceite.checked) { m.textContent = N.ec; f.aceite.focus(); return; }
+      var b = $(".ev11", cx); b.disabled = true; b.textContent = N.en; m.textContent = "";
       fetch(URLN, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
         set("s11_nl", "ok"); ev("generate_lead", { method: "newsletter", origem: "popup" });
-        f.innerHTML = '<p class="ms11 ok" role="status" tabindex="-1">Quase lá. Enviamos um e-mail para você confirmar a inscrição. Se não chegar em alguns minutos, veja a caixa de spam.</p>';
-        $(".nao11", cx).textContent = "Fechar"; $(".ms11", cx).focus();
-      }).catch(function () { b.disabled = false; b.textContent = "Receber o boletim"; m.className = "ms11 er"; m.textContent = "Não foi possível enviar agora. Tente de novo em alguns minutos."; });
+        f.innerHTML = '<p class="ms11 ok" role="status" tabindex="-1">' + N.ok + '</p>';
+        $(".nn11", cx).textContent = N.f; $(".ms11", cx).focus();
+      }).catch(function () { b.disabled = false; b.textContent = N.b; m.className = "ms11 er"; m.textContent = N.er; });
     });
   }
   function abre(manual) {
@@ -146,6 +152,6 @@
     if (d.hidden) return;
     seg++;
     var h = d.documentElement; prof = Math.max(prof, (h.scrollTop + innerHeight * .5) / h.scrollHeight);
-    if (((seg >= 40 && prof > .45) || (n >= 3 && seg >= 20 && prof > .3)) && !digitando() && !$(".hd8.open") && !$(".tray.show")) { clearInterval(rel); if (!cx || !cx.classList.contains("v")) abre(false); }
+    if (((seg >= 40 && prof > .45) || (n >= 3 && seg >= 20 && prof > .3)) && !digitando() && !$(".hd8.open") && !$(".tray.show") && !$("dialog[open]")) { clearInterval(rel); if (!cx || !cx.classList.contains("v")) abre(false); }
   }, 1000);
 })();

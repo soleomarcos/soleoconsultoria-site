@@ -98,3 +98,5 @@ main a,main .tg,main a b,main .legal,.ft8 .legal,main li>a{hyphens:manual;-webki
 main .grp a,main .grp a *,main .ag>a,main a.card,main a.card *,main .btn,main .btn8{text-align:left}
 main .btn,main .btn8{text-align:center}
 main .stage li,main .dado{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+/* selo do topo sem achatar */
+.seal8{height:auto!important}

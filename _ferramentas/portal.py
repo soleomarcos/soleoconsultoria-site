@@ -94,7 +94,7 @@ def menu(A):
         ["Pessoas e empresas", 0, f("pessoas")],
         ["Oportunidades", 0, ok([("Bolsa e leilões públicos", "/oportunidades/")])],
         ["Setores", 0, [["Todos os 100 setores", "/reforma-tributaria-por-setor/"]] + [[n["nome"], f"/reforma-tributaria-por-setor/{n['slug']}/"] for n in RANK[:10]]],
-        ["Ferramentas", 0, ok([("Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("Diagnóstico empresarial", "/diagnostico-empresarial/"), ("Monte seu pacote", "/monte-seu-pacote/"), ("Glossário", "/glossario-reforma-tributaria/"), ("Mapa do site", "/mapa-do-site/")])],
+        ["Ferramentas", 0, ok([("Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("Diagnóstico empresarial", "/diagnostico-empresarial/"), ("Custo de um funcionário", "/calculadora-custo-funcionario/"), ("Calendário empresarial 2027", "/calendario-empresarial-2027/"), ("Monte seu pacote", "/monte-seu-pacote/"), ("Glossário", "/glossario-reforma-tributaria/"), ("Mapa do site", "/mapa-do-site/")])],
         ["A consultoria", 2, ok([("Serviços", "/servicos/"), ("Áreas de atuação", "/areas-de-atuacao/"), ("Aulas", "/aulas/"), ("Parceiros", "/parceiros/"), ("Sobre", "/sobre/")])],
     ]
     return g
@@ -137,8 +137,10 @@ main.m8 .cp14 h2,main.m8 .nt14 h2,main.m8 .sc14 h2{margin:0}
 .nt14 ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:12px}.nt14 li{border-left:1px solid #cbd5e1;padding-left:16px}.nt14 li a{color:#0b1d40;text-decoration:none;display:block;text-align:left}.nt14 li span{display:block;font-size:13.5px;color:#86662c;font-weight:600;margin-bottom:5px}
 .sc14{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 44px;padding-bottom:44px}.pr14{display:block;color:#0b1d40;text-decoration:none;margin-top:14px;text-align:left}.pr14 img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:12px}.pr14 b{display:block;font:400 23px/1.25 "Playfair Display",Georgia,serif;padding-bottom:12px;border-bottom:1px solid #cbd5e1}
 .sc14 section{min-width:0}main.m8 .td14{border-top:3px solid #0b1d40;padding-top:12px;margin:0 0 16px}
+.cp14,.sc14{align-items:stretch}.cp14{gap:20px;padding-bottom:20px}.sc14{gap:20px;padding-bottom:20px}.mc14,.ul14,.nt14,.sc14>section{background:#fff;border:1px solid #cbd5e1;border-radius:8px;box-shadow:0 1px 2px rgba(11,29,64,.06);padding:20px;box-sizing:border-box}
+.nt14{margin:0 0 20px}.ul14 h2,.sc14 h2,.hd14{border-top:0;padding-top:0}.ul14 h2,.sc14 h2{border-bottom:2px solid #0b1d40;padding-bottom:10px}.hd14{border-bottom:2px solid #0b1d40;padding-bottom:6px}.nt14 ul{margin-top:18px}.nt14 li:first-child{border-left:0;padding-left:0}.ul14 li,.sc14 li{border-color:#e5e7eb}.ul14 li:last-child,.sc14 li:last-child{border-bottom:0}.ul14 li:last-child a,.sc14 li:last-child a{padding-bottom:0}.pr14 b{border-color:#e5e7eb}main.m8 .td14{border-top:0;border-bottom:2px solid #0b1d40;padding:16px 0 10px}
 @media(max-width:900px){.cp14{grid-template-columns:minmax(0,1fr);gap:30px}.mc14 h2{font-size:29px!important}.nt14 ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.nt14 ul,.sc14{grid-template-columns:minmax(0,1fr)}.nt14 ul{gap:16px}.pr14 b{font-size:21px}}
+@media(max-width:620px){.nt14 ul,.sc14{grid-template-columns:minmax(0,1fr)}.nt14 ul{gap:16px}.nt14 li{border-left:0;padding-left:0;border-top:1px solid #e5e7eb;padding-top:14px}.nt14 li:first-child{border-top:0;padding-top:0}.mc14,.ul14,.nt14,.sc14>section{padding:16px}.pr14 b{font-size:21px}}
 """
 
 

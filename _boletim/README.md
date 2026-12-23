@@ -33,6 +33,31 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
 }
 ```
 
+## Segunda a sexta: noticiário econômico (desde 28/12/2026)
+
+`"tipo": "noticiario"`, com o esquema acima e estes campos:
+
+```json
+{
+  "tipo": "noticiario",
+  "numeros": [{"nome": "Dólar", "valor": "R$ 5,65", "variacao": "-0,10% no dia", "data": "23/12/2026", "fonte_nome": "…"}],
+  "artigo": {"titulo": "Análise do dia", "lead": "O dia em 3 frases (abre a página, o e-mail e o WhatsApp)", "secoes": [{"h2": "…", "html": "…"}]},
+  "noticias": [{"editoria": "brasil|mundo|mercados|energia|campo|imoveis|empresas|tribunais", "tribunal": "só em tribunais: STF, STJ…",
+                "data": "AAAA-MM-DD", "titulo": "…", "resumo": "…", "impacto": "efeito para a empresa", "fonte": "https://…", "fonte_nome": "…"}],
+  "opinioes": [{"nome": "…", "cargo": "economista do Banco X", "texto": "paráfrase", "fonte": "https://…", "fonte_nome": "…"}],
+  "historia": {"rotulo": "História dos negócios | Hoje na história dos negócios", "titulo": "…", "html": "<p>…</p>", "fontes": [{"nome": "…", "url": "https://…"}]},
+  "agenda": [{"quando": "28/12, segunda", "o_que": "…"}],
+  "artigos_do_dia": [{"titulo": "…", "url": "/artigos/…/"}]
+}
+```
+
+- `noticias`: de 6 a 10, em pelo menos 4 editorias, com brasil, mundo e tribunais. A primeira é a manchete.
+- `numeros`: `python3 _ferramentas/noticias.py . --numeros`. A edição guarda a cópia dos valores do dia.
+- `opinioes` e `historia` são obrigatórios (não repetir o que está em `_dados/historias.json` nem em `_dados/programacao_estudos.json`); `agenda` e `artigos_do_dia` são opcionais. O sábado também aceita `numeros` e `historia`.
+- O `--qa` barra o que fugir disso, inclusive notícia com mais de 4 dias.
+
+Horários: site até as 8h; e-mail a partir das 10h (`JANELA_INICIO` no Apps Script, igual a `HORA` no boletim.py).
+
 ## Sábado: resumo da semana
 
 De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com `"tipo": "semana"` e o mesmo esquema. Domingo não tem edição. O `--qa` barra o que fugir disso.

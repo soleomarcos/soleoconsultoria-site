@@ -151,12 +151,12 @@ def decisoes():
     blocos = ""
     grupos = {g: [] for g, _ in EFEITOS}
     for d, n in un:
-        t = (n["tema"] + " " + n["titulo"] + " " + n["tribunal"]).lower()
+        t = (n.get("tema", "") + " " + n["titulo"] + " " + n.get("tribunal", "")).lower()
         grupos[next(g for g, r in EFEITOS if re.search(r, t))].append((d, n))
     for g, xs in grupos.items():
         if xs:
             blocos += f"<h2>{g}</h2>" + "".join(
-                f'<article class="dec"><p class="mt"><b>{esc(n["tribunal"])}</b> {br(n.get("data") or d["data"])}</p><h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>'
+                f'<article class="dec"><p class="mt"><b>{esc(n.get("tribunal") or "Tribunais")}</b> {br(n.get("data") or d["data"])}</p><h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>'
                 f'<p class="ef"><b>O que muda para a empresa</b> {esc(n["impacto"])}</p><p class="fn"><a href="{n["fonte"]}" target="_blank" rel="noopener">{esc(n["fonte_nome"])}</a> · <a href="{SITE}/boletim/{d["slug"]}/">edição de {br(d["data"])}</a></p></article>' for d, n in xs)
     msg = "Olá! Vi uma decisão no site e quero saber se ela afeta a minha empresa."
     body = (f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › Decisões e economia</nav><h1>Decisões da Justiça que afetam o custo da sua empresa</h1>'

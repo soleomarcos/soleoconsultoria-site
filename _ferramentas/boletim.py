@@ -65,6 +65,21 @@ TRIB_CLS = {
     "CADE": "adm",
 }
 
+# Formato de noticiário (segunda a sexta, desde INICIO_NOTICIARIO). Ordem de exibição das editorias.
+INICIO_NOTICIARIO = "2026-12-28"
+EDITORIAS = {
+    "brasil": "Brasil",
+    "mundo": "Mundo",
+    "mercados": "Mercados",
+    "energia": "Energia e combustíveis",
+    "campo": "Campo",
+    "imoveis": "Imóveis",
+    "empresas": "Empresas",
+    "tribunais": "Tribunais",
+}
+EDIT_CLS = {"brasil": "stf", "mundo": "stj", "mercados": "stf", "energia": "adm", "campo": "trab", "imoveis": "adm", "empresas": "stj", "tribunais": "stf"}
+HORA = "10h"  # envio do e-mail e do WhatsApp; o site é atualizado às 8h. Mudou aqui, mude JANELA_INICIO no Apps Script
+
 esc = lambda s: html.escape(str(s), quote=True)
 
 
@@ -209,6 +224,16 @@ CSS = """<style id="nl-css">
 .nw h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:21px;line-height:1.3;margin:8px 0 6px}
 .nw p{margin:0 0 8px}.nw .imp{font-size:16px;background:var(--gold-soft);border-radius:4px;padding:10px 12px}
 .nw .src a{font-size:14px;font-weight:600;display:inline-block;padding:8px 0}
+.nm{list-style:none;margin:14px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+main .nm li{background:#fff;border:1px solid var(--line);border-top:3px solid #c89f54;border-radius:6px;padding:12px 14px;margin:0;display:flex;flex-direction:column;gap:2px;text-align:left}
+.nm span{font-size:14px;color:var(--muted)}.nm b{font-size:20px;line-height:1.25;color:var(--navy);font-variant-numeric:tabular-nums}.nm small{font-size:13px;color:var(--muted)}
+.op{border-left:4px solid #132a55;background:#e6ecf7;border-radius:0 6px 6px 0;padding:14px 18px;margin:12px 0}.op p{margin:0 0 6px}.op .q{font-size:15px;margin:0;text-align:left}
+.an{border-top:2px solid var(--line);margin-top:34px;padding-top:22px}.an h2{margin-top:0}
+.hs{background:#fbf7ec;border:1px solid #ead7a6;border-radius:6px;padding:22px 24px;margin:34px 0}.hs h2{margin-top:0}
+.ed-hoje{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:22px 0 0;padding:0}
+.ed-hoje a{display:block;height:100%;box-sizing:border-box;background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;color:var(--ink)}.ed-hoje a:hover{border-color:#86662c}
+.ed-hoje b{display:block;font:400 20px/1.3 "Playfair Display",Georgia,serif;color:var(--navy);margin:10px 0 0;text-align:left}
+@media(max-width:900px){.ed-hoje{grid-template-columns:1fr;gap:12px}}
 .nl-inline{background:linear-gradient(160deg,#0b1d40,#132a55);color:#fff;border-radius:6px;padding:26px;margin:38px 0}
 .nl-inline h2{color:#fff;margin:0 0 6px;font-size:24px}.nl-inline p{color:#cbd5e1;margin:0 0 16px}
 .nl-inline .nl-form label{color:#fff}.nl-inline .nl-form .ck{color:#cbd5e1}.nl-inline .nl-form .ck a{color:#d8b371}
@@ -331,7 +356,26 @@ def semanal(e):
     return e.get("tipo") == "semana"
 
 
+def noticiario(e):
+    """Edição de segunda a sexta no formato de noticiário econômico ("tipo": "noticiario")."""
+    return e.get("tipo") == "noticiario"
+
+
+def selo(n):
+    """(texto, classe) da etiqueta: o tribunal, quando houver, ou a editoria."""
+    if n.get("tribunal"):
+        return n["tribunal"], trib_cls(n["tribunal"])
+    return EDITORIAS[n["editoria"]], EDIT_CLS[n["editoria"]]
+
+
 def rotulos(e):
+    if noticiario(e):
+        return {
+            "kicker": "As principais do dia",
+            "botao": "Ler a edição completa",
+            "radar": "Notícias do dia",
+            "radar_intro": "Economia, mercados, campo e tribunais, com o efeito de cada notícia para a empresa e o link da fonte.",
+        }
     if semanal(e):
         return {
             "kicker": "Resumo da semana",
@@ -369,11 +413,17 @@ def semana_html(e):
     return f'<h2 id="semana">As edições da semana</h2><ul class="nl-arch">{lis}</ul>'
 
 
+def hora_pub(e):
+    return "T08:00:00-03:00" if e["data"] >= INICIO_NOTICIARIO or semanal(e) else "T07:00:00-03:00"
+
+
 def words(e):
     t = " ".join(
         [e["artigo"]["lead"]]
         + [s["html"] for s in e["artigo"]["secoes"]]
         + [n["resumo"] + " " + n.get("impacto", "") for n in e["noticias"]]
+        + [o["texto"] for o in e.get("opinioes", [])]
+        + [e.get("historia", {}).get("html", "")]
     )
     return len(strip_tags(t).split())
 
@@ -392,6 +442,9 @@ def qa(e):
         n["titulo"] + " " + n["resumo"] + " " + n.get("impacto", "")
         for n in e["noticias"]
     ]
+    blobs += [o["texto"] for o in e.get("opinioes", [])]
+    blobs += [e["historia"]["titulo"] + " " + e["historia"]["html"]] if e.get("historia") else []
+    blobs += [a["o_que"] for a in e.get("agenda", [])]
     hits = sorted(
         {m.group(0).lower() for b in blobs for m in PROIBIDOS.finditer(strip_tags(b))}
     )
@@ -403,6 +456,12 @@ def qa(e):
         erros.append('sábado é sempre "tipo": "semana", e só sábado')
     if semanal(e) and not e["_semana"]:
         erros.append("resumo sem nenhuma edição na semana")
+    if dia < 5 and e["data"] >= INICIO_NOTICIARIO and not noticiario(e):
+        erros.append('de segunda a sexta é sempre "tipo": "noticiario"')
+    if noticiario(e):
+        erros += qa_noticiario(e)
+    if any(re.search(r"curiosidade", strip_tags(b), re.I) for b in blobs):
+        erros.append('não usar a palavra "curiosidade"')
     if hits:
         erros.append("termos proibidos: " + ", ".join(hits))
     if not e["noticias"]:
@@ -413,22 +472,96 @@ def qa(e):
     return erros
 
 
+def qa_noticiario(e):
+    erros, eds = [], {n.get("editoria") for n in e["noticias"]}
+    if eds - set(EDITORIAS):
+        erros.append("editoria desconhecida: " + ", ".join(map(str, eds - set(EDITORIAS))))
+    if not 6 <= len(e["noticias"]) <= 10:
+        erros.append(f"{len(e['noticias'])} notícias (de 6 a 10)")
+    for k in ("brasil", "mundo", "tribunais"):
+        if k not in eds:
+            erros.append(f"falta notícia da editoria {k}")
+    if len(eds) < 4:
+        erros.append("menos de 4 editorias")
+    for n in e["noticias"]:
+        if not n.get("impacto"):
+            erros.append("notícia sem efeito para a empresa: " + n["titulo"][:50])
+        if (dt(e["data"]) - dt(n["data"])).days not in range(0, 5):
+            erros.append(f"notícia com data fora dos últimos 4 dias ({n['data']}): " + n["titulo"][:50])
+    if not e.get("opinioes"):
+        erros.append("falta a opinião de economista")
+    for o in e.get("opinioes", []):
+        if not (o.get("nome") and o.get("cargo") and o.get("fonte", "").startswith("https://")):
+            erros.append("opinião sem nome, cargo ou fonte https")
+    h = e.get("historia") or {}
+    if not (h.get("titulo") and h.get("html") and h.get("fontes")):
+        erros.append("falta o texto de história com fonte")
+    if not e["artigo"].get("titulo"):
+        erros.append('falta "titulo" em artigo (análise do dia)')
+    return erros
+
+
+def por_editoria(e):
+    """Índices das notícias na ordem de exibição. A primeira do JSON é a manchete e abre a lista."""
+    ordem = list(EDITORIAS)
+    resto = sorted(range(1, len(e["noticias"])), key=lambda i: ordem.index(e["noticias"][i]["editoria"]))
+    return [0] + resto
+
+
+def numeros_html(e):
+    if not e.get("numeros"):
+        return ""
+    li = "".join(
+        f'<li><span>{esc(x["nome"])}</span><b>{esc(x["valor"])}</b><small>{esc(x.get("variacao", ""))}</small><small>{esc(x["data"])}</small></li>'
+        for x in e["numeros"]
+    )
+    fontes = " · ".join(dict.fromkeys(x["fonte_nome"] for x in e["numeros"] if x.get("fonte_nome")))
+    return f'<h2 id="numeros">Os números do dia</h2><ul class="nm">{li}</ul>' + (f'<p class="note">Fontes: {esc(fontes)}.</p>' if fontes else "")
+
+
+def opinioes_html(e):
+    if not e.get("opinioes"):
+        return ""
+    return '<h2 id="opinioes">O que dizem os economistas</h2>' + "".join(
+        f'<div class="op"><p>{esc(o["texto"])}</p><p class="q"><b>{esc(o["nome"])}</b>, {esc(o["cargo"])} · <a href="{esc(o["fonte"])}" target="_blank" rel="noopener">{esc(o["fonte_nome"])} ↗</a></p></div>'
+        for o in e["opinioes"]
+    )
+
+
+def historia_html(e):
+    h = e.get("historia")
+    if not h:
+        return ""
+    fontes = " · ".join(f'<a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f["nome"])} ↗</a>' for f in h["fontes"])
+    return f'<section class="hs" aria-labelledby="historia"><p class="ed-kick">{esc(h.get("rotulo", "História dos negócios"))}</p><h2 id="historia">{esc(h["titulo"])}</h2>{h["html"]}<p class="note">Fontes: {fontes}</p></section>'
+
+
+def agenda_html(e):
+    if not e.get("agenda"):
+        return ""
+    li = "".join(f'<tr><td>{esc(a["quando"])}</td><td>{esc(a["o_que"])}</td></tr>' for a in e["agenda"])
+    return f'<h2 id="agenda">O que acompanhar</h2><table><thead><tr><th>Quando</th><th>O quê</th></tr></thead><tbody>{li}</tbody></table>'
+
+
 def news_html(e, ad_slot):
     out, half = [], (len(e["noticias"]) + 1) // 2
-    for i, n in enumerate(e["noticias"]):
-        if i == half and len(e["noticias"]) > 2:
+    ordem = por_editoria(e) if noticiario(e) else range(len(e["noticias"]))
+    for pos, i in enumerate(ordem):
+        n = e["noticias"][i]
+        if pos == half and len(e["noticias"]) > 2:
             out.append(AD.format(slot=ad_slot))
         imp = (
             f'<p class="imp"><b>Na prática:</b> {esc(n["impacto"])}</p>'
             if n.get("impacto")
             else ""
         )
-        quando = f' · {br(n["data"])}' if n.get("data") else ""
+        quando = " · ".join(x for x in (esc(n.get("tema", "")), br(n["data"]) if n.get("data") else "") if x)
+        rot, cls = selo(n)
         out.append(
-            f'<article class="nw" id="n{i+1}"><div class="top"><span class="badge {trib_cls(n["tribunal"])}">{esc(n["tribunal"])}</span>'
-            f'<span>{esc(n.get("tema", ""))}{quando}</span></div>'
+            f'<article class="nw" id="n{i+1}"><div class="top"><span class="badge {cls}">{esc(rot)}</span>'
+            f'<span>{quando}</span></div>'
             f'<h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>{imp}'
-            f'<p class="src"><a href="{esc(n["fonte"])}" target="_blank" rel="noopener">Fonte: {esc(n.get("fonte_nome", n["tribunal"]))} ↗</a></p></article>'
+            f'<p class="src"><a href="{esc(n["fonte"])}" target="_blank" rel="noopener">Fonte: {esc(n.get("fonte_nome", rot))} ↗</a></p></article>'
         )
     return '<div class="radar">' + "".join(out) + "</div>"
 
@@ -447,7 +580,20 @@ def edition_page(e, prev, nxt, cfg, parts):
         f'<li><a href="#s{i+1}">{esc(s["h2"])}</a></li>' for i, s in enumerate(secs)
     )
     rot = rotulos(e)
-    if semanal(e):
+    if noticiario(e):
+        toc = "".join(
+            f'<li><a href="#{k}">{esc(t)}</a></li>'
+            for k, t, ok in [
+                ("numeros", "Os números do dia", e.get("numeros")),
+                ("radar", f'{rot["radar"]} ({len(e["noticias"])})', True),
+                ("opinioes", "O que dizem os economistas", e.get("opinioes")),
+                ("analise", "Análise: " + e["artigo"]["titulo"], True),
+                ("historia", e["historia"]["titulo"], True),
+                ("agenda", "O que acompanhar", e.get("agenda")),
+            ]
+            if ok
+        )
+    elif semanal(e):
         toc = '<li><a href="#semana">As edições da semana</a></li>' + toc
         toc += f'<li><a href="#radar">{rot["radar"]} ({len(e["noticias"])})</a></li>'
     else:
@@ -474,8 +620,8 @@ def edition_page(e, prev, nxt, cfg, parts):
                 "@id": url + "#article",
                 "headline": e["titulo"][:110],
                 "description": e["descricao"],
-                "datePublished": e["data"] + "T07:00:00-03:00",
-                "dateModified": e.get("atualizado", e["data"]) + "T07:00:00-03:00",
+                "datePublished": e["data"] + hora_pub(e),
+                "dateModified": e.get("atualizado", e["data"]) + hora_pub(e),
                 "inLanguage": "pt-BR",
                 "mainEntityOfPage": url,
                 "image": [OG],
@@ -513,6 +659,18 @@ def edition_page(e, prev, nxt, cfg, parts):
             },
         ],
     }
+    radar = f'<h2 id="radar">{rot["radar"]}</h2><p>{rot["radar_intro"]}</p>' + news_html(e, "6022356477")
+    if noticiario(e):
+        novos = "".join(f'<li><a href="{esc(a["url"])}">{esc(a["titulo"])}</a></li>' for a in e.get("artigos_do_dia", []))
+        miolo = (
+            numeros_html(e) + radar + opinioes_html(e)
+            + f'<section class="an"><p class="ed-kick">Análise do dia</p><h2 id="analise">{esc(e["artigo"]["titulo"])}</h2>'
+            + re.sub(r"<(/?)h2", r"<\1h3", "".join(body_secs)) + "</section>"
+            + (f'<h2 id="novos">Novo no site</h2><ul>{novos}</ul>' if novos else "")
+            + historia_html(e) + agenda_html(e)
+        )
+    else:
+        miolo = numeros_html(e) + semana_html(e) + "".join(body_secs) + radar + historia_html(e)
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/boletim/">Boletim</a> › {br(e["data"])}</nav><article>'
         f'<p class="ed-kick">{NOME} · {"Resumo da semana · " if semanal(e) else ""}Edição nº {e["n"]} · {extenso(e["data"])}</p>'
@@ -521,11 +679,8 @@ def edition_page(e, prev, nxt, cfg, parts):
         f'<p class="lead">{esc(e["artigo"]["lead"])}</p>'
         + (f'<div class="resp"><p><b>Atenção:</b> {e["aviso"]}</p></div>' if e.get("aviso") else "")
         + f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
-        + semana_html(e)
-        + "".join(body_secs)
-        + f'<h2 id="radar">{rot["radar"]}</h2><p>{rot["radar_intro"]}</p>'
-        + news_html(e, "6022356477")
-        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às 7h, um artigo de direito empresarial e o radar dos tribunais. No sábado, o resumo da semana. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
+        + miolo
+        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às {HORA}, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, o resumo da semana. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
         + (
             f'<section class="src"><h2>Fontes</h2><ul>{fontes}</ul><p class="note">Conteúdo informativo elaborado a partir das fontes oficiais citadas, em {br(e["data"])}.</p></section>'
             if fontes
@@ -553,30 +708,30 @@ def index_page(eds, cfg, parts):
     head, header, footer = parts
     url = f"{SITE}/boletim/"
     last = eds[-1] if eds else None
-    desc = "Newsletter gratuita, às 7h: de segunda a sexta, um artigo de direito empresarial e o radar dos tribunais; no sábado, o resumo da semana."
+    desc = f"Notícias de economia, mercados, campo e tribunais com o efeito para a empresa. Grátis por e-mail, de segunda a sábado, às {HORA}."
     tick = "".join(
         f"<span><b>{a}</b> {b}</span>"
         for a, b in [
-            ("STF", "repercussão geral"),
-            ("STJ", "recursos repetitivos"),
-            ("TST", "relações de trabalho"),
-            ("TRF", "tributos federais"),
-            ("TJ", "contratos e sociedades"),
-            ("TRT", "passivo trabalhista"),
-            ("CARF", "contencioso administrativo"),
-            ("CVM", "mercado de capitais"),
+            ("Brasil", "juros e inflação"),
+            ("Mundo", "Estados Unidos e China"),
+            ("Mercados", "dólar e bolsa"),
+            ("Energia", "petróleo e gasolina"),
+            ("Campo", "soja e boi gordo"),
+            ("Imóveis", "preço e aluguel"),
+            ("Empresas", "resultados e negócios"),
+            ("Tribunais", "STF, STJ e TST"),
         ]
     )
     lastcard = ""
     if last:
         lis = "".join(
-            f'<li><span class="badge {trib_cls(n["tribunal"])}">{esc(n["tribunal"])}</span>{esc(n["titulo"])}</li>'
-            for n in last["noticias"][:4]
+            f'<li><a href="{url}{last["slug"]}/#n{i+1}"><span class="badge {selo(last["noticias"][i])[1]}">{esc(selo(last["noticias"][i])[0])}</span><b>{esc(last["noticias"][i]["titulo"])}</b></a></li>'
+            for i in (por_editoria(last) if noticiario(last) else range(len(last["noticias"])))[:6]
         )
         lastcard = (
-            f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap reveal"><h2 class="t">Edição mais recente</h2><p class="st">Publicada em {extenso(last["data"])}.</p>'
-            f'<a class="nl-last" href="{url}{last["slug"]}/"><div class="a"><span class="k">Edição nº {last["n"]} · {br(last["data"])}</span><h3>{esc(last["titulo"])}</h3>'
-            f'<p>{esc(last["descricao"])}</p><span class="go">Ler a edição →</span></div><ul>{lis}</ul></a></div></section>'
+            f'<section class="nl-sec"><div class="nl-wrap reveal"><h2 class="t">Edição mais recente</h2><p class="st">Publicada em {extenso(last["data"])}.</p>'
+            f'<a class="nl-last" style="grid-template-columns:1fr" href="{url}{last["slug"]}/"><div class="a"><span class="k">Edição nº {last["n"]} · {br(last["data"])}</span><h3>{esc(last["titulo"])}</h3>'
+            f'<p>{esc(last["artigo"]["lead"])}</p><span class="go">Ler a edição →</span></div></a><ul class="ed-hoje">{lis}</ul></div></section>'
         )
     arch = "".join(
         f'<li><a href="{url}{e["slug"]}/"><time datetime="{e["data"]}">{br(e["data"])}</time><b>{esc(e["titulo"])}</b><span>Nº {e["n"]}</span></a></li>'
@@ -586,11 +741,11 @@ def index_page(eds, cfg, parts):
         ("Quanto custa?", "Nada. O boletim é gratuito."),
         (
             "Quando chega?",
-            "De segunda a sábado, por volta das 7h (horário de Brasília). De segunda a sexta, a edição do dia; no sábado, o resumo da semana. Domingo não tem edição.",
+            f"O e-mail sai de segunda a sábado, por volta das {HORA} (horário de Brasília). A edição fica no site a partir das 8h. No sábado, vem o resumo da semana. Domingo não tem edição.",
         ),
         (
             "O que vem em cada edição?",
-            "De segunda a sexta, um artigo curto sobre um tema de direito empresarial em evidência e o radar das decisões de STF, STJ, TST, TRFs, TJs e TRTs que afetam empresas, cada uma com o efeito prático e o link da fonte oficial. No sábado, o que a semana mudou para a empresa, os prazos dos próximos dias e o link das edições.",
+            "De segunda a sexta, as principais notícias de economia, mercados, energia, campo e tribunais, cada uma com o efeito para a empresa e o link da fonte. A edição traz também a avaliação de economistas, uma análise do dia e um texto curto de história dos negócios. No sábado, o que a semana mudou para a empresa, os prazos dos próximos dias e o link das edições.",
         ),
         ("Como cancelo?", "Todo e-mail traz um link de cancelamento com um clique."),
     ]
@@ -650,19 +805,19 @@ def index_page(eds, cfg, parts):
     }
     body = (
         '<section class="nl-hero"><div class="nl-wrap"><div>'
-        '<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · segunda a sábado, às 7h</p>'
+        f'<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · segunda a sábado, às {HORA}</p>'
         f'<h1>{NOME.replace("Diário", "<em>Diário</em>")}</h1>'
-        '<p class="sub">Um artigo de direito empresarial e o radar de STF, STJ, TST, TRFs, TJs e TRTs, explicados para quem decide na empresa. Leitura de 5 minutos.</p>'
-        '<ul class="nl-pills"><li><b>Artigo</b> do dia</li><li><b>Radar</b> dos tribunais</li><li><b>Efeito prático</b> para a empresa</li><li>Fonte oficial em cada nota</li></ul>'
+        '<p class="sub">As principais notícias de economia, mercados, campo e tribunais, explicadas para quem decide na empresa. Leitura de 5 minutos.</p>'
+        '<ul class="nl-pills"><li><b>Brasil</b> e mundo</li><li><b>Mercados</b>, energia e campo</li><li><b>Decisões</b> dos tribunais</li><li>Fonte em cada notícia</li></ul>'
         '</div><div class="nl-card" id="inscrever"><h2>Inscreva-se</h2><p class="s">Confirme pelo link que chega no seu e-mail. Cancele com um clique.</p>'
         + form_html(cfg, "boletim-landing")
         + "</div></div></section>"
         f'<div class="nl-ticker" aria-hidden="true"><div class="tr">{tick}{tick}</div></div>'
         '<main class="idx" style="max-width:none;padding:0">'
-        '<section class="nl-sec"><div class="nl-wrap"><h2 class="t reveal">O que chega na sua caixa</h2><p class="st reveal">Cada edição tem três partes, sempre na mesma ordem, para você ler em poucos minutos.</p>'
-        '<div class="nl-feat"><div class="reveal"><span class="n">01</span><h3>Artigo do dia</h3><p>Um tema de direito empresarial em evidência: sociedades, contratos, tributos, recuperação de empresas, relações de trabalho, mercado de capitais.</p></div>'
-        '<div class="reveal"><span class="n">02</span><h3>Radar dos tribunais</h3><p>As decisões mais recentes de STF, STJ, TST, TRFs, TJs e TRTs que mexem com empresas, resumidas em linguagem direta.</p></div>'
-        '<div class="reveal"><span class="n">03</span><h3>Efeito prático</h3><p>Para cada decisão, o que muda na rotina da empresa e o link da fonte oficial para conferir.</p></div></div></div></section>'
+        '<section class="nl-sec"><div class="nl-wrap"><h2 class="t reveal">O que chega na sua caixa</h2><p class="st reveal">A edição segue sempre a mesma ordem, para você encontrar rápido o que procura.</p>'
+        '<div class="nl-feat"><div class="reveal"><span class="n">01</span><h3>Notícias do dia</h3><p>Juros, inflação, dólar, petróleo, soja, boi e as decisões dos tribunais. Cada notícia vem com o efeito para a empresa e o link da fonte.</p></div>'
+        '<div class="reveal"><span class="n">02</span><h3>Análise e economistas</h3><p>O que os economistas esperam e uma análise nossa sobre o assunto do dia que mais afeta contratos, tributos ou caixa.</p></div>'
+        '<div class="reveal"><span class="n">03</span><h3>História dos negócios</h3><p>Todo dia, um texto curto sobre quem criou uma empresa ou um produto, ou sobre o que aconteceu naquela data.</p></div></div></div></section>'
         + lastcard
         + f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><h2 class="t reveal">Todas as edições</h2><p class="st reveal">Arquivo completo, da mais recente para a mais antiga. Também disponível em <a href="{url}feed.xml">RSS</a>.</p><ul class="nl-arch reveal">{arch}</ul></div></section>'
         f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><div class="faq nl-faq"><h2 class="t">Perguntas frequentes</h2>{faq_html}</div></div></section>'
@@ -673,7 +828,7 @@ def index_page(eds, cfg, parts):
         head,
         header,
         footer,
-        title=f"{NOME}: empresa e tribunais",
+        title=f"{NOME}: economia e negócios",
         desc=desc,
         canonical=url,
         og_type="website",
@@ -694,7 +849,8 @@ def grupo():
 def email_html(e):
     url = f"{SITE}/boletim/{e['slug']}/?utm_source=boletim&utm_medium=email&utm_campaign=boletim_{e['data']}"
     news = ""
-    for i, n in enumerate(e["noticias"]):
+    for i in por_editoria(e) if noticiario(e) else range(len(e["noticias"])):
+        n = e["noticias"][i]
         imp = (
             f'<p style="margin:6px 0 0;font:15px/1.55 Arial,sans-serif;color:#6b5122;background:#f4ead6;padding:8px 10px;border-radius:4px"><b>Na prática:</b> {esc(n["impacto"])}</p>'
             if n.get("impacto")
@@ -702,10 +858,10 @@ def email_html(e):
         )
         news += (
             f'<tr><td style="padding:16px 0;border-top:1px solid #e5e7eb">'
-            f'<span style="display:inline-block;font:700 11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#0b1d40;color:#ffffff;padding:3px 8px;border-radius:999px">{esc(n["tribunal"])}</span>'
+            f'<span style="display:inline-block;font:700 11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#0b1d40;color:#ffffff;padding:3px 8px;border-radius:999px">{esc(selo(n)[0])}</span>'
             f'<h3 style="margin:8px 0 4px;font:bold 18px/1.35 Georgia,serif;color:#0b1d40">{esc(n["titulo"])}</h3>'
             f'<p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">{esc(n["resumo"])}</p>{imp}'
-            f'<p style="margin:8px 0 0;font:13px Arial,sans-serif"><a href="{esc(n["fonte"])}" style="color:#86662c">Fonte oficial</a> · <a href="{url}#n{i+1}" style="color:#86662c">Ler no site</a></p></td></tr>'
+            f'<p style="margin:8px 0 0;font:13px Arial,sans-serif"><a href="{esc(n["fonte"])}" style="color:#86662c">Fonte: {esc(n.get("fonte_nome", "oficial"))}</a> · <a href="{url}#n{i+1}" style="color:#86662c">Ler no site</a></p></td></tr>'
         )
     secs = e["artigo"]["secoes"][:1]
     g = grupo()
@@ -726,6 +882,9 @@ def email_html(e):
             f'<a href="{SITE}/boletim/{x["slug"]}/?utm_source=boletim&utm_medium=email&utm_campaign=boletim_{e["data"]}" style="color:#0b1d40;font-weight:bold">{esc(x["titulo"])}</a>{nota(e, x, "<br>Atualização: ")}</td></tr>'
             for x in e["_semana"]
         ) + "</table>"
+    if noticiario(e):
+        previa = ""
+    botao = f'<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">{rot["botao"]} →</a></td></tr></table>'
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"><meta name="robots" content="noindex"><title>{esc(e["assunto"])}</title></head>
 <body style="margin:0;padding:0;background:#f4ead6">
 <div style="display:none;max-height:0;overflow:hidden">{esc(e.get("preheader", e["descricao"]))}</div>
@@ -740,15 +899,53 @@ def email_html(e):
 <h1 style="margin:6px 0 10px;font:bold 26px/1.25 Georgia,serif;color:#0b1d40">{esc(e["titulo"])}</h1>
 <p style="margin:0 0 12px;font:16px/1.6 Arial,sans-serif;color:#1f2937;background:#f4ead6;border-left:4px solid #c89f54;padding:12px 14px">{esc(e["artigo"]["lead"])}</p>
 {previa}
-<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">{rot["botao"]} →</a></td></tr></table>
+{botao}
 </td></tr>
+{email_numeros(e)}
 <tr><td style="padding:22px 28px 6px"><p style="margin:0 0 4px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{rot["radar"]}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
-{grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
+{email_extras(e, url)}{grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
 <p style="margin:18px 0 0;font:15px/1.5 Georgia,serif;color:#0b1d40"><b>Marcos Soléo</b><br><span style="font:14px Arial,sans-serif;color:#4b5563">Consultor empresarial · Soléo Consultoria Empresarial<br><a href="{SITE}/" style="color:#86662c">soleoconsultoria.com.br</a></span></p></td></tr>
 <tr><td bgcolor="#0b1220" style="background:#0b1220;padding:18px 28px"><p style="margin:0;font:12px/1.6 Arial,sans-serif;color:#cbd5e1">Você recebe este boletim porque se inscreveu no site ou em uma das nossas aulas. Soléo Consultoria Empresarial · CNPJ 68.804.940/0001-77.<br><a href="{{{{DESCADASTRO}}}}" style="color:#d8b371">Cancelar inscrição</a> · <a href="{SITE}/boletim/" style="color:#d8b371">Edições anteriores</a></p></td></tr>
 </table></td></tr></table></body></html>
 """
+
+
+def email_kick(t):
+    return f'<p style="margin:0 0 6px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{t}</p>'
+
+
+def email_numeros(e):
+    """Tabela de duas colunas por linha (nome e valor), que abre igual no Gmail e no Outlook."""
+    if not e.get("numeros"):
+        return ""
+    tr = "".join(
+        f'<tr><td style="padding:8px 0;border-top:1px solid #e5e7eb;font:15px/1.4 Arial,sans-serif;color:#1f2937">{esc(x["nome"])}<br><span style="font-size:13px;color:#4b5563">{esc(x["data"])}</span></td>'
+        f'<td align="right" style="padding:8px 0;border-top:1px solid #e5e7eb;font:bold 16px/1.4 Arial,sans-serif;color:#0b1d40">{esc(x["valor"])}<br><span style="font:13px Arial,sans-serif;color:#4b5563">{esc(x.get("variacao", ""))}</span></td></tr>'
+        for x in e["numeros"]
+    )
+    return f'<tr><td style="padding:22px 28px 0">{email_kick("Os números do dia")}<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{tr}</table></td></tr>'
+
+
+def email_extras(e, url):
+    """Economistas, análise do dia e história, só para as edições que têm essas partes."""
+    out = ""
+    p = "margin:0 0 10px;font:15px/1.6 Arial,sans-serif;color:#1f2937"
+    h3 = "margin:0 0 6px;font:bold 19px/1.35 Georgia,serif;color:#0b1d40"
+    lk = "color:#86662c;font-weight:bold"
+    if e.get("opinioes"):
+        out += f'<tr><td style="padding:16px 28px 4px">{email_kick("O que dizem os economistas")}' + "".join(
+            f'<p style="{p}">{esc(o["texto"])}<br><span style="font-size:13px;color:#4b5563"><b>{esc(o["nome"])}</b>, {esc(o["cargo"])} · <a href="{esc(o["fonte"])}" style="color:#86662c">{esc(o["fonte_nome"])}</a></span></p>'
+            for o in e["opinioes"]
+        ) + "</td></tr>"
+    if noticiario(e):
+        ini = strip_tags(re.search(r"<p>.*?</p>", e["artigo"]["secoes"][0]["html"], re.S)[0])
+        out += f'<tr><td style="padding:16px 28px 4px">{email_kick("Análise do dia")}<h3 style="{h3}">{esc(e["artigo"]["titulo"])}</h3><p style="{p}">{esc(html.unescape(ini))} <a href="{url}#analise" style="{lk}">Ler a análise</a></p></td></tr>'
+    if e.get("historia"):
+        hst = e["historia"]
+        corpo = re.sub(r"<p>", f'<p style="{p}">', hst["html"])
+        out += f'<tr><td style="padding:16px 28px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td bgcolor="#fbf7ec" style="background:#fbf7ec;border:1px solid #ead7a6;border-radius:6px;padding:18px 20px 8px">{email_kick(esc(hst.get("rotulo", "História dos negócios")))}<h3 style="{h3}">{esc(hst["titulo"])}</h3>{corpo}</td></tr></table></td></tr>'
+    return out
 
 
 def email_text(e):
@@ -769,10 +966,14 @@ def email_text(e):
     for n in e["noticias"]:
         t += [
             "",
-            f"[{n['tribunal']}] {n['titulo']}",
+            f"[{selo(n)[0]}] {n['titulo']}",
             n["resumo"],
             f"Fonte: {n['fonte']}",
         ]
+    for o in e.get("opinioes", []):
+        t += ["", f"{o['nome']}, {o['cargo']}: {o['texto']}", f"Fonte: {o['fonte']}"]
+    if e.get("historia"):
+        t += ["", e["historia"]["titulo"], strip_tags(html.unescape(e["historia"]["html"]))]
     t += [
         "",
         *([f"{g['titulo']}: {g['link']}", ""] if (g := grupo()) else []),
@@ -793,7 +994,7 @@ def feeds(repo, eds):
                 "url": f"{SITE}/boletim/{e['slug']}/",
                 "title": e["titulo"],
                 "summary": e["descricao"],
-                "date_published": e["data"] + "T07:00:00-03:00",
+                "date_published": e["data"] + hora_pub(e),
                 "_soleo": {
                     "data": e["data"],
                     "n": e["n"],
@@ -818,12 +1019,12 @@ def feeds(repo, eds):
     )
     rss = "".join(
         f"<item><title>{esc(e['titulo'])}</title><link>{SITE}/boletim/{e['slug']}/</link><guid isPermaLink=\"true\">{SITE}/boletim/{e['slug']}/</guid>"
-        f"<pubDate>{dt(e['data']).strftime('%a, %d %b %Y')} 07:00:00 -0300</pubDate><description>{esc(e['descricao'])}</description></item>"
+        f"<pubDate>{dt(e['data']).strftime('%a, %d %b %Y')} {hora_pub(e)[1:9]} -0300</pubDate><description>{esc(e['descricao'])}</description></item>"
         for e in reversed(eds[-30:])
     )
     (repo / "boletim/feed.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NOME} · Soléo Consultoria Empresarial</title>'
-        f"<link>{SITE}/boletim/</link><description>Direito empresarial e radar dos tribunais, de segunda a sábado, às 7h.</description><language>pt-br</language>{rss}</channel></rss>\n"
+        f"<link>{SITE}/boletim/</link><description>Notícias de economia, mercados e tribunais para empresas, de segunda a sábado, às {HORA}.</description><language>pt-br</language>{rss}</channel></rss>\n"
     )
 
 
@@ -931,6 +1132,9 @@ def main():
         (repo / "boletim/email" / f"{e['slug']}.txt").write_text(email_text(e))
     (repo / "boletim/index.html").write_text(index_page(eds, cfg, parts))
     feeds(repo, eds)
+    # o que já saiu em "história", para a rotina e os artigos não repetirem
+    hs = [{"data": e["data"], "titulo": e["historia"]["titulo"]} for e in eds if e.get("historia")]
+    (repo / "_dados/historias.json").write_text(json.dumps(hs, ensure_ascii=False, indent=1) + "\n")
     sitemap(repo, eds)
     robots(repo)
     ch = nav_all(repo)

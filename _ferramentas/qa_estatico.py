@@ -47,4 +47,8 @@ err += [f"{f.relative_to(R)}: cor fora da paleta {', '.join(c)}" for f in arquiv
 for f in pg:  # miniatura sem imagem (rótulo de texto) não passa
     if 'class="ph11' in Path(f).read_text(encoding="utf-8"):
         err.append(f"{f}: miniatura sem imagem")
+for l in ("", "en/", "es/", "pt-pt/"):  # as quatro páginas iniciais têm a mesma ordem
+    h = (R / l / "index.html").read_text(encoding="utf-8")
+    pos = [h.find(f'id="{i}"') for i in ("escritorio", "areas", "economia", "identifica", "sobre", "contato")]
+    if -1 in pos or pos != sorted(pos): err.append(f"{l}index.html: ordem das seções {pos}")
 print(len(pg), "páginas;", len(err), "achados"); print("\n".join(err)); sys.exit(bool(err))

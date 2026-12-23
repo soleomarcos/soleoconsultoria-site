@@ -1418,8 +1418,8 @@
 .gcards .ct{display:flex;flex-direction:column;gap:9px;padding:16px 18px 18px;flex:1}
 .gcards b{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:21px;line-height:1.28;color:var(--navy)}
 .gcards .rtime{margin-top:auto;font-size:14px;font-weight:700;color:var(--gold-deep)}
-.gcards .chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
-.gcards .chip.preco{background:#e6ecf7;color:#0b1d40}.gcards .chip.contratos{background:#e6ecf7;color:#0b1d40}.gcards .chip.credito{background:#e6f4ec;color:#15693a}.gcards .chip.consult{background:#e6ecf7;color:#0b1d40}.gcards .chip.tool{background:#f4ead6;color:#6b5122}
+.gcards .chip{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e9eef8;color:#0b1d40}
+.gcards .chip.preco{background:#e9eef8;color:#0b1d40}.gcards .chip.contratos{background:#e9eef8;color:#0b1d40}.gcards .chip.credito{background:#e6f4ec;color:#15693a}.gcards .chip.consult{background:#e9eef8;color:#0b1d40}.gcards .chip.tool{background:#f4ead6;color:#6b5122}
 .gcards li:first-child{grid-column:span 2}
 .gcards li:first-child a{flex-direction:row}
 .gcards li:first-child img{width:56%;flex:none}
@@ -1581,22 +1581,26 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.soleoconsultoria.com.br/pt-pt/"}]}</script><style id="org-home">
 #economia{padding:44px 0}#economia:not(:has(.eco>div>*)){display:none}#economia h2{font-size:30px}.eco{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px}.eco>:only-child{grid-column:1/-1}.eco>div:empty,.eco>div:not(:has(*)){display:none}@media(max-width:980px){.eco{grid-template-columns:minmax(0,1fr);gap:28px}}
 .hero h1{max-width:15em}.hero .nota{margin:16px 0 0;font-size:16px;color:var(--muted)}
-.esc{max-width:820px;font-size:18px}.esc p{margin:0 0 14px}
+.esc{max-width:900px}.esc p{margin:0 0 16px;font-size:19px;line-height:1.65}.esc p:first-child{font-size:23px;line-height:1.5;color:var(--navy)}.esc p:last-child{margin:0}
+#escritorio{padding:60px 0 20px;border-bottom:0}.r7home{background:#fff;padding:20px 0 64px!important}
+.r7home ul.ar{list-style:none;margin:20px 0 14px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.r7home .ar a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;height:100%;box-sizing:border-box;padding:10px;background:#fff;border:1px solid var(--line);border-left:1px solid var(--line);border-radius:6px;color:var(--navy);text-decoration:none;text-align:left;transition:border-color .2s,box-shadow .2s}.r7home .ar a:hover{border-color:var(--gold);box-shadow:0 8px 20px rgba(11,29,64,.1)}
+.r7home .ar img{width:64px;height:64px;object-fit:cover;border-radius:4px;display:block}.r7home .ar b{display:block;font-weight:600;font-size:17px;line-height:1.3}.r7home .ar small{display:block;font-size:14.5px;line-height:1.4;color:var(--muted);margin-top:2px;font-weight:400}
+@media(max-width:620px){.esc p:first-child{font-size:20px}.esc p{font-size:17px}#escritorio{padding:40px 0 10px}.r7home{padding:10px 0 44px!important}.r7home ul.ar{grid-template-columns:1fr 1fr;gap:10px}.r7home .ar a{grid-template-columns:1fr;gap:10px;padding:12px;align-content:start}.r7home .ar img{width:48px;height:48px}.r7home .ar b{font-size:15px}.r7home .ar small{display:none}}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:40px}
 .duo .about{padding:0;margin:0;max-width:none;display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-content:start}
 .duo .about+.about{margin:0}.duo .about img{max-width:none;border-width:3px}
 .duo h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:26px;line-height:1.2;color:var(--navy);margin:0 0 10px}
 .duo .eyebrow{margin-bottom:6px;font-size:13px}.duo p{margin-top:0;font-size:16px}.duo .cred{grid-template-columns:1fr;margin-top:12px}.duo .cred li{padding:8px 0}
 #solucoes{padding-bottom:36px}#solucoes .formats{margin-bottom:0}
-.r7home{padding:36px 0 88px}.r7home h2,.r7home .arh{font-size:30px}
+.r7home h2,.r7home .arh{font-size:30px}
 .vant{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 40px;margin-top:34px}
 .vant h3{margin:0 0 6px;font-size:19px;color:var(--navy)}.vant p{margin:0;font-size:16px;color:var(--muted)}.vant div{border-top:2px solid var(--gold);padding-top:16px}
-.arl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}.arl li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--navy);text-align:left}
 #guias .gcards li:first-child{grid-column:auto}#guias .gcards li:first-child a{flex-direction:column}#guias .gcards li:first-child img{width:100%}#guias .gcards li:first-child .ct{padding:16px 18px 18px;justify-content:flex-start}#guias .gcards li:first-child b{font-size:21px}.guias-all{margin-right:28px}main .r6home ol{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.pauta{margin-top:52px}.pauta h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:28px;color:var(--navy);margin:0 0 6px}.pauta>p{margin:0 0 20px;color:var(--muted)}
 #indique{padding:34px 0;border-bottom:0}.indl{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}.indl h2{font-size:22px;margin:0}.indl .row{display:flex;flex-wrap:wrap;gap:4px 22px}.indl .row a{padding:11px 0;font-weight:600}.indl .ok{flex-basis:100%;font-size:15px;color:var(--muted)}.indl .ok:empty{display:none}
-@media(max-width:980px){.duo{grid-template-columns:1fr;gap:34px}.vant{grid-template-columns:1fr 1fr}.r7home{padding:24px 0 64px}}
-@media(max-width:620px){.duo .about{grid-template-columns:84px minmax(0,1fr);gap:16px}.vant{grid-template-columns:1fr;gap:22px}.arl{grid-template-columns:1fr}.r7home{padding:12px 0 48px}.r7home h2,.r7home .arh{font-size:25px}.r7home ol{grid-template-columns:1fr 1fr!important;gap:8px!important}.r7home li a{padding:10px 10px!important;font-size:14px;height:100%;box-sizing:border-box}.indl h2{font-size:20px}}
-</style><style id="r6-perf">.rv{opacity:1!important}</style><!--r11--><link rel="stylesheet" href="/assets/r11.css?v=a0959cab"><!--/r11--><!--ix--><link rel="stylesheet" href="/assets/indices.css?v=373c8578"><!--/ix--><!--bl15--><link rel="stylesheet" href="/assets/blocos.css?v=a29c6263"><!--/bl15--></head>
+@media(max-width:980px){.duo{grid-template-columns:1fr;gap:34px}.vant{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.duo .about{grid-template-columns:84px minmax(0,1fr);gap:16px}.vant{grid-template-columns:1fr;gap:22px}.r7home h2,.r7home .arh{font-size:25px}.indl h2{font-size:20px}}
+</style><style id="r6-perf">.rv{opacity:1!important}</style><!--r11--><link rel="stylesheet" href="/assets/r11.css?v=a0959cab"><!--/r11--><!--ix--><link rel="stylesheet" href="/assets/indices.css?v=373c8578"><!--/ix--><!--bl15--><link rel="stylesheet" href="/assets/blocos.css?v=1f8ee5de"><!--/bl15--></head>
   <body>
     <div class="langbar" role="navigation" aria-label="Idioma / Language"><a href="/" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#009b3a"/><path d="M15 2.5 27 10 15 17.5 3 10Z" fill="#fedf00"/><circle cx="15" cy="10" r="4.2" fill="#002776"/></svg><span>Brasil</span></a><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)" class="on" aria-current="true"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#e42518"/><rect width="12" height="20" fill="#046a38"/><circle cx="12" cy="10" r="3.6" fill="#ffcc00"/><circle cx="12" cy="10" r="2.1" fill="#fff"/></svg><span>Portugal</span></a><a href="/en/" hreflang="en" lang="en" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0 30 20M30 0 0 20" stroke="#fff" stroke-width="4"/><path d="M0 0 30 20M30 0 0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.6"/></svg><span>English</span></a><a href="/es/" hreflang="es" lang="es" title="Español"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></svg><span>Español</span></a></div>
     
@@ -1609,12 +1613,12 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
         >
         <div class="hdr-right"><a class="btn small hdr-cta" href="#" data-form>Marcar reunião</a><button class="menu-tog" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu" data-open="Abrir menu" data-close="Fechar menu"><span></span></button></div>
         <nav id="site-nav">
-          <a class="lk" href="#sobre">Sobre</a>
+          <a class="lk" href="#areas">Áreas</a>
           <a class="lk" href="#solucoes">Soluções</a>
           <a class="lk" href="#reforma">Calendário</a>
           <a class="lk" href="#contratos">Contratos</a>
           <a class="lk" href="#guias">Artigos</a>
-          <a class="lk" href="#atendimento">Serviço</a>
+          <a class="lk" href="#sobre">Sobre</a>
           <a class="lk" href="#contato">Contacto</a>
           <a class="btn small" href="#" data-form>Marcar reunião</a>
         </nav></div>
@@ -1628,10 +1632,10 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
           <div>
             <p class="eyebrow">Soléo Consultoria Empresarial</p>
             <h1>Consultoria jurídica, contabilística e administrativa para empresas no Brasil</h1>
-            <p class="lead">Tratamos de contratos, sócios, impostos, equipa e gestão, e preparamos a empresa para a Reforma Tributária brasileira. O serviço é online, em português, inglês e espanhol.</p>
+            <p class="lead">Do empresário individual à indústria, com serviço online em português, inglês e espanhol.</p>
             <div class="ctas" style="margin-top:28px">
               <a class="btn" href="#" data-form>Marcar reunião</a>
-              <a class="btn ghost" href="#sobre">Conhecer o escritório</a>
+              <a class="btn ghost" href="#areas">Ver áreas de atuação</a>
             </div>
             <p class="nota">A triagem e a primeira reunião não têm custos.</p>
           </div>
@@ -1641,63 +1645,22 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
         </div>
       </section>
 
+      <section class="alt" id="escritorio" aria-label="O que é a Soléo Consultoria Empresarial">
+        <div class="wrap esc-w"><div class="esc"><p>A <b>Soléo Consultoria Empresarial</b> atua em todas as áreas do direito empresarial brasileiro, entre elas contratos, impostos, sociedades, responsabilidade civil, relações laborais, compliance e gestão.</p><p>Cada caso é estudado por três lados, o jurídico, o contabilístico e o administrativo, porque o contrato altera o imposto, o imposto muda o preço e o preço chega à tesouraria.</p></div></div>
+      </section>
+
+      <section class="r7home" id="areas">
+        <div class="wrap">
+          <h2>Áreas de atuação</h2>
+          <p><a href="/areas-de-atuacao/">Veja cada área</a>, com os problemas mais comuns e o que fazer primeiro (em português do Brasil).</p>
+          <ul class="ar"><li><a href="/areas-de-atuacao/contratos-empresariais/" hreflang="pt-BR"><img src="/img/capas/ico/area-contratos-empresariais.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Contratos empresariais</b><small>Venda, serviços, fornecimento e revisão de cláusulas</small></span></a></li><li><a href="/areas-de-atuacao/consultoria-tributaria/" hreflang="pt-BR"><img src="/img/capas/ico/area-consultoria-tributaria.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Consultoria fiscal</b><small>Reforma Tributária, escolha do regime e créditos</small></span></a></li><li><a href="/areas-de-atuacao/societario-e-governanca/" hreflang="pt-BR"><img src="/img/capas/ico/area-societario-e-governanca.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Direito societário e governança</b><small>Acordo de sócios, entrada e saída, compra e venda de empresas</small></span></a></li><li><a href="/areas-de-atuacao/responsabilidade-civil/" hreflang="pt-BR"><img src="/img/capas/ico/area-responsabilidade-civil.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Responsabilidade civil, consumo e seguros</b><small>Riscos da operação, reclamações de clientes e seguros</small></span></a></li><li><a href="/areas-de-atuacao/trabalhista-preventivo/" hreflang="pt-BR"><img src="/img/capas/ico/area-trabalhista-preventivo.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Prevenção laboral e NR-1</b><small>Contratação, auditoria laboral e riscos no trabalho</small></span></a></li><li><a href="/areas-de-atuacao/gestao-administrativa-e-processos/" hreflang="pt-BR"><img src="/img/capas/ico/area-gestao-administrativa-e-processos.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Gestão administrativa e regularização</b><small>Abertura, regularização, encerramento e rotina administrativa</small></span></a></li><li><a href="/areas-de-atuacao/lgpd-e-compliance/" hreflang="pt-BR"><img src="/img/capas/ico/area-lgpd-e-compliance.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Proteção de dados (LGPD) e compliance</b><small>Dados pessoais, código de conduta e canal de denúncias</small></span></a></li><li><a href="/areas-de-atuacao/contabilidade-consultiva-e-financas/" hreflang="pt-BR"><img src="/img/capas/ico/area-contabilidade-consultiva-e-financas.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Contabilidade consultiva e finanças</b><small>Preço, margem, tesouraria e indicadores</small></span></a></li><li><a href="/areas-de-atuacao/holding-e-sucessao/" hreflang="pt-BR"><img src="/img/capas/ico/area-holding-e-sucessao.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Holding familiar e sucessão</b><small>Viabilidade, constituição e plano de sucessão</small></span></a></li><li><a href="/areas-de-atuacao/reestruturacao-e-credito/" hreflang="pt-BR"><img src="/img/capas/ico/area-reestruturacao-e-credito.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Reestruturação e recuperação de crédito</b><small>Diagnóstico de crise, negociação de dívidas e cobrança</small></span></a></li><li><a href="/areas-de-atuacao/negocios-imobiliarios/" hreflang="pt-BR"><img src="/img/capas/ico/area-negocios-imobiliarios.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Negócios imobiliários e construção</b><small>Venda, arrendamento, resolução e estrutura da carteira</small></span></a></li><li><a href="/areas-de-atuacao/direito-rural-e-agronegocio/" hreflang="pt-BR"><img src="/img/capas/ico/area-direito-rural-e-agronegocio.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Atividade rural e agronegócio</b><small>Arrendamento, parceria, crédito rural e sucessão</small></span></a></li><li><a href="/areas-de-atuacao/licitacoes-e-contratos-publicos/" hreflang="pt-BR"><img src="/img/capas/ico/area-licitacoes-e-contratos-publicos.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Concursos e contratos públicos</b><small>Habilitação, preço da proposta e reequilíbrio</small></span></a></li><li><a href="/areas-de-atuacao/marcas-e-propriedade-intelectual/" hreflang="pt-BR"><img src="/img/capas/ico/area-marcas-e-propriedade-intelectual.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span><b>Marcas e propriedade intelectual</b><small>Registo de marca, software e confidencialidade</small></span></a></li></ul>
+        </div>
+      </section>
+
       <section class="alt" id="economia">
         <div class="wrap">
           <h2>Economia do Brasil hoje</h2>
           <div class="eco"><div class="eco-i"><!--indices--><div class="ixh" data-l="pt-pt"><div class="ixg"><a href="/indices-economicos/#dolar" data-ix="dolar"><b>Dólar</b><span class="v">R$ 5,66</span><i data-s="-">▼ 0,12%</i><small><span class="d">23/12</span> · Banco Central</small></a><a href="/indices-economicos/#selic" data-ix="selic"><b>Selic</b><span class="v">13,75% a.a.</span><i data-s="-">▼ 0,25 p.p.</i><small><span class="d">23/12</span> · Banco Central</small></a><a href="/indices-economicos/#ipca" data-ix="ipca"><b>IPCA 12 meses</b><span class="v">4,82%</span><i data-s="+">▲ 0,19 p.p.</i><small><span class="d">nov/2026</span> · IBGE</small></a><a href="/indices-economicos/#igpm" data-ix="igpm"><b>IGP-M 12 meses</b><span class="v">6,26%</span><i data-s="+">▲ 1,01 p.p.</i><small><span class="d">nov/2026</span> · FGV IBRE</small></a><a href="/indices-economicos/#boi" data-ix="boi"><b>Boi gordo (SP)</b><span class="v">R$ 391,05</span><i data-s="=">estável</i><small><span class="d">semana até 18/12</span> · Conab</small></a><a href="/indices-economicos/#soja" data-ix="soja"><b>Soja (PR)</b><span class="v">R$ 138,60</span><i data-s="-">▼ 1,28%</i><small><span class="d">semana até 18/12</span> · Conab</small></a><a href="/indices-economicos/#gasolina" data-ix="gasolina"><b>Gasolina</b><span class="v">R$ 6,45</span><i data-s="-">▼ 0,15%</i><small><span class="d">semana até 19/12</span> · ANP</small></a><a href="/indices-economicos/#imoveis" data-ix="imoveis"><b>Imóveis 12 meses</b><span class="v">6,48%</span><i data-s="+">▲ 0,07 p.p.</i><small><span class="d">out/2026</span> · Banco Central</small></a></div><h3>Bolsa, câmbio e matérias-primas ao vivo</h3><div class="tvx" style="min-height:360px" data-tv="market-overview" data-cfg="{&quot;colorTheme&quot;:&quot;light&quot;,&quot;locale&quot;:&quot;br&quot;,&quot;isTransparent&quot;:true,&quot;width&quot;:&quot;100%&quot;,&quot;height&quot;:360,&quot;dateRange&quot;:&quot;12M&quot;,&quot;showChart&quot;:false,&quot;showSymbolLogo&quot;:true,&quot;largeChartUrl&quot;:&quot;https://www.soleoconsultoria.com.br/indices-economicos/&quot;,&quot;tabs&quot;:[{&quot;title&quot;:&quot;Bolsa&quot;,&quot;symbols&quot;:[{&quot;s&quot;:&quot;BMFBOVESPA:IBOV&quot;,&quot;d&quot;:&quot;Ibovespa&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:PETR4&quot;,&quot;d&quot;:&quot;Petrobras&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:VALE3&quot;,&quot;d&quot;:&quot;Vale&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:ITUB4&quot;,&quot;d&quot;:&quot;Itaú&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:BBAS3&quot;,&quot;d&quot;:&quot;Banco do Brasil&quot;}]},{&quot;title&quot;:&quot;Câmbio&quot;,&quot;symbols&quot;:[{&quot;s&quot;:&quot;FX_IDC:USDBRL&quot;,&quot;d&quot;:&quot;Dólar&quot;},{&quot;s&quot;:&quot;FX_IDC:EURBRL&quot;,&quot;d&quot;:&quot;Euro&quot;},{&quot;s&quot;:&quot;FX_IDC:GBPBRL&quot;,&quot;d&quot;:&quot;Libra&quot;},{&quot;s&quot;:&quot;FX_IDC:CNYBRL&quot;,&quot;d&quot;:&quot;Yuan&quot;},{&quot;s&quot;:&quot;BITSTAMP:BTCUSD&quot;,&quot;d&quot;:&quot;Bitcoin&quot;}]},{&quot;title&quot;:&quot;Matérias-primas&quot;,&quot;symbols&quot;:[{&quot;s&quot;:&quot;BMFBOVESPA:BGI1!&quot;,&quot;d&quot;:&quot;Boi gordo, B3&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:SJC1!&quot;,&quot;d&quot;:&quot;Soja, B3&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:CCM1!&quot;,&quot;d&quot;:&quot;Milho, B3&quot;},{&quot;s&quot;:&quot;BMFBOVESPA:ICF1!&quot;,&quot;d&quot;:&quot;Café arábica, B3&quot;},{&quot;s&quot;:&quot;TVC:UKOIL&quot;,&quot;d&quot;:&quot;Petróleo Brent&quot;}]}],&quot;plotLineColorGrowing&quot;:&quot;#0b1d40&quot;,&quot;plotLineColorFalling&quot;:&quot;#0b1d40&quot;,&quot;belowLineFillColorGrowing&quot;:&quot;rgba(200,159,84,0.18)&quot;,&quot;belowLineFillColorFalling&quot;:&quot;rgba(200,159,84,0.18)&quot;,&quot;symbolActiveColor&quot;:&quot;rgba(200,159,84,0.16)&quot;}"></div><p class="ixm"><a href="/indices-economicos/">Ver todos os índices →</a></p></div><!--/indices--></div></div>
-        </div>
-      </section>
-
-      <section class="alt" id="sobre">
-        <div class="wrap">
-          <p class="eyebrow rv">O escritório</p>
-          <h2 class="rv">Quem somos</h2>
-          <div class="esc"><p class="rv">Um problema de empresa raramente é apenas jurídico. O contrato altera o imposto, o imposto muda o preço e o preço chega à tesouraria. Por isso estudamos cada caso por três lados: o jurídico, o contabilístico e o administrativo.</p><p class="rv">Marcos Soléo e Mariana Ehlers Pinto atendem as empresas em conjunto, com contabilistas e outros profissionais parceiros quando o caso o pede.</p></div>
-          <div class="duo">
-<div class="about">
-          <img class="rv" src="/marcos_rosto.jpg" alt="Retrato de Marcos Soléo" width="300" height="300" loading="lazy" decoding="async" />
-          <div>
-            <p class="eyebrow rv">Direção e estratégia</p>
-            <h3 class="rv">Marcos Soléo</h3>
-            <p class="rv">Marcos trabalha com empresas desde 2018 e dirige a Soléo Consultoria Empresarial. Já tratou de contratos e riscos de empresas nacionais e multinacionais. Hoje, dedica boa parte do tempo a pequenas e médias empresas que precisam de se preparar para a Reforma Tributária brasileira antes que ela afete a tesouraria.</p>
-            <ul class="cred rv">
-              <li><b>Pós-graduado em Direito Empresarial</b> · FGV</li>
-              <li><b>Licenciado em Direito</b> · UEL</li>
-              <li>
-                <b>Tutor</b> num programa nacional de formação de empreendedores na Reforma Tributária
-              </li>
-              <li>
-                <b>Desde 2018</b> em direito empresarial, contratos e compliance
-              </li>
-              <li><b>Inglês</b> fluente (C1)</li>
-            </ul>
-            <p class="rv" style="margin-top: 18px">
-              <a
-                href="https://www.linkedin.com/in/soleo-marcos/"
-                target="_blank"
-                rel="noopener"
-                >Ver perfil completo no LinkedIn →</a
-              ><br><a href="/sobre/">Percurso completo e formação (em português do Brasil) →</a>
-            </p>
-          </div>
-        </div>
-<div class="about">
-          <img class="rv" src="/img/autores/mariana-ehlers.jpg" alt="Retrato de Mariana Ehlers Pinto" width="300" height="300" loading="lazy" decoding="async" />
-          <div>
-            <p class="eyebrow rv">Contratos, direito societário e governança</p>
-            <h3 class="rv">Mariana Ehlers Pinto</h3>
-            <p class="rv">Mariana trabalha na Soléo Consultoria Empresarial, onde trata de contratos, negociações e questões entre sócios. Já prestou consultoria a grandes empresas e a clientes de outros países.</p>
-            <ul class="cred rv">
-              <li><b>Licenciada em Direito</b> · UEL</li>
-              <li><b>Pós-graduação em Inteligência Artificial no Direito</b>, em curso</li>
-              <li><b>Inglês</b> proficiente (C2), espanhol e francês intermédios</li>
-            </ul>
-            <p class="rv" style="margin-top: 18px">
-              <a href="https://www.linkedin.com/in/mariana-ehlers-pinto-90b4a0441" target="_blank" rel="noopener">Ver perfil completo no LinkedIn →</a>
-            </p>
-          </div>
-        </div>
-          </div>
         </div>
       </section>
 
@@ -1726,15 +1689,6 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="r7home" id="areas">
-        <div class="wrap">
-          <p class="eyebrow rv">Áreas de atuação</p>
-          <h2 class="rv">Catorze áreas do direito empresarial</h2>
-          <p><a href="/areas-de-atuacao/">Veja cada área</a>, com os problemas mais comuns e o que fazer primeiro (em português do Brasil).</p>
-          <ul class="arl"><li>Consultoria fiscal</li><li>Prevenção laboral e riscos no trabalho (NR-1)</li><li>Negócios imobiliários e construção</li><li>Contratos empresariais</li><li>Contabilidade consultiva e gestão financeira</li><li>Atividade rural e agronegócio</li><li>Responsabilidade civil, consumo e seguros</li><li>Holding familiar e sucessão patrimonial</li><li>Direito societário e governança</li><li>Gestão administrativa, processos e regularização</li><li>Reestruturação, crise e recuperação de crédito</li><li>Proteção de dados (LGPD) e compliance</li><li>Concursos e contratos públicos</li><li>Marcas e propriedade intelectual</li></ul>
         </div>
       </section>
 
@@ -1974,6 +1928,59 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
         </div>
       </section>
 
+      <section id="sobre">
+        <div class="wrap">
+          <p class="eyebrow rv">Quem somos</p>
+          <h2 class="rv">Quem trata da sua empresa</h2>
+          <p class="sub rv" style="margin-bottom:0">Marcos Soléo e Mariana Ehlers Pinto atendem as empresas em conjunto, com contabilistas e outros profissionais parceiros quando o caso o pede.</p>
+          <div class="duo">
+<div class="about">
+          <img class="rv" src="/marcos_rosto.jpg" alt="Retrato de Marcos Soléo" width="300" height="300" loading="lazy" decoding="async" />
+          <div>
+            <p class="eyebrow rv">Direção e estratégia</p>
+            <h3 class="rv">Marcos Soléo</h3>
+            <p class="rv">Marcos trabalha com empresas desde 2018 e dirige a Soléo Consultoria Empresarial. Já tratou de contratos e riscos de empresas nacionais e multinacionais. Hoje, dedica boa parte do tempo a pequenas e médias empresas que precisam de se preparar para a Reforma Tributária brasileira antes que ela afete a tesouraria.</p>
+            <ul class="cred rv">
+              <li><b>Pós-graduado em Direito Empresarial</b> · FGV</li>
+              <li><b>Licenciado em Direito</b> · UEL</li>
+              <li>
+                <b>Tutor</b> num programa nacional de formação de empreendedores na Reforma Tributária
+              </li>
+              <li>
+                <b>Desde 2018</b> em direito empresarial, contratos e compliance
+              </li>
+              <li><b>Inglês</b> fluente (C1)</li>
+            </ul>
+            <p class="rv" style="margin-top: 18px">
+              <a
+                href="https://www.linkedin.com/in/soleo-marcos/"
+                target="_blank"
+                rel="noopener"
+                >Ver perfil completo no LinkedIn →</a
+              ><br><a href="/sobre/">Percurso completo e formação (em português do Brasil) →</a>
+            </p>
+          </div>
+        </div>
+<div class="about">
+          <img class="rv" src="/img/autores/mariana-ehlers.jpg" alt="Retrato de Mariana Ehlers Pinto" width="300" height="300" loading="lazy" decoding="async" />
+          <div>
+            <p class="eyebrow rv">Contratos, direito societário e governança</p>
+            <h3 class="rv">Mariana Ehlers Pinto</h3>
+            <p class="rv">Mariana trabalha na Soléo Consultoria Empresarial, onde trata de contratos, negociações e questões entre sócios. Já prestou consultoria a grandes empresas e a clientes de outros países.</p>
+            <ul class="cred rv">
+              <li><b>Licenciada em Direito</b> · UEL</li>
+              <li><b>Pós-graduação em Inteligência Artificial no Direito</b>, em curso</li>
+              <li><b>Inglês</b> proficiente (C2), espanhol e francês intermédios</li>
+            </ul>
+            <p class="rv" style="margin-top: 18px">
+              <a href="https://www.linkedin.com/in/mariana-ehlers-pinto-90b4a0441" target="_blank" rel="noopener">Ver perfil completo no LinkedIn →</a>
+            </p>
+          </div>
+        </div>
+          </div>
+        </div>
+      </section>
+
       <section class="dark cta" id="contato">
         <div class="wrap">
           <div>
@@ -2191,5 +2198,5 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contai
 document.addEventListener('click',e=>{if(!hd.contains(e.target))set(false)});
 matchMedia('(min-width:981px)').addEventListener('change',m=>{if(m.matches)set(false)});})();
 </script>
-<script id="eng-track">(()=>{if(typeof gtag!=='function')return;const sent=new Set();const io=new IntersectionObserver(es=>es.forEach(e=>{const id=e.target.id;if(e.isIntersecting&&!sent.has(id)){sent.add(id);gtag('event','section_view',{section:id});io.unobserve(e.target)}}),{rootMargin:'0px 0px -50% 0px'});document.querySelectorAll('section[id]').forEach(s=>io.observe(s));const mk=[25,50,75];let i=0;addEventListener('scroll',()=>{const d=document.documentElement,p=(scrollY+innerHeight)/d.scrollHeight*100;while(i<mk.length&&p>=mk[i]){gtag('event','scroll_depth',{percent:mk[i]});i++}},{passive:true})})();</script><!--r11--><div class="wa11"><p class="bal11"><a href="https://wa.me/5543991560185?text=Ol%C3%A1%21%20Estou%20no%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Fale diretamente connosco</a><button type="button" aria-label="Fechar aviso">×</button></p><a class="bt11" href="https://wa.me/5543991560185?text=Ol%C3%A1%21%20Estou%20no%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp com a Soléo Consultoria Empresarial"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a></div><script src="/assets/r11.js?v=01e306ef" defer></script><!--/r11--><!--ix--><script src="/assets/indices.js?v=d161bb2c" defer></script><!--/ix--></body>
+<script id="eng-track">(()=>{if(typeof gtag!=='function')return;const sent=new Set();const io=new IntersectionObserver(es=>es.forEach(e=>{const id=e.target.id;if(e.isIntersecting&&!sent.has(id)){sent.add(id);gtag('event','section_view',{section:id});io.unobserve(e.target)}}),{rootMargin:'0px 0px -50% 0px'});document.querySelectorAll('section[id]').forEach(s=>io.observe(s));const mk=[25,50,75];let i=0;addEventListener('scroll',()=>{const d=document.documentElement,p=(scrollY+innerHeight)/d.scrollHeight*100;while(i<mk.length&&p>=mk[i]){gtag('event','scroll_depth',{percent:mk[i]});i++}},{passive:true})})();</script><!--r11--><div class="wa11"><p class="bal11"><a href="https://wa.me/5543991560185?text=Ol%C3%A1%21%20Estou%20no%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Fale diretamente connosco</a><button type="button" aria-label="Fechar aviso">×</button></p><a class="bt11" href="https://wa.me/5543991560185?text=Ol%C3%A1%21%20Estou%20no%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp com a Soléo Consultoria Empresarial"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a></div><script src="/assets/r11.js?v=01e306ef" defer></script><!--/r11--><!--ix--><script src="/assets/indices.js?v=a73cc352" defer></script><!--/ix--></body>
 </html>

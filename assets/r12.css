@@ -13,7 +13,7 @@ header.top.h12 nav a{margin:0;padding:10px 8px;font-size:14.5px;white-space:nowr
 .mb12{display:none;position:relative}.mb12 summary{list-style:none;cursor:pointer;color:#fff;font:600 15px/1.2 Inter,system-ui,sans-serif;border:1px solid #6b7280;border-radius:4px;padding:13px 14px;min-height:18px}.mb12 summary::-webkit-details-marker{display:none}
 .mb12>div{position:absolute;right:0;top:calc(100% + 11px);width:270px;background:#0b1d40;border-radius:0 0 8px 8px;box-shadow:0 24px 50px rgba(0,0,0,.35);padding:6px 0 12px}
 .mb12>div a{display:block;padding:13px 20px;font-size:16px;font-weight:500!important}
-@media(max-width:1279px){header.top.h12 nav{display:none!important}.mb12{display:block}.h12 .bk12{margin-left:auto}}
+@media(max-width:1420px){header.top.h12 nav{display:none!important}.mb12{display:block}.h12 .bk12{margin-left:auto}}
 @media(max-width:560px){header.top.h12{padding:8px 14px}header.top.h12 .in{gap:8px}.h12 .brand span{display:none}.bk12{padding:12px 13px;font-size:14.5px}}
 main.l12{max-width:1180px;padding:28px 24px 50px;box-sizing:border-box}
 @media(min-width:1100px){main.l12{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:0 56px;align-items:start}main.l12>.lat11{height:100%}main.l12 .tocm11{display:none}}

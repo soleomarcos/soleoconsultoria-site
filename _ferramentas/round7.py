@@ -271,20 +271,54 @@ def bloco_areas(cls):
     )
 
 
+AREAS_HOME = [  # ordem e linha de apoio das áreas na página inicial
+    ("contratos-empresariais", "Venda, serviço, fornecimento e revisão de cláusulas"),
+    ("consultoria-tributaria", "Reforma Tributária, escolha do regime e créditos"),
+    ("societario-e-governanca", "Acordo de sócios, entrada e saída, compra e venda de empresa"),
+    ("responsabilidade-civil", "Riscos da operação, reclamações de clientes e seguros"),
+    ("trabalhista-preventivo", "Contratação, auditoria trabalhista e NR-1"),
+    ("gestao-administrativa-e-processos", "Abertura, regularização, encerramento e rotina administrativa"),
+    ("lgpd-e-compliance", "Proteção de dados, código de conduta e canal de denúncias"),
+    ("contabilidade-consultiva-e-financas", "Preço, margem, caixa e indicadores"),
+    ("holding-e-sucessao", "Viabilidade, constituição e plano de sucessão"),
+    ("reestruturacao-e-credito", "Diagnóstico de crise, negociação de dívidas e cobrança"),
+    ("negocios-imobiliarios", "Venda, locação, distrato e estrutura da carteira"),
+    ("direito-rural-e-agronegocio", "Arrendamento, parceria, crédito rural e sucessão"),
+    ("licitacoes-e-contratos-publicos", "Habilitação, preço de proposta e reequilíbrio"),
+    ("marcas-e-propriedade-intelectual", "Registro de marca, software e confidencialidade"),
+]
+
+
+def bloco_icones():
+    nome = {a["slug"]: a["nome"] for a in ORD}
+    assert set(nome) == {s for s, _ in AREAS_HOME}, "área nova: incluir em AREAS_HOME"
+    li = "".join(
+        f'<li><a href="/{HUB}/{s}/"><img src="/img/capas/ico/area-{s}.webp" width="64" height="64" alt="" loading="lazy" decoding="async">'
+        f"<span><b>{esc(nome[s])}</b><small>{esc(d)}</small></span></a></li>"
+        for s, d in AREAS_HOME
+    )
+    return (
+        '<section class="r7home" id="areas" data-r7><div class="wrap"><h2>Áreas de atuação</h2>'
+        "<p>Escolha uma área para ver os problemas mais comuns e o que fazer primeiro.</p>"
+        f'<ul class="ar">{li}</ul><p><a class="more" href="/{HUB}/">Não sabe por onde começar? Veja o guia das áreas →</a></p></div></section>\n      '
+    )
+
+
 def patch_home():
     p = ROOT / "index.html"
     h = p.read_text(encoding="utf-8")
-    h = re.sub(r'<section class="r7home" data-r7>.*?</section>\s*', "", h, flags=re.S)
+    h = re.sub(r'<section class="r7home"[^>]*data-r7>.*?</section>\s*', "", h, flags=re.S)
     h = re.sub(r'<style id="r7-home">.*?</style>', "", h, flags=re.S)
     css = (
-        '<style id="r7-home">.r7home{padding:34px 0}.r7home ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:16px 0}'
-        ".r7home li a{display:block;background:#fff;border:1px solid #ead7a6;border-left:4px solid #132a55;border-radius:6px;padding:12px 14px;color:#0b1d40;text-decoration:none;font-weight:600}"
+        '<style id="r7-home">.r7home{padding:34px 0}'
         ".r7home .more{font-weight:700}</style>"
     )
     h = h.replace("</head>", css + "</head>", 1)
-    # logo depois dos formatos de atendimento, antes das vantagens
-    i = h.index('<section class="alt" id="vantagens"')
-    h = h[:i] + bloco_areas("r7home") + h[i:]
+    # logo depois do texto que diz o que é a Soléo Consultoria Empresarial
+    i = h.index("<section", h.index('id="escritorio"'))
+    b = r5.PROXIMAS and h.find('<div class="r5bar"', h.index('id="escritorio"'), i)
+    i = b if b and b > 0 else i
+    h = h[:i] + bloco_icones() + h[i:]
     p.write_text(h, encoding="utf-8")
     print("home: bloco áreas")
 

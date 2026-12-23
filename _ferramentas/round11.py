@@ -70,6 +70,9 @@ def txt(s):
 
 # ---------- limpeza dos próprios blocos ----------
 def limpa(t):
+    # o bloco de notícias entra dentro do menu lateral: sai antes, senão o fim do menu antigo sobra na página
+    t = re.sub(r"<!--r11--><!--nt-->.*?<!--/nt--><!--/r11-->", "", t, flags=re.S)
+    t = re.sub(r'(?<=</article>)<div class="sug11">.*?</div></aside><!--/r11-->', "", re.sub(r'(</article>)\s*(?=<div class="sug11">)', r"\1", t), flags=re.S)
     t = re.sub(r"<!--r11-->.*?<!--/r11-->", "", t, flags=re.S)
     return re.sub(r' data-r11m="[^"]*"', "", t)
 

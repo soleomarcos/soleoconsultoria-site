@@ -73,6 +73,7 @@ OUTRAS = {
     "/en/cbs-ibs-simulator/": "pagina-simulador-cbs-ibs", "/es/simulador-cbs-ibs/": "pagina-simulador-cbs-ibs",
     "/en/foreign-companies-brazil/": "pagina-empresas-estrangeiras", "/en/consumer-litigation-defense-brazil/": "pagina-defesa-consumo",
     "/en/brazil-legal-representative/": "pagina-representante", "/en/brazil-import-customs-defense/": "pagina-importacao",
+    "/en/insights/": "pagina-artigos", "/es/estudios/": "pagina-artigos",
 }
 
 

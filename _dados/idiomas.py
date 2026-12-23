@@ -428,8 +428,9 @@ EXTERNAS = {
     "en": [("/en/foreign-companies-brazil/", "Foreign companies", "Litigation defense, legal representation and customs support for companies based outside Brazil."),
            ("/en/consumer-litigation-defense-brazil/", "Consumer litigation defense", ""),
            ("/en/brazil-legal-representative/", "Legal representative in Brazil", ""),
-           ("/en/brazil-import-customs-defense/", "Import and customs defense", "")],
-    "es": [],
+           ("/en/brazil-import-customs-defense/", "Import and customs defense", ""),
+           ("/en/insights/", "Business insights", "")],
+    "es": [("/es/estudios/", "Estudios y datos", "Investigación económica y datos de países aplicados a empresas que operan en Brasil.")],
 }
 
 UI = {

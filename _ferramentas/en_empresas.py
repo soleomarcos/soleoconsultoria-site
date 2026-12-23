@@ -251,7 +251,7 @@ FORM = ('<section class="frm" id="contact"><h2>Tell us about your case</h2><p>Fi
 
 
 def header(cur):
-    nav = [("Overview", HUB), ("Litigation defense", LIT), ("Representation", REP), ("Import and customs", CUS), ("Tax Reform", TAX), ("Simulator", SIM)]
+    nav = [("Overview", HUB), ("Litigation", LIT), ("Representation", REP), ("Imports", CUS), ("Tax Reform", TAX), ("Simulator", SIM), ("Insights", "/en/insights/")]
     lk = "".join(f'<a class="lk{" on" if u == cur else ""}" href="{u}"{" aria-current=\"page\"" if u == cur else ""}>{t}</a>' for t, u in nav)
     return ('<header class="hd8"><div class="w8"><a class="brand8" href="/en/"><img src="/brasao-104.webp" alt="Soléo Business Consulting coat of arms" width="44" height="44"><span>Soléo Business Consulting</span></a>'
             '<div class="right8"><a class="btn8 sm cta8m" href="#contact">Contact us</a><button class="tog8" type="button" aria-expanded="false" aria-controls="nav8" aria-label="Open menu"><span></span></button>'
@@ -262,7 +262,7 @@ FOOT = ('<footer class="ft8"><div class="w8 g"><div><div class="b8"><img src="/b
         "<p>Support for companies in Brazil and abroad, 100% online, in English, Spanish and Portuguese.</p>"
         '<p class="legal">Soléo Business Consulting is the trade name of 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (Brazilian company ID) 68.804.940/0001-77 · © 2026</p></div>'
         f'<div><h3>Foreign companies</h3><ul><li><a href="{HUB}">Overview</a></li><li><a href="{LIT}">Litigation defense</a></li><li><a href="{REP}">Legal representative and entry</a></li><li><a href="{CUS}">Import and customs</a></li></ul></div>'
-        f'<div><h3>Tax Reform</h3><ul><li><a href="{TAX}">CBS and IBS consulting</a></li><li><a href="{SIM}">CBS and IBS simulator</a></li></ul></div>'
+        f'<div><h3>Tax Reform</h3><ul><li><a href="{TAX}">CBS and IBS consulting</a></li><li><a href="{SIM}">CBS and IBS simulator</a></li><li><a href="/en/insights/">Business insights</a></li></ul></div>'
         f'<div><h3>Contact</h3><ul><li><a href="{WA}{quote("Hello! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">WhatsApp +55 43 99156-0185</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li>'
         '<li><a href="/politica-de-privacidade/" hreflang="pt-BR">Privacy (in Portuguese)</a></li><li><a href="/" hreflang="pt-BR" lang="pt-BR">Português</a></li></ul></div></div></footer>')
 

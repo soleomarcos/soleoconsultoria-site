@@ -295,6 +295,21 @@ S["trabalho-hibrido-estudo-1612-funcionarios"] = ("rt", "", f"""
 {arrow(490, 300, 680, 300)}{arrow(680, 390, 490, 390)}""")
 
 
+# ferramentas do empresário (ferramentas_empresa.py)
+S["calculadora-custo-funcionario"] = ("preco", "Crachá de funcionário, calculadora e moedas", f"""
+<g filter="url(#sh)"><rect x="250" y="170" width="280" height="340" rx="18" fill="url(#cream)"/><rect x="350" y="150" width="80" height="34" rx="10" fill="{GOLD}"/>
+<circle cx="390" cy="280" r="46" fill="{INK}"/><path d="M308 400 a82 72 0 0 1 164 0 z" fill="{INK}"/><rect x="310" y="430" width="160" height="14" rx="7" fill="{INK}" opacity=".35"/><rect x="340" y="458" width="100" height="12" rx="6" fill="{INK}" opacity=".25"/></g>
+<g filter="url(#sh)"><rect x="620" y="190" width="230" height="320" rx="16" fill="#fff"/><rect x="644" y="214" width="182" height="62" rx="8" fill="{INK}"/>
+{''.join(f'<rect x="{644 + (i % 3) * 64}" y="{298 + (i // 3) * 50}" width="54" height="38" rx="7" fill="{GOLD if i == 11 else INK}" opacity="{1 if i == 11 else .18}"/>' for i in range(12))}</g>
+{coin(950, 270, 70, "13º")}{coin(1000, 420, 70, "1/3", fill="url(#cream)")}""")
+S["calendario-empresarial-2027"] = ("rt", "Calendário de 2027 com datas marcadas e um sino de aviso", f"""
+<g filter="url(#sh)"><rect x="300" y="160" width="480" height="360" rx="18" fill="#fff"/><rect x="300" y="160" width="480" height="84" rx="18" fill="{GOLD}"/><rect x="300" y="210" width="480" height="34" fill="{GOLD}"/>
+<text x="540" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="700" fill="{INK}">2027</text>
+<rect x="380" y="138" width="18" height="50" rx="9" fill="{INK}"/><rect x="682" y="138" width="18" height="50" rx="9" fill="{INK}"/>
+{''.join(f'<rect x="{330 + (i % 7) * 62}" y="{270 + (i // 7) * 58}" width="46" height="40" rx="7" fill="{GOLD if i in (4, 15, 19) else INK}" opacity="{1 if i in (4, 15, 19) else .14}"/>' for i in range(28))}</g>
+<g filter="url(#sh)"><circle cx="890" cy="340" r="84" fill="url(#cream)"/><path d="M850 370 q12 -14 12 -50 a28 28 0 0 1 56 0 q0 36 12 50 z" fill="{INK}"/><circle cx="890" cy="384" r="10" fill="{GOLD}"/></g>""")
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         for slug, (cat, alt, body) in S.items():

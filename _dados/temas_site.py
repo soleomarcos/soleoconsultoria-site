@@ -133,6 +133,7 @@ PRINCIPAL = {
  A+"reforma-tributaria-aluguel-venda-imoveis/": "imoveis", A+"reforma-tributaria-postos-de-combustiveis/": "preco-e-margem",
  R+"consultoria-tributaria/": "simples-nacional-e-regimes", R+"responsabilidade-civil/": "clientes-e-responsabilidade", R+"contabilidade-consultiva-e-financas/": "preco-e-margem",
  R+"gestao-administrativa-e-processos/": "abrir-e-organizar", R+"negocios-imobiliarios/": "imoveis", R+"direito-rural-e-agronegocio/": "imoveis", R+"licitacoes-e-contratos-publicos/": "abrir-e-organizar", R+"lgpd-e-compliance/": "marca-software-e-dados", DIA: "abrir-e-organizar",
+ "/calculadora-custo-funcionario/": "equipe-e-trabalho", "/calendario-empresarial-2027/": "abrir-e-organizar",
  S+"holdings/": "imoveis", A+"cursos-gratuitos-reforma-tributaria-gestao/": "abrir-e-organizar", SIM: "preco-e-margem",
  # Negócios em Dados (estudos.py)
  "/negocios-em-dados/": "abrir-e-organizar", "/decisoes-e-economia/": "caixa-credito-e-dividas",

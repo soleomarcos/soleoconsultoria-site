@@ -195,10 +195,16 @@ def grava(cam, title, desc, h1, lead, corpo, faq):
     body = (f'<main><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › {esc(h1)}</nav><h1>{esc(h1)}</h1><p class="lead">{lead}</p>{corpo}{r5.faq_html(faq)}</main>')
     f = ROOT / cam.strip("/") / "index.html"
     f.parent.mkdir(exist_ok=True)
+    antes = f.read_text(encoding="utf-8") if SO_DADOS and f.exists() else ""
     f.write_text(r5.head(title, desc, url, f"{SITE}/img/capas/servicos-pacotes.jpg", "website", ld) + body + r5.FOOTER, encoding="utf-8")
     r8.patch(f)
     t = f.read_text(encoding="utf-8").replace('<main class="m8">', '<main class="m8 wide">', 1)
-    f.write_text(arquivos(r11.comum(t, "pt", h1)), encoding="utf-8")
+    t = arquivos(r11.comum(t, "pt", h1))
+    if antes:  # coleta automática: troca só o conteúdo e a data; menu, estilos e rodapé postos por outros geradores ficam
+        miolo = re.search(r"<main.*?</main>", t, re.S)[0]
+        t = re.sub(r"<main.*?</main>", lambda _: miolo, antes, count=1, flags=re.S)
+        t = re.sub(r'("dateModified": ?")[^"]*', lambda m: m[1] + D["atualizado"], t)
+    f.write_text(t, encoding="utf-8")
 
 
 def pg_indices():

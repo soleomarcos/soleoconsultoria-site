@@ -139,7 +139,7 @@ def page():
         f'{a}/boletim/2026-12-22-cbs-ibs-adiados-1-marco-2027/">Veja o que mudou</a>.</p></div>'
         "<h2>Cursos gratuitos de reforma tributária</h2><p>Comece por aqui se a empresa ainda não calculou o efeito da CBS e do IBS.</p>" + lista(1, 4)
         + r5.ad("2386684593")
-        + f'<h2>Cursos de preço, caixa e crédito</h2><p>A reforma mexe na margem e no prazo do dinheiro. Estes quatro cursos dão a base para fazer a conta, que você pode começar no {a}/simulador-cbs-ibs/">simulador de CBS e IBS</a>.</p>' + lista(5, 8)
+        + f'<h2>Cursos de preço, caixa e crédito</h2><p>A reforma afeta a margem e o prazo do dinheiro. Estes quatro cursos dão a base para fazer a conta, que você pode começar no {a}/simulador-cbs-ibs/">simulador de CBS e IBS</a>.</p>' + lista(5, 8)
         + "<h2>Cursos de compliance e sucessão</h2><p>São temas que costumam ficar para depois e pesam quando chega um cliente grande ou quando um sócio se afasta.</p>" + lista(9, 10)
         + "<h2>Por onde começar, conforme o seu perfil</h2>"
         "<table><thead><tr><th>Perfil</th><th>Sequência sugerida</th><th>Motivo</th></tr></thead><tbody>"
@@ -154,7 +154,7 @@ def page():
         "<li>Leve ao contador as dúvidas que apareceram e peça a simulação com os dados reais.</li>"
         "<li>Registre a decisão, o responsável e o prazo.</li></ol>"
         "<h2>O que o curso não faz pela sua empresa</h2>"
-        "<p>O curso explica a regra geral. Já a escolha entre Simples e regime regular, a cláusula de um contrato longo ou a sucessão dependem dos seus números e dos seus documentos. E uma decisão puxa a outra, porque o que você muda no imposto mexe no contrato, no preço e no trabalho de quem emite a nota.</p>"
+        "<p>O curso explica a regra geral. Já a escolha entre Simples e regime regular, a cláusula de um contrato longo ou a sucessão dependem dos seus números e dos seus documentos. Uma decisão leva à outra, porque o que você muda no imposto afeta o contrato, o preço e o trabalho de quem emite a nota.</p>"
         f'<p>Essa parte é o nosso trabalho. Na Soléo Consultoria Empresarial, olhamos o jurídico, o contábil e o administrativo do caso na mesma conversa, junto com o seu contador.</p>'
         '<div class="prox"><div><h3>Para empresas</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 50 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
         f'{a}/servicos/">Ver os serviços para empresas</a></div>'

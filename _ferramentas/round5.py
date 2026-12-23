@@ -382,7 +382,7 @@ def page_aulas():
         ),
         (
             "Como me inscrevo?",
-            "Pelo botão da aula, que abre o formulário ou o WhatsApp com a mensagem pronta. Mande também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa. O link da sala chega por e-mail a quem se inscreve.",
+            "Pelo botão da aula, que abre o formulário ou o WhatsApp com a mensagem pronta. Envie também a sua dúvida: as dúvidas enviadas na inscrição são analisadas na aula, sem identificar a empresa. O link da sala chega por e-mail a quem se inscreve.",
         ),
         (
             "Recebo a gravação se não puder assistir ao vivo?",
@@ -430,7 +430,7 @@ def page_aulas():
         f"<h1>Aulas gratuitas sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Agenda atualizada em {dt.date.today():%d/%m/%Y}</p>'
         + cover("aulas", "Agenda de aulas online sobre a Reforma Tributária")
-        + '<p class="lead">As aulas são online, gratuitas e ficam gravadas. Cada uma trata de um setor: o que muda no preço e na nota com a CBS e o IBS, o que você precisa decidir e até quando. Mande a sua dúvida na inscrição, que a gente responde ao vivo.</p>'
+        + '<p class="lead">As aulas são online, gratuitas e ficam gravadas. Cada uma trata de um setor: o que muda no preço e na nota com a CBS e o IBS, o que você precisa decidir e até quando. Envie a sua dúvida na inscrição, e respondemos ao vivo.</p>'
         f"<h2>Próximas aulas</h2>{prox}"
         "<h2>Como funcionam as aulas</h2><ol><li>Você se inscreve pelo botão da aula e envia a sua dúvida.</li>"
         "<li>Antes da aula, recebe por e-mail o link do Google Meet. A aula dura cerca de 1h30.</li>"
@@ -481,7 +481,7 @@ PACOTES = [
         "id": "atendimento",
         "who": "Para qualquer empresa · porta de entrada",
         "nome": "Primeira conversa: triagem e reunião",
-        "desc": "Antes de contratar qualquer coisa, a gente olha a sua empresa e diz o que é urgente e o que pode esperar.",
+        "desc": "Antes de qualquer contratação, analisamos a sua empresa e dizemos o que é urgente e o que pode esperar.",
         "itens": [
             "Triagem de 5 minutos pelo WhatsApp",
             "Reunião online de 50 minutos sobre o caso",
@@ -496,7 +496,7 @@ PACOTES = [
         "hl": True,
         "who": "Imobiliárias, corretoras, administradoras e construtoras",
         "nome": "Projeto Reforma Tributária nos Imóveis",
-        "desc": "A escolha de março vale para o segundo semestre inteiro. Neste projeto fazemos a conta antes, para você decidir com o número na mão até 31 de março.",
+        "desc": "A escolha de março vale para o segundo semestre inteiro. Neste projeto fazemos a conta antes, para você decidir com os números prontos até 31 de março.",
         "itens": [
             "Olhamos receitas, contratos de locação, estoque, custos, notas, regime e quem compra de você, se pessoa física ou empresa",
             "Comparamos Simples e regime regular de CBS e IBS, a opção de 3,65% dos contratos antigos de aluguel e o regime novo, com os redutores social e de ajuste",
@@ -528,7 +528,7 @@ PACOTES = [
         "id": "equipe-socios",
         "who": "Empresas com empregados, prestadores PJ ou mais de um sócio",
         "nome": "Equipe e Sócios",
-        "desc": "Ação trabalhista e briga de sócio são os dois conflitos que mais custam ao dono. Este projeto trata dos dois, com escopo fechado, e você pode contratar só a parte de que precisa.",
+        "desc": "Ação trabalhista e conflito entre sócios são os dois conflitos que mais custam ao dono. Este projeto trata dos dois, com escopo fechado, e você pode contratar só a parte de que precisa.",
         "itens": [
             "Na equipe, o passivo por tema (jornada, horas extras, prestador PJ, terceirização), com valor estimado",
             "Ainda na equipe, a NR-1, com inventário de riscos psicossociais e plano de ação",
@@ -603,7 +603,7 @@ def page_servicos():
         ),
         (
             "O trabalho substitui o meu contador?",
-            "Não. A gente trabalha junto com ele, e a entrega inclui uma reunião com o contador na mesa. Escritório contábil também pode nos contratar como retaguarda para os clientes dele.",
+            "Não. Trabalhamos em conjunto com ele, e a entrega inclui uma reunião com o contador. Escritório contábil também pode nos contratar como retaguarda para os clientes dele.",
         ),
         (
             "E se eu não tiver contador ou precisar de outro profissional?",
@@ -690,10 +690,10 @@ def page_servicos():
         "<h1>Consultoria empresarial: serviços para empresas e escritórios contábeis</h1>"
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Atendimento 100% online · Atualizado em {dt.date.today():%d/%m/%Y}</p>'
         + cover("servicos-pacotes", "Serviços de consultoria empresarial")
-        + '<p class="lead">Aqui a gente cuida do contrato, do imposto e da rotina da empresa no mesmo lugar, sem você ter de levar recado de um profissional para outro. E o calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Dá para começar pela primeira conversa, que não tem custo, e parar nela, ou seguir até o acompanhamento mensal. Em qualquer serviço trabalhamos junto com o seu contador. Se você não tiver um, indicamos um parceiro.</p>'
+        + '<p class="lead">A Soléo Consultoria Empresarial cuida do contrato, do imposto e da rotina da empresa no mesmo lugar, e você não precisa repetir o caso para cada profissional. E o calendário aperta em março de 2027: a CBS passa a ser cobrada no dia 1º (data em vigor até o julgamento do plenário do STF, ainda sem data), e as empresas do Simples decidem o regime do segundo semestre até o dia 31. Dá para começar pela primeira conversa, que não tem custo, e parar nela, ou seguir até o acompanhamento mensal. Em qualquer serviço trabalhamos junto com o seu contador. Se você não tiver um, indicamos um parceiro.</p>'
         f'<p><b>Não sabe por qual serviço começar?</b> <a href="{SITE}/diagnostico-empresarial/">Responda ao diagnóstico empresarial de 16 perguntas</a> e veja as três prioridades da sua empresa.</p>'
         f'<section class="pk" aria-label="Serviços">{pk}</section>'
-        + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta sob medida.</p>'
+        + f'<p><b>Quer combinar temas e formatos?</b> <a href="{SITE}/monte-seu-pacote/">Monte o seu pacote de estudos ou de consultoria</a> e receba uma proposta para o seu caso.</p>'
         + aviso
         + "<h2>Como funciona a contratação</h2><ol><li>Triagem de 5 minutos pelo WhatsApp, para entender o caso.</li>"
         "<li>Reunião ou conversa técnica, com um primeiro achado concreto sobre a empresa.</li>"
@@ -798,7 +798,7 @@ def page_imoveis():
     prox = PROXIMAS[0] if PROXIMAS and "imovel" in PROXIMAS[0]["id"] else None
     cta_aula = (
         f'<div class="cta"><h2>Aula gratuita em {parse(prox["inicio"]):%d/%m}, às {parse(prox["inicio"]):%H}h: {esc(prox["titulo"])}</h2>'
-        "<p>Online, com gravação. Na inscrição, mande a sua dúvida: os casos enviados são analisados na aula, sem identificar a empresa.</p>"
+        "<p>Online, com gravação. Na inscrição, envie a sua dúvida: os casos enviados são analisados na aula, sem identificar a empresa.</p>"
         f'<a class="btn" href="{SITE}/aulas/#{prox["id"]}">Ver a aula e se inscrever</a></div>'
         if prox
         else ""
@@ -1069,7 +1069,7 @@ MODULOS = [
     ("setor", "Regras do meu setor", "Sob medida", "Serviços, comércio, indústria, transporte, saúde, agro ou combustíveis."),
 ]
 FORMATOS = [
-    ("material", "Material de estudo escrito", "Guia sob medida com os temas escolhidos, exemplos e checklist."),
+    ("material", "Material de estudo escrito", "Guia escrito com os temas que você escolheu, exemplos e checklist."),
     ("aula", "Aula ao vivo para a equipe", "Online, com gravação e perguntas, no tema e na linguagem do setor."),
     ("trilha", "Trilha de aulas", "Uma aula por tema, em semanas seguidas, com material de apoio."),
     ("parecer", "Parecer sobre o caso", "A resposta por escrito para uma decisão, com a conta e o prazo."),
@@ -1080,7 +1080,7 @@ FORMATOS = [
 def page_pacote():
     url = f"{SITE}/monte-seu-pacote/"
     title = "Monte seu pacote de estudos sobre a Reforma Tributária"
-    desc = "Escolha os temas da reforma tributária, o formato (material, aula, trilha, parecer ou acompanhamento) e o setor. Receba uma proposta sob medida pelo WhatsApp."
+    desc = "Escolha os temas da reforma tributária, o formato (material, aula, trilha, parecer ou acompanhamento) e o setor. Receba a proposta pelo WhatsApp."
     faq = [
         ("Quanto custa um pacote?", "O valor depende dos temas, do formato e do tamanho da equipe. Ele vem na proposta, depois que você envia o pacote e conversamos sobre o caso."),
         ("Posso escolher só um tema?", "Sim. O pacote pode ter um tema só, num formato só, ou vários temas combinados."),
@@ -1126,7 +1126,7 @@ def page_pacote():
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/servicos/">Serviços</a> › Monte seu pacote</nav>'
         "<h1>Monte o seu pacote de estudos sobre a Reforma Tributária</h1>"
         f'<p class="meta">Com <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · 100% online</p>'
-        '<p class="lead">Marque o que você quer entender, em que formato e qual é o seu setor. O resumo vai pronto para o WhatsApp e a gente responde com uma proposta. Os temas estão na ordem do que mais se procura no Google sobre a reforma.</p>'
+        '<p class="lead">Marque o que você quer entender, em que formato e qual é o seu setor. O resumo vai pronto para o WhatsApp e nós respondemos com uma proposta. Os temas estão na ordem do que mais se procura no Google sobre a reforma.</p>'
         '<form class="pb" id="pacote" novalidate>'
         f'<fieldset><legend>1. Temas</legend><div class="ops">{mods}</div></fieldset>'
         f'<fieldset><legend>2. Formato</legend><div class="ops">{fmts}</div></fieldset>'

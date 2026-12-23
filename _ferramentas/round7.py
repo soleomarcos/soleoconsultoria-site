@@ -215,7 +215,7 @@ def page_hub():
         '<div class="tri"><div><h3>Jurídico</h3><p>Lê a lei e as decisões dos tribunais, escreve o contrato e o parecer e, se precisar, monta a defesa.</p></div>'
         "<div><h3>Contábil</h3><p>Calcula o efeito de cada decisão no imposto, na margem e no caixa.</p></div>"
         "<div><h3>Administrativo</h3><p>Põe a decisão para funcionar no dia a dia, com prazo, nota e cadastro no lugar certo.</p></div></div>"
-        f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem, do jeito que ele aparece aí na empresa. A gente diz qual é a área e o que fazer primeiro.</p>'
+        f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem, com as suas palavras. Respondemos com a área certa e o que fazer primeiro.</p>'
         f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_areas">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico de 16 perguntas →</a></section>'
         "<h2>Como a prioridade foi calculada</h2>"

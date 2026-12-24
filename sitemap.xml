@@ -289,9 +289,15 @@
 <url><loc>https://www.soleoconsultoria.com.br/artigos/imposto-das-janelas-limites-tributarios-empresa/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.soleoconsultoria.com.br/img/capas/imposto-das-janelas-limites-tributarios-empresa.jpg</image:loc></image:image></url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-24-licenca-paternidade-10-dias-2027/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-23-transacao-tributaria-prazo-30-dezembro/</loc>
@@ -460,7 +466,7 @@
 <url><loc>https://www.soleoconsultoria.com.br/temas/imoveis/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/prestadores-de-servicos/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/abrir-e-organizar/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://www.soleoconsultoria.com.br/mapa-do-site/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+<url><loc>https://www.soleoconsultoria.com.br/mapa-do-site/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/window-tax-thresholds-brazil-business/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/price-or-volume-1-percent-operating-profit/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/time-to-enforce-contract-brazil-by-state/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

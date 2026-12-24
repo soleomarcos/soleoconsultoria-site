@@ -1,10 +1,10 @@
 name: Atualizar índices econômicos
 
-# 5h20, 9h20, 13h40 e 18h40 de Brasília. A primeira rodada alimenta o boletim da manhã.
+# 5h17, 9h17, 13h37 e 18h37 de Brasília (as duas últimas só em dia útil). A primeira rodada alimenta o boletim da manhã.
 on:
   schedule:
-    - cron: "20 8,12 * * *"
-    - cron: "40 16,21 * * 1-5"
+    - cron: "17 8,12 * * *"
+    - cron: "37 16,21 * * 1-5"
   workflow_dispatch:
 
 permissions:

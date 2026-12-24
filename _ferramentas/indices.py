@@ -18,7 +18,9 @@ from pathlib import Path
 
 SO_DADOS = "--dados" in sys.argv  # os geradores importados reescrevem sys.argv
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import barra  # noqa: E402
 import round11 as r11  # noqa: E402
+import tema  # noqa: E402
 from agenda_info import FIXOS, IBGE_AGENDA, IBGE_URL, SERASA  # noqa: E402
 from licitacoes_setores import OUTROS, SETORES  # noqa: E402
 from indices_info import CUIDADOS, FAIXA, GRUPOS, HOME, IDIOMA, INFO, LATERAL, PORTAIS, SUF  # noqa: E402
@@ -123,7 +125,7 @@ def visao(altura, lang="pt", graf=True, curto=False):
 # ---------- blocos ----------
 def faixa(lang):
     L = IDIOMA[lang]
-    return f'<!--ix--><nav class="ixf" aria-label="{L["faixa"]}" data-l="{lang}"><div>' + "".join(cel(k, lang, False) for k in FAIXA) + "</div></nav><!--/ix-->"
+    return f'<!--ix--><nav class="ixf" aria-label="{L["faixa"]}" data-l="{lang}"><div>' + "".join(cel(k, lang, False) for k in FAIXA) + f"</div></nav>{barra.aula(lang, r5)}<!--/ix-->"
 
 
 def bloco_home(lang):
@@ -133,9 +135,10 @@ def bloco_home(lang):
             f'<p class="ixm"><a href="{PG}">{L["todos"]} →</a>' + ('<a href="/oportunidades/">Leilões públicos e altas do dia →</a>' if lang == "pt" else "") + "</p></div>")
 
 
-def bloco_lateral():
-    return ('<!--ix--><section class="ixl" aria-label="Índices econômicos" data-l="pt"><b>Economia hoje</b>' + "".join(cel(k, "pt", False) for k in LATERAL)
-            + f'<p><a href="{PG}">Ver todos os índices →</a></p></section><div data-noticias="lateral"></div><!--/ix-->')
+def bloco_lateral(lang):
+    L = IDIOMA[lang]
+    return ('<!--ix--><section class="ixl" aria-label="Índices econômicos" data-l="' + lang + f'"><b>{barra.T[lang]["ix"]}</b>' + "".join(cel(k, lang, False) for k in LATERAL)
+            + f'<p><a href="{PG}">{L["todos"]} →</a></p></section><!--/ix-->')
 
 
 # ---------- páginas ----------
@@ -208,6 +211,8 @@ def grava(cam, title, desc, h1, lead, corpo, faq):
         t = re.sub(r"<main.*?</main>", lambda _: miolo, antes, count=1, flags=re.S)
         t = re.sub(r'("dateModified": ?")[^"]*', lambda m: m[1] + D["atualizado"], t)
     f.write_text(t, encoding="utf-8")
+    if antes:  # as cores do miolo novo passam pelo padrão claro e escuro
+        tema.pagina(f)
 
 
 SEM = "seg ter qua qui sex sáb dom".split()
@@ -441,14 +446,24 @@ def homes_e_artigos():
         f = ROOT / rel
         t = limpa(f.read_text(encoding="utf-8"))
         assert "<!--indices--><!--/indices-->" in t, rel
-        t = t.replace("<!--indices--><!--/indices-->", f"<!--indices-->{bloco_home(lang)}<!--/indices-->", 1)
+        t = t.replace("<!--indices--><!--/indices-->", f"<!--indices-->{barra.boletim(lang, 'inicio')}{bloco_home(lang)}<!--/indices-->", 1)
         t = t.replace("</header>", "</header>" + faixa(lang), 1)
         f.write_text(arquivos(t), encoding="utf-8")
-    for f in sorted([*ROOT.glob("artigos/*/index.html"), *ROOT.glob("boletim/*/index.html"), *ROOT.glob("areas-de-atuacao/*/index.html"), *ROOT.glob("reforma-tributaria-por-setor/*/index.html")]):
-        t = limpa(f.read_text(encoding="utf-8"))
-        m = re.search(r'<aside class="lat11".*?(?=<div class="sug11">)', t, re.S)
+    for f in [*sorted(ROOT.rglob("index.html")), ROOT / "404.html"]:
+        rel = f.relative_to(ROOT).as_posix()
+        if rel.startswith(("_", ".git", "boletim/email/")):
+            continue
+        t = f.read_text(encoding="utf-8")
+        lang = rel.split("/")[0]
+        lang = lang if lang in IDIOMA else "pt"
+        if 'id="inicio"' in t or "</header>" not in t:
+            continue
+        # cotações e aula em todas as páginas, presas abaixo do cabeçalho; índices na barra lateral
+        t = limpa(t)
+        t = arquivos(t.replace("</header>", "</header>" + faixa(lang), 1))
+        m = re.search(r'<aside class="lat11 (?:esq15|uni15)".*?(?=<div class="sug11">)', t, re.S)
         if m:
-            t = arquivos(t[:m.end()] + bloco_lateral() + t[m.end():])
+            t = t[:m.end()] + bloco_lateral(lang) + t[m.end():]
             k += 1
         f.write_text(t, encoding="utf-8")
     return k
@@ -460,4 +475,5 @@ if __name__ == "__main__":
     pg_licitacoes()
     if not SO_DADOS:
         patch_listas()
+        barra.main()  # depois das páginas de índices, para elas também terem a barra
         print("indices: 4 homes,", homes_e_artigos(), "laterais, 3 páginas")

@@ -39,7 +39,8 @@
         lido = true; ev("leitura_75", { page_path: P });
         var l = JSON.parse(get("s11_lidas") || "[]"); if (l.indexOf(P) < 0) { l.push(P); set("s11_lidas", JSON.stringify(l.slice(-80))); }
       }
-      alvos.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 130) c = i; });
+      var fx = $(".au15") || $("nav.ixf"), lim = (fx ? fx.getBoundingClientRect().bottom : 90) + 40;
+      alvos.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < lim) c = i; });
       if (c !== at) {
         if (ln[at]) { ln[at].classList.remove("on"); ln[at].removeAttribute("aria-current"); }
         at = c;
@@ -113,6 +114,24 @@
      Abre sozinho só em página de conteúdo, depois de 40 s na página e metade da leitura
      (ou 20 s e um terço, da terceira página em diante). Fechou: 30 dias sem repetir. Inscreveu: nunca mais. */
   var URLN = "https://script.google.com/macros/s/AKfycbzDZl4RAbxwoZYTDowiIbuvhYfi_hbofojuKNJVtQ1KF8DND2FNuq3EN9UuxnH04R5c/exec", cx = null, antes = null;
+  /* envio usado pelo convite e pelo campo de e-mail do topo das barras laterais */
+  function envia(f, m, b, origem, depois) {
+    var cls = m.className;
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (f.website.value) return;
+      m.className = cls + " er";
+      if (!f.email.validity.valid || !f.email.value) { m.textContent = N.ee; f.email.focus(); return; }
+      if (!f.aceite.checked) { m.textContent = N.ec; f.aceite.focus(); return; }
+      var tx = b.textContent; b.disabled = true; b.textContent = N.en; m.textContent = "";
+      fetch(URLN, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
+        set("s11_nl", "ok"); ev("generate_lead", { method: "newsletter", origem: origem });
+        f.innerHTML = '<p class="' + cls + ' ok" role="status" tabindex="-1">' + N.ok + "</p>"; f.firstChild.focus();
+        if (depois) depois();
+      }).catch(function () { b.disabled = false; b.textContent = tx; m.className = cls + " er"; m.textContent = N.er; });
+    });
+  }
+  $$("form[data-nl15]").forEach(function (f) { envia(f, $(".ms15", f), $("button", f), f.origem.value); });
   function cria() {
     cx = d.createElement("div"); cx.className = "nl11"; cx.setAttribute("role", "dialog"); cx.setAttribute("aria-labelledby", "nl11-t");
     cx.innerHTML = '<button type="button" class="x11" aria-label="' + N.x + '">×</button><h2 id="nl11-t">' + N.h + '</h2><p>' + N.p + '</p>' +
@@ -121,19 +140,7 @@
     d.body.appendChild(cx);
     var f = $("form", cx), m = $(".ms11", cx);
     $(".x11", cx).addEventListener("click", fecha); $$(".nao11", cx).forEach(function (b) { b.addEventListener("click", function () { fecha(); if (b.hasAttribute("data-in12") && !w.soleo12) location.hash = "contact"; }); });
-    f.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (f.website.value) return;
-      m.className = "ms11 er";
-      if (!f.email.validity.valid || !f.email.value) { m.textContent = N.ee; f.email.focus(); return; }
-      if (!f.aceite.checked) { m.textContent = N.ec; f.aceite.focus(); return; }
-      var b = $(".ev11", cx); b.disabled = true; b.textContent = N.en; m.textContent = "";
-      fetch(URLN, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(f)) }).then(function () {
-        set("s11_nl", "ok"); ev("generate_lead", { method: "newsletter", origem: "popup" });
-        f.innerHTML = '<p class="ms11 ok" role="status" tabindex="-1">' + N.ok + '</p>';
-        $(".nn11", cx).textContent = N.f; $(".ms11", cx).focus();
-      }).catch(function () { b.disabled = false; b.textContent = N.b; m.className = "ms11 er"; m.textContent = N.er; });
-    });
+    envia(f, m, $(".ev11", cx), "popup", function () { $(".nn11", cx).textContent = N.f; });
   }
   function abre(manual) {
     if (!cx) cria();

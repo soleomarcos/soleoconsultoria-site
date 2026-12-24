@@ -1,0 +1,608 @@
+/* Design claro e escuro do site. Última folha de todas as páginas, posta por _ferramentas/tema.py.
+   Identidade: azul-marinho e ouro do brasão sobre papel azul-acinzentado, sem branco puro.
+   Papéis: --pag página, --sup bloco, --sup2 bloco dentro de bloco, --sup3 destaque, --az faixa azul, --lin linha, --t texto, --t2 texto secundário, --tf título, --to ouro de texto, --tv confirmação, --tr alerta. */
+:root {
+  color-scheme: light;
+  --pag: #e7ebf2;
+  --sup: #f5f7fa;
+  --sup2: #dde4ee;
+  --sup3: #efe8d6;
+  --az: #0b1d40;
+  --az2: #132a55;
+  --az3: #0b1220;
+  --lin: #c2cbd9;
+  --lin2: #76839a;
+  --lf: #0b1d40;
+  --t: #1c2739;
+  --t2: #45526a;
+  --tf: #0b1d40;
+  --to: #6e5222;
+  --tv: #15693a;
+  --tr: #8a0e22;
+  --vds: #d9ebe0;
+  --vms: #f3dde1;
+  --ou: #c89f54;
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --pag: #0c1526;
+  --sup: #142138;
+  --sup2: #1b2b48;
+  --sup3: #26293a;
+  --az: #0a1a38;
+  --az2: #17305c;
+  --az3: #070d18;
+  --lin: #2c3d5c;
+  --lin2: #7f8ea8;
+  --lf: #5d7299;
+  --t: #d5ddea;
+  --t2: #a4b1c7;
+  --tf: #eef2f9;
+  --to: #dcbb7f;
+  --tv: #79c79a;
+  --tr: #f0a3af;
+  --vds: #17342a;
+  --vms: #3a1f2b;
+}
+html:root {
+  --fundo: var(--pag);
+  --bl: 1px solid var(--lin);
+  --pilha: calc(var(--topo, 75px) + var(--faixa, 44px) + var(--aula, 41px));
+}
+html:root[data-tema="escuro"] {
+  --bs: 0 1px 2px rgba(0, 0, 0, 0.5), 0 8px 20px rgba(0, 0, 0, 0.42);
+  --bs2: 0 2px 4px rgba(0, 0, 0, 0.5), 0 0 0 1px #dcbb7f;
+  --bb: 0 1px 2px rgba(0, 0, 0, 0.5), 0 5px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* texto */
+html body {
+  background: var(--pag);
+  color: var(--t);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  font-size: 18px;
+}
+html h1,
+html h2,
+html h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+html h1,
+html h2 {
+  font-weight: 600 !important;
+}
+html .brand span,
+html .brand8 span {
+  font-family: Cinzel, "Source Serif 4", serif !important;
+  font-weight: 600;
+  font-size: 15.5px !important;
+  letter-spacing: 0.03em;
+}
+html .brand8 span::before {
+  font-family: inherit;
+}
+html main.g11 > article > p,
+html main.g11 > article > ul:not([class]) li,
+html main.g11 > article > ol:not([class]) li {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 19px;
+  line-height: 1.7;
+}
+html main.g11 > article > h2 {
+  font-size: 29px !important;
+  line-height: 1.25 !important;
+  margin-top: 44px !important;
+}
+html main thead th {
+  background: var(--az);
+  color: #fff;
+}
+
+/* campo sem fundo próprio */
+:where(input, select, textarea) {
+  background-color: var(--sup);
+  color: var(--t);
+}
+html .lat11 .ntl > :last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  min-height: 0;
+}
+
+/* faixas em azul, como o brasão */
+html .pains .ba {
+  background: var(--az2);
+}
+html .hero,
+html .hero8 {
+  background: var(--az) !important;
+  border-bottom: 3px solid var(--ou) !important;
+  color: #cbd5e1;
+}
+html .hero::before,
+html .hero::after,
+html .hero8::before,
+html .hero8::after {
+  display: none;
+}
+html .hero h1,
+html .hero8 h1 {
+  color: #fff !important;
+}
+html .hero p,
+html .hero8 p,
+html .hero8 .lead,
+html .hero .lead {
+  color: #d3dcea !important;
+}
+html .hero .eyebrow,
+html .hero8 .eb8,
+html .hero8 a:not(.btn8),
+html .hero8 .crumbs {
+  color: #d8b371 !important;
+}
+html .hero .btn.ghost,
+html .hero8 .btn8.ol,
+html .hero8 .btn8.wa {
+  border-color: #8fa0bd !important;
+  color: #fff !important;
+  background: transparent;
+}
+html .btn:not(.ghost):not(.wa),
+html .btn8:not(.wa):not(.ol):not(.gh) {
+  color: #0b1d40 !important;
+}
+html main .btn:not(.ghost):not(.wa) {
+  background: #c89f54;
+}
+html main .btn:not(.ghost):not(.wa):hover {
+  background: #d8b371;
+}
+html section.alt,
+html .r7home {
+  background: var(--pag) !important;
+}
+/* no escuro, a faixa fica mais funda que os blocos que estão nela */
+html:root[data-tema="escuro"] #inicio > section:not([class]),
+html:root[data-tema="escuro"] .cont11 {
+  background-color: #101a2d !important;
+}
+html section.dark,
+html section.dark.cta {
+  background: var(--az) !important;
+}
+:root[data-tema="escuro"] main img {
+  filter: brightness(0.92);
+}
+html .tradingview-widget-container iframe {
+  color-scheme: light;
+}
+
+/* presos no topo, em todas as páginas: cabeçalho, cotações e a próxima aula */
+html nav.ixf {
+  position: sticky;
+  top: var(--topo, 75px);
+  z-index: 49;
+  box-shadow: none;
+}
+.au15 {
+  position: sticky;
+  top: calc(var(--topo, 75px) + var(--faixa, 44px));
+  z-index: 48;
+  background: var(--az2);
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.4;
+  box-shadow: 0 6px 16px rgba(11, 29, 64, 0.18);
+}
+.au15 a {
+  display: block;
+  padding: 9px 16px;
+  color: #fff;
+  text-decoration: none;
+}
+.au15 b {
+  color: #fff;
+}
+.au15 span {
+  color: #cbd5e1;
+}
+.au15 u {
+  font-weight: 700;
+  margin-left: 6px;
+  text-underline-offset: 3px;
+}
+.au15 a:hover u {
+  color: #d8b371;
+}
+html:has(nav.ixf) {
+  scroll-padding-top: calc(var(--pilha) + 12px);
+}
+html main [id] {
+  scroll-margin-top: 0 !important;
+}
+@media (max-width: 760px) {
+  .au15 span {
+    display: none;
+  }
+  .au15 a {
+    padding: 8px 14px;
+  }
+  html nav.ixf a {
+    padding-top: 11px;
+    padding-bottom: 11px;
+  }
+}
+
+/* assinatura do boletim e contato */
+html .nl15 {
+  background: var(--az) !important;
+  color: #fff;
+  border: 1px solid var(--az) !important;
+  border-top: 3px solid var(--ou) !important;
+}
+html .nl15 b {
+  display: block;
+  margin: 0 0 6px;
+  color: #fff !important;
+  font:
+    600 20px/1.25 "Source Serif 4",
+    Georgia,
+    serif !important;
+}
+html .nl15 p {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  line-height: 1.45;
+  color: #d3dcea !important;
+  text-align: left;
+}
+.nl15 input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  font:
+    400 16px/1.3 "Source Sans 3",
+    sans-serif;
+  border: 1px solid #8fa0bd;
+  border-radius: 4px;
+  padding: 12px;
+  background: #fff;
+  color: #1c2739;
+  margin-bottom: 8px;
+}
+.nl15 input[type="email"]::placeholder {
+  color: #45526a;
+}
+.nl15 .hp11 {
+  position: absolute;
+  left: -9999px;
+}
+.nl15 label {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #d3dcea;
+  margin: 0 0 10px;
+  text-align: left;
+}
+.nl15 label input {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin: 1px 0 0;
+}
+html .nl15 label a {
+  color: #d8b371 !important;
+  text-decoration: underline;
+  display: inline;
+  padding: 0;
+  border: 0;
+}
+html .nl15 button {
+  width: 100%;
+  border: 0;
+  border-radius: 4px;
+  background: #c89f54;
+  color: #0b1d40;
+  font:
+    600 16px/1.2 "Source Sans 3",
+    sans-serif;
+  padding: 14px;
+  cursor: pointer;
+  box-shadow: var(--bb);
+}
+html .nl15 button:hover {
+  background: #d8b371;
+}
+html .nl15 .ms15 {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  color: #fff !important;
+}
+html .nl15 .ms15:empty {
+  display: none;
+}
+html .ct15 b {
+  font:
+    600 18px/1.3 "Source Serif 4",
+    Georgia,
+    serif;
+}
+.ct15 p {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  text-align: left;
+}
+html .ct15 a,
+html .ct15 button {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  background: #c89f54;
+  color: #0b1d40 !important;
+  font:
+    600 16px/1.25 "Source Sans 3",
+    sans-serif;
+  text-decoration: none;
+  border: 0;
+  border-radius: 4px;
+  padding: 13px;
+  cursor: pointer;
+  box-shadow: var(--bb);
+}
+html .ct15 a:hover,
+html .ct15 button:hover {
+  background: #d8b371;
+}
+
+/* botão de trocar o modo */
+.tm15 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 10px;
+  padding: 0;
+}
+.tm15:hover {
+  border-color: #c89f54;
+}
+.tm15:focus-visible {
+  outline: 3px solid #d8b371;
+  outline-offset: 2px;
+}
+
+/* barras laterais: sem rolagem própria; o último bloco acompanha a leitura */
+html .lat11 .st11 {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  padding: 0;
+}
+html .lat11 .toc11 ol {
+  max-height: none;
+}
+@media (min-width: 1100px) {
+  html .lat11 {
+    height: 100%;
+    border: 0;
+    padding-top: 0;
+    margin: 0;
+  }
+  html .lat11 .st11 {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  html .lat11 .st11 > .fix15 {
+    position: sticky;
+    top: calc(var(--pilha) + 16px);
+  }
+  html .lat11 .toc11.fix15 ol {
+    max-height: calc(100vh - var(--pilha) - 110px);
+    overflow-y: auto;
+  }
+}
+
+/* artigo no centro: índices e sugestões à esquerda; boletim, notícias e contato à direita */
+@media (min-width: 1240px) {
+  html main.g11.g11 {
+    max-width: 1400px;
+    width: auto;
+    display: grid;
+    grid-template-columns: 250px minmax(0, 700px) 290px;
+    justify-content: center;
+    gap: 0 40px;
+    align-items: stretch;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+  html main.g11.g11 > article {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  html main.g11.g11 > .dir15 {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  html main.g11.g11 > .esq15 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1239px) {
+  html main.g11.g11 {
+    grid-template-rows: auto 1fr;
+    align-items: stretch;
+  }
+  html main.g11.g11 > article {
+    grid-column: 1;
+    grid-row: 1/3;
+  }
+  html main.g11.g11 > .dir15 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  html main.g11.g11 > .esq15 {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+@media (min-width: 1100px) {
+  html main.g11 .kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+/* demais páginas: barra única à esquerda */
+@media (min-width: 1100px) {
+  .fx15 {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 0 20px;
+    max-width: 1420px;
+    margin: 0 auto;
+    padding-left: 24px;
+    box-sizing: border-box;
+  }
+  .fx15.est15 {
+    max-width: 1190px;
+  }
+  .fx15 > main {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .fx15 > .lat11 {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 34px;
+  }
+  html .fx15 > .lat11 {
+    padding-top: 34px;
+  }
+}
+@media (max-width: 1099px) {
+  .fx15 > .lat11 {
+    padding: 22px 24px 0;
+    margin: 28px auto 0;
+    max-width: 760px;
+  }
+  html .esq15 .fix15 {
+    display: none;
+  }
+  html .uni15 .sug11 {
+    display: block;
+  }
+}
+@media (max-width: 620px) {
+  .fx15 > .lat11 {
+    padding: 18px 16px 0;
+  }
+}
+
+/* página inicial: assinatura acima dos índices */
+@media (min-width: 981px) {
+  html .eco:has(.nl15) > .eco-n {
+    grid-row: 1/3;
+  }
+  html .eco:has(.nl15) .nl15 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  html .eco:has(.nl15) .ixg {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+.eco .nl15 {
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: var(--bs);
+}
+
+/* celular */
+@media (max-width: 760px) {
+  html .hd8 .cta8m {
+    display: none !important;
+  }
+}
+@media (max-width: 620px) {
+  html .brand span,
+  html .brand8 span {
+    font-size: 12.5px !important;
+  }
+  html main.g11 > article > p,
+  html main.g11 > article > ul:not([class]) li,
+  html main.g11 > article > ol:not([class]) li {
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .tm15 {
+    margin-left: 6px;
+  }
+  html .hd8 .brand8 span {
+    font-size: 0 !important;
+  }
+  html .hd8 .brand8 span::before {
+    font-size: 12.5px !important;
+    letter-spacing: 0.02em;
+  }
+  html .hd8:has(.pm14) .tog8 {
+    display: none !important;
+  }
+  html header.top .brand span {
+    white-space: normal !important;
+    overflow: visible !important;
+    line-height: 1.2 !important;
+    max-width: 175px;
+    display: block;
+  }
+}
+@media (max-width: 760px) {
+  .au15 {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 620px) {
+  .au15 {
+    font-size: clamp(11px, 3.4vw, 14px);
+  }
+  .au15 a {
+    padding-left: 6px;
+    overflow: hidden;
+    padding-right: 6px;
+  }
+  html .h12 .bk12 {
+    display: none;
+  }
+}
+@media print {
+  .au15,
+  .ixf,
+  .tm15,
+  .nl15,
+  .lat11 {
+    display: none !important;
+  }
+  :root[data-tema="escuro"] {
+    --pag: #fff;
+    --sup: #fff;
+    --t: #1f2937;
+    --tf: #0b1d40;
+  }
+}

@@ -126,7 +126,7 @@ TPL = re.sub(
     TPL,
     flags=re.S,
 )
-TPL = re.sub(r"<!--(r11|ix|pt14|bl15)-->.*?<!--/\1-->", "", TPL, flags=re.S)
+TPL = re.sub(r"<!--(r11|ix|pt14|bl15|lt15|tm15)-->.*?<!--/\1-->", "", TPL, flags=re.S)
 TPL = re.sub(r'<footer class="ft8" data-r8>', "<footer>", TPL)
 FAVICONS = re.search(r'(<link rel="icon".*?apple-touch-icon"[^>]*>)', TPL, re.S).group(
     1
@@ -920,20 +920,8 @@ def patch_home():
         '<a class="lk" href="#atendimento">Atendimento</a>\n          <a class="lk" href="/servicos/" data-r5>Serviços</a>\n          <a class="lk" href="/aulas/" data-r5>Aulas</a>\n',
         1,
     )
-    # faixa da próxima aula
-    if PROXIMAS:
-        a = PROXIMAS[0]
-        d = parse(a["inicio"])
-        bar = (
-            f'<div class="r5bar" data-r5><a href="/aulas/#{a["id"]}"><b>Aula gratuita · {d:%d/%m}, {d:%H}h</b> '
-            f'<span>{esc(a["titulo"])}</span> <u>Inscreva-se</u></a></div>\n      '
-        )
-        # depois da abertura: a página começa pelo escritório; a aula vem em seguida, antes do bloco Economia hoje
-        h = h.replace('<section class="alt" id="economia">', bar + '<section class="alt" id="economia">', 1)
     css = (
-        '<style id="r5-home">.r5bar{background:#132a55;text-align:center;font-size:15px;line-height:1.4}'
-        ".r5bar a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.r5bar b{color:#fff}.r5bar span{color:#e9eef8}"
-        ".r5bar u{color:#fff;font-weight:700;margin-left:6px}"
+        '<style id="r5-home">'
         ".fmt .more{display:inline-block;margin-top:8px;padding:10px 0;font-weight:700;color:var(--gold-deep,#86662c)}</style>"
     )
     h = h.replace("</head>", css + "</head>", 1)

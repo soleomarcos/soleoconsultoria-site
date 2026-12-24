@@ -3,7 +3,7 @@
    Lista dentro do bloco: divisor de 1px #e5e7eb, sem divisor no último item.
    Destaque: contorno azul. Filete colorido à esquerda só quando a cor tem significado (carga do setor, resposta curta, aviso).
    Bloco novo: usar class="bl" (bloco) dentro de class="bls" (grade de blocos). */
-:root{--bl:1px solid #cbd5e1;--br:8px;--bg:20px;--bs:0 1px 2px rgba(11,29,64,.12),0 6px 16px rgba(11,29,64,.13);--bs2:0 2px 4px rgba(11,29,64,.14),0 14px 30px rgba(11,29,64,.22);--bb:0 1px 2px rgba(11,29,64,.22),0 4px 10px rgba(11,29,64,.2);--fundo:#e9eef8}
+:root{--bl:1px solid var(--lin);--br:8px;--bg:20px;--bs:0 1px 2px rgba(11,29,64,.12),0 6px 16px rgba(11,29,64,.13);--bs2:0 2px 4px rgba(11,29,64,.14),0 14px 30px rgba(11,29,64,.22);--bb:0 1px 2px rgba(11,29,64,.22),0 4px 10px rgba(11,29,64,.2);--fundo:#e9eef8}
 html .bls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--bg);list-style:none;margin:20px 0;padding:0}
 
 /* 1. bloco */
@@ -15,25 +15,25 @@ html .faq details,html section.faq>details,html #duvidas details,
 html .ixcs>.ixc,html .ixd,html main .ixo li,html .ixp li,html form.sim,html .in9>form,html .nl-wrap>.nl-card,html .nl-feat>div,html main .band6,
 html .r7home .ar a,html .r7home ol li a,html .r6home li a,html .gcards li>a,html .gcards a,
 html .cards>a.card,html .cards a.card,html .cards11>a,html a.prox11,html .ests>a.est,html .rel li>a,html .tm11 li>a,html .nl-prev li>a,
-html .setores li>a,html li[class^="c-"]>a,html ol.top10>li{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}
+html .setores li>a,html li[class^="c-"]>a,html ol.top10>li{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs)}
 html .bl,html .formats .fmt,html .vant>div,html .who>div,html .kpis>div,html .tri>div,html ul.ag>li,html .ent>div,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw{padding:20px}
 html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:24px}
 html .flow .stage,html .fronts .front{overflow:hidden}
-html .flow .stage.par{background:#0b1d40;border-color:#0b1d40}
-html section.pk>article.hl,html .bl.dest{border-color:#0b1d40;box-shadow:0 0 0 1px #0b1d40}
+html .flow .stage.par{background:var(--az);border-color:var(--lf)}
+html section.pk>article.hl,html .bl.dest{border-color:var(--lf);box-shadow:0 0 0 1px #0b1d40}
 
 /* cor com significado: carga do setor, resposta curta, aviso */
 html li[class^="c-"]>a,html ol.top10>li{border-left-width:4px}
 html li.c-cheia>a,html ol.top10>li.c-cheia{border-left-color:#8a0e22}
 html li.c-red>a,html ol.top10>li.c-red{border-left-color:#c89f54}
-html li.c-esp>a,html ol.top10>li.c-esp{border-left-color:#0b1d40}
-html li.c-zero>a,html ol.top10>li.c-zero{border-left-color:#1a7a43}
+html li.c-esp>a,html ol.top10>li.c-esp{border-left-color:var(--lf)}
+html li.c-zero>a,html ol.top10>li.c-zero{border-left-color:var(--tv)}
 html .resp,html .baixar{border:var(--bl);border-left:4px solid #c89f54;border-radius:var(--br)}
-html p.imp,html p.ef{border:0;border-radius:4px;background:#fbf7ec;padding:12px 16px}
+html p.imp,html p.ef{border:0;border-radius:4px;background:var(--sup3);padding:12px 16px}
 
 /* estados */
 html .r7home .ar a:hover,html .r7home ol li a:hover,html .r6home li a:hover,html .gcards a:hover,html .cards a.card:hover,html .cards11>a:hover,html a.prox11:hover,
-html .ests>a.est:hover,html .rel li>a:hover,html .tm11 li>a:hover,html a.bl:hover{border-color:#86662c;box-shadow:var(--bs2);transform:none}
+html .ests>a.est:hover,html .rel li>a:hover,html .tm11 li>a:hover,html a.bl:hover{border-color:var(--to);box-shadow:var(--bs2);transform:none}
 
 /* 2. distâncias iguais entre blocos */
 html .formats,html .vant,html .who,html .flow,html .tri,html .ag,html .kpis,html .gcards,html .cards,html .cards11,html .ests,html .gr11,html .ent{gap:var(--bg)}
@@ -48,26 +48,26 @@ html main>section[id],html body #inicio~section{scroll-margin-top:90px}
 html #duvidas>.wrap{max-width:var(--max,1160px)!important}
 html .vant{margin-top:28px}
 html .who>div h3{margin-top:0}
-html .nth .nt-m,html .nth .nt-o li,html .nth .nt-e,html .lat11 .ntl li{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);box-sizing:border-box}
+html .nth .nt-m,html .nth .nt-o li,html .nth .nt-e,html .lat11 .ntl li{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs);box-sizing:border-box}
 html .nth .nt-m{padding:20px;border-top:4px solid #c89f54;margin:0 0 var(--bg)}
-html .nth .nt-e{background:#f4ead6;border-color:#ead7a6;border-left:4px solid #c89f54}
+html .nth .nt-e{background:var(--sup3);border-color:var(--lin);border-left:4px solid #c89f54}
 html .nth .nt-o{gap:var(--bg)}html .nth .nt-o a{padding:14px 16px 16px;height:100%;box-sizing:border-box}
-html .nth .nt-o li:hover,html .nth .nt-m:hover,html .lat11 .ntl li:hover{border-color:#86662c;box-shadow:var(--bs2)}
-html .lat11 .ntl ul{display:grid;gap:10px;margin:10px 0 0}html .lat11 .ntl li>a{padding:11px 13px}
+html .nth .nt-o li:hover,html .nth .nt-m:hover,html .lat11 .ntl li:hover{border-color:var(--to);box-shadow:var(--bs2)}
+html .lat11 .ntl ul{display:grid;gap:10px;margin:10px 0 0}html .lat11 .st11 .ntl li>a,html .lat11 .st11 .ntl li:last-child>a{padding:11px 13px}
 html .eco:not(:has(.eco-i>*)){grid-template-columns:minmax(0,1fr)}
 html .eco:not(:has(.eco-i>*)) .nth{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 36px;grid-template-rows:auto auto 1fr auto}
 html .eco:not(:has(.eco-i>*)) .nth>*{grid-column:1}
 html .eco:not(:has(.eco-i>*)) .nth>ul{grid-column:2;grid-row:1/5;grid-template-columns:minmax(0,1fr);align-content:start;}
 
 html #sobre .duo{gap:var(--bg);align-items:stretch}
-html #sobre .duo>.about{display:block;border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:28px;box-sizing:border-box}
+html #sobre .duo>.about{display:block;border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs);padding:28px;box-sizing:border-box}
 html #sobre .duo .about>img{float:left;width:112px;height:112px;margin:4px 22px 12px 0}
 html #sobre .duo .about>div{display:contents}html #sobre .duo .about p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 html #sobre .duo .cred{clear:both;padding-top:8px}html #sobre .duo .cred li:last-child{border-bottom:0}
 html .fmt p,html .vant p,html .stage p,html .stage li,html .tri li,html .tri p,html .ag li,html .ent p,html .kpis p,html .bl p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 
 html .ixg{gap:12px;border:0;background:none}
-html .ixg a{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}html .ixg a:hover{border-color:#86662c;box-shadow:var(--bs2)}
+html .ixg a{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs)}html .ixg a:hover{border-color:var(--to);box-shadow:var(--bs2)}
 @media(min-width:981px){html .eco:has(.eco-n *):has(.eco-i *){row-gap:24px;align-items:stretch}}
 
 /* cabeçalho e cotações presos no topo; a página rola por baixo (--topo é a altura do cabeçalho, medida em indices.js) */
@@ -76,27 +76,27 @@ html:has(nav.ixf){scroll-padding-top:calc(var(--topo,75px) + 44px)}
 html:has(nav.ixf) main>section[id],html:has(nav.ixf) body #inicio~section{scroll-margin-top:0}
 
 /* 4. menu lateral: cada grupo em um bloco */
-html .lat11 .st11>*{border:var(--bl);border-radius:var(--br);background:#fff;padding:16px;margin:0 0 16px;box-sizing:border-box}
+html .lat11 .st11>*{border:var(--bl);border-radius:var(--br);background:var(--sup);padding:16px;margin:0 0 16px;box-sizing:border-box}
 html .lat11 .st11>*:empty{display:none}
 html .lat11 ul,html .lat11 .toc11 ol{border:0}
 html .lat11 .st11 li:last-child>a,html .lat11 .map11 details:last-child{border-bottom:0;padding-bottom:0}
-html .lat11 .st11 .toc11 li a{border-left:2px solid #e5e7eb;margin-left:0}html .lat11 .st11 .toc11 li a.on{border-left-color:#c89f54}
+html .lat11 .st11 .toc11 li a{border-left:2px solid var(--lin);margin-left:0}html .lat11 .st11 .toc11 li a.on{border-left-color:#c89f54}
 
 html .lat11 .st11>*{box-shadow:var(--bs)}
 
 /* 4b. fundo do site: azul-claro, para o bloco branco se destacar */
-html body,html body #inicio~section:not(.dark):not(.hm11),html body main section.r7home#areas,html body main>section:not([class]),html body main>section.alt{background-color:var(--fundo)}
+html body,html body #inicio~section:not(.dark):not(.hm11),html body main section.r7home#areas,html body main>section:not([class]),html body main>section.alt{background-color:var(--sup2)}
 html .mc14,html .ul14,html .nt14,html .sc14>section,html .ctam,html .resp,html .baixar,html .ixr,html .cta,html article.ev,html .exemplo,html main .doc{box-shadow:var(--bs)}
 
 /* 4d. capa de /artigos/ e perfis: cada notícia, artigo e pessoa no seu bloco */
 html section.nt14{background:none;border:0;box-shadow:none;padding:0;margin:8px 0 var(--bg)}
-html .nt14 ul{gap:16px}html .nt14 ul li,html .nt14 ul li:first-child{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:0}
+html .nt14 ul{gap:16px}html .nt14 ul li,html .nt14 ul li:first-child{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs);padding:0}
 html .nt14 li a{padding:16px;height:100%;box-sizing:border-box}
 html .ul14 ul,html .sc14 ul{display:grid;gap:10px;margin-top:14px}
-html .ul14 ul li,html .sc14 ul li,html .ul14 ul li:last-child,html .sc14 ul li:last-child{border:var(--bl);border-radius:6px;background:#f1f5f9;box-shadow:0 1px 3px rgba(11,29,64,.14)}
+html .ul14 ul li,html .sc14 ul li,html .ul14 ul li:last-child,html .sc14 ul li:last-child{border:var(--bl);border-radius:6px;background:var(--sup2);box-shadow:0 1px 3px rgba(11,29,64,.14)}
 html .ul14 ul li a,html .sc14 ul li a,html .ul14 ul li:last-child a,html .sc14 ul li:last-child a{padding:12px 14px}
-html .nt14 li:hover,html .ul14 ul li:hover,html .sc14 ul li:hover{border-color:#86662c;box-shadow:var(--bs2)}
-html main.m8 section.perfil{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs);padding:24px!important;margin:0 0 var(--bg)}
+html .nt14 li:hover,html .ul14 ul li:hover,html .sc14 ul li:hover{border-color:var(--to);box-shadow:var(--bs2)}
+html main.m8 section.perfil{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs);padding:24px!important;margin:0 0 var(--bg)}
 
 /* 4e. blocos que giram: passar o mouse, tocar ou Enter; as duas faces têm a mesma altura */
 html .pains{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--bg);overflow:visible;margin:24px 0 0;padding:0}
@@ -104,7 +104,7 @@ html .pains .pain{height:100%;min-height:170px;perspective:1100px;cursor:pointer
 html .pains .in{display:grid!important;height:100%;min-height:170px;transform-style:preserve-3d!important;transition:transform .6s cubic-bezier(.3,.7,.3,1)}
 html .pains .fa,html .pains .ba{position:static;grid-area:1/1;box-sizing:border-box;padding:22px;border-radius:var(--br);backface-visibility:hidden!important;-webkit-backface-visibility:hidden!important;box-shadow:var(--bs)}
 html .pains .fa{border:var(--bl);border-left:4px solid #c89f54;transform:rotateY(0)}html .pains .fa small{display:block!important}
-html .pains .ba{border:1px solid #0b1d40;transform:rotateY(180deg)!important}
+html .pains .ba{border:1px solid var(--lf);transform:rotateY(180deg)!important}
 html .pains .pain .in{transform:none!important}
 html .pains .pain.flip .in,html .pains .pain:focus-visible:not(.flip) .in{transform:rotateY(180deg)!important}
 @media(hover:hover){html .pains .pain:hover .in{transform:rotateY(180deg)!important}}
@@ -119,7 +119,7 @@ html .btn:hover,html .btn8:hover,html .bt11:hover,html .btn-gold:hover,html .btn
 html .btn:active,html .btn8:active,html .bt11:active,html .ixb:active{box-shadow:0 1px 2px rgba(11,29,64,.3)}
 
 /* 5. tabelas com contorno, na largura do texto */
-html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:#fff;box-shadow:var(--bs)}
+html main.m8 article table,html main.m8 .tb,html main.m8>table{border:var(--bl);border-radius:var(--br);background:var(--sup);box-shadow:var(--bs)}
 
 @media(min-width:760px){html main.m8 article table,html main.m8>table{display:table;width:100%;border-radius:0}}
 

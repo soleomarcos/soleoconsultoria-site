@@ -40,10 +40,10 @@
     function dt(i) { var p = s[i][0].split("-"); return /[ds]/.test(f) ? p[2] + "/" + p[1] + "/" + p[0] : ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"][+p[1] - 1] + "/" + p[0]; }
     function val(i) { return pre + n(y[i], c) + un; }
     var u = s.length - 1;
-    g.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" tabindex="0" aria-label="De ' + dt(0) + " (" + val(0) + ") a " + dt(u) + " (" + val(u) + ')"><line x1="0" x2="' + W + '" y1="' + (H - pd) + '" y2="' + (H - pd) + '" stroke="#cbd5e1"/>' +
-      '<path d="' + L + "L" + X(u) + " " + (H - pd) + "L" + X(0) + " " + (H - pd) + 'Z" fill="#c89f54" opacity=".14"/><path d="' + L + '" fill="none" stroke="#0b1d40" stroke-width="2" stroke-linejoin="round"/>' +
-      '<line class="h" y1="4" y2="' + (H - pd) + '" stroke="#94a3b8" visibility="hidden"/><circle class="p" r="4.5" cx="' + X(u) + '" cy="' + Y(y[u]) + '" fill="#0b1d40" stroke="#fff" stroke-width="2"/>' +
-      '<text x="0" y="' + (H - 3) + '" font-size="12" fill="#4b5563">' + dt(0) + '</text><text x="' + W + '" y="' + (H - 3) + '" font-size="12" fill="#4b5563" text-anchor="end">' + dt(u) + "</text></svg><div class=\"tip\" hidden></div>";
+    g.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" tabindex="0" aria-label="De ' + dt(0) + " (" + val(0) + ") a " + dt(u) + " (" + val(u) + ')"><line x1="0" x2="' + W + '" y1="' + (H - pd) + '" y2="' + (H - pd) + '" stroke="var(--lin)"/>' +
+      '<path d="' + L + "L" + X(u) + " " + (H - pd) + "L" + X(0) + " " + (H - pd) + 'Z" fill="#c89f54" opacity=".14"/><path d="' + L + '" fill="none" stroke="var(--tf)" stroke-width="2" stroke-linejoin="round"/>' +
+      '<line class="h" y1="4" y2="' + (H - pd) + '" stroke="var(--lin2)" visibility="hidden"/><circle class="p" r="4.5" cx="' + X(u) + '" cy="' + Y(y[u]) + '" fill="var(--tf)" stroke="var(--sup)" stroke-width="2"/>' +
+      '<text x="0" y="' + (H - 3) + '" font-size="12" fill="var(--t2)">' + dt(0) + '</text><text x="' + W + '" y="' + (H - 3) + '" font-size="12" fill="var(--t2)" text-anchor="end">' + dt(u) + "</text></svg><div class=\"tip\" hidden></div>";
     var sv = $("svg", g), h = $(".h", g), p = $(".p", g), tip = $(".tip", g), at = u;
     function vai(i) {
       at = i; h.setAttribute("x1", X(i)); h.setAttribute("x2", X(i)); h.setAttribute("visibility", "visible"); p.setAttribute("cx", X(i)); p.setAttribute("cy", Y(y[i]));
@@ -56,17 +56,15 @@
   }
   if ($("[data-ix],[data-g]")) fetch("/dados/indices.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(preenche).catch(function () {});
 
-  /* altura do cabeçalho, para a faixa de cotações ficar presa logo abaixo dele */
-  var hd = $("header.top"), fx = $("nav.ixf");
-  if (hd && fx) { var mede = function () { d.documentElement.style.setProperty("--topo", Math.floor(hd.getBoundingClientRect().height) + "px"); }; mede(); if (window.ResizeObserver) new ResizeObserver(mede).observe(hd); }
 
   /* widgets do TradingView: só carregam quando chegam perto da tela */
   function monta(e) {
     var w = d.createElement("div"), s = d.createElement("script");
     w.className = "tradingview-widget-container"; w.innerHTML = '<div class="tradingview-widget-container__widget"></div>';
-    s.src = "https://s3.tradingview.com/external-embedding/embed-widget-" + e.getAttribute("data-tv") + ".js"; s.async = true; s.text = e.getAttribute("data-cfg");
+    s.src = "https://s3.tradingview.com/external-embedding/embed-widget-" + e.getAttribute("data-tv") + ".js"; s.async = true; s.text = e.getAttribute("data-cfg").replace(/"colorTheme": ?"light"/, d.documentElement.dataset.tema === "escuro" ? '"colorTheme":"dark"' : '"colorTheme":"light"').replace(/#0b1d40/gi, d.documentElement.dataset.tema === "escuro" ? "#dcbb7f" : "#0b1d40"); e.setAttribute("data-ok", "");
     w.appendChild(s); e.textContent = ""; e.appendChild(w);
   }
+  d.addEventListener("tema", function () { $$("[data-tv][data-ok]").forEach(monta); });
   var tv = $$("[data-tv]");
   if (tv.length) {
     if (!("IntersectionObserver" in window)) tv.forEach(monta);

@@ -103,16 +103,14 @@ def main():
         if t != o:
             home.write_text(t, encoding="utf-8")
     n = 0
-    for f in sorted(ROOT.rglob("index.html")):
+    for f in [*sorted(ROOT.rglob("index.html")), ROOT / "404.html"]:
         rel = f.relative_to(ROOT).as_posix()
         if rel.startswith(("_", ".git", "en/", "es/", "pt-pt/", "boletim/email/")) or f == home:
             continue
         t = o = f.read_text(encoding="utf-8")
         t = MARCA.sub("", t)
-        if 'class="lat11"' not in t:
-            continue
         if LATERAL not in t:
-            t = t.replace('<div class="sug11">', f"<!--r11--><!--nt-->{LATERAL}<!--/nt--><!--/r11-->" + '<div class="sug11">', 1)
+            continue
         t = t.replace("</head>", css + "</head>", 1).replace("</body>", js + "</body>", 1)
         n += 1
         if t != o:

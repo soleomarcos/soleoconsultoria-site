@@ -525,6 +525,21 @@ PACOTES = [
         "btn": "Falar sobre os meus contratos",
     },
     {
+        "id": "escala-5x2",
+        "who": "Empresas com empregados, sobretudo as que abrem seis ou sete dias",
+        "nome": "Adequação à escala 5x2",
+        "desc": "Desde 16 de dezembro de 2026, são até 42 horas por semana e duas folgas pagas. Refazemos os turnos com você e comparamos o custo de cada saída antes de contratar.",
+        "itens": [
+            "Escala nova, com o rodízio de domingo e os turnos descobertos",
+            "Comparação de custos com 42 e com 40 horas por semana",
+            "Leitura da convenção coletiva da categoria",
+            "Comunicado à equipe, termo aditivo e orientação para a folha",
+        ],
+        "obs": f'Escopo, prazo e valor na proposta. Veja <a href="{SITE}/servicos/adequacao-escala-5x2/">como funciona o serviço</a>.',
+        "wa": "Olá! Quero adequar a minha empresa à escala 5x2.",
+        "btn": "Falar sobre a minha escala",
+    },
+    {
         "id": "equipe-socios",
         "who": "Empresas com empregados, prestadores PJ ou mais de um sócio",
         "nome": "Equipe e Sócios",

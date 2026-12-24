@@ -93,6 +93,8 @@ O que existe é um período de orientação. Nos primeiros 90 dias, até meados 
 7. **Reserve dinheiro para as 40 horas.** A segunda redução chega em dezembro de 2027. Quem fecha preço ou contrato longo agora precisa incluir esse custo.
 
 A escala 12x36 continua permitida, com conta própria pela média do mês. Telemarketing, trabalho embarcado e contratos com órgãos públicos têm regras específicas.
+
+Se preferir fazer essa revisão conosco, veja o que entra no [serviço de adequação à escala 5x2](/servicos/adequacao-escala-5x2/).
 """,
  pitch="Refazemos a escala com você, turno por turno, lemos a convenção coletiva e comparamos o custo de contratar, reorganizar ou reduzir horários. Depois, preparamos os comunicados e aditivos.",
  msg="Olá! Li o artigo sobre a escala 5x2 e quero rever os turnos da minha empresa.",

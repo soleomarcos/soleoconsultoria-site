@@ -207,6 +207,7 @@ MARCA = dict(
     min=8,
     crumb="Registro de marca no INPI",
     title="Registro de marca no INPI: passo a passo e prazos",
+    atual="24/12/2026",
     h1="Registro de marca no INPI: passo a passo, prazos e erros que custam o nome",
     desc="Como registrar marca no INPI: busca prévia, classe, taxa, pedido no e-Marcas, oposição, exame e certificado, com prazos oficiais e desconto para ME e EPP.",
     alt="Selo de marca registrada sobre um certificado com carimbo",
@@ -269,7 +270,7 @@ MARCA["body"] = (
     "<li><b>Pedido no e-Marcas</b>Preenchimento com dados do titular, número da GRU, imagem da marca, se houver, e especificação dos produtos ou serviços.</li>"
     "<li><b>Publicação e oposição</b>O pedido é publicado na Revista da Propriedade Industrial (RPI). Terceiros têm 60 dias para apresentar oposição, e o titular pode responder.</li>"
     "<li><b>Exame de mérito e decisão</b>O INPI verifica se a marca pode ser registrada e se conflita com outras. Pode haver exigência, a ser cumprida no prazo, e cabe recurso de indeferimento em 60 dias.</li>"
-    "<li><b>Concessão e certificado</b>Deferido o pedido, paga-se a taxa de concessão. O certificado é baixado pelo BuscaWeb.</li></ol>"
+    "<li><b>Concessão e certificado</b>Deferido o pedido, o INPI concede o registro automaticamente e emite o certificado, sem cobrar nova taxa. O certificado é baixado pelo BuscaWeb.</li></ol>"
     + r5.ad("2386684593")
     + "<h2>Prazos que você precisa acompanhar</h2>"
     "<table><thead><tr><th>Etapa</th><th>Prazo</th></tr></thead><tbody>"

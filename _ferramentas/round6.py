@@ -239,7 +239,7 @@ CSS = """<style id="r6">
 .kpis div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 12px}
 .kpis b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:26px;line-height:1.1;color:var(--navy)}
 .kpis span{display:block;font-size:14px;color:#4b5563;margin-top:4px;line-height:1.35}
-.reg{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
+.reg{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e9eef8;color:#0b1d40}
 .cmp td.n,.cmp th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.ex6{margin:0;min-width:520px}.ex6 .g th{background:#fbf7ec;font-size:14px}.ex6 tfoot th,.ex6 tfoot td{background:#f4ead6;color:#0b1d40}
 .lead{font-size:19px;line-height:1.6}
 main table.cmp{display:table}.cmp{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:16px}.cmp th,.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}.cmp th{background:#f4ead6;color:var(--navy)}
@@ -274,7 +274,7 @@ main table.cmp{display:table}.cmp{width:100%;border-collapse:collapse;margin:14p
 @media(max-width:620px){header.top nav{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}}
 @media(max-width:560px){.lead{font-size:18px}.kpis b{font-size:24px}.cta6 .alt{display:block;margin:12px 0 0}}
 .tg{display:inline-block;font-size:12.5px;font-weight:700;line-height:1.3;padding:3px 9px;border-radius:4px;letter-spacing:.01em}
-.tg-cheia{background:#fbe9ec;color:#8a0e22}.tg-esp{background:#e6ecf7;color:#0b1d40}.tg-red{background:#f4ead6;color:#6b5122}.tg-zero{background:#e6f4ec;color:#15693a}
+.tg-cheia{background:#fbe9ec;color:#8a0e22}.tg-esp{background:#e9eef8;color:#0b1d40}.tg-red{background:#f4ead6;color:#6b5122}.tg-zero{background:#e6f4ec;color:#15693a}
 .lg6{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
 .band6{background:#fbf7ec;border:1px solid #ead7a6;border-radius:10px;padding:26px 26px 10px;margin:34px 0}
 .band6>h2{margin-top:0}

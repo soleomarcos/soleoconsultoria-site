@@ -56,6 +56,10 @@
   }
   if ($("[data-ix],[data-g]")) fetch("/dados/indices.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(preenche).catch(function () {});
 
+  /* altura do cabeçalho, para a faixa de cotações ficar presa logo abaixo dele */
+  var hd = $("header.top"), fx = $("nav.ixf");
+  if (hd && fx) { var mede = function () { d.documentElement.style.setProperty("--topo", Math.floor(hd.getBoundingClientRect().height) + "px"); }; mede(); if (window.ResizeObserver) new ResizeObserver(mede).observe(hd); }
+
   /* widgets do TradingView: só carregam quando chegam perto da tela */
   function monta(e) {
     var w = d.createElement("div"), s = d.createElement("script");

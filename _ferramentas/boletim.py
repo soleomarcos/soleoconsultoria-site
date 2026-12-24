@@ -206,8 +206,8 @@ CSS = """<style id="nl-css">
 .nl-last p{color:#cbd5e1;margin:0 0 14px}.nl-last .go{font-weight:700;color:#d8b371}
 .nl-last ul{list-style:none;margin:0;padding:26px 28px;background:#132a55;display:flex;flex-direction:column;gap:12px;justify-content:center}
 .nl-last li{font-size:15px;color:#e5e7eb;display:flex;gap:10px;align-items:baseline}
-.badge{display:inline-block;flex:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#e6ecf7;color:#0b1d40}
-.badge.stf{background:#0b1d40;color:#fff;box-shadow:inset 0 0 0 1px #c89f54}.badge.stj{background:#e6ecf7;color:#0b1d40}.badge.trab{background:#e6f4ec;color:#15693a}.badge.trf{background:#e6ecf7;color:#0b1d40}.badge.tj{background:#e6ecf7;color:#0b1d40}.badge.adm{background:#f4ead6;color:#6b5122}
+.badge{display:inline-block;flex:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#e9eef8;color:#0b1d40}
+.badge.stf{background:#0b1d40;color:#fff;box-shadow:inset 0 0 0 1px #c89f54}.badge.stj{background:#e9eef8;color:#0b1d40}.badge.trab{background:#e6f4ec;color:#15693a}.badge.trf{background:#e9eef8;color:#0b1d40}.badge.tj{background:#e9eef8;color:#0b1d40}.badge.adm{background:#f4ead6;color:#6b5122}
 .nl-arch{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .nl-arch li{border-bottom:1px solid var(--line)}
 .nl-arch a{display:grid;grid-template-columns:130px 1fr auto;gap:16px;align-items:baseline;padding:14px 4px;text-decoration:none;color:var(--ink)}
@@ -227,7 +227,7 @@ CSS = """<style id="nl-css">
 .nm{list-style:none;margin:14px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 main .nm li{background:#fff;border:1px solid var(--line);border-top:3px solid #c89f54;border-radius:6px;padding:12px 14px;margin:0;display:flex;flex-direction:column;gap:2px;text-align:left}
 .nm span{font-size:14px;color:var(--muted)}.nm b{font-size:20px;line-height:1.25;color:var(--navy);font-variant-numeric:tabular-nums}.nm small{font-size:13px;color:var(--muted)}
-#muda{margin-top:0}.op{border-left:4px solid #132a55;background:#e6ecf7;border-radius:0 6px 6px 0;padding:14px 18px;margin:12px 0}.op p{margin:0 0 6px}.op .q{font-size:15px;margin:0;text-align:left}
+#muda{margin-top:0}.op{border-left:4px solid #132a55;background:#e9eef8;border-radius:0 6px 6px 0;padding:14px 18px;margin:12px 0}.op p{margin:0 0 6px}.op .q{font-size:15px;margin:0;text-align:left}
 .an{border-top:2px solid var(--line);margin-top:34px;padding-top:22px}.an h2{margin-top:0}
 .hs{background:#fbf7ec;border:1px solid #ead7a6;border-radius:6px;padding:22px 24px;margin:34px 0}.hs h2{margin-top:0}
 .ed-hoje{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:22px 0 0;padding:0}
@@ -883,7 +883,7 @@ def email_html(e):
     grp = (
         f'<tr><td style="padding:18px 28px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td bgcolor="#132a55" style="background:#132a55;border-radius:6px;padding:18px 20px">'
         f'<p style="margin:0 0 6px;font:bold 19px/1.3 Georgia,serif;color:#ffffff">{esc(g["titulo"])}</p>'
-        f'<p style="margin:0 0 14px;font:15px/1.55 Arial,sans-serif;color:#e6ecf7">{esc(g["texto"])}</p>'
+        f'<p style="margin:0 0 14px;font:15px/1.55 Arial,sans-serif;color:#e9eef8">{esc(g["texto"])}</p>'
         f'<a href="{esc(g["link"])}" style="display:inline-block;background:#ffffff;color:#132a55;font:bold 15px Arial,sans-serif;text-decoration:none;border-radius:4px;padding:11px 18px">{esc(g["botao"])}</a>'
         f'</td></tr></table></td></tr>'
         if g else ""

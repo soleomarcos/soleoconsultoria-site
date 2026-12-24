@@ -15,8 +15,8 @@ ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 CFG = json.loads((ROOT / "_dados/grupo_whatsapp.json").read_text(encoding="utf-8"))
 esc = html.escape
 CSS = """<style id="r10">.grp10{max-width:1160px;margin:0 auto;padding:6px 24px 26px}.grp10 .in10{max-width:820px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#132a55;color:#fff;border-radius:8px;padding:20px 22px}
-.grp10 .tx10{flex:1 1 320px}.grp10 h2{margin:0 0 6px;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:24px;line-height:1.25;color:#fff}.grp10 p{margin:0;line-height:1.55;color:#e6ecf7}
-.grp10 a{display:inline-block;background:#fff;color:#132a55;font-weight:700;text-decoration:none;border-radius:6px;padding:13px 20px;min-height:44px;box-sizing:border-box}.grp10 a:hover{background:#e6ecf7}</style>"""
+.grp10 .tx10{flex:1 1 320px}.grp10 h2{margin:0 0 6px;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:24px;line-height:1.25;color:#fff}.grp10 p{margin:0;line-height:1.55;color:#e9eef8}
+.grp10 a{display:inline-block;background:#fff;color:#132a55;font-weight:700;text-decoration:none;border-radius:6px;padding:13px 20px;min-height:44px;box-sizing:border-box}.grp10 a:hover{background:#e9eef8}</style>"""
 BLOCO_RE = re.compile(r'<aside class="grp10".*?</aside><!--/grp10-->', re.S)
 
 

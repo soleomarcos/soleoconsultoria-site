@@ -591,6 +591,15 @@ html .lat11 .toc11 ol {
     display: none;
   }
 }
+html header .in15 {
+  display: none;
+}
+html .hd8.open .in15,
+html header.menu-open .in15 {
+  display: block;
+  color: var(--ou) !important;
+  font-weight: 700;
+}
 @media print {
   .au15,
   .ixf,

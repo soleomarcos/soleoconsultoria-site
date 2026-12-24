@@ -138,6 +138,9 @@ def botao(lang):
     )
 
 
+INICIO = {"en": "Home", "es": "Inicio", "pt-pt": "Página inicial"}
+
+
 def pagina(f):
     o = f.read_text(encoding="utf-8")
     t = re.sub(r"<!--tm15-->.*?<!--/tm15-->", "", o, flags=re.S)
@@ -174,6 +177,15 @@ def pagina(f):
         )
     )
     assert c2 != c, f"sem lugar para o botão: {f}"
+    # EN, ES e PT-PT: link da página inicial no topo do menu que abre (h12 já tem; o português usa portal.py)
+    if lang in ("en", "es", "pt-pt") and h[1] != "top h12" and f'class="lk" href="/{lang}/"' not in c:
+        ini = f"/{lang}/" if h[1] == "hd8" else "#inicio"
+        c2 = re.sub(
+            r'<nav id="(?:nav8|site-nav)"[^>]*>',
+            lambda m: f'{m[0]}<!--tm15--><a class="lk in15" href="{ini}">{INICIO[lang]}</a><!--/tm15-->',
+            c2,
+            count=1,
+        )
     t = t.replace(c, c2, 1)
     if t != o:
         f.write_text(t, encoding="utf-8")

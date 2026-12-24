@@ -45,7 +45,7 @@ M = [
        ("Preciso assinar um aditivo com cada empregado?", "A regra vale mesmo sem aditivo. O documento serve para registrar horário, descansos e salário, o que ajuda se houver fiscalização ou ação trabalhista."),
        ("A fiscalização já pode multar?", "Nos primeiros 90 dias, a primeira visita é de orientação, conforme a portaria do Ministério do Trabalho e Emprego. Esse período termina em meados de março de 2027."),
        ("A regra vale para quem trabalha em contrato com órgão público?", "Os dois descansos por semana valem desde já. A redução de horas, para quem fica dedicado ao contrato, começa com o aditivo do contrato ou, no máximo, um ano depois da publicação da Emenda.")],
-  rel=["planilha-escala-5x2", "modelo-advertencia-e-suspensao"], links=[("/calculadora-custo-funcionario/", "Calculadora: quanto custa um funcionário"), (R+"trabalhista-preventivo/", "Trabalhista preventivo")],
+  rel=["planilha-escala-5x2", "modelo-advertencia-e-suspensao"], links=[("/servicos/adequacao-escala-5x2/", "Serviço de adequação à escala 5x2"), ("/calculadora-custo-funcionario/", "Calculadora: quanto custa um funcionário"), (R+"trabalhista-preventivo/", "Trabalhista preventivo")],
   fontes=[MTE, P2041], msg="Olá! Vi o kit da jornada 5x2 e quero adequar os horários e contratos da minha empresa.",
   cta=("Sua escala passa das 42 horas?", "Envie os horários e o número de pessoas por função. Analisamos a convenção coletiva, o custo e os contratos com você.")),
 
@@ -75,7 +75,7 @@ M = [
        ("O empregado pode trabalhar no dia da folga?", "Pode, se a empresa der outra folga na mesma semana ou pagar o dia em dobro. As horas também contam para o limite semanal."),
        ("A planilha abre no Google Planilhas?", "Abre. Envie o arquivo ao seu Drive e abra com o Google Planilhas. As fórmulas são comuns, sem macro."),
        ("Serve para a escala 12x36?", "Não. A 12x36 continua permitida, mas tem conta própria.")],
-  rel=["jornada-5x2-empresa", "avaliacao-de-desempenho"], links=[(R+"trabalhista-preventivo/", "Trabalhista preventivo"), (T+"equipe-e-trabalho/", "Equipe e trabalho: guia de leitura")],
+  rel=["jornada-5x2-empresa", "avaliacao-de-desempenho"], links=[("/servicos/adequacao-escala-5x2/", "Serviço de adequação à escala 5x2"), (R+"trabalhista-preventivo/", "Trabalhista preventivo"), (T+"equipe-e-trabalho/", "Equipe e trabalho: guia de leitura")],
   fontes=[MTE, P2041, CLT], msg="Olá! Vi a planilha de escala 5x2 e preciso de ajuda com a escala da minha equipe.",
   cta=("A escala não fecha com a equipe atual?", "Conte quantas pessoas você tem e os horários de funcionamento. Avaliamos com você turnos, contratação e acordo coletivo.")),
 

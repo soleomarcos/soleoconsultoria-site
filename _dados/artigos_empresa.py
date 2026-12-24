@@ -323,3 +323,7 @@ O dono pessoa física só entra como contribuinte se, no ano anterior, teve rece
 from artigos_empresa2 import ARTIGOS as _B  # noqa: E402
 
 ARTIGOS += _B
+
+from artigos_empresa3 import ARTIGOS as _C  # noqa: E402
+
+ARTIGOS += _C

@@ -73,7 +73,7 @@ TEMAS = [
   desc="Contratação de PJ, ponto, horas extras, justa causa, acordo de demissão, NR-1 e ação trabalhista: respostas diretas para quem emprega.",
   intro=["O ponto que ninguém confere, o prestador que virou empregado, o acordo feito por fora. Nada disso incomoda no dia. Só que, quando a ação chega, ela cobra os últimos cinco anos de uma vez.",
          "Os textos abaixo tratam do que mais gera processo e do que mudou em 2026, como a escala 5x2 em feriados, o vale-refeição e os riscos psicossociais da NR-1, cujas multas estão suspensas até março de 2027."],
-  trilha=[A+"nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer/", R+"trabalhista-preventivo/", B+"2026-11-26-escala-5x2-portaria-mte-2041-o-que-muda/", B+"2026-11-27-vale-refeicao-pat-decreto-12712-trf1/"],
+  trilha=[A+"escala-5x2-o-que-muda-na-empresa/", A+"nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer/", R+"trabalhista-preventivo/", B+"2026-11-26-escala-5x2-portaria-mte-2041-o-que-muda/", B+"2026-11-27-vale-refeicao-pat-decreto-12712-trf1/"],
   mais=[S+"terceirizacao-de-mao-de-obra/", S+"limpeza-e-conservacao/", S+"vigilancia-e-seguranca/", R+"gestao-administrativa-e-processos/"],
   problemas=["contratar-pj", "controle-de-ponto", "justa-causa", "demissao-por-acordo", "nr-1-riscos-psicossociais", "acao-trabalhista"]),
  dict(slug="clientes-e-responsabilidade", nome="Clientes, consumidor e responsabilidade", curto="Clientes e consumidor",

@@ -31,6 +31,21 @@ def ln(s):
     return re.sub(r"\[([^\]]+)\]\((/[^)]+)\)", lambda m: f'<a href="{SITE}{m[2]}">{m[1]}</a>', s)
 
 
+esc_ = lambda x: html.escape(x, quote=False)  # noqa: E731
+
+
+def graf(cab, linhas, t=lambda s: s):
+    _, tit, sub, fonte = cab.split("|")
+    dados = []
+    for x in linhas:
+        nome, resto = x[1:].rsplit(" = ", 1)
+        v = [c.strip() for c in resto.split("|")]
+        dados.append((nome.strip(), float(v[0]), v[1], len(v) > 2))
+    mx = max(d[1] for d in dados)
+    li = "".join(f'<li{" class=\"on\"" if o else ""}><span class="rt">{esc_(n)}</span><span class="br"><i style="width:{max(v / mx * 100, .6):.1f}%"></i></span><b>{esc_(r)}</b></li>' for n, v, r, o in dados)
+    return f'<figure class="graf"><figcaption><b>{esc_(tit)}</b><span>{esc_(sub)}</span></figcaption><ul>{li}</ul><p class="ft">Fonte: {esc_(fonte)}</p></figure>'
+
+
 def md(t):
     out, ads = [], ["2386684593", "6022356477"]
     bl = [b.split("\n") for b in re.split(r"\n\s*\n", t.strip())]
@@ -44,6 +59,11 @@ def md(t):
             out.append(r5.ad(ads.pop(0))); i += 1
         elif x.startswith("BAIXAR|"):
             out.append(baixar(*x.split("|")[1:])); i += 1
+        elif x.startswith("GRAF|"):
+            n = i + 1
+            while n < len(linhas) and linhas[n].startswith(": "):
+                n += 1
+            out.append(graf(x, linhas[i + 1:n])); i = n
         elif x.startswith("### "):
             out.append(f"<h3>{ln(x[4:])}</h3>"); i += 1
         elif x.startswith("## "):
@@ -100,7 +120,13 @@ if __name__ == "__main__":
     for a in reversed(ARTIGOS):
         x = monta(a)
         assert len(x["title"]) <= 62 and 110 <= len(x["desc"]) <= 165, (x["slug"], len(x["title"]), len(x["desc"]))
+        ad.PUBLICADO = ad.REVISADO = a.get("data", "2026-12-23")
+        ad.REV_BR = "/".join(reversed(ad.PUBLICADO.split("-")))
+        css = ad.CSS
+        if "GRAF|" in a["corpo"]:
+            ad.CSS += f'<link rel="stylesheet" href="/assets/estudos.css?v={hashlib.sha1((ad.ROOT / "assets/estudos.css").read_bytes()).hexdigest()[:8]}">'
         ad.page(x)
+        ad.CSS = css
         ad.indices(x)
         p = ad.ROOT / f"artigos/{x['slug']}/index.html"
         ad.autores(p)

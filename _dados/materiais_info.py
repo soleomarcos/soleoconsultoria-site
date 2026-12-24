@@ -39,7 +39,7 @@ M = [
 <p>O salário fica igual, mas a hora passa a valer mais. Quem ganha R$ 2.100 tinha a hora em R$ 9,55 e agora tem em R$ 10,00. A hora extra sobe na mesma proporção.</p>
 <p>O segundo efeito são as horas que deixam de ser trabalhadas. A empresa pode repor com hora extra, contratar ou reorganizar os turnos. No exemplo da planilha, repor 16 horas por semana custa R$ 1.474 por mês com hora extra e R$ 6.040 com a contratação. Quando as horas a repor aumentam, a comparação muda, e por isso a conta é feita função por função.</p>
 <h2>Os cinco dias de 8h24</h2>
-<p>Para chegar às 42 horas em cinco dias, muitas empresas adotaram 8h24 por dia. O Ministério do Trabalho e Emprego aceita esse horário sem hora extra, salvo norma coletiva diferente. Como a Emenda Constitucional 141 prevê a ampliação da jornada diária por negociação coletiva, registrar o horário em acordo coletivo é o caminho mais seguro.</p>""",
+<p>Para chegar às 42 horas em cinco dias, muitas empresas adotaram 8h24 por dia. O STF manteve esse horário sem hora extra até 15 de dezembro de 2027, se a norma coletiva não previr outra distribuição. Dias de duração diferente dependem de negociação coletiva.</p>""",
   passos=["Preencha o regime da empresa, o faturamento e a margem de contribuição.", "Liste as funções, com o número de pessoas, o salário e as horas de hoje. Marque quais horas precisam ser repostas.", "Compare hora extra e contratação e veja quanto é preciso vender para pagar a diferença.", "Leia a convenção coletiva, ajuste o aditivo e entregue o comunicado à equipe."],
   faq=[("A empresa pode reduzir o salário junto com a jornada?", "Não. A redução da jornada não autoriza reduzir o salário. O que muda é o divisor usado para calcular o valor da hora."),
        ("Preciso assinar um aditivo com cada empregado?", "A regra vale mesmo sem aditivo. O documento serve para registrar horário, descansos e salário, o que ajuda se houver fiscalização ou ação trabalhista."),
@@ -101,7 +101,7 @@ M = [
   passos=["Peça o espelho de ponto do mês e confira os horários.", "Conte as folgas de cada semana.", "Lance entradas e saídas na planilha.", "Compare a estimativa com as linhas de hora extra do contracheque."],
   faq=[("Meu salário pode diminuir com a nova jornada?", "Não. O limite de horas caiu, mas o salário do mês continua igual."),
        ("Eu já trabalhava 40 horas. Muda alguma coisa?", "A sua jornada não diminui, mas você também passa a ter duas folgas por semana."),
-       ("Cinco dias de 8h24 geram hora extra?", "O Ministério do Trabalho e Emprego aceita esse horário sem hora extra durante a transição, se a norma coletiva não disser outra coisa."),
+       ("Cinco dias de 8h24 geram hora extra?", "Não, até 15 de dezembro de 2027, se a norma coletiva não disser outra coisa. O STF manteve essa regra em dezembro de 2026."),
        ("Vale para empregado doméstico e aprendiz?", "Sim. Estagiários seguem outra lei, e algumas categorias têm jornada própria.")],
   rel=["planilha-escala-5x2", "avaliacao-de-desempenho"], links=[(T+"equipe-e-trabalho/", "Equipe e trabalho: guia de leitura"), ("/boletim/", "Boletim Empresarial Diário")],
   fontes=[MTE, P2041, CLT], msg="Olá! Vi o guia da escala 5x2 no site e quero falar sobre a jornada na empresa.",

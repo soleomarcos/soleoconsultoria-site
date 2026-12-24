@@ -1,6 +1,6 @@
 name: Atualizar licitações abertas
 
-# 5h50 de Brasília, uma vez por dia. A leitura do PNCP leva de 5 a 10 minutos.
+# 5h50 de Brasília, uma vez por dia. A leitura leva cerca de 30 minutos, porque o PNCP limita os pedidos por minuto.
 on:
   schedule:
     - cron: "50 8 * * *"
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet openpyxl

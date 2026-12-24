@@ -4,7 +4,7 @@
 .graf ul{list-style:none;margin:16px 0 10px;padding:0;display:grid;gap:12px}
 .graf li{display:grid;grid-template-columns:minmax(120px,34%) 1fr 104px;gap:12px;align-items:center;margin:0;font-size:15px;line-height:1.35}
 .graf .rt{color:var(--t);text-align:left;hyphens:none}.graf .br{display:block;height:20px;border-left:1px solid #94a3b8}
-.graf i{display:block;height:20px;background:#94a3b8;border-radius:0 4px 4px 0}.graf .on i{background:var(--az)}
+.graf i{display:block;height:20px;background:#94a3b8;border-radius:0 4px 4px 0}.graf .on i{background:var(--tf)}
 .graf li b{color:var(--t);font-variant-numeric:tabular-nums;font-weight:600;text-align:left}.graf .on b{color:var(--tf);font-weight:700}
 .graf .ft{margin:0;color:var(--t2);font-size:13px;text-align:left}
 .ficha{background:var(--sup2);border-radius:8px;padding:16px 20px;margin:24px 0}.ficha>b{color:var(--tf);display:block;margin-bottom:8px}

@@ -19,7 +19,8 @@ var CFG = {
   TZ: 'America/Sao_Paulo',
   POR_EMAIL_DIA: 6,
   POR_DIA: 300,
-  RESERVA_COTA: 200,
+  RESERVA_MANHA: 60, // a conta envia 100 e-mails por dia pelo Apps Script; até as 11h, guarda a parte do boletim
+  RESERVA_TARDE: 15,
   DIAS_ACOMPANHAR: 2,
   MESES_GUARDA: 24
 };
@@ -49,6 +50,11 @@ function esc_(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 /** tira caracteres de controle e impede que o texto vire fórmula na planilha */
 function limpa_(s, n) { s = String(s || '').replace(/[\u0000-\u001F]/g, ' ').trim().slice(0, n); return /^[=+\-@]/.test(s) ? "'" + s : s; }
 function primeiro_(nome) { return String(nome).replace(/^'/, '').split(' ')[0]; }
+/** quantos e-mails ainda podem sair agora sem tirar a parte do boletim */
+function folga_() {
+  var h = Number(Utilities.formatDate(new Date(), CFG.TZ, 'yyyy-MM-dd HH').slice(11));
+  return MailApp.getRemainingDailyQuota() - (h < 11 ? CFG.RESERVA_MANHA : CFG.RESERVA_TARDE);
+}
 /** o gatilho diário não enxerga o endereço público: guarda o que o app recebeu em uso */
 function url_() {
   var u = '';
@@ -82,9 +88,9 @@ function configurar() {
   });
   if (falta.length) throw new Error('Faltam na pasta: ' + falta.join(', '));
   props_().setProperty('PASTA_ID', pasta.getId());
-  if (!ScriptApp.getProjectTriggers().some(function (t) { return t.getHandlerFunction() === 'rotinaDiaria'; })) {
-    ScriptApp.newTrigger('rotinaDiaria').timeBased().everyDays(1).atHour(9).inTimezone(CFG.TZ).create();
-  }
+  ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('rotinaDiaria').timeBased().everyDays(1).atHour(14).inTimezone(CFG.TZ).create();
+  ScriptApp.newTrigger('entregarFila').timeBased().everyHours(1).create();
   Logger.log('Tudo certo: ' + Object.keys(ids).length + ' arquivos. Planilha: https://docs.google.com/spreadsheets/d/' + id + '/edit');
 }
 
@@ -127,18 +133,34 @@ function receber_(p) {
       if (v[i][4] === email) doEmail++;
     }
     if (doEmail >= CFG.POR_EMAIL_DIA) return { ok: false, erro: 'limite' };
-    if (doDia >= CFG.POR_DIA || MailApp.getRemainingDailyQuota() < CFG.RESERVA_COTA) {
-      return { ok: false, erro: 'interno' };
-    }
+    if (doDia >= CFG.POR_DIA) return { ok: false, erro: 'interno' };
     var chave = Utilities.getUuid().replace(/-/g, '');
     var linha = ['m' + chave.slice(0, 8), agora_(), mat, nome, email, String(p.perfil), limpa_(p.equipe, 20), limpa_(p.whatsapp, 25), limpa_(p.pagina, 120), limpa_(p.origem, 40), p.boletim === 'sim' ? 'sim' : '', '', '', '', chave, ''];
     sh.appendRow(linha);
-    var n = sh.getLastRow();
-    entregar_(mat, nome, email);
-    sh.getRange(n, COLS.indexOf('enviado_em') + 1).setValue(agora_());
+    var n = sh.getLastRow(), fila = folga_() < 1;
+    if (!fila) {
+      try {
+        entregar_(mat, nome, email);
+        sh.getRange(n, COLS.indexOf('enviado_em') + 1).setValue(agora_());
+      } catch (err) { console.error(err); fila = true; } // fica na planilha e sai em entregarFila()
+    }
   } finally { lock.releaseLock(); }
-  if (p.perfil !== 'funcionario') { try { avisar_(linha); } catch (err) { console.error(err); } }
-  return { ok: true };
+  if (p.perfil !== 'funcionario' && folga_() > 10) { try { avisar_(linha); } catch (err) { console.error(err); } }
+  return fila ? { ok: true, fila: true } : { ok: true };
+}
+
+/** De hora em hora: envia os pedidos que ficaram sem entrega (cota do dia ou falha), por até sete dias. */
+function entregarFila() {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(5000)) return;
+  try {
+    var sh = aba_(), v = sh.getDataRange().getValues(), iE = COLS.indexOf('enviado_em'), lim = new Date().getTime() - 7 * 864e5;
+    for (var i = 1; i < v.length; i++) {
+      if (v[i][iE] || !MAT[v[i][2]] || Utilities.parseDate(txtData_(v[i][1]), CFG.TZ, 'yyyy-MM-dd HH:mm:ss').getTime() < lim) continue;
+      if (folga_() < 1) break;
+      try { entregar_(v[i][2], v[i][3], v[i][4]); sh.getRange(i + 1, iE + 1).setValue(agora_()); } catch (err) { console.error(err); }
+    }
+  } finally { lock.releaseLock(); }
 }
 
 function txtData_(d) { return d instanceof Date ? Utilities.formatDate(d, CFG.TZ, 'yyyy-MM-dd HH:mm:ss') : String(d); }
@@ -188,11 +210,13 @@ function rotinaDiaria() {
   for (var i = v.length - 1; i > 0; i--) { // do pedido mais novo para o mais antigo: um acompanhamento por pessoa
     var r = v[i], q = Utilities.parseDate(txtData_(r[I.criado_em]), CFG.TZ, 'yyyy-MM-dd HH:mm:ss').getTime();
     if (!r[I.enviado_em] || jaFoi[r[I.email]] || !MAT[r[I.material]] || q > ate || q < desde) continue;
-    if (MailApp.getRemainingDailyQuota() < CFG.RESERVA_COTA) break;
+    if (folga_() < 10) break;
     jaFoi[r[I.email]] = true;
     try { acompanhar_(r, I); sh.getRange(i + 1, I.acompanhado_em + 1).setValue(agora_()); } catch (err) { console.error(err); }
   }
-  apagarAntigos_(sh, v, I);
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try { apagarAntigos_(sh, v, I); } finally { lock.releaseLock(); }
 }
 
 function acompanhar_(r, I) {

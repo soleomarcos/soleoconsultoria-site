@@ -39,7 +39,7 @@
       ev("generate_lead", { method: "material", material: mat, perfil: f.perfil.value });
       if (bol) fetch(BOL, { method: "POST", mode: "no-cors", body: new URLSearchParams({ email: em, nome: nm, aceite: "sim", origem: "material-" + mat }) }).catch(function () {});
       var c = el("div", "ok16"); c.tabIndex = -1; c.setAttribute("role", "status");
-      c.append(el("h3", "", "Pedido recebido"), el("p", "", "Enviamos o material para " + em + ". Ele chega em alguns minutos. Se não aparecer, veja a caixa de spam."));
+      c.append(el("h3", "", "Pedido recebido"), el("p", "", (j.fila ? "O material vai para " + em + " em até um dia." : "Enviamos o material para " + em + ". Ele chega em alguns minutos.") + " Se não aparecer, veja a caixa de spam."));
       if (bol) c.append(el("p", "", "Para o boletim, confirme a inscrição no outro e-mail que enviamos."));
       var a = el("a", "", "Ver outros materiais"); a.href = "/materiais/"; c.append(a);
       f.replaceChildren(c); c.focus();

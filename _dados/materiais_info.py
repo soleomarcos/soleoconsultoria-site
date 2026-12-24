@@ -3,7 +3,7 @@
 Os arquivos completos NÃO ficam neste repositório, que é público: estão no Drive do atendimento@ e saem por e-mail
 (_materiais/apps_script/Codigo.gs). A chave de cada material aqui é a mesma do script.
 ENDPOINT é o endereço do app da Web publicado; vazio, o pedido não é enviado e o gerador avisa."""
-ENDPOINT = ""
+ENDPOINT = "https://script.google.com/macros/s/AKfycbzleZaiZggaHsjDuXsOwR24SJBnzy8cwwnfbzRw9n0zH7bjeWquZMwa-caTzj5gUhkP/exec"
 
 A, R, T = "/artigos/", "/areas-de-atuacao/", "/temas/"
 MTE = ("Perguntas e respostas sobre o fim da escala 6x1 (Ministério do Trabalho e Emprego)", "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fim-da-escala-6-x-1")

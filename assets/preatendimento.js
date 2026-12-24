@@ -28,6 +28,9 @@
     var g = JSON.parse(sessionStorage.getItem(K) || "[]");
     if (g.length === f.elements.length) [].forEach.call(f.elements, function (c, i) { if (/radio|checkbox/.test(c.type)) c.checked = g[i]; else if (/text/.test(c.type)) c.value = g[i]; });
   } catch (e) {}
+  // temas escolhidos na página inicial (?pauta=a|b) entram no relato, se ele estiver vazio
+  var pauta = new URLSearchParams(location.search).get("pauta");
+  if (pauta && !f.relato.value) f.relato.value = "Quero falar sobre:\n" + pauta.slice(0, 1500).split("|").map(function (x) { return "• " + x; }).join("\n") + "\n";
   abre();
   // segundo toque desmarca: nenhuma resposta fica presa
   f.addEventListener("click", function (e) {

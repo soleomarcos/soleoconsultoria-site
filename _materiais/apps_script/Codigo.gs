@@ -106,7 +106,8 @@ function anexos_(m) {
 // ------------------------------------------------------------------ pedido
 function doPost(e) {
   url_();
-  try { return json_(receber_((e && e.parameter) || {})); } catch (err) {
+  var p = (e && e.parameter) || {};
+  try { return json_(p.tipo === 'atendimento' ? atendimento_(p) : receber_(p)); } catch (err) {
     console.error(err);
     return json_({ ok: false, erro: 'interno' });
   }
@@ -160,6 +161,7 @@ function entregarFila() {
       if (folga_() < 1) break;
       try { entregar_(v[i][2], v[i][3], v[i][4]); sh.getRange(i + 1, iE + 1).setValue(agora_()); } catch (err) { console.error(err); }
     }
+    atAvisarPendentes_(); // Atendimento.gs
   } finally { lock.releaseLock(); }
 }
 
@@ -216,7 +218,7 @@ function rotinaDiaria() {
   }
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
-  try { apagarAntigos_(sh, v, I); } finally { lock.releaseLock(); }
+  try { apagarAntigos_(sh, v, I); atApagarAntigos_(); } finally { lock.releaseLock(); }
 }
 
 function acompanhar_(r, I) {

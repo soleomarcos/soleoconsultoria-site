@@ -715,7 +715,7 @@ def page_servicos():
         "<li>Proposta por escrito com escopo, prazo e valor, apresentada em reunião.</li>"
         "<li>Execução e entrega com a recomendação e o prazo de cada decisão.</li></ol>"
         + faq_html(faq)
-        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a><p>Se preferir escrever antes, <a href="/pre-atendimento/">conte o caso no pré-atendimento</a>. Nenhuma pergunta é obrigatória.</p></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,

@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(ROOT / "_dados"))
+import barra  # noqa: E402
 from capas_icones import capa_de  # noqa: E402
 from idiomas import ANOS, EXTERNAS, GUIAS, PAGINAS, TEXTOS, UI  # noqa: E402
 
@@ -147,14 +148,14 @@ def interna(u, t, svgs):
     h = f"/{lang}/"
     guias = [(f"/artigos/{g[0]}/", g[k]) for g in GUIAS]
     img = lambda s, w: f'<img src="/img/capas/{s}-640.webp" {w} alt="" loading="lazy" decoding="async">'
-    lat = (f'<aside class="lat11" aria-label="{L["lateral"]}"><div class="st11"><nav class="toc11" aria-label="{L["nesta"]}"><b>{L["nesta"]}</b><ol>{ol}</ol></nav>'
+    lat = (f'<aside class="lat11 dir15" aria-label="{barra.T[lang]["nl"]}"><div class="st11">{barra.boletim(lang, "pagina")}<nav class="toc11 fix15" aria-label="{L["nesta"]}"><b>{L["nesta"]}</b><ol>{ol}</ol></nav>'
+           f'<div class="ct15"><b>{barra.T[lang]["ct"]}</b><p>{barra.T[lang]["cp"]}</p><button type="button" data-in12>{L["reuniao"]}</button></div></div></aside><aside class="lat11 esq15" aria-label="{L["lateral"]}"><div class="st11">'
            f'<div class="sug11"><b>{L["leia"]}</b><ul>' + "".join(f'<li><a href="{a}" data-c11="lateral"><img src="{capa_de(a)}" width="72" height="54" alt="" loading="lazy" decoding="async"><span>{esc(b)}</span></a></li>' for a, b, _ in outras if a != h)
            + "".join(f'<li><a href="{a}" data-c11="lateral">{img(g[0], "width=\"72\" height=\"54\"")}<span>{esc(b)}</span></a></li>' for (a, b), g in zip(guias[2:5], GUIAS[2:5])) + "</ul></div>"
            f'<nav class="map11" aria-label="{L["mapa"]}"><b>{L["mapa"]}</b>'
            f'<details open><summary>{L["paginas"]}</summary>{li([(a, b) for a, b, _ in PAGINAS[lang] + EXTERNAS[lang]])}</details>'
            f'<details><summary>{L["home"]}</summary>{li([(h + "#solucoes", L["temas"]), (h + "#contratos", L["contratos"]), (h + "#reforma", L["cal"]), (h + "#guias", L["guias"]), (h + "#contato", L["contato"])])}</details>'
-           f'<details><summary>{L["artigos"]}</summary>{li(guias + [("/artigos/", L["todos"])])}</details></nav>'
-           f'<button type="button" class="nlb11" data-in12>{L["reuniao"]}</button><button type="button" class="nlb11 s12" data-nl11>{L["nl"]}</button></div></aside>')
+           f'<details><summary>{L["artigos"]}</summary>{li(guias + [("/artigos/", L["todos"])])}</details></nav></div></aside>')
     m += "</article>" + bl(lat)
     # continue lendo
     p = outras[0]

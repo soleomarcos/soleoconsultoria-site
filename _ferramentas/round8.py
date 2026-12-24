@@ -54,7 +54,7 @@ header.hd8 .w8{display:flex;align-items:center;justify-content:space-between;gap
 .tog8 span::before,.tog8 span::after{content:"";position:absolute;left:0}.tog8 span::before{top:-6px}.tog8 span::after{top:6px}
 .hd8.open .tog8 span{background:transparent}.hd8.open .tog8 span::before{transform:translateY(6px) rotate(45deg)}.hd8.open .tog8 span::after{transform:translateY(-6px) rotate(-45deg)}
 .hd8 .right8{display:flex;align-items:center;gap:10px}.hd8 .cta8m{display:none}
-.bar8{background:#132a55;text-align:center;font-size:15px;line-height:1.4}.bar8 a{display:block;padding:10px 16px;color:#fff;text-decoration:none}.bar8 span{color:#e9eef8}.bar8 u{font-weight:700;margin-left:6px}
+
 .hero8{background:linear-gradient(180deg,#fbf7ec 0%,#fafafa 100%);border-bottom:1px solid #ead7a6;position:relative;overflow:hidden}
 .hero8::before{content:"";position:absolute;right:-180px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,var(--gold-soft),transparent 70%)}
 .hero8 .w8{position:relative;display:grid;grid-template-columns:1.45fr 1fr;gap:48px;align-items:center;padding-top:40px;padding-bottom:52px}
@@ -115,19 +115,13 @@ def header(rel):
         f'<a class="lk{" on" if u == cur else ""}" href="{u}"{" aria-current=\"page\"" if u == cur else ""}>{t}</a>' for t, u in NAV
     )
     w = wa(WA_MSG)
-    bar = ""
-    if r5.PROXIMAS:
-        a = r5.PROXIMAS[0]
-        d = r5.parse(a["inicio"])
-        bar = (f'<div class="bar8" data-r8><a href="/aulas/#{a["id"]}"><b>Aula gratuita · {d:%d/%m}, {d:%H}h</b> '
-               f'<span>{esc(a["titulo"])}</span> <u>Inscreva-se</u></a></div>')
     return (
         '<header class="hd8" data-r8><div class="w8">'
         '<a class="brand8" href="/"><img src="/brasao-104.webp" alt="Brasão da Soléo Consultoria Empresarial" width="44" height="44"><span>Soléo Consultoria Empresarial</span></a>'
         f'<div class="right8"><a class="btn8 sm cta8m" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a>'
         '<button class="tog8" type="button" aria-expanded="false" aria-controls="nav8" aria-label="Abrir menu"><span></span></button>'
         f'<nav id="nav8" aria-label="Menu principal">{links}<a class="btn8 sm" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a></nav></div>'
-        f"</div></header>{bar}"
+        f"</div></header>"
     )
 
 

@@ -43,6 +43,14 @@ PALETA = {
     "#8a0e22": "vermelho: erro e carga cheia",
     "#fbe9ec": "vermelho claro: fundo de alerta",
     "#1d5fd1": "contorno de foco do teclado",
+    # modos claro e escuro: papéis definidos em assets/tema.css; não usar direto nas páginas
+    "#070d18": "tema", "#0a1a38": "tema", "#0c1526": "tema", "#142138": "tema", "#17305c": "tema", "#17342a": "tema",
+    "#1b2b48": "tema", "#1c2739": "tema", "#26293a": "tema", "#2c3d5c": "tema", "#3a1f2b": "tema", "#45526a": "tema",
+    "#5d7299": "tema", "#6e5222": "tema", "#76839a": "tema", "#79c79a": "tema", "#7f8ea8": "tema", "#8fa0bd": "tema",
+    "#a4b1c7": "tema", "#c2cbd9": "tema", "#d3dcea": "tema", "#d5ddea": "tema", "#d9ebe0": "tema", "#dcbb7f": "tema",
+    "#dde4ee": "tema", "#e7ebf2": "tema", "#eef2f9": "tema", "#efe8d6": "tema", "#f0a3af": "tema", "#f3dde1": "tema",
+    "#f5f7fa": "tema",
+    "#101a2d": "tema",
 }
 
 MAPA = {}

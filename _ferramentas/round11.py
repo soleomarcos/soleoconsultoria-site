@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE.parent / "_dados"))
 import round7 as r7  # noqa: E402
 import round8 as r8  # noqa: E402
 from areas import AREAS  # noqa: E402
+import barra  # noqa: E402
 from capas_icones import capa_de  # noqa: E402
 from problemas import LEIS, PROBLEMAS  # noqa: E402
 from temas_site import PRINCIPAL, REFORMA, SETOR_PADRAO, SETOR_TEMA, TEMAS  # noqa: E402
@@ -272,13 +273,13 @@ def lateral(g, C, itens):
     sug = ([proximo(g, C)] + sug)[:5]
     th = lambda k: f'<img src="{k.capa}" width="72" height="54" alt="" loading="lazy" decoding="async">' if k.capa else f'<span class="ph11 t">{esc(ROT[k.tipo].split()[0])}</span>'
     lat = (
-        '<aside class="lat11" aria-label="Menu lateral"><div class="st11">'
+        '<aside class="lat11 dir15" aria-label="Boletim, busca e notícias"><div class="st11">' + barra.boletim("pt", "artigo") +
         '<form class="bus11" action="/mapa-do-site/" method="get" role="search"><label for="q11">Buscar no site</label><div><input id="q11" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal" autocomplete="off"><button type="submit" aria-label="Buscar">Buscar</button></div></form>'
-        f'<nav class="toc11" aria-label="Nesta página"><b>Nesta página</b><ol>{toc}</ol></nav>'
+        f'{barra.NOTICIAS}<div class="tags11">{etiquetas(g, 4)}</div>{barra.contato("pt")}</div></aside>'
+        '<aside class="lat11 esq15" aria-label="Índices, sugestões e mapa do site"><div class="st11">'
         '<div class="sug11"><b>Leia também</b><ul>' + "".join(f'<li><a href="{k.url}" data-c11="lateral">{th(k)}<span>{esc(k.titulo)}</span></a></li>' for k in sug) + "</ul></div>"
-        f'<div class="tags11">{etiquetas(g, 4)}</div>'
         f'<nav class="map11" aria-label="Mapa do site"><b>Explore o site</b>{MAPA}</nav>'
-        '<button type="button" class="nlb11" data-nl11>Receber o boletim grátis</button></div></aside>')
+        f'<nav class="toc11 fix15" aria-label="Nesta página"><b>Nesta página</b><ol>{toc}</ol></nav></div></aside>')
     mob = f'<details class="tocm11"><summary>Nesta página ({len(itens)} tópicos)</summary><ol>{toc}</ol></details>'
     return bl(lat), bl(mob)
 

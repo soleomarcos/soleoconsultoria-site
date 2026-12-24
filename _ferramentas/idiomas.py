@@ -87,11 +87,11 @@ def home(f, t, base):
         t = re.sub(r'<li><a href="[^"]*/artigos/([a-z0-9-]+)/">.*?</li>', tit, t, flags=re.S)
         t = t.replace("window.open(formUrl(),'_blank','noopener');return}", "window.soleo12&&window.soleo12([...sel.trib,...sel.leg,...sel.fin]);return}")
     else:
-        # o Google Forms só aceita o rótulo original: envia o texto da home em português do Brasil
+        # o pré-atendimento é em português do Brasil: envia o texto da home em português do Brasil
         mapa = {y[0]: x[0] for g in base for x, y in zip(base[g]["itens"], itens_temas(t)[g]["itens"]) if x[0] != y[0]}
         t = re.sub(r"\n      const ROTULO = .*?;(?=\n)", "", t)
         t = t.replace("\n      const FORM = ", "\n      const ROTULO = " + json.dumps(mapa, ensure_ascii=False) + ";\n      const FORM = ", 1)
-        t = t.replace("p.append('entry.'+ENTRY[k],v)", "p.append('entry.'+ENTRY[k],ROTULO[v]||v)")
+        t = t.replace("all.push(v)", "all.push(ROTULO[v]||v)")
     return t
 
 

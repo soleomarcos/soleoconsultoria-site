@@ -95,7 +95,7 @@ def menu(A):
         ["Oportunidades", 0, ok([("Bolsa e leilões públicos", "/oportunidades/"), ("Licitações abertas", "/licitacoes-abertas/")])],
         ["Setores", 0, [["Todos os 100 setores", "/reforma-tributaria-por-setor/"]] + [[n["nome"], f"/reforma-tributaria-por-setor/{n['slug']}/"] for n in RANK[:10]]],
         ["Ferramentas", 0, ok([("Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("Diagnóstico empresarial", "/diagnostico-empresarial/"), ("Materiais para baixar", "/materiais/"), ("Custo de um funcionário", "/calculadora-custo-funcionario/"), ("Calendário empresarial 2027", "/calendario-empresarial-2027/"), ("Monte seu pacote", "/monte-seu-pacote/"), ("Glossário", "/glossario-reforma-tributaria/"), ("Mapa do site", "/mapa-do-site/")])],
-        ["A consultoria", 2, ok([("Serviços", "/servicos/"), ("Áreas de atuação", "/areas-de-atuacao/"), ("Aulas", "/aulas/"), ("Parceiros", "/parceiros/"), ("Sobre", "/sobre/")])],
+        ["A consultoria", 2, ok([("Pré-atendimento", "/pre-atendimento/"), ("Serviços", "/servicos/"), ("Áreas de atuação", "/areas-de-atuacao/"), ("Aulas", "/aulas/"), ("Parceiros", "/parceiros/"), ("Sobre", "/sobre/")])],
     ]
     return g
 

@@ -48,7 +48,7 @@ PROB_GRUPO = {  # dúvidas que mais aparecem em cada grupo de setores
     "educacao": ["rescindir-antes-do-prazo", "imagens-e-ia", "cameras-na-empresa", "contratar-pj"], "financeiro": ["vazamento-de-dados", "lista-de-contatos", "limitar-indenizacao", "seguradora-negou"],
     "transporte": ["acidente-com-veiculo", "seguradora-negou", "controle-de-ponto", "contratar-pj"], "pessoais": ["contratar-pj", "reclamacao-de-produto", "avaliacao-negativa", "ponto-comercial"],
     "agro": ["safra-frustrada", "arrendamento-ou-parceria", "cpr-sem-entrega", "sucessao-na-fazenda"]}
-FERRAMENTAS = [("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), ("/glossario-reforma-tributaria/", "Glossário da reforma"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/exemplo-de-parecer/", "Exemplo de parecer")]
+FERRAMENTAS = [("/materiais/", "Materiais para baixar"), ("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/simulador-cbs-ibs/", "Simulador de CBS e IBS"), ("/glossario-reforma-tributaria/", "Glossário da reforma"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/exemplo-de-parecer/", "Exemplo de parecer")]
 WA_NUM = "https://wa.me/5543991560185?text="
 WA_SVG = r8.WA_ICO.replace('class="ico8"', 'width="30" height="30"')
 

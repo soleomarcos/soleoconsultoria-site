@@ -138,7 +138,7 @@ def footer():
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
         '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/sobre/">Quem atende</a></li>'
-        '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
+        '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/materiais/">Materiais para baixar</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
         "</div></footer>"
     )
 
@@ -165,6 +165,7 @@ def hero(rel, m):
             "/calculadora-custo-funcionario/": "Ferramenta gratuita",
             "/calendario-empresarial-2027/": "Ferramenta gratuita",
             "/monte-seu-pacote/": "Proposta sob medida",
+            "/materiais/": "Material gratuito · resumo e amostra abertos",
             "/areas-de-atuacao/": "Áreas de atuação",
             "/reforma-tributaria-por-setor/": "Índice de impacto · dados da Receita Federal",
             "/artigos/": "Artigos",
@@ -191,6 +192,8 @@ def hero(rel, m):
                    f'<a class="btn8 wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Fale conosco no WhatsApp</a>'))
         if m.group("cover"):
             side = f'<div class="side8 cov">{m.group("cover")}</div>'
+    if sec == "/materiais/" and rel != "materiais/index.html":
+        ctas = f'<a class="btn8" href="#receber">Receber o material</a><a class="btn8 wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Fale conosco no WhatsApp</a>'
     if sec in ("/servicos/",) and not side:
         side = '<div class="side8"><img class="seal8" src="/selo-soleo-360.webp" alt="" width="360" height="360"></div>'
     if sec == "/servicos/":

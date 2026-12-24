@@ -91,6 +91,8 @@ def nome_de(u):
 
 
 def capa_de(u):
+    if u.startswith("/materiais/"):  # páginas reais do material (capas geradas fora da cadeia)
+        return f"/img/capas/{u.strip('/').split('/')[-1]}-640.webp"
     return f"/img/capas/ico/{nome_de(u)}.webp"
 
 

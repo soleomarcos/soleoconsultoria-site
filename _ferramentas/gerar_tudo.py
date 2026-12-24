@@ -11,8 +11,8 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 FERR = Path(__file__).resolve().parent
-ORDEM = ("boletim round5 diagnostico parceiros ferramentas_empresa round6 round7 round8 cursos_gratuitos artigos_dados artigos_empresa estudos "
-         "round13 round9 round10 round11 round12 idiomas en_empresas estudos_idiomas indices noticias portal blocos tema paleta qa_estatico").split()
+ORDEM = ("boletim round5 diagnostico parceiros ferramentas_empresa materiais round6 round7 round8 cursos_gratuitos artigos_dados artigos_empresa estudos "
+         "round13 materiais_convites round9 round10 round11 round12 idiomas en_empresas estudos_idiomas indices noticias portal blocos tema paleta qa_estatico").split()
 # o que a edição do dia altera de verdade
 DO_DIA = ("_boletim/", "_dados/historias.json", "boletim/", "index.html", "artigos/index.html", "decisoes-e-economia/", "mapa-do-site/", "assets/busca.json", "sitemap.xml")
 

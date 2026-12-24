@@ -168,3 +168,10 @@ if __name__ == "__main__":
             assert (raiz / u.strip("/") / "index.html").exists(), u
         assert set(t["problemas"]) <= ids, set(t["problemas"]) - ids
     print(len(TEMAS), "temas ok")
+
+# materiais com cadastro (materiais.py): entram no tema de cada um
+from materiais_info import M as _MAT  # noqa: E402
+PRINCIPAL["/materiais/"] = "abrir-e-organizar"
+for _m in _MAT:
+    PRINCIPAL[f"/materiais/{_m['slug']}/"] = _m["tema"]
+    next(t for t in TEMAS if t["slug"] == _m["tema"])["mais"].append(f"/materiais/{_m['slug']}/")

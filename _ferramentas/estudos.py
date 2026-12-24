@@ -38,16 +38,7 @@ def css():
     return f'<link rel="stylesheet" href="/assets/estudos.css?v={v}">'
 
 
-def graf(cab, linhas, t=lambda s: s):
-    _, tit, sub, fonte = cab.split("|")
-    dados = []
-    for x in linhas:
-        nome, resto = x[1:].rsplit(" = ", 1)
-        v = [c.strip() for c in resto.split("|")]
-        dados.append((nome.strip(), float(v[0]), v[1], len(v) > 2))
-    mx = max(d[1] for d in dados)
-    li = "".join(f'<li{" class=\"on\"" if o else ""}><span class="rt">{esc(n)}</span><span class="br"><i style="width:{max(v / mx * 100, .6):.1f}%"></i></span><b>{esc(r)}</b></li>' for n, v, r, o in dados)
-    return f'<figure class="graf"><figcaption><b>{esc(tit)}</b><span>{esc(sub)}</span></figcaption><ul>{li}</ul><p class="ft">Fonte: {esc(fonte)}</p></figure>'
+graf = ae.graf
 
 
 def ficha(linhas, tit="Ficha do estudo"):

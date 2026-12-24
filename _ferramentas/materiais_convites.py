@@ -15,6 +15,7 @@ ONDE = {
     "artigos/reforma-tributaria-simples-nacional-o-que-muda": ("checklist-para-o-simples", "simples-dentro-ou-fora-do-das"),
     "artigos/contratos-longo-prazo-reforma-tributaria-clausulas": ("dados-para-preparar-o-aditivo", "modelos-de-contrato-comentados"),
     "artigos/pro-labore-o-que-e-como-calcular": ("erros-que-aparecem-na-fiscalizacao", "planilha-fluxo-de-caixa-13-semanas"),
+    "artigos/escala-5x2-o-que-muda-na-empresa": ("empresa-pequena-tem-prazo-maior", "jornada-5x2-empresa"),
     "calculadora-custo-funcionario": ("vale-mais-contratar-um-prestador", "jornada-5x2-empresa"),
 }
 

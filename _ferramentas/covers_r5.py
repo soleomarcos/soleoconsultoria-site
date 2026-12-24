@@ -223,6 +223,10 @@ S["nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer"] = ("consult", "", f
 <g filter="url(#sh)"><rect x="270" y="150" width="340" height="380" rx="16" fill="url(#cream)"/><rect x="375" y="125" width="130" height="50" rx="12" fill="{GOLD}"/>
 {''.join(f'<rect x="310" y="{215 + i*72}" width="36" height="36" rx="6" fill="none" stroke="{INK}" stroke-width="6"/><rect x="370" y="{225 + i*72}" width="{190 - (i % 2)*50}" height="16" rx="8" fill="{INK}" opacity=".3"/>' + (f'<path d="M316 {233 + i*72} l10 10 l20 -24" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>' if i < 3 else '') for i in range(4))}</g>
 {_cal(740, 185, "MAR 2027", "NR-1")}""".replace('font-size="120"', 'font-size="78"'))
+S["escala-5x2-o-que-muda-na-empresa"] = ("consult", "", f"""
+<g filter="url(#sh)"><rect x="200" y="170" width="560" height="330" rx="18" fill="url(#cream)"/><rect x="200" y="170" width="560" height="74" rx="18" fill="{GOLD}"/><rect x="200" y="215" width="560" height="29" fill="{GOLD}"/>
+{''.join(f'<rect x="{228 + i*73}" y="{275 + j*68}" width="60" height="52" rx="8" ' + (f'fill="{GOLD}"' if i in ((5, 6), (1, 6), (3, 6))[j] else f'fill="{INK}" opacity=".78"') + '/>' for j in range(3) for i in range(7))}</g>
+<g filter="url(#sh)"><circle cx="920" cy="335" r="128" fill="url(#cream)"/><circle cx="920" cy="335" r="112" fill="none" stroke="{GOLD}" stroke-width="12"/><path d="M920 335 V255 M920 335 L975 372" stroke="{INK}" stroke-width="14" stroke-linecap="round"/><circle cx="920" cy="335" r="12" fill="{INK}"/></g>""")
 S["vazamento-de-dados-o-que-fazer-lgpd"] = ("tool", "", f"""
 <g filter="url(#sh)"><path d="M350 300 V220 a90 90 0 0 1 180 0" fill="none" stroke="{CREAM}" stroke-width="34" stroke-linecap="round"/><rect x="310" y="290" width="300" height="230" rx="22" fill="url(#gold)"/><circle cx="460" cy="385" r="28" fill="{INK}"/><rect x="449" y="395" width="22" height="66" rx="8" fill="{INK}"/></g>
 {''.join(f'<rect x="{650 + (i % 3)*46}" y="{300 + (i // 3)*52 + (i % 3)*10}" width="30" height="30" rx="5" fill="{CREAM}" opacity="{.95 - (i % 3)*.25}"/>' for i in range(9))}

@@ -1,6 +1,6 @@
 name: Atualizar licitações abertas
 
-# 5h50 de Brasília, uma vez por dia. A leitura leva de 30 a 40 minutos, porque o PNCP limita os pedidos por minuto.
+# 5h50 de Brasília, uma vez por dia. A leitura leva cerca de 30 minutos, porque o PNCP limita os pedidos por minuto.
 on:
   schedule:
     - cron: "50 8 * * *"

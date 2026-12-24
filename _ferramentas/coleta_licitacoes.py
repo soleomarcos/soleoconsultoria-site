@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Lê os editais com proposta aberta no Portal Nacional de Contratações Públicas (pregão e concorrência eletrônicos).
 
-Uso: python3 _ferramentas/coleta_licitacoes.py .   (GitHub Actions, uma vez por dia; leva de 30 a 40 minutos)
+Uso: python3 _ferramentas/coleta_licitacoes.py .   (GitHub Actions, uma vez por dia; leva cerca de 30 minutos)
 Saída: dados/licitacoes.json (totais por setor e estado) e dados/licitacoes/<setor>.json (até POR_UF editais por estado,
 os de maior valor estimado). O portal recusa (HTTP 429) quem faz mais de uns 8 pedidos por minuto,
 por isso a leitura é lenta de propósito. Se ele falhar em mais de 10% das páginas, nada é gravado e fica no ar a coleta anterior.

@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Lê os editais com proposta aberta no Portal Nacional de Contratações Públicas (pregão e concorrência eletrônicos).
 
-Uso: python3 _ferramentas/coleta_licitacoes.py .   (GitHub Actions, uma vez por dia; leva cerca de 5 minutos)
+Uso: python3 _ferramentas/coleta_licitacoes.py .   (GitHub Actions, uma vez por dia; leva de 30 a 40 minutos)
 Saída: dados/licitacoes.json (totais por setor e estado) e dados/licitacoes/<setor>.json (até POR_UF editais por estado,
-os de maior valor estimado). Se o portal falhar em mais de 10% das páginas, nada é gravado e fica no ar a coleta anterior.
+os de maior valor estimado). O portal recusa (HTTP 429) quem faz mais de uns 8 pedidos por minuto,
+por isso a leitura é lenta de propósito. Se ele falhar em mais de 10% das páginas, nada é gravado e fica no ar a coleta anterior.
 """
 import datetime as dt
 import json
@@ -20,7 +21,7 @@ sys.path[:0] = [str(Path(__file__).resolve().parent), str(ROOT / "_dados")]
 from coleta_indices import AGORA, HOJE, js  # noqa: E402
 from licitacoes_setores import OUTROS, SETORES, setor  # noqa: E402
 
-POR_UF, DIAS, MINUTOS = 8, 30, 20
+POR_UF, DIAS, MINUTOS = 8, 30, 50
 MODALIDADES = (6, 4)  # pregão eletrônico, concorrência eletrônica
 URL = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal={}&codigoModalidadeContratacao={}&pagina={}&tamanhoPagina=50"
 
@@ -28,7 +29,7 @@ URL = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal={}&co
 class Ritmo:
     """Fila única de acessos: intervalo entre os pedidos e pausa geral quando o portal recusa."""
 
-    def __init__(self, intervalo=1.0):
+    def __init__(self, intervalo=6.0):
         self.trava, self.intervalo, self.livre, self.recusas = threading.Lock(), intervalo, 0.0, Counter()
 
     def espera(self):
@@ -41,6 +42,7 @@ class Ritmo:
         with self.trava:
             self.recusas[motivo] += 1
             self.livre = max(self.livre, time.monotonic() + pausa)
+            self.intervalo = min(9.0, self.intervalo + (.5 if pausa > 5 else 0))
 
 
 def baixa_tudo():
@@ -48,7 +50,7 @@ def baixa_tudo():
     ritmo, limite = Ritmo(), time.monotonic() + MINUTOS * 60
 
     def pag(a):
-        for i in range(6):
+        for i in range(12):
             if time.monotonic() > limite:
                 break
             ritmo.espera()
@@ -58,7 +60,7 @@ def baixa_tudo():
                 pedida = e.headers.get("Retry-After") or ""
                 if not ritmo.recusas[f"HTTP {e.code}"]:
                     print(f"HTTP {e.code} em {a}, Retry-After: {pedida or 'não informado'}", flush=True)
-                ritmo.recusou(f"HTTP {e.code}", min(int(pedida), 120) if pedida.isdigit() else 15 * (i + 1))
+                ritmo.recusou(f"HTTP {e.code}", min(int(pedida), 120) if pedida.isdigit() else min(20 * (i + 1), 60))
             except Exception as e:
                 ritmo.recusou(type(e).__name__, 3)
         print("falhou", a, flush=True)
@@ -68,7 +70,7 @@ def baixa_tudo():
     if None in ini:
         sys.exit(f"PNCP sem resposta: {dict(ritmo.recusas)}")
     fila = [(m, p) for m, d in zip(MODALIDADES, ini) for p in range(2, d["totalPaginas"] + 1)]
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(2) as ex:
         r = list(ex.map(pag, fila))
     print(f"{len(r) - r.count(None)} de {len(r)} páginas lidas; recusas: {dict(ritmo.recusas)}")
     if r.count(None) > .1 * len(r):

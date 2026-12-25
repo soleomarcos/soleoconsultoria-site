@@ -238,6 +238,21 @@ S["distrato-imovel-na-planta-quanto-devolver"] = ("preco", "", f"""
 {coin(1010, 250, 84, "25%")}""")
 
 
+S["sair-do-simples-nacional-2027-prazo"] = ("consult", "", f"""
+{doc(220, 150, 270, 360, 8)}<g transform="rotate(-12 355 400)"><rect x="235" y="352" width="240" height="78" rx="10" fill="none" stroke="{INK}" stroke-width="8"/>{_txt(355, 407, "SIMPLES", 44)}</g>
+{arrow(530, 330, 690, 330)}{_cal(760, 185, "DEZ 2026", "31")}""")
+S["impostos-revenda-de-veiculos-usados"] = ("preco", "", f"""
+<g filter="url(#sh)"><path d="M190 430 v-70 q0 -30 34 -36 l86 -16 l72 -84 q14 -16 38 -16 h170 q24 0 42 18 l74 82 l72 14 q32 8 32 40 v68 z" fill="url(#cream)"/>
+<path d="M352 308 l54 -64 h84 v64 z M510 308 v-64 h72 l62 64 z" fill="{INK}" opacity=".8"/>
+<circle cx="320" cy="432" r="54" fill="{INK}"/><circle cx="320" cy="432" r="24" fill="{GOLD}"/><circle cx="672" cy="432" r="54" fill="{INK}"/><circle cx="672" cy="432" r="24" fill="{GOLD}"/></g>
+{coin(960, 300, 120, "%", fs=120)}""")
+S["transacao-pgfn-divida-ativa-desconto"] = ("credito", "", f"""
+{doc(240, 140, 320, 380, 8)}<g transform="rotate(-13 400 390)"><rect x="262" y="340" width="276" height="86" rx="10" fill="none" stroke="{INK}" stroke-width="9"/>{_txt(400, 401, "ACORDO", 54)}</g>
+{_cal(660, 185, "JAN 2027", "29")}{coin(1010, 440, 96, "-50%", fs=52)}""")
+S["tributacao-de-dividendos-acima-de-50-mil"] = ("consult", "", f"""
+<g filter="url(#sh)">{_pilha(330, 500, 10, GOLD)}{_pilha(560, 500, 6, GOLD)}</g>{arrow(690, 380, 800, 380)}
+{coin(940, 330, 125, "10%", fill="url(#cream)", fs=84)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

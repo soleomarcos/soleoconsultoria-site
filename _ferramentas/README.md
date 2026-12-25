@@ -59,3 +59,7 @@ Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 ## Dados estruturados
 
 `jsonld.py` confere o JSON-LD de todas as páginas dentro do `qa_estatico` (propriedade repetida, campos que o Google exige, datas, trilha, perguntas visíveis, endereços). O workflow `conferir.yml` roda o `qa_estatico` a cada publicação e pull request. As páginas iniciais têm JSON-LD editado à mão: rodar o `qa_estatico` depois de mexer nelas.
+
+## Título das páginas de setor no Google
+
+O `<title>` e a descrição usam o nome do setor como as pessoas digitam no Google, em `_dados/busca_setor.py` ("reforma tributária para ..."). Setor novo precisa de uma linha ali, com título final de até 62 caracteres.

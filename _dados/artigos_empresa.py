@@ -263,7 +263,7 @@ Vencer e não assinar, entregar fora do prazo ou apresentar declaração falsa g
 dict(slug="contrato-de-arrendamento-rural-modelo-e-regras", chip=("contratos", "Rural"), crumb="Arrendamento rural",
  title="Contrato de arrendamento rural: modelo e regras",
  h1="Contrato de arrendamento rural: modelo em Word, prazos e regras que não dá para mudar",
- desc="Modelo de contrato de arrendamento rural em Word e as regras do Estatuto da Terra: prazo mínimo, preço, aviso de seis meses, preferência e diferença para a parceria.",
+ desc="Modelo de contrato de arrendamento rural em Word e as regras do Estatuto da Terra: prazo mínimo, preço, aviso de seis meses, preferência e parceria.",
  alt="Lavoura em faixas com um contrato assinado e uma chave de porteira", llms="modelo em Word, prazo mínimo, preço, renovação, preferência na compra e comparação com a parceria.",
  curta="o contrato de arrendamento rural precisa de prazo mínimo de três anos para lavoura temporária e cinco para permanente, preço em dinheiro e regra para benfeitorias. Para retomar a terra, o dono avisa com seis meses. Baixe o modelo em Word e adapte ao seu caso.",
  corpo="""

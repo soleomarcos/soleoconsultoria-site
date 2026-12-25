@@ -362,7 +362,7 @@ A aula de 17 de fevereiro trata desse último ponto, com as decisões do produto
 dict(slug="pratica-de-gestao-produtividade-estudo-fabricas", area="gestao-administrativa-e-processos", tema="abrir-e-organizar", chip=("tool", "Gestão"), crumb="Gestão e produtividade",
  title="Gestão e produtividade: o teste feito em 28 fábricas",
  h1="Gestão melhora resultado? O teste que comparou 28 fábricas na Índia",
- desc="Pesquisadores sortearam fábricas para receber consultoria de gestão. A produtividade subiu 17% no primeiro ano. Veja o que mudou e o que vale para a sua empresa.",
+ desc="Pesquisadores sortearam fábricas para receber consultoria de gestão. A produtividade subiu 17% no primeiro ano. Veja o que mudou e o que serve à sua empresa.",
  alt="Quadro de controle com itens marcados ao lado de uma engrenagem", llms="experimento de Bloom e coautores com consultoria de gestão em fábricas indianas: produtividade, defeitos e estoque.",
  curta="melhora, e há um teste com sorteio para mostrar. Em 28 fábricas indianas, as que receberam consultoria tiveram 17% mais produtividade no primeiro ano, com 43% menos defeitos. O que mudou foram rotinas simples: registrar, reunir e decidir com o número na mão.",
  corpo="""

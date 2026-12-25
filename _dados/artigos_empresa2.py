@@ -9,7 +9,7 @@ ARTIGOS = [
 dict(slug="saida-de-socio-como-calcular-haveres", chip=("contratos", "Societário"), crumb="Saída de sócio",
  title="Saída de sócio: como calcular quanto ele recebe",
  h1="Saída de sócio: como calcular o valor da parte dele e pagar sem quebrar a empresa",
- desc="Como funciona a retirada de sócio: aviso de 60 dias, balanço de determinação, exemplo de cálculo dos haveres, prazo de 90 dias e cláusulas que evitam o conflito.",
+ desc="Como funciona a retirada de sócio: aviso de 60 dias, balanço de determinação, exemplo de cálculo dos haveres, prazo de 90 dias e cláusulas úteis.",
  alt="Quebra-cabeça de quatro peças com uma peça se afastando", llms="aviso, critério legal de cálculo, exemplo numérico, prazo de pagamento e cláusulas para o contrato social.",
  curta="o sócio avisa com 60 dias de antecedência e recebe o valor real da sua parte, apurado em balanço especial na data da saída, e não o valor escrito no contrato social. Se nada estiver combinado, a empresa paga em dinheiro, em 90 dias.",
  corpo="""

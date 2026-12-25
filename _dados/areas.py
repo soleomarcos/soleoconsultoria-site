@@ -45,7 +45,7 @@ A = "/artigos/"
 AREAS = [
  dict(
   slug="consultoria-tributaria", nome="Consultoria tributária", curto="Tributário",
-  title="Consultoria tributária para empresas | Soléo Consultoria Empresarial",
+  title="Consultoria tributária para empresas: jurídico e contábil",
   desc="Planejamento tributário, Reforma Tributária, créditos e defesa em autuações: a consultoria que junta o jurídico e o contábil para pagar o imposto certo.",
   h1="Consultoria tributária para empresas",
   lead="Dá para pagar menos imposto sem demitir e sem reduzir a operação, desde que a conta seja feita antes. E ela muda em 1º de março de 2027, quando a CBS entra no lugar do PIS e da Cofins. Regime, preço e crédito precisam ser refeitos antes disso.",
@@ -203,7 +203,7 @@ AREAS = [
  ),
  dict(
   slug="lgpd-e-compliance", nome="LGPD e compliance", curto="LGPD e compliance",
-  title="LGPD e compliance para empresas | Soléo Consultoria Empresarial",
+  title="LGPD e compliance para pequenas e médias empresas",
   desc="Adequação à LGPD, programa de integridade, código de conduta e canal de denúncias, em formato proporcional ao tamanho da empresa.",
   h1="LGPD e compliance na medida da empresa",
   lead="Entre 2020 e 2024, a ANPD abriu 5 processos sancionadores. Só em junho de 2026 foram 19. E, antes mesmo da fiscalização, quem costuma cobrar é o cliente grande, que já pede adequação do fornecedor.",
@@ -221,8 +221,8 @@ AREAS = [
   setores=["clinicas-medicas", "software-e-saas", "correspondentes-e-fintechs"],
  ),
  dict(
-  slug="contabilidade-consultiva-e-financas", nome="Contabilidade consultiva e gestão financeira", curto="Contábil e finanças",
-  title="Contabilidade consultiva e gestão financeira",
+  slug="contabilidade-consultiva-e-financas", nome="Consultoria financeira e contábil para empresas", curto="Contábil e finanças",
+  title="Consultoria financeira e contábil para empresas",
   desc="Indicadores, fluxo de caixa, precificação, BPO financeiro e escolha de regime, com a contabilidade ajudando na decisão.",
   h1="Contabilidade consultiva: números para decidir",
   lead="O Brasil tem 21 milhões de MEIs e empresas do Simples, e em março de 2027 boa parte delas precisa decidir como vai recolher CBS e IBS. Para decidir bem é preciso saber a margem e para quem se vende. Muita empresa não tem esses números.",
@@ -260,7 +260,7 @@ AREAS = [
  ),
  dict(slug="negocios-imobiliarios", nome="Negócios imobiliários e construção", curto="Imobiliário",
   title="Consultoria para imobiliárias e construtoras",
-  desc="Contratos de compra e venda, locação, corretagem, distrato e obra, com o efeito da CBS e do IBS em cada operação. Para imobiliárias, construtoras e donos de imóveis.",
+  desc="Contratos de compra e venda, locação, corretagem, distrato e obra, com o efeito da CBS e do IBS. Para imobiliárias, construtoras e donos de imóveis.",
   h1="Consultoria para imobiliárias, construtoras e donos de imóveis",
   lead="O Brasil tem 2,5 milhões de estabelecimentos no setor imobiliário e da construção. Em cada venda, aluguel ou obra, o resultado depende do que o contrato diz, de quem responde pelo atraso e de quanto imposto cabe no preço.",
   nota=dict(demanda=9, urgencia=9, espaco=4, aderencia=9, recorrencia=7),
@@ -279,7 +279,7 @@ AREAS = [
  ),
  dict(slug="direito-rural-e-agronegocio", nome="Atividade rural e agronegócio", curto="Rural",
   title="Consultoria para produtor rural e agronegócio",
-  desc="Arrendamento e parceria, CPR, crédito rural, sucessão na fazenda e CBS e IBS no campo. Consultoria jurídica e contábil para produtores, cooperativas e cerealistas.",
+  desc="Arrendamento e parceria, CPR, crédito rural, sucessão na fazenda e CBS e IBS no campo. Consultoria jurídica e contábil para produtores e cooperativas.",
   h1="Consultoria para o produtor rural e a empresa do agro",
   lead="No 2º trimestre de 2026, 448 produtores e empresas do agro pediram recuperação judicial. O número caiu 20,7% em um ano, mas o crédito ficou mais difícil: desde julho, a prorrogação da dívida rural passou a depender da decisão do banco. Sem contrato e contabilidade em ordem, ficou difícil conseguir dinheiro para plantar.",
   nota=dict(demanda=8, urgencia=8, espaco=6, aderencia=7, recorrencia=7),

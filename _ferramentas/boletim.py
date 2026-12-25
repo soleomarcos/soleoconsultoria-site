@@ -7,7 +7,7 @@ Uso:
 
 Entradas:
   _boletim/config.json            webapp_url do Apps Script (inscrição) e parâmetros fixos
-  _boletim/edicoes/AAAA-MM-DD.json uma edição por dia, de segunda a sábado (esquema em _boletim/README.md)
+  _boletim/edicoes/AAAA-MM-DD.json uma edição por dia (esquema em _boletim/README.md)
 
 Saídas (publicadas):
   boletim/index.html              página da newsletter (inscrição + arquivo)
@@ -359,9 +359,18 @@ def semanal(e):
 MUDA = "O que muda para a sua empresa"
 
 
+def domingo(e):
+    """Edição de domingo: a semana que começa ("tipo": "domingo")."""
+    return e.get("tipo") == "domingo"
+
+
 def noticiario(e):
-    """Edição de segunda a sexta no formato de noticiário econômico ("tipo": "noticiario")."""
-    return e.get("tipo") == "noticiario"
+    """Edições montadas em blocos: noticiário de segunda a sexta ("noticiario") e domingo ("domingo")."""
+    return e.get("tipo") == "noticiario" or domingo(e)
+
+
+def muda_titulo(e):
+    return "Para resolver nesta semana" if domingo(e) else MUDA
 
 
 def selo(n):
@@ -372,6 +381,13 @@ def selo(n):
 
 
 def rotulos(e):
+    if domingo(e):
+        return {
+            "kicker": "A semana que começa",
+            "botao": "Ler a edição completa",
+            "radar": "O que esperar da semana",
+            "radar_intro": "Os prazos e as divulgações dos próximos dias, com o que cada um pede da empresa e o link da fonte.",
+        }
     if noticiario(e):
         return {
             "kicker": "As principais do dia",
@@ -417,7 +433,7 @@ def semana_html(e):
 
 
 def hora_pub(e):
-    return "T08:00:00-03:00" if e["data"] >= INICIO_NOTICIARIO or semanal(e) else "T07:00:00-03:00"
+    return "T08:00:00-03:00" if e["data"] >= INICIO_NOTICIARIO or semanal(e) or domingo(e) else "T07:00:00-03:00"
 
 
 def words(e):
@@ -454,15 +470,17 @@ def qa(e):
     )
     erros = []
     dia = dt(e["data"]).weekday()
-    if dia == 6:
-        erros.append("domingo não tem edição")
+    if (dia == 6) != domingo(e):
+        erros.append('domingo é sempre "tipo": "domingo", e só domingo')
     if (dia == 5) != semanal(e):
         erros.append('sábado é sempre "tipo": "semana", e só sábado')
     if semanal(e) and not e["_semana"]:
         erros.append("resumo sem nenhuma edição na semana")
     if dia < 5 and e["data"] >= INICIO_NOTICIARIO and not noticiario(e):
         erros.append('de segunda a sexta é sempre "tipo": "noticiario"')
-    if noticiario(e):
+    if domingo(e):
+        erros += qa_domingo(e)
+    elif noticiario(e):
         erros += qa_noticiario(e)
     if any(re.search(r"curiosidade", strip_tags(b), re.I) for b in blobs):
         erros.append('não usar a palavra "curiosidade"')
@@ -507,8 +525,34 @@ def qa_noticiario(e):
     return erros
 
 
+def qa_domingo(e):
+    erros, h = [], e.get("historia") or {}
+    if {n.get("editoria") for n in e["noticias"]} - set(EDITORIAS):
+        erros.append("editoria desconhecida")
+    if len(e["noticias"]) != 5:
+        erros.append(f"{len(e['noticias'])} destaques da semana (são 5)")
+    for n in e["noticias"]:
+        if not n.get("impacto"):
+            erros.append("destaque sem efeito para a empresa: " + n["titulo"][:50])
+        if n["data"] > e["data"]:
+            erros.append('"data" é a da publicação da fonte, não a do prazo: ' + n["titulo"][:50])
+    if len(e.get("o_que_muda", [])) != 3 or any(len(x) > 160 for x in e["o_que_muda"]):
+        erros.append('"o_que_muda" precisa de 3 frases de até 160 caracteres')
+    if len(e.get("agenda", [])) < 5:
+        erros.append("agenda com menos de 5 linhas")
+    if not (h.get("titulo") and h.get("html") and h.get("fontes")):
+        erros.append("falta o texto de história com fonte")
+    elif len(strip_tags(h["html"]).split()) < 200:
+        erros.append("a história de domingo tem pelo menos 200 palavras")
+    if not e["artigo"].get("titulo"):
+        erros.append('falta "titulo" em artigo')
+    return erros
+
+
 def por_editoria(e):
     """Índices das notícias na ordem de exibição. A primeira do JSON é a manchete e abre a lista."""
+    if domingo(e):  # ordem do calendário, como no JSON
+        return list(range(len(e["noticias"])))
     ordem = list(EDITORIAS)
     resto = sorted(range(1, len(e["noticias"])), key=lambda i: ordem.index(e["noticias"][i]["editoria"]))
     return [0] + resto
@@ -519,7 +563,7 @@ def muda_html(e):
     if not e.get("o_que_muda"):
         return ""
     li = "".join(f"<li>{esc(x)}</li>" for x in e["o_que_muda"])
-    return f'<section class="resp" aria-labelledby="muda"><h2 id="muda">{MUDA}</h2><ul>{li}</ul></section>'
+    return f'<section class="resp" aria-labelledby="muda"><h2 id="muda">{muda_titulo(e)}</h2><ul>{li}</ul></section>'
 
 
 def numeros_html(e):
@@ -550,11 +594,19 @@ def historia_html(e):
     return f'<section class="hs" aria-labelledby="historia"><p class="ed-kick">{esc(h.get("rotulo", "História dos negócios"))}</p><h2 id="historia">{esc(h["titulo"])}</h2>{h["html"]}<p class="note">Fontes: {fontes}</p></section>'
 
 
+def agenda_titulo(e):
+    return "A semana, dia a dia" if domingo(e) else "O que acompanhar"
+
+
+def analise_rotulo(e):
+    return "Para planejar" if domingo(e) else "Análise do dia"
+
+
 def agenda_html(e):
     if not e.get("agenda"):
         return ""
     li = "".join(f'<tr><td>{esc(a["quando"])}</td><td>{esc(a["o_que"])}</td></tr>' for a in e["agenda"])
-    return f'<h2 id="agenda">O que acompanhar</h2><table><thead><tr><th>Quando</th><th>O quê</th></tr></thead><tbody>{li}</tbody></table>'
+    return f'<h2 id="agenda">{agenda_titulo(e)}</h2><table><thead><tr><th>Quando</th><th>O quê</th></tr></thead><tbody>{li}</tbody></table>'
 
 
 def news_html(e, ad_slot):
@@ -598,12 +650,13 @@ def edition_page(e, prev, nxt, cfg, parts):
         toc = "".join(
             f'<li><a href="#{k}">{esc(t)}</a></li>'
             for k, t, ok in [
+                ("agenda", agenda_titulo(e), domingo(e)),
                 ("numeros", "Os números do dia", e.get("numeros")),
                 ("radar", f'{rot["radar"]} ({len(e["noticias"])})', True),
                 ("opinioes", "O que dizem os economistas", e.get("opinioes")),
-                ("analise", "Análise: " + e["artigo"]["titulo"], True),
+                ("analise", ("" if domingo(e) else "Análise: ") + e["artigo"]["titulo"], True),
                 ("historia", e["historia"]["titulo"], True),
-                ("agenda", "O que acompanhar", e.get("agenda")),
+                ("agenda", agenda_titulo(e), e.get("agenda") and not domingo(e)),
             ]
             if ok
         )
@@ -677,17 +730,17 @@ def edition_page(e, prev, nxt, cfg, parts):
     if noticiario(e):
         novos = "".join(f'<li><a href="{esc(a["url"])}">{esc(a["titulo"])}</a></li>' for a in e.get("artigos_do_dia", []))
         miolo = (
-            numeros_html(e) + radar + opinioes_html(e)
-            + f'<section class="an"><p class="ed-kick">Análise do dia</p><h2 id="analise">{esc(e["artigo"]["titulo"])}</h2>'
+            (agenda_html(e) if domingo(e) else "") + numeros_html(e) + radar + opinioes_html(e)
+            + f'<section class="an"><p class="ed-kick">{analise_rotulo(e)}</p><h2 id="analise">{esc(e["artigo"]["titulo"])}</h2>'
             + re.sub(r"<(/?)h2", r"<\1h3", "".join(body_secs)) + "</section>"
             + (f'<h2 id="novos">Novo no site</h2><ul>{novos}</ul>' if novos else "")
-            + historia_html(e) + agenda_html(e)
+            + historia_html(e) + ("" if domingo(e) else agenda_html(e))
         )
     else:
         miolo = numeros_html(e) + semana_html(e) + "".join(body_secs) + radar + historia_html(e)
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/boletim/">Boletim</a> › {br(e["data"])}</nav><article>'
-        f'<p class="ed-kick">{NOME} · {"Resumo da semana · " if semanal(e) else ""}Edição nº {e["n"]} · {extenso(e["data"])}</p>'
+        f'<p class="ed-kick">{NOME} · {"Resumo da semana · " if semanal(e) else "A semana que começa · " if domingo(e) else ""}Edição nº {e["n"]} · {extenso(e["data"])}</p>'
         f'<h1>{esc(e["titulo"])}</h1>'
         f'<p class="meta">Por <a href="{SITE}/sobre/">Marcos Soléo</a>, consultor empresarial · Publicado em {br(e["data"])} · {mins} min de leitura</p>'
         f'<p class="lead">{esc(e["artigo"]["lead"])}</p>'
@@ -695,7 +748,7 @@ def edition_page(e, prev, nxt, cfg, parts):
         + muda_html(e)
         + f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
         + miolo
-        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às {HORA}, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, o resumo da semana. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
+        + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às {HORA}, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, o resumo da semana. No domingo, a agenda da semana que começa. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
         + (
             f'<section class="src"><h2>Fontes</h2><ul>{fontes}</ul><p class="note">Conteúdo informativo elaborado a partir das fontes oficiais citadas, em {br(e["data"])}.</p></section>'
             if fontes
@@ -723,7 +776,7 @@ def index_page(eds, cfg, parts):
     head, header, footer = parts
     url = f"{SITE}/boletim/"
     last = eds[-1] if eds else None
-    desc = f"Notícias de economia, mercados, campo e tribunais com o efeito para a empresa. Grátis por e-mail, de segunda a sábado, às {HORA}."
+    desc = f"Notícias de economia, mercados, campo e tribunais com o efeito para a empresa. Grátis por e-mail, todos os dias, às {HORA}."
     tick = "".join(
         f"<span><b>{a}</b> {b}</span>"
         for a, b in [
@@ -756,11 +809,11 @@ def index_page(eds, cfg, parts):
         ("Quanto custa?", "Nada. O boletim é gratuito."),
         (
             "Quando chega?",
-            f"O e-mail sai de segunda a sábado, por volta das {HORA} (horário de Brasília). A edição fica no site a partir das 8h. No sábado, vem o resumo da semana. Domingo não tem edição.",
+            f"O e-mail sai todos os dias, por volta das {HORA} (horário de Brasília). A edição fica no site a partir das 8h. No sábado, vem o resumo da semana. No domingo, a agenda da semana que começa.",
         ),
         (
             "O que vem em cada edição?",
-            "De segunda a sexta, as principais notícias de economia, mercados, energia, campo e tribunais, cada uma com o efeito para a empresa e o link da fonte. A edição traz também a avaliação de economistas, uma análise do dia e um texto curto de história dos negócios. No sábado, o que a semana mudou para a empresa, os prazos dos próximos dias e o link das edições.",
+            "De segunda a sexta, as principais notícias de economia, mercados, energia, campo e tribunais, cada uma com o efeito para a empresa e o link da fonte. A edição traz também a avaliação de economistas, uma análise do dia e um texto curto de história dos negócios. No sábado, o que a semana mudou para a empresa, com o link das edições. No domingo, os prazos e as divulgações da semana que começa e uma história de negócios para ler com calma.",
         ),
         ("Como cancelo?", "Todo e-mail traz um link de cancelamento com um clique."),
     ]
@@ -820,7 +873,7 @@ def index_page(eds, cfg, parts):
     }
     body = (
         '<section class="nl-hero"><div class="nl-wrap"><div>'
-        f'<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · segunda a sábado, às {HORA}</p>'
+        f'<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · todos os dias, às {HORA}</p>'
         f'<h1>{NOME.replace("Diário", "<em>Diário</em>")}</h1>'
         '<p class="sub">As principais notícias de economia, mercados, campo e tribunais, explicadas para quem decide na empresa. Leitura de 5 minutos.</p>'
         '<ul class="nl-pills"><li><b>Brasil</b> e mundo</li><li><b>Mercados</b>, energia e campo</li><li><b>Decisões</b> dos tribunais</li><li>Fonte em cada notícia</li></ul>'
@@ -898,7 +951,7 @@ def email_html(e):
             for x in e["_semana"]
         ) + "</table>"
     if noticiario(e):
-        previa = email_kick(MUDA) + '<ul style="margin:0 0 18px;padding:0 0 0 20px;font:15px/1.6 Arial,sans-serif;color:#1f2937">' + "".join(
+        previa = email_kick(muda_titulo(e)) + '<ul style="margin:0 0 18px;padding:0 0 0 20px;font:15px/1.6 Arial,sans-serif;color:#1f2937">' + "".join(
             f'<li style="margin:0 0 6px">{esc(x)}</li>' for x in e["o_que_muda"]
         ) + "</ul>"
     botao = f'<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="#c89f54" style="border-radius:4px"><a href="{url}" style="display:inline-block;padding:13px 22px;font:bold 16px Arial,sans-serif;color:#0b1d40;text-decoration:none">{rot["botao"]} →</a></td></tr></table>'
@@ -918,7 +971,7 @@ def email_html(e):
 {previa}
 {botao}
 </td></tr>
-{email_numeros(e)}
+{email_agenda(e)}{email_numeros(e)}
 <tr><td style="padding:22px 28px 6px"><p style="margin:0 0 4px;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#86662c">{rot["radar"]}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{news}</table></td></tr>
 {email_extras(e, url)}{grp}<tr><td style="padding:10px 28px 26px"><p style="margin:0;font:15px/1.6 Arial,sans-serif;color:#1f2937">Quer avaliar o efeito de algum desses temas na sua empresa? <a href="{WA}" style="color:#86662c;font-weight:bold">Agende uma triagem de 5 minutos pelo WhatsApp</a>, sem custo.</p>
@@ -944,6 +997,14 @@ def email_numeros(e):
     return f'<tr><td style="padding:22px 28px 0">{email_kick("Os números do dia")}<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{tr}</table></td></tr>'
 
 
+def email_agenda(e):
+    if not domingo(e):
+        return ""
+    td = "padding:8px 0;border-top:1px solid #e5e7eb;font:15px/1.5 Arial,sans-serif;color:#1f2937;vertical-align:top"
+    tr = "".join(f'<tr><td width="118" style="{td};padding-right:10px;font-weight:bold">{esc(a["quando"])}</td><td style="{td}">{esc(a["o_que"])}</td></tr>' for a in e["agenda"])
+    return f'<tr><td style="padding:22px 28px 0">{email_kick(agenda_titulo(e))}<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{tr}</table></td></tr>'
+
+
 def email_extras(e, url):
     """Economistas, análise do dia e história, só para as edições que têm essas partes."""
     out = ""
@@ -957,7 +1018,7 @@ def email_extras(e, url):
         ) + "</td></tr>"
     if noticiario(e):
         ini = strip_tags(re.search(r"<p>.*?</p>", e["artigo"]["secoes"][0]["html"], re.S)[0])
-        out += f'<tr><td style="padding:16px 28px 4px">{email_kick("Análise do dia")}<h3 style="{h3}">{esc(e["artigo"]["titulo"])}</h3><p style="{p}">{esc(html.unescape(ini))} <a href="{url}#analise" style="{lk}">Ler a análise</a></p></td></tr>'
+        out += f'<tr><td style="padding:16px 28px 4px">{email_kick(analise_rotulo(e))}<h3 style="{h3}">{esc(e["artigo"]["titulo"])}</h3><p style="{p}">{esc(html.unescape(ini))} <a href="{url}#analise" style="{lk}">Ler a análise</a></p></td></tr>'
     if e.get("historia"):
         hst = e["historia"]
         corpo = re.sub(r"<p>", f'<p style="{p}">', hst["html"])
@@ -974,9 +1035,10 @@ def email_text(e):
         "",
         e["artigo"]["lead"],
         "",
-        *([MUDA.upper(), *("- " + x for x in e["o_que_muda"]), ""] if e.get("o_que_muda") else []),
+        *([muda_titulo(e).upper(), *("- " + x for x in e["o_que_muda"]), ""] if e.get("o_que_muda") else []),
         *(f"{dia_curto(x['data'])}: {x['titulo']}{nota(e, x, ' (Atualização: ', ')')} {SITE}/boletim/{x['slug']}/" for x in e.get("_semana", [])),
         *([""] if semanal(e) else []),
+        *([agenda_titulo(e).upper(), *(f"{a['quando']}: {a['o_que']}" for a in e["agenda"]), ""] if domingo(e) else []),
         f"{rotulos(e)['botao']}: {url}",
         "",
         rotulos(e)["radar"].upper(),
@@ -1042,7 +1104,7 @@ def feeds(repo, eds):
     )
     (repo / "boletim/feed.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NOME} · Soléo Consultoria Empresarial</title>'
-        f"<link>{SITE}/boletim/</link><description>Notícias de economia, mercados e tribunais para empresas, de segunda a sábado, às {HORA}.</description><language>pt-br</language>{rss}</channel></rss>\n"
+        f"<link>{SITE}/boletim/</link><description>Notícias de economia, mercados e tribunais para empresas, todos os dias, às {HORA}.</description><language>pt-br</language>{rss}</channel></rss>\n"
     )
 
 

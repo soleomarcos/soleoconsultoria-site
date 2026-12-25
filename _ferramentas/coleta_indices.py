@@ -31,19 +31,39 @@ HOJE = AGORA.date()
 UA = {"User-Agent": "Mozilla/5.0 (compatible; coleta-indices/1.0)", "Accept": "*/*"}
 
 
+PRAZO = [None]  # hora-limite da coleta inteira (main define); depois dela, fica no ar o número anterior de cada fonte
+
+
 def baixa(url, tentativas=3, espera=30):
+    """espera vale para o arquivo inteiro: o tempo do urlopen conta só cada leitura, e um site lento prenderia a coleta."""
     for i in range(tentativas):
+        fim = time.monotonic() + espera
+        if PRAZO[0]:
+            fim = min(fim, PRAZO[0])
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=espera) as r:
-                return r.read()
+            if fim - time.monotonic() < 1:
+                raise TimeoutError("prazo da coleta esgotado")
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=fim - time.monotonic()) as r:
+                partes = []
+                while parte := r.read1(1 << 16):
+                    partes.append(parte)
+                    if time.monotonic() > fim:
+                        raise TimeoutError(f"mais de {espera} s: {url[:60]}")
+                if r.length:
+                    raise ConnectionError("arquivo incompleto")
+                return b"".join(partes)
         except Exception:
-            if i == tentativas - 1:
+            if i == tentativas - 1 or (PRAZO[0] and time.monotonic() + 5 > PRAZO[0]):
                 raise
             time.sleep(3 * (i + 1))
 
 
 def js(url, **k):
-    return json.loads(baixa(url, **k))
+    try:
+        return json.loads(baixa(url, **k))
+    except ValueError:  # às vezes o Banco Central devolve uma página de aviso no lugar dos dados
+        time.sleep(5)
+        return json.loads(baixa(url, **k))
 
 
 # ---------- Banco Central (SGS) ----------
@@ -258,16 +278,21 @@ def leiloes():
 
 
 def main():
+    PRAZO[0] = time.monotonic() + 8 * 60  # o GitHub encerra a rotina aos 15 minutos
     f = ROOT / "dados/indices.json"
     f.parent.mkdir(exist_ok=True)
     velho = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"indices": {}}
     novo, falhas = {}, {}
 
     def tenta(x):
+        t = time.monotonic()
         try:
             return x[0], x[1](), None
         except Exception as e:
             return x[0], None, f"{type(e).__name__}: {str(e)[:120]}"
+        finally:
+            if time.monotonic() - t > 20:
+                print(f"demorou {time.monotonic() - t:.0f} s: {x[0]}", flush=True)
 
     with ThreadPoolExecutor(4) as p:  # _anp e _conab primeiro: um só download de cada arquivo
         list(p.map(tenta, [("anp", _anp), ("conab", _conab)]))

@@ -20,6 +20,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "_dados"))
 import round5 as r5  # noqa: E402  (reaproveita head, CSS, GA, rodapé)
 from nichos import NICHOS, REGIMES, GRUPOS  # noqa: E402
+from busca_setor import BUSCA, H1  # noqa: E402  (nome do setor como se digita no Google)
 from setores import S  # noqa: E402  (conteúdo próprio de cada setor)
 from areas import AREAS  # noqa: E402
 
@@ -479,6 +480,17 @@ ARTIGOS_REL = {
 }
 
 
+# assuntos fora da reforma que mais têm busca no Google, ligados só aos setores em que fazem sentido
+FAMILIA = {"holdings", "locacao-de-imoveis-proprios", "compra-e-venda-de-imoveis-e-loteadoras", "incorporadoras"}
+MARCA = {
+    "restaurantes", "bares", "lanchonetes", "padarias", "industria-de-bebidas", "industria-de-alimentos", "clinicas-de-estetica", "academias",
+    "cursos-livres-e-treinamentos", "cursos-de-idiomas", "marketing-e-publicidade", "saloes-de-beleza", "pet-shops", "software-e-saas", "lojas-de-roupas",
+    "lojas-de-calcados", "moveis-e-decoracao", "cosmeticos-e-perfumaria", "joalherias-e-oticas", "e-commerce", "confeccoes", "industria-de-moveis",
+    "industria-quimica-e-cosmeticos", "industria-textil", "industria-de-calcados", "produtoras-audiovisuais",
+}
+SEM_EQUIPE = {"holdings", "locacao-de-imoveis-proprios", "representantes-comerciais", "factoring-e-securitizadoras", "coworking-e-escritorios", "energia-eletrica-e-gas"}
+
+
 def leitura(n):
     links = []
     if n["regime"] in ARTIGOS_REL:
@@ -518,30 +530,42 @@ def leitura(n):
         )
     )
     links.append((f"{SITE}/simulador-cbs-ibs/", "Simulador de CBS e IBS"))
-    return "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in links[:5])
+    extra = []
+    if n["regime"] == "agro" or n["slug"] in FAMILIA:
+        extra.append(("holding-familiar-o-que-e-como-funciona", "Holding familiar: o que é e quando compensa"))
+    if n["slug"] in MARCA:
+        extra.append(("registro-de-marca-no-inpi-passo-a-passo", "Registro de marca no INPI, passo a passo"))
+    if n["slug"] in SEM_EQUIPE:
+        extra.append(("planejamento-tributario-2027-empresas", "Planejamento tributário para 2027: o que revisar"))
+    else:
+        extra.append(("escala-5x2-o-que-muda-na-empresa", "Escala 5x2: turnos, custo e o que conferir até março"))
+    extra.append(("reforma-tributaria-2027-o-que-muda", "Reforma tributária em 2027, mês a mês"))
+    return "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in links[:5] + [(f"{SITE}/artigos/{s}/", x) for s, x in extra[:2]])
 
 
 def page_nicho(n):
     nm = n["nome"]
     url = n["url"]
     reg = REGIMES[n["regime"]]
-    cands = [
-        f"Reforma Tributária para {nm}: o que muda em 2027",
-        f"Reforma Tributária: {nm} em 2027",
-        f"Reforma Tributária: {nm}",
-        f"{nm}: Reforma Tributária",
-    ]
-    curto = re.split(r" \(| e |, ", nm)[0]
-    cands += [f"Reforma Tributária: {curto} em 2027", f"Reforma Tributária: {curto}"]
-    title = next((c for c in cands if len(c) <= 60), cands[-1])
-    if len(title) <= 38:
-        title += " | Soléo Consultoria Empresarial"
+    q = BUSCA[n["slug"]]
+    title = next(
+        c
+        for c in (
+            f"Reforma Tributária para {q}: o que muda em 2027",
+            f"Reforma Tributária para {q}: o que muda",
+            f"Reforma Tributária para {q} em 2027",
+            f"Reforma Tributária para {q}",
+        )
+        if len(c) <= 62
+    )
     fim = f"{n['pos']}º entre os 100 mais afetados."
+    Q, regra = q[0].upper() + q[1:], reg["rotulo"].lower()
     desc = next(d for d in (
-        f"{nm} na Reforma Tributária: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos, Simples e o que fazer até março. {fim}",
-        f"{nm} na Reforma Tributária: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos e Simples. {fim}",
-        f"{nm}: {reg['rotulo'].lower()}. Regras, conta de exemplo, créditos e Simples. {fim}",
-        f"{nm} em 2027: regras, conta de exemplo, créditos e Simples. {fim}",
+        f"{Q} na Reforma Tributária: {regra}. Veja uma conta de exemplo, os créditos, a opção do Simples e o que fazer até março. {fim}",
+        f"{Q} na Reforma Tributária: {regra}. Veja a conta de exemplo, os créditos e o que fazer até março. {fim}",
+        f"{Q} na Reforma Tributária: {regra}. Conta de exemplo, créditos e Simples. {fim}",
+        f"{Q}: {regra}. Conta de exemplo, créditos e Simples. {fim}",
+        f"{Q} na Reforma Tributária: conta de exemplo, créditos, Simples e o que fazer até março. {fim}",
     ) if len(d) <= 158)
 
     faq = faq_n(n)
@@ -599,7 +623,7 @@ def page_nicho(n):
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › <a href="{HUB_URL}">Reforma Tributária por setor</a> › {esc(nm)}</nav>'
         f'<article><p><span class="reg">{esc(reg["rotulo"])}</span></p>'
-        f"<h1>Reforma Tributária para {esc(low(nm) if nm[0].isupper() and not nm.isupper() else nm)}: o que muda em 2027</h1>"
+        f"<h1>Reforma Tributária para {esc(H1.get(n["slug"]) or (low(nm) if nm[0].isupper() and not nm.isupper() else nm)).replace("e-commerce", '<span style="white-space:nowrap">e-commerce</span>')}: o que muda em 2027</h1>"
         f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {REV_BR}</p>'
         f'<p class="lead">{esc(n["muda"])}</p>'
         + kpis(n)

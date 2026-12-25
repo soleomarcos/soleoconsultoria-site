@@ -235,7 +235,7 @@ Trabajamos con empresas de América Latina y España que venden o invierten en B
 dict(pt="produtividade-agropecuaria-brasil-por-bioma", slug="productividad-agropecuaria-brasil-por-bioma", area="Agronegocio", crumb="Productividad agropecuaria",
  title="Productividad agropecuaria en Brasil: qué la explica",
  h1="Por qué el Cerrado duplicó su productividad y la Caatinga quedó quieta",
- desc="Cuatro censos y 32 años de datos muestran dónde creció la productividad agropecuaria de Brasil, cuánto vino de la investigación pública y qué cambia en el campo.",
+ desc="Cuatro censos y 32 años de datos muestran dónde creció la productividad agropecuaria de Brasil, cuánto vino de la investigación pública y qué cambia.",
  curta="entre 1985 y 2017, la productividad agropecuaria de Brasil creció un 1,56% al año. En el Cerrado fue un 2,43%; en la Caatinga, un 0,07%. La investigación pública explica cerca del 42% de la mejora del país. En cada finca, la diferencia está en la técnica adoptada, en un contrato que permita invertir y en conocer el costo por lote.",
  corpo="""
 Producir más con más tierra, fertilizante y maquinaria es escala. Producir más con los mismos recursos es productividad. Los economistas la miden con la productividad total de los factores, que compara todo lo que sale de la finca con todo lo que entra.

@@ -444,7 +444,7 @@ def pg_mapa(C):
          '<div class="mp11">' + "".join(f"<section><h2>{esc(t)}</h2>{ul(x)}</section>" for t, x in sec) + "</div>"
          '<h2>Setores</h2><p><a href="/reforma-tributaria-por-setor/">Ver o ranking dos 100 setores mais afetados pela reforma →</a></p><div class="mp11">'
          + "".join(f"<section><h3>{esc(nm)}</h3>" + ul(sorted(((f'/reforma-tributaria-por-setor/{n["slug"]}/', n["nome"]) for n in NICHOS if n["grupo"] == g), key=lambda x: ascii_(x[1]))) + "</section>" for g, nm in GRUPOS.items()) + "</div>")
-    grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página do site da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e edições do boletim.",
+    grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e boletim.",
           h1="Mapa do site", lead="Busque por palavra ou navegue por seção. São mais de 170 páginas e 84 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
 
 

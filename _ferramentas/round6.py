@@ -20,7 +20,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "_dados"))
 import round5 as r5  # noqa: E402  (reaproveita head, CSS, GA, rodapé)
 from nichos import NICHOS, REGIMES, GRUPOS  # noqa: E402
-from busca_setor import BUSCA, H1  # noqa: E402  (nome do setor como se digita no Google)
+from busca_setor import BUSCA, H1, TITULO_TESTE  # noqa: E402  (nome do setor como se digita no Google)
 from setores import S  # noqa: E402  (conteúdo próprio de cada setor)
 from areas import AREAS  # noqa: E402
 
@@ -560,6 +560,7 @@ def page_nicho(n):
         )
         if len(c) <= 62
     )
+    title = TITULO_TESTE.get(n["slug"], title)
     fim = f"{n['pos']}º entre os 100 mais afetados."
     Q, regra = q[0].upper() + q[1:], reg["rotulo"].lower()
     desc = next(d for d in (

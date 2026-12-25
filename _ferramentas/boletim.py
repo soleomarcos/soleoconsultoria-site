@@ -328,7 +328,7 @@ ORG = {
     "name": "Soléo Consultoria Empresarial",
     "url": f"{SITE}/",
     "logo": f"{SITE}/favicon-192.png",
-    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/"],
+    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/", "https://www.youtube.com/@soleoconsultoria"],
 }
 
 

@@ -138,7 +138,7 @@ def footer():
         '<li><a href="/glossario-reforma-tributaria/">Glossário</a></li><li><a href="/exemplo-de-parecer/">Exemplo de parecer</a></li></ul></div>'
         f'<div><h3>Contato</h3><ul><li><a href="{w}" target="_blank" rel="noopener">WhatsApp {r5.WA_TXT}</a></li>'
         '<li><a href="mailto:atendimento@soleoconsultoria.com.br">atendimento@soleoconsultoria.com.br</a></li><li><a href="/pre-atendimento/">Pré-atendimento</a></li><li><a href="/sobre/">Quem atende</a></li>'
-        '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/materiais/">Materiais para baixar</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
+        '<li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.youtube.com/@soleoconsultoria" target="_blank" rel="noopener">YouTube</a></li><li><a href="/materiais/">Materiais para baixar</a></li><li><a href="/politica-de-privacidade/">Privacidade</a></li><li><a href="/mapa-do-site/">Mapa do site</a></li></ul></div>'
         "</div></footer>"
     )
 

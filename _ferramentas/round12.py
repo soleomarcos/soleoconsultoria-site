@@ -13,6 +13,7 @@ from respostas import RESPOSTAS  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
 LI = "https://www.linkedin.com/company/soleoconsultoria/"
+YT = "https://www.youtube.com/@soleoconsultoria"
 n = 0
 
 
@@ -48,7 +49,7 @@ for rel in ("en", "es", "pt-pt"):
     f = ROOT / rel / "index.html"
     t = o = f.read_text(encoding="utf-8")
     if LI not in t[t.rindex("<footer"):]:
-        t = re.sub(r'(<li><a href="#" data-wa>WhatsApp [^<]*</a></li>)(</ul></div>)', rf'\1<li><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a></li>\2', t)
+        t = re.sub(r'(<li><a href="#" data-wa>WhatsApp [^<]*</a></li>)(</ul></div>)', rf'\1<li><a href="{LI}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="{YT}" target="_blank" rel="noopener">YouTube</a></li>\2', t)
     grava(f, t, o)
 # tempo de leitura dos cards = tempo escrito no próprio artigo
 tempo = {}

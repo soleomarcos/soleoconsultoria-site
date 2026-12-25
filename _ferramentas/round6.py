@@ -441,6 +441,42 @@ def exemplo_html(n):
     )
 
 
+def conta_sim(n):
+    """Totais do exemplo do setor para o simulador: vendas, alíquota média, compras, alíquota média das compras (sem imposto, em %)."""
+    f, rec, com, deb, cre, saldo, hoje = conta(S[n["slug"]]["ex"])
+    return [rec, round(deb / rec * 100, 6), com, round(cre / com * 100, 6) if com else 0, low(n["nome"])]
+
+
+def passo_html(n):
+    """Único próximo passo no meio da página: a mesma conta, com os valores da empresa do leitor."""
+    return (
+        '<p class="px18"><b>E com os números da sua empresa?</b> O simulador abre com os valores deste exemplo. Troque pelos seus e veja o imposto do mês. '
+        f'<a class="btn" href="{SITE}/simulador-cbs-ibs/#conta-{n["slug"]}" data-c11="setor-conta">Refazer a conta com meus valores</a></p>'
+    )
+
+
+def patch_simulador():
+    """O endereço /simulador-cbs-ibs/#conta-<setor> preenche o simulador com o exemplo da página do setor."""
+    p = ROOT / "simulador-cbs-ibs/index.html"
+    t = re.sub(r"<!--sc18-->.*?<!--/sc18-->", "", p.read_text(encoding="utf-8"), flags=re.S)
+    dados = json.dumps({f"conta-{n['slug']}": conta_sim(n) for n in RANK}, ensure_ascii=False, separators=(",", ":"))
+    js = (
+        "<!--sc18--><script>(function(){var D=" + dados + ";"
+        "function ab(){var k=location.hash.slice(1),v=D.hasOwnProperty(k)&&D[k],g=function(i){return document.getElementById(i)},f=document.querySelector('form.sim');if(!v||!f)return;"
+        "var q=v[1]/10.5,r={1:'0',0.7:'30',0.4:'60'}[Math.round(q*1e4)/1e4],c=r===undefined;"
+        "g('rg').value='reg';g('sc').value=c?'custom':'2027';g('rd').value=c?'0':r;"
+        "g('cbs').value=c?+(10.4*q).toFixed(6):10.4;g('ibs').value=c?+(.1*q).toFixed(6):.1;"
+        "g('rev').value=v[0];g('pur').value=v[2];g('pr').value=+v[3].toFixed(6);g('pc').value='';"
+        "g('rev').dispatchEvent(new Event('input'));"
+        "var a=g('av18')||document.createElement('p');a.id='av18';a.className='note';a.textContent='Valores do exemplo do setor: '+v[4]+'. '+(c?'As alíquotas são a média das vendas do exemplo. ':'')+'Troque pelos da sua empresa. ';"
+        "var l=document.createElement('a');l.href='/reforma-tributaria-por-setor/'+k.slice(6)+'/';l.textContent='Voltar à página do setor';a.appendChild(l);"
+        "f.parentNode.insertBefore(a,f);a.scrollIntoView({block:'center'})}"
+        "ab();addEventListener('hashchange',ab)})()</script><!--/sc18-->"
+    )
+    i = t.index("</script>", t.index("$('rs').addEventListener")) + len("</script>")
+    p.write_text(t[:i] + js + t[i:], encoding="utf-8")
+
+
 def faq_n(n):
     ex = S[n["slug"]]
     return [(p, esc(r)) for p, r in ex["faq"]] + [
@@ -636,6 +672,7 @@ def page_nicho(n):
         f"<tbody><tr><td>{esc(trib_hoje(n))}</td><td>{esc(depois(n))}</td></tr></tbody></table>"
         f'<p class="note"><b>Base legal:</b> {esc(reg["artigos"])}, com as mudanças da LC 227/2026 e da LC 242/2026.</p>'
         + exemplo_html(n)
+        + passo_html(n)
         + simples
         + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
@@ -1077,4 +1114,5 @@ if __name__ == "__main__":
     patch_llms()
     patch_perf_homes()
     patch_ads()
+    patch_simulador()
     print("top 10:", [(n["pos"], n["nome"], n["indice"]) for n in RANK[:10]])

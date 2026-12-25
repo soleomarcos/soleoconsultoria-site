@@ -192,7 +192,7 @@ ORG = {
     "name": "Soléo Consultoria Empresarial",
     "url": f"{SITE}/",
     "logo": {"@type": "ImageObject", "url": f"{SITE}/brasao.png"},
-    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/"],
+    "sameAs": ["https://www.linkedin.com/company/soleoconsultoria/", "https://www.youtube.com/@soleoconsultoria"],
 }
 
 

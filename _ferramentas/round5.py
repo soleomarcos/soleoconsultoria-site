@@ -656,7 +656,7 @@ def page_servicos():
     org = dict(ORG)
     org.update(
         {
-            "@type": "ProfessionalService",
+            "@type": "Organization",
             "telephone": "+55-43-99156-0185",
             "email": "atendimento@soleoconsultoria.com.br",
             "areaServed": "BR",

@@ -29,8 +29,8 @@ HUB_URL = f"{SITE}/{HUB}/"
 OG = f"{SITE}/img/capas/{HUB}.jpg"
 RELEASE = "dezembro de 2026"
 # data da última revisão de conteúdo dos setores: mudar só quando o texto for revisado de verdade
-REV, PUB = "2026-12-23", "2026-12-22"
-REV_BR = "23/12/2026"
+REV, PUB = "2026-12-25", "2026-12-22"
+REV_BR = "25/12/2026"
 ALIQ = 0.105  # CBS 10,4% + IBS 0,1% em 2027
 UF_NOME = {
     "AC": "Acre",
@@ -400,7 +400,8 @@ def conta(ex):
     f = lambda v, r: v * ALIQ * (1 - r)  # noqa: E731
     rec, com = sum(v for _, v, _ in ex["itens"]), sum(v for _, v, _ in ex["compras"])
     deb, cre = sum(f(v, r) for _, v, r in ex["itens"]), sum(f(v, r) for _, v, r in ex["compras"])
-    hoje = {"p": rec * 0.0365, "r": 0.0925 * (rec - com), None: None}[ex["hoje"]]
+    fora = ex["fora"][0] if ex.get("fora") else 0  # vendas que hoje já têm PIS e Cofins zerados
+    hoje = {"p": (rec - fora) * 0.0365, "r": 0.0925 * (rec - fora - com), None: None}[ex["hoje"]]
     return f, rec, com, deb, cre, deb - cre, hoje
 
 
@@ -415,7 +416,18 @@ def exemplo_html(n):
     comp = ""
     if hoje is not None:
         reg = "3,65% sobre a receita, no lucro presumido" if ex["hoje"] == "p" else "9,25% com crédito das compras, no lucro real"
+        if ex.get("fora"):
+            reg += f", sem contar {reais(ex['fora'][0])} de {ex['fora'][1]}, que hoje não pagam essas contribuições na venda"
         comp = (f" Hoje, a mesma empresa paga cerca de <b>{reais(hoje)}</b> de PIS e Cofins ({reg}). ICMS e ISS não entram na comparação, porque só começam a cair em 2029.")
+    rot = " ".join(t for t, _, _ in ex["compras"]).lower()
+    notas = []
+    if "aluguel" in rot or "coworking" in rot:
+        notas.append("O aluguel só gera crédito quando o locador é contribuinte de CBS e IBS e destaca o imposto (LC 214/2025, arts. 47 e 261).")
+    prop = [w for w, rx in (("combustível", r"combustível"), ("seguro", r"\bseguros?\b"), ("taxa de cartão ou de banco", r"cartão|bancos"), ("contador", r"\bcontador\b(?!.*redução de 30%)")) if re.search(rx, rot)]
+    if prop:
+        itens = prop[0] if len(prop) == 1 else ", ".join(prop[:-1]) + " e " + prop[-1]
+        notas.append(f"Para simplificar, {itens} {'entra' if len(prop) == 1 else 'entram'} pela alíquota padrão, mas {'tem regra própria' if len(prop) == 1 else 'têm regras próprias'}: na apuração vale o valor que vier na nota.")
+    nota = f'<p>{" ".join(notas)}</p>' if notas else ""
     return (
         "<h2>A conta de um mês, com números</h2>"
         "<p>Empresa hipotética no regime regular, com as alíquotas de 2027 (CBS de 10,4% e IBS de 0,1%). Troque pelos seus valores.</p>"
@@ -424,6 +436,7 @@ def exemplo_html(n):
         f'<tr class="g"><th colspan="4" scope="rowgroup">Compras (crédito)</th></tr>{lin(ex["compras"])}'
         f'</tbody><tfoot><tr><th scope="row" colspan="3">{res[0]}</th><td class="n"><b>{reais(res[1])}</b></td></tr></tfoot></table></div>'
         f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>")
+        + nota
     )
 
 

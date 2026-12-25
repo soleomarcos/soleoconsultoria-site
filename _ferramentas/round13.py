@@ -135,7 +135,7 @@ XML = ("<h2>Exemplo de XML: como o grupo aparece na nota</h2><p>Item de R$ 1.000
   </gRed>
   <vCBS>41.60</vCBS>
 </gCBS>""")
- + "<h3>O que conferir no seu arquivo</h3><ul><li><b>vBC:</b> a base não inclui o ICMS, o ISS, o PIS, a Cofins nem a própria CBS e o IBS.</li><li><b>pCBS:</b> até 28 de fevereiro de 2027, 0,9. Depois, 10,4. A alíquota cheia continua no campo mesmo quando há redução.</li>"
+ + "<h3>O que conferir no seu arquivo</h3><ul><li><b>vBC:</b> a base não inclui o ICMS, o ISS, o PIS, a Cofins nem a própria CBS e o IBS.</li><li><b>pCBS:</b> até 31 de dezembro de 2026, 0,9. A partir de 1º de janeiro de 2027, 10,4, ainda sem cobrança até 28 de fevereiro. A alíquota cheia continua no campo mesmo quando há redução.</li>"
  "<li><b>cClassTrib:</b> os três primeiros números repetem o CST.</li><li><b>IBS em 2026:</b> 0,1 no campo do estado e zero no do município.</li></ul>"
  "<p>Na NFS-e nacional, quem emite informa o CST, o cClassTrib e o código da operação (cIndOp), e o sistema calcula os valores. Por isso, em serviço, o erro quase sempre está no código escolhido.</p>")
 

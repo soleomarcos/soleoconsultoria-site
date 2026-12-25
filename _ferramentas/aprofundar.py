@@ -93,10 +93,10 @@ f = art("aliquota-cbs-ibs-2026-2027")
 rep(f,
  ("A CBS passa a ser exigida pela alíquota de referência menos 0,1 ponto percentual, e PIS e Cofins são extintos. O Senado aprovou em 9/12/2026 a alíquota de referência da CBS de 10,5% para 2027, abaixo dos 11,3% estimados pelo TCU em outubro. Com o desconto de 0,1 ponto percentual, a CBS cobrada em 2027 fica em 10,4%.</p>",
   "A CBS é cobrada pela alíquota de referência menos 0,1 ponto percentual. A Resolução do Senado 61, de 10/12/2026, fixou a referência em 10,5%, abaixo dos 11,3% estimados pelo TCU em outubro. Com o desconto, a CBS cobrada fica em <b>10,4%</b>, e a soma com o IBS em 10,5%.</p>"
-  "<p>A cobrança começa em <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026. Até lá continuam o PIS e a Cofins, e a CBS e o IBS seguem em teste. O plenário do STF ainda vai julgar o caso, sem data marcada. <a href=\"/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/\">Veja o que está decidido e o que pode mudar</a>.</p>"
+  "<p>A cobrança começa em <b>1º de março de 2027</b>, por acordo homologado no STF em 21/12/2026. Até lá continuam o PIS e a Cofins, e a CBS e o IBS aparecem na nota só como teste, com 10,4% e 0,1% a partir de janeiro. O plenário do STF ainda vai julgar o caso, sem data marcada. <a href=\"/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/\">Veja o que está decidido e o que pode mudar</a>.</p>"
   + tab(("Período", "CBS", "IBS", "PIS, Cofins, ICMS e ISS"), [
       ("2026", "0,9% (teste)", "0,1% (teste)", "Continuam"),
-      ("Janeiro e fevereiro de 2027", "Teste", "Teste", "Continuam"),
+      ("Janeiro e fevereiro de 2027", "10,4% na nota, sem cobrança", "0,1% na nota, sem cobrança", "Continuam"),
       ("De março a dezembro de 2027", "10,4%", "0,1%", "PIS e Cofins saem; ICMS e ISS continuam"),
       ("2028", "Referência a fixar, menos 0,1 ponto", "0,1%", "ICMS e ISS continuam"),
       ("2029 a 2032", "Referência do ano", "Cresce a cada ano", "ICMS e ISS caem para 90%, 80%, 70% e 60%"),

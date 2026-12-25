@@ -378,7 +378,7 @@ RT27["body"] = (
     f"<p>A data de 1º de março vem de acordo homologado no STF em 21/12/2026, que ainda depende de confirmação do plenário. O que está decidido e os cenários possíveis estão no artigo sobre o {ADIAMENTO}adiamento da reforma</a>. Este guia mostra o ano inteiro, do ponto de vista de quem toca a empresa.</p>"
     "<h2>2027, mês a mês</h2>"
     "<table><thead><tr><th>Quando</th><th>O que acontece</th><th>O que a empresa faz</th></tr></thead><tbody>"
-    "<tr><td>Janeiro</td><td>Regras de 2026: PIS, Cofins, IPI, ICMS e ISS. CBS e IBS em teste, com 0,9% e 0,1% só informados na nota.</td><td>Escolher lucro presumido ou real, que se define no primeiro pagamento do ano. O prazo para entrar no Simples em 2027 terminou em 15/10/2026.</td></tr>"
+    "<tr><td>Janeiro</td><td>Regras de 2026: PIS, Cofins, IPI, ICMS e ISS. CBS e IBS aparecem na nota com 10,4% e 0,1%, sem cobrança.</td><td>Escolher lucro presumido ou real, que se define no primeiro pagamento do ano. O prazo para entrar no Simples em 2027 terminou em 15/10/2026.</td></tr>"
     "<tr><td>Fevereiro</td><td>Último mês com PIS e Cofins.</td><td>Tabela de preço de março pronta, sistema reprogramado, cadastro de produtos revisado.</td></tr>"
     "<tr><td>1º de março</td><td>CBS a 10,4% no lugar de PIS e Cofins. IBS a 0,1%. IPI zero, salvo Zona Franca. Imposto Seletivo começa.</td><td>Emitir nota com CBS e IBS, aplicar o preço novo, registrar os créditos das compras.</td></tr>"
     "<tr><td>1º a 31 de março</td><td>Janela para a empresa do Simples escolher recolher CBS e IBS fora do DAS no segundo semestre.</td><td>Fazer a conta com os clientes que são empresas e pedem crédito.</td></tr>"

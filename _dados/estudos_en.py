@@ -1012,7 +1012,7 @@ The labor code (CLT) treats hybrid work as telework, even when the person comes 
 The hours row causes the most lawsuits. Many employers believe telework ends time control. It does so only when pay is by output or task. Anyone hired by the hour must be recorded, and a message at ten at night may become overtime.
 
 ### The hour nobody recorded
-An analyst earns R$ 4,400 a month for 220 hours. An hour is worth R$ 20, and overtime, with the minimum 50% premium, R$ 30. Answering messages for 30 minutes after work on 22 days makes 11 hours and R$ 330 a month. Over five years, R$ 19,800, before the effect on vacation, the 13th salary and the severance fund. With eight people in the same routine, more than R$ 158,000.
+An analyst earns R$ 4,200 a month. With the 210-hour divisor in force since December 16, 2026, an hour is worth R$ 20, and overtime, with the minimum 50% premium, R$ 30. Answering messages for 30 minutes after work on 22 days makes 11 hours and R$ 330 a month. Over five years, R$ 19,800, before the effect on vacation, the 13th salary and the severance fund. With eight people in the same routine, more than R$ 158,000.
 
 A headquarters several time zones away makes this worse. Set a cutoff for messages in Brazilian time and use time tracking by phone.
 

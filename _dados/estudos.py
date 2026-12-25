@@ -1145,7 +1145,7 @@ A lei trata o híbrido como teletrabalho, mesmo quando a pessoa vai à empresa a
 A linha da jornada é a que mais gera processo. Muita gente acredita que teletrabalho dispensa ponto. Só dispensa quando o pagamento é por produção ou tarefa. Quem contrata por hora precisa registrar, e mensagem às dez da noite pode virar hora extra.
 
 ### Quanto custa a hora que ninguém registrou
-Um analista ganha R$ 4.400 por mês, com 220 horas. A hora vale R$ 20, e a hora extra, com o adicional mínimo de 50%, R$ 30. Se ele responde mensagens por 30 minutos depois do expediente, em 22 dias, são 11 horas e R$ 330 por mês. Em cinco anos, R$ 19.800, sem contar os reflexos em férias, décimo terceiro e FGTS.
+Um analista ganha R$ 4.200 por mês. Com o divisor 210, que vale desde 16 de dezembro de 2026, a hora vale R$ 20, e a hora extra, com o adicional mínimo de 50%, R$ 30. Se ele responde mensagens por 30 minutos depois do expediente, em 22 dias, são 11 horas e R$ 330 por mês. Em cinco anos, R$ 19.800, sem contar os reflexos em férias, décimo terceiro e FGTS.
 
 Com oito pessoas na mesma rotina, a conta passa de R$ 158 mil. A solução custa quase nada: ponto pelo celular, horário limite para mensagens e gestor que respeita os dois. A regra que o próprio chefe descumpre às nove da noite não protege a empresa.
 

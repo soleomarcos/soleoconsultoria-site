@@ -1,6 +1,6 @@
 name: Conferir o site
 
-# Links, dados estruturados, títulos, descrições e sitemap. Falha = o GitHub avisa por e-mail quem publicou.
+# Links, dados estruturados, títulos, descrições, sitemap, contas, artigos de lei e datas. Falha = o GitHub avisa por e-mail quem publicou.
 on:
   push:
     branches: [main]
@@ -17,3 +17,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 _ferramentas/qa_estatico.py .
+      - if: always()
+        run: python3 _ferramentas/qa_numeros.py .

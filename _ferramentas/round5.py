@@ -794,6 +794,8 @@ def page_imoveis():
                 "author": PERSON,
                 "publisher": {
                     "@type": "Organization",
+                    "@id": f"{SITE}/#org",
+                    "url": f"{SITE}/",
                     "name": "Soléo Consultoria Empresarial",
                     "logo": {"@type": "ImageObject", "url": f"{SITE}/brasao.png"},
                 },

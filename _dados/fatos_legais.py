@@ -1,0 +1,33 @@
+# -*- coding: utf-8 -*-
+"""Números e datas que se repetem no site, com a fonte e o dia em que devem ser conferidos de novo.
+
+Lido por _ferramentas/qa_numeros.py. Mudou a lei ou saiu decisão: troque o valor aqui, corrija as páginas e
+ponha a frase antiga em VENCIDAS, para ela não voltar.
+FATOS: (assunto, valor em vigor, fonte, conferido em, conferir de novo em)
+VENCIDAS: (expressão que não pode aparecer, exceção no mesmo trecho ou None, o que é certo)
+As edições do boletim ficam fora da conferência: são notícia do dia.
+"""
+FATOS = [
+    ("CBS de 2027", "10,5% de referência, cobrada a 10,4%", "Resolução do Senado aprovada em 9/12/2026; LC 214/2025, art. 347", "2026-12-25", "2027-02-01"),
+    ("IBS de 2027", "0,1%", "LC 214/2025, arts. 343 e 344", "2026-12-25", "2027-02-01"),
+    ("Início da cobrança de CBS, IBS e Imposto Seletivo", "1º/3/2027", "STF, ADIs 8.053 e 8.071, acordo homologado em 21/12/2026; LC 242/2026", "2026-12-25", "2027-02-01"),
+    ("Destaque de CBS e IBS na nota em janeiro e fevereiro de 2027", "10,4% e 0,1%, sem cobrança", "Comunicado conjunto da Receita Federal e do Comitê Gestor do IBS, 24/12/2026", "2026-12-25", "2027-01-11"),
+    ("Programa de conformidade das notas", "será prorrogado até 28/2/2027; ato ainda não publicado", "Comunicado conjunto da Receita Federal e do Comitê Gestor do IBS, 24/12/2026", "2026-12-25", "2027-01-04"),
+    ("NFS-e do Simples Nacional e da locação", "1º/3/2027", "Ato Conjunto RFB/CGIBS 27/2026", "2026-12-25", "2027-02-01"),
+    ("Locação de imóvel", "alíquota reduzida em 70% (3,15% em 2027)", "LC 214/2025, art. 261, parágrafo único", "2026-12-25", "2027-12-01"),
+    ("Construção civil, corretagem e administração de imóvel", "alíquota reduzida em 50% (5,25% em 2027)", "LC 214/2025, arts. 252 e 261", "2026-12-25", "2027-12-01"),
+    ("Jornada semanal", "42 horas desde 16/12/2026; 40 horas a partir de 16/12/2027", "Emenda Constitucional 141/2026", "2026-12-25", "2027-12-01"),
+    ("Divisor da hora de trabalho", "210 desde 16/12/2026; 200 a partir de 16/12/2027", "Emenda Constitucional 141/2026 e Portaria MTE 2.041", "2026-12-25", "2027-12-01"),
+    ("Salário mínimo de 2027", "R$ 1.743", "Decreto 13.219/2026", "2026-12-25", "2027-12-20"),
+    ("Tabelas do INSS e do imposto de renda na folha", "tabelas de 2026", "Portaria interministerial e Receita Federal; as de 2027 saem em janeiro", "2026-12-25", "2027-01-12"),
+]
+
+VENCIDAS = [
+    (r"11,3%|11,2%", r"TCU|Tribunal de Cu?entas|estimad|estimat|10,5%", "a CBS de referência de 2027 é 10,5%, cobrada a 10,4%"),
+    (r"(?:cobran[çc]a|cobrad[ao]s?|começam?|entram? em vigor|passam? a valer)[^.<]{0,50}\b(?:CBS|IBS)\b[^.<]{0,40}1º(?:/1/| de janeiro de )2027", r"adia|era |antes|previst|mar[çc]o", "a cobrança começa em 1º/3/2027"),
+    (r"programa de conformidade[^.<]{0,90}(?:31/12/2026|31 de dezembro de 2026)", r"prorrog", "o programa será prorrogado até 28/2/2027"),
+    (r"NFS-e[^.<]{0,60}1º(?:/1/| de janeiro de )2027", r"adiad|\bera\b", "NFS-e do Simples e da locação: 1º/3/2027"),
+    (r"(?:janeiro e fevereiro|janeiro ou fevereiro) de 2027[^.<]{0,60}0,9%", None, "a nota de janeiro e fevereiro mostra 10,4% e 0,1%, sem cobrança"),
+    (r"divisor (?:é |de )?220|(?:÷|/|por) 220\b(?! ?mil)", r"antes|até 15/12|anterior|antig|ficou|era |200|km|volts?|\bV\b", "o divisor é 210 desde 16/12/2026"),
+    (r"aluguel[^.<]{0,60}(?:crédito integral|crédito cheio)", r"\bnão\b|3,15|70%|só gera", "o aluguel gera crédito reduzido em 70%"),
+]

@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 FERR = Path(__file__).resolve().parent
 ORDEM = ("boletim round5 diagnostico parceiros servico_5x2 ferramentas_empresa materiais pre_atendimento round6 round7 round8 cursos_gratuitos artigos_dados artigos_empresa estudos "
-         "round13 materiais_convites round9 round10 round11 round12 idiomas en_empresas estudos_idiomas indices noticias portal blocos tema paleta qa_estatico").split()
+         "round13 materiais_convites round9 round10 round11 round12 idiomas en_empresas estudos_idiomas indices noticias portal blocos tema paleta qa_estatico qa_numeros").split()
 # o que a edição do dia altera de verdade
 DO_DIA = ("_boletim/", "_dados/historias.json", "boletim/", "index.html", "artigos/index.html", "decisoes-e-economia/", "mapa-do-site/", "assets/busca.json", "sitemap.xml")
 
@@ -61,6 +61,7 @@ def main():
 
     p.write_text(re.sub(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", repoe, p.read_text(encoding="utf-8")), encoding="utf-8")
     roda("qa_estatico")
+    roda("qa_numeros")
     print(f"descartadas {len(mud)} páginas sem mudança de conteúdo")
 
 

@@ -10,6 +10,7 @@ Ritmo: um artigo por dia útil, alternando as 14 áreas. O texto vai para a revi
 | Ficha do estudo | Autores, base ou método, resultado e limite. Associação nunca vira causa |
 | Conta em reais | Pelo menos um exemplo calculado e identificado como nosso |
 | Brasil | O que muda pela lei brasileira, conferido na norma |
+| Números e datas | Alíquota, prazo ou data que se repete no site entra em `fatos_legais.py`, com fonte e dia de conferir de novo. `qa_numeros.py` com 0 achados |
 | Imagens | Capa, 1 ou 2 gráficos e, quando houver pessoa, lugar ou fato histórico, foto em domínio público ou licença livre com crédito |
 | Contato | Convite no meio e no fim, ligado ao problema do texto; link para a área; mensagem de WhatsApp própria |
 | Linguagem | Guia de voz. Profissional, sem chamar a seção de curiosidades. Sem travessão, sem fecho que repete |

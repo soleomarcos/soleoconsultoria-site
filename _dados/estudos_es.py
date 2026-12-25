@@ -1006,7 +1006,7 @@ La ley laboral (CLT) trata el híbrido como teletrabajo, aunque la persona vaya 
 La fila de la jornada es la que más juicios genera. Muchos creen que el teletrabajo elimina el control de horario. Lo elimina solo cuando el pago es por producción o tarea. Quien fue contratado por hora debe ser registrado, y un mensaje a las diez de la noche puede volverse hora extra.
 
 ### La hora que nadie anotó
-Una analista gana R$ 4.400 al mes por 220 horas. La hora vale R$ 20, y la hora extra, con el mínimo del 50%, R$ 30. Responder mensajes 30 minutos después del horario, en 22 días, suma 11 horas y R$ 330 al mes. En cinco años, R$ 19.800, sin contar el efecto en vacaciones, aguinaldo y FGTS. Con ocho personas en la misma rutina, más de R$ 158.000.
+Una analista gana R$ 4.200 al mes. Con el divisor 210, vigente desde el 16 de diciembre de 2026, la hora vale R$ 20, y la hora extra, con el mínimo del 50%, R$ 30. Responder mensajes 30 minutos después del horario, en 22 días, suma 11 horas y R$ 330 al mes. En cinco años, R$ 19.800, sin contar el efecto en vacaciones, aguinaldo y FGTS. Con ocho personas en la misma rutina, más de R$ 158.000.
 
 Una matriz con otro huso horario empeora el problema. Fije una hora límite para mensajes, en horario de Brasil, y use el registro por celular.
 

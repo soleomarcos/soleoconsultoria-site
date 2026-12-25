@@ -5,6 +5,8 @@ A ordem é fixa: resumo; contexto e pergunta; conceitos; fundamento; demonstraç
 Esses nomes são o roteiro interno e NÃO aparecem na página: o subtítulo e a abertura falam do negócio do leitor,
 com linguagem de marketing e sem alarme (Marcos, 25/12/2026).
 Parágrafo: uma string. [texto](link), **negrito**. {tabela} = conta de setores.py; {grafico} = gráfico do campo "grafico".
+tabela também pode ser um dict (titulo, cab, linhas, total, fonte), quando a conta de setores.py não basta. grafico com "linhas" desenha retas prontas,
+cada uma com nome, classe (l = cheia, r = tracejada), pontos da reta e pontos rotulados.
 """
 
 TEXTO = {
@@ -54,6 +56,80 @@ TEXTO = {
             "BENZARTI, Youssef; CARLONI, Dorian. Who really benefits from consumption tax cuts? Evidence from a large VAT reform in France. **American Economic Journal: Economic Policy**, v. 11, n. 1, p. 38-63, 2019. Versão de trabalho disponível em: <https://www.nber.org/papers/w23848>. Acesso em: 25 dez. 2026.",
             "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
             "HOTREC. **VAT rates in the hospitality sector**. [Tabela de alíquotas em 1º jan. 2026]. Disponível em: <https://www.wko.at/tourismus-freizeitwirtschaft/gastronomie/hotrec-table-rates.pdf>. Acesso em: 25 dez. 2026.",
+        ],
+    },
+    "comercio-de-veiculos-usados": {
+        "resumo": "Em 2027, a revenda que está fora do Simples paga CBS e IBS sobre um valor próximo da margem, desde que comprove quanto pagou pelo carro. No nosso exemplo, um carro comprado de pessoa física por R$ 68.000 e vendido por R$ 80.000, preço final, deixa R$ 147 de imposto a recolher. Sem o documento da compra, o mesmo carro deixa R$ 7.287. O preço de venda também altera o resultado, e você pode refazer a conta com os números do seu estoque.",
+        "partes": [
+            ("Quanto sua loja vai pagar por carro vendido", [
+                "Na mesa de compra, você calcula se o carro vale a pena pela diferença entre o que paga ao dono e o que o mercado aceita pagar. Hoje, fora do Simples, o PIS e a Cofins seguem esse raciocínio, porque incidem só sobre a diferença entre a venda e a compra (Brasil, 1998, art. 5º; Receita Federal, 2021, pergunta 23). Em 2027 a CBS ocupa o lugar dos dois e passa a ser calculada sobre o preço de venda, com um desconto que depende de prova.",
+                "Quanto a sua loja vai recolher em cada carro, e o que faz esse valor subir ou descer? A resposta interessa à revenda que está fora do Simples ou pretende recolher a CBS e o IBS fora da guia única, porque só nesse caso existe o desconto. Ela ajuda a decidir por quanto comprar e que documento pedir.",
+            ]),
+            ("CBS, IBS e crédito, na linguagem da loja", [
+                "A CBS é a contribuição federal que substitui o PIS e a Cofins. O IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Os dois incidem sobre a venda e seguem praticamente as mesmas regras, por isso são calculados juntos aqui: 10,4% de CBS e 0,1% de IBS, ou 10,5% em 2027.",
+                "Débito é o imposto calculado sobre a venda. Crédito é o valor que a loja desconta do débito, em geral o imposto que veio destacado na nota de quem vendeu para ela. O recolhimento é a diferença entre os dois, de modo que cada empresa paga sobre o que acrescentou ao preço.",
+                "O antigo dono do carro não destaca imposto, porque é pessoa física. Para que a loja tenha o que descontar, existe o crédito presumido, um desconto calculado como se o imposto tivesse sido cobrado na compra. É ele que aproxima a conta da sua margem, isto é, da diferença entre compra e venda.",
+            ]),
+            ("Por que a loja não paga sobre o carro inteiro", [
+                "A loja no regime regular, que apura débito e crédito todo mês, tem crédito presumido quando compra, para revender, um bem usado de pessoa física que não é contribuinte ou de MEI. O crédito é a alíquota aplicada ao valor da compra registrado em documento aceito pela administração tributária, e só abate o imposto da revenda daquele mesmo carro (Brasil, 2025, art. 171, §§ 1º e 2º).",
+                "A lei não declara o motivo da regra. Koch (2025) a explica pela não cumulatividade, princípio que evita cobrar imposto sobre imposto. O histórico do carro ajuda a entender: ele foi tributado quando novo, e parte desse imposto continua no preço que você paga ao antigo dono.",
+                "O crédito depende de outra regra, a do documento fiscal. A própria loja emite a nota da compra, com a identificação e a declaração do vendedor, o valor pago, a data e o valor do crédito, e o Renavam precisa constar nas notas de compra e de venda (Brasil, 2026, art. 258). O imposto da venda começa a ser definido, portanto, no dia em que o carro entra na loja.",
+            ]),
+            ("A conta de um carro, passo a passo", [
+                "No exemplo, sua loja comprou o carro de uma pessoa física por R$ 68.000 e gastou R$ 3.000 em oficina, vistoria e anúncio, mais R$ 315 de imposto destacado nessas notas. Como o cliente de usados compara o preço final, a primeira coluna da Tabela 1 supõe que os R$ 80.000 já incluam CBS e IBS. A segunda supõe que o imposto seja somado ao preço. O ICMS fica fora porque, até 2032, não entra na base dos dois tributos (Brasil, 2025, art. 12, § 2º).",
+                "{tabela}",
+                "O primeiro passo separa o imposto do preço, porque a CBS e o IBS não incidem sobre si mesmos: R$ 80.000 divididos por 1,105 dão R$ 72.398, e o débito é de R$ 7.602. O segundo desconta o crédito do carro, 10,5% de R$ 68.000, permitido porque o vendedor é pessoa física e o valor está documentado. O terceiro desconta o imposto das despesas, porque a loja usou esses serviços para vender o carro.",
+                "O crédito do carro cobre 94% do débito e explica quase todo o resultado. Hoje, no lucro presumido, a mesma venda paga R$ 438 de PIS e Cofins, que são 3,65% da diferença de R$ 12.000. Na segunda coluna o imposto é maior, e a loja ainda assim ganha mais, porque é o cliente quem paga os R$ 8.400 acrescentados ao preço.",
+            ]),
+            ("E se o preço, o documento ou o vendedor mudar?", [
+                "O preço de venda é a primeira variável, como mostra o Gráfico 1. Até R$ 75.140, que são os R$ 68.000 da compra acrescidos de 10,5%, o crédito cobre todo o débito, e o excedente não serve para outro carro. Acima disso, cada R$ 1.000 a mais no preço geram cerca de R$ 95 de imposto. A conta passa a de hoje perto de R$ 79.600 ou, com o crédito das despesas, perto de R$ 85.000.",
+                "{grafico}",
+                "O documento é a segunda variável. Sem ele, o crédito de R$ 7.140 deixa de existir, o débito continua igual, e a sobra da loja cai de R$ 8.538 para R$ 1.398.",
+                "A África do Sul dá crédito parecido em bens usados, e Botes (2022), que estuda imóveis, relata compras com valor inflado para aumentá-lo, risco que a prova exigida aqui reduz. A União Europeia decidiu de outro modo e tributa só a margem do revendedor (União Europeia, 2006, arts. 313 a 315). Com a alíquota brasileira e antes das despesas, o método europeu daria R$ 1.140 no carro de R$ 80.000, contra R$ 462 aqui. As alíquotas de lá são outras, e a comparação mede só o método.",
+                "O vendedor é a terceira. Se for empresa, vale o imposto destacado na nota, com regra própria para carro de frota comprado até 2026 (Brasil, 2025, arts. 406 e 407). A oficina do Simples transfere só o crédito do que paga na guia única (Brasil, 2025, art. 47, § 9º).",
+                "Resta um ponto em aberto. A cobrança começa em 1º de março de 2027 por acordo homologado no STF, que ainda passa pelo plenário (Advocacia-Geral da União, 2026). Para carro comprado a partir de janeiro, o crédito da CBS usa a alíquota da data da compra (Brasil, 2025, art. 171, § 1º), e não localizamos orientação sobre janeiro e fevereiro. Convém controlá-las à parte.",
+            ]),
+            ("O que decidir antes de 1º de março", [
+                "No exemplo, a loja recolhe R$ 147 com a compra documentada e R$ 7.287 sem ela. O imposto acompanha a margem enquanto houver prova do preço pago e começa a existir quando o preço final passa do valor da compra multiplicado por 1,105.",
+                "A decisão é de compra e de preço. Para cada carro do estoque, reúna a nota de entrada, o comprovante de pagamento, a declaração do antigo dono e o Renavam. Depois calcule o preço final com o imposto dentro e veja se a sobra paga comissão, garantia e despesas da loja. Convém terminar a revisão antes de 1º de março de 2027, data prevista para o início da cobrança.",
+            ]),
+        ],
+        "tabela": {
+            "titulo": "CBS e IBS na revenda de um carro usado em 2027 (em R$)",
+            "cab": ["Etapa", "Preço final de 80.000", "80.000 mais imposto"],
+            "linhas": [
+                ["O cliente paga", "80.000", "88.400"],
+                ["Preço sem o imposto (base)", "72.398", "80.000"],
+                ["Débito: 10,5% da base", "7.602", "8.400"],
+                ["Crédito do carro: 10,5% de 68.000", "7.140", "7.140"],
+                ["Crédito das despesas: 10,5% de 3.000", "315", "315"],
+                ["Imposto a recolher", "147", "945"],
+            ],
+            "total": ["Sobra para a loja", "8.538", "16.140"],
+            "fonte": "elaboração própria, com valores hipotéticos e alíquotas de Brasil (2025). A sobra é o que o cliente paga menos o carro, as despesas com imposto e o valor recolhido; dela ainda saem comissão, ICMS, imposto de renda e CSLL.",
+        },
+        # duas retas por preço final p: 2027 = máx(0; p × 10,5/110,5 − 7.140) e hoje = 3,65% × (p − 68.000)
+        "grafico": {
+            "titulo": "Imposto de um carro comprado por R$ 68.000, conforme o preço final",
+            "sub": "Em R$, antes do crédito das despesas",
+            "x": "Preço final pago pelo cliente (R$)", "eixo_x": [72000, 76000, 80000, 84000, 88000], "eixo_y": [0, 500, 1000, 1500],
+            "linhas": [
+                ("CBS e IBS em 2027", "l", [(72000, 0), (75140, 0), (88000, 1222)], [(75140, 0), (80000, 462), (84000, 842), (88000, 1222)]),
+                ("PIS e Cofins hoje", "r", [(72000, 146), (88000, 730)], [(88000, 730)]),
+            ],
+        },
+        "refs": [
+            "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 25 dez. 2026.",
+            "BOTES, M. Aantekening: Denkbeeldige insetbelasting op tweedehandse vaste eiendom: Te goed om waar te wees, of nie goed genoeg nie? **LitNet Akademies**, v. 19, n. 2, p. 492-509, 2022. Disponível em: <https://www.litnet.co.za/wp-content/uploads/2022/09/LitNet_Akademies_j19n2e7_Botes.pdf>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 9.716, de 26 de novembro de 1998**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1998/lei-9716-26-novembro-1998-372325-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 13.111, de 25 de março de 2015**. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2015/lei-13111-25-marco-2015-780399-publicacaooriginal-146525-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "KOCH, Deonísio. **Tratamento para o setor de revenda de veículos usados na reforma tributária**. São Paulo: Colégio Notarial do Brasil, 3 fev. 2025. Disponível em: <https://cnbsp.org.br/2025/02/03/artigo-tratamento-para-o-setor-de-revenda-de-veiculos-usados-na-reforma-tributaria-por-deonisio-koch/>. Acesso em: 25 dez. 2026.",
+            "RECEITA FEDERAL. **Perguntas e respostas pessoa jurídica 2021**: capítulo XXII, contribuição para o PIS/Pasep e Cofins incidentes sobre a receita ou o faturamento. Brasília, DF, 2021. Disponível em: <https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf/perguntas-e-respostas-pessoa-juridica-2021-arquivos/capitulo-xxii-contribuicao-para-o-pis-pasep-e-cofins-incidentes-sobre-a-receita-ou-o-faturamento-2021.pdf>. Acesso em: 25 dez. 2026.",
+            "UNIÃO EUROPEIA. **Diretiva 2006/112/CE do Conselho, de 28 de novembro de 2006**. Título XII, capítulo 4, arts. 311 a 343. Texto em inglês disponível em: <https://www.legislation.gov.uk/eudr/2006/112/title/XII/chapter/4>. Acesso em: 25 dez. 2026.",
         ],
     },
 }

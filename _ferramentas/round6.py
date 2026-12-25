@@ -458,15 +458,52 @@ def exemplo_html(n):
     )
 
 
+def tabela_propria(t):
+    """Tabela 1 escrita em texto_setor.py: primeira coluna de texto, as outras de valores."""
+    cel = lambda r, k, i: f'<{k}{" class=" + chr(34) + "n" + chr(34) if i else ""}{" scope=" + chr(34) + "col" + chr(34) if k == "th" else ""}>{esc(r[i])}</{k}>'  # noqa: E731
+    lin = lambda r: "<tr>" + "".join(cel(r, "td", i) for i in range(len(r))) + "</tr>"  # noqa: E731
+    tot = t["total"]
+    return (
+        f'<p class="lg7" id="tabela-1"><b>Tabela 1 – {esc(t["titulo"])}</b></p>'
+        '<div class="rk-wrap"><table class="cmp ex6 tp7"><thead><tr>' + "".join(cel(t["cab"], "th", i) for i in range(len(t["cab"])))
+        + "</tr></thead><tbody>" + "".join(lin(r) for r in t["linhas"])
+        + f'</tbody><tfoot><tr><th scope="row">{esc(tot[0])}</th>' + "".join(f'<td class="n"><b>{esc(v)}</b></td>' for v in tot[1:])
+        + f'</tr></tfoot></table></div><p class="ft7">Fonte: {esc(t["fonte"])}</p>'
+    )
+
+
 def md7(p):
     p = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", re.sub(r"\[([^\]]+)\]\((\S+?)\)", r'<a href="\2">\1</a>', esc(p)))
     p = re.sub(r"&lt;(https://\S+?)&gt;", r'<a href="\1" target="_blank" rel="noopener">\1</a>', p)
     return p.replace("R$ ", "R$\u00a0")
 
 
+def grafico_linhas(g):
+    """Retas prontas de texto_setor.py, com nome na ponta e valor nos pontos rotulados."""
+    W, H, L, T, B = 440, 300, 50, 22, 250
+    ex, ey = g["eixo_x"], g["eixo_y"]
+    X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731
+    Y = lambda v: round(B - (v - ey[0]) / (ey[-1] - ey[0]) * (B - T), 1)  # noqa: E731
+    s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in ey)
+    s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{br(v)}</text>' for v in ex)
+    alt = []
+    for nome, cl, reta, pts in g["linhas"]:
+        s += f'<path class="{cl}" d="M' + "L".join(f"{X(a)} {Y(b)}" for a, b in reta) + '"/>'
+        for a, b in pts:
+            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: preço de R$ {br(a)}, imposto de R$ {br(b)}</title></circle>' if cl == "l" else ""
+            s += f'{bola}<text class="{"v" if cl == "l" else ""}" x="{X(a) - 9}" y="{Y(b) - 9 if cl == "l" else Y(b) + 20}" text-anchor="end">{br(b)}</text>'
+        alt.append(f"{nome}: " + "; ".join(f"preço de R$ {br(a)}, imposto de R$ {br(b)}" for a, b in pts))
+    leg = "".join(f'<span class="k7 {cl}">{esc(nome)}</span>' for nome, cl, _, _ in g["linhas"])
+    return (f'<figure class="gf7" id="grafico-1"><figcaption><b>Gráfico 1 – {esc(g["titulo"])}</b><span>{esc(g["sub"])}</span><span class="kg7">{leg}</span></figcaption>'
+            f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(g["titulo"])}. {esc(". ".join(alt))}">{s}<text x="{(L + W) / 2}" y="{H - 6}" text-anchor="middle">{esc(g["x"])}</text></svg>'
+            '<p class="ft7">Fonte: elaboração própria, com as premissas da Tabela 1.</p></figure>')
+
+
 def grafico_html(n):
     """Saldo do mês conforme o custo de uma compra, calculado com a mesma conta da tabela."""
     g, ex = TEXTO[n["slug"]]["grafico"], S[n["slug"]]["ex"]
+    if "linhas" in g:
+        return grafico_linhas(g)
     base = conta(ex)[5]
     _, c0, red = ex["compras"][g["compra"]]
     val = lambda c: base + (c0 - c) * ALIQ * (1 - red)  # noqa: E731
@@ -490,10 +527,12 @@ def grafico_html(n):
 
 
 CSS7 = """<style id="tx7">.lg7{margin:22px 0 0;text-align:left!important}.lg7+.rk-wrap{margin:8px 0 6px;content-visibility:visible}
-.ft7{font-size:14px;color:var(--t2);margin:4px 0 24px;text-align:left!important}
+main p.ft7{font:14px/1.5 "Source Sans 3",system-ui,sans-serif!important;color:var(--t2);margin:4px 0 24px;text-align:left!important}
 .gf7{margin:22px 0}.gf7 figcaption b{display:block;text-align:left}.gf7 figcaption span{display:block;font-size:14.5px;color:var(--t2);margin-top:3px}
 .gf7 svg{display:block;width:100%;max-width:620px;height:auto;margin:10px 0 4px}.gf7 text{font:13px "Source Sans 3",system-ui,sans-serif;fill:var(--t2)}.gf7 .v{font-weight:700;fill:var(--tf)}
 .gf7 path{fill:none}.gf7 .g{stroke:var(--lin);stroke-width:1}.gf7 .r{stroke:var(--to);stroke-width:2;stroke-dasharray:6 4}.gf7 .l{stroke:var(--tf);stroke-width:2.5}.gf7 circle{fill:var(--tf);stroke:var(--sup);stroke-width:2}
+.kg7{display:flex!important;flex-wrap:wrap;gap:4px 18px}.k7{display:inline-flex!important;align-items:center;gap:7px}.k7::before{content:"";width:24px;border-top:3px solid var(--tf)}.k7.r::before{border-top:2px dashed var(--to)}
+@media(max-width:620px){main table.tp7{min-width:0!important;font-size:15px}main .tp7 th,main .tp7 td{padding:9px 8px;min-width:0}main .tp7 thead th{white-space:normal!important}}
 .rf7{padding-left:20px;font-size:15px}.rf7 li{margin:8px 0;text-align:left;overflow-wrap:anywhere}</style>"""
 
 
@@ -501,9 +540,10 @@ def texto_html(n):
     """Partes do texto revisado, na ordem de texto_setor.py; o próximo passo vem depois da conclusão."""
     x = TEXTO[n["slug"]]
     saldo = reais(abs(conta(S[n["slug"]]["ex"])[5])).replace("R$", "").strip("\u00a0 ")
-    if saldo not in x["resumo"]:
-        sys.exit(f"texto_setor.py {n['slug']}: o resumo não traz o saldo da conta ({saldo})")
-    peca = {"{tabela}": lambda: tabela_conta(n, x["tabela"]), "{grafico}": lambda: grafico_html(n)}
+    propria = isinstance(x["tabela"], dict)
+    if saldo not in (str(x["tabela"]["linhas"]) if propria else x["resumo"]):
+        sys.exit(f"texto_setor.py {n['slug']}: o {'texto da tabela' if propria else 'resumo'} não traz o saldo da conta ({saldo})")
+    peca = {"{tabela}": lambda: tabela_propria(x["tabela"]) if propria else tabela_conta(n, x["tabela"]), "{grafico}": lambda: grafico_html(n)}
     return (
         "".join(f"<h2>{esc(h)}</h2>" + "".join(peca[p]() if p in peca else f"<p>{md7(p)}</p>" for p in ps) for h, ps in x["partes"])
         + passo_html(n)
@@ -742,7 +782,7 @@ def page_nicho(n):
         + f'<table class="cmp"><thead><tr><th scope="col">Hoje</th><th scope="col">Na transição, de 2027 a 2033</th></tr></thead>'
         f"<tbody><tr><td>{esc(trib_hoje(n))}</td><td>{esc(depois(n))}</td></tr></tbody></table>"
         f'<p class="note"><b>Base legal:</b> {esc(reg["artigos"])}, com as mudanças da LC 227/2026 e da LC 242/2026.</p>'
-        + (f"<p>{hoje_txt(ex['ex']).strip()}</p>" if tx else exemplo_html(n) + passo_html(n))
+        + ((f"<p>{hoje_txt(ex['ex']).strip()}</p>" if hoje_txt(ex["ex"]) else "") if tx else exemplo_html(n) + passo_html(n))
         + simples
         + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")

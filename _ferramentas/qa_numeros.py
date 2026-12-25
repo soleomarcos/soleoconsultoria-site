@@ -17,6 +17,7 @@ sys.dont_write_bytecode = True
 sys.path[:0] = [str(R / "_dados"), str(R / "_ferramentas")]
 from fatos_legais import FATOS, VENCIDAS  # noqa: E402
 from setores import S  # noqa: E402
+from texto_setor import TEXTO  # noqa: E402
 
 ULTIMO = 544  # último artigo da LC 214/2025
 REDUCAO = [  # (rótulo da compra, redução que a lei dá)
@@ -44,6 +45,16 @@ def setores():
             err.append(f"{slug}: página do setor não existe")
             continue
         t = html.unescape(p.read_text(encoding="utf-8"))
+        tab = TEXTO.get(slug, {}).get("tabela")
+        if isinstance(tab, dict):  # tabela escrita em texto_setor.py: débito menos créditos, coluna a coluna, e o saldo da conta
+            for c in range(1, len(tab["cab"])):
+                soma = sum(dinheiro(l[c]) * (1 if l[0].startswith("Débito") else -1) for l in tab["linhas"] if l[0].startswith(("Débito", "Crédito")))
+                rec = next(dinheiro(l[c]) for l in tab["linhas"] if l[0].startswith("Imposto a recolher"))
+                if abs(soma - rec) > 1.5:
+                    err.append(f"{slug}: na coluna '{tab['cab'][c]}', débito menos crédito dá {soma:.0f}; a tabela traz {rec:.0f}")
+            if any(html.escape(v, quote=False) not in p.read_text(encoding="utf-8") for l in tab["linhas"] for v in l):
+                err.append(f"{slug}: a tabela publicada não é a de texto_setor.py")
+            continue
         lin = re.findall(r'<td class="n">(R\$[^<]+)</td><td class="n">([\d,]+)%</td><td class="n">(R\$[^<]+)</td>', t)
         if len(lin) != len(ex["itens"]) + len(ex["compras"]):
             err.append(f"{slug}: tabela publicada com {len(lin)} linhas; a fonte tem {len(ex['itens']) + len(ex['compras'])}")

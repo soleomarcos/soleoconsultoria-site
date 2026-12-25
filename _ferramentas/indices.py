@@ -267,7 +267,7 @@ def pg_indices():
           '<p>O mês de referência do contrato pode ser outro. Confira a cláusula antes de cobrar ou pagar.</p>')
     c += cta("Olá! Vi os índices econômicos no site e quero revisar os contratos e os custos da minha empresa.", "O índice do seu contrato ainda faz sentido?",
              "Revisamos a cláusula de reajuste, o custo do crédito e o preço de venda com os números da sua empresa. A triagem e a primeira reunião não têm custo.")
-    c += '<div class="ixnl"><p><b>Receba os números com a notícia do dia.</b> O Boletim Empresarial Diário sai de segunda a sábado, por e-mail.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>'
+    c += '<div class="ixnl"><p><b>Receba os números com a notícia do dia.</b> O Boletim Empresarial Diário sai todos os dias, por e-mail.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>'
     grava(PG, "Índices econômicos hoje: dólar, Selic, IPCA, boi e soja", "Dólar, Selic, IPCA, IGP-M, boi gordo, soja, gasolina, petróleo, FIPE e imóveis, com gráfico, fonte oficial e o efeito de cada índice na sua empresa.",
           "Índices econômicos de hoje", "Os números que afetam preço, crédito, aluguel e frete, com a data, a fonte e o efeito de cada um na empresa.", c, [
               ("De onde vêm os números?", "De fontes oficiais: Banco Central, IBGE, FGV, ANP, Conab e Ipea, além da tabela FIPE. As cotações ao vivo são do TradingView. Cada índice traz a data e o endereço da fonte."),
@@ -382,7 +382,7 @@ def pg_oportunidades():
          + '<h2 id="bolsa">Ações em alta e em baixa hoje</h2><p>Escolha entre mais negociadas, maiores altas e maiores baixas. Toque na ação para ver o gráfico. As cotações têm atraso de cerca de 15 minutos.</p>'
          f'<div class="ix2"><section><h3>Bolsa brasileira (B3)</h3>{h("BMFBOVESPA")}</section><section><h3>Nasdaq</h3>{h("NASDAQ")}</section></div>'
          f'<p>Veja também os <a href="{PG}">índices econômicos de hoje</a> e as <a href="/licitacoes-abertas/">licitações abertas por setor</a>.</p>'
-         '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai de segunda a sábado.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
+         '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai todos os dias.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
     grava("/oportunidades/", "Oportunidades: leilões públicos e preços em alta e baixa", "Leilões de imóveis, veículos e máquinas com proposta aberta em órgãos públicos, preços em alta e em baixa e ações do dia na B3 e na Nasdaq.",
           "Oportunidades para a sua empresa", "Leilões públicos com proposta aberta, preços que subiram ou caíram e o movimento da bolsa, sempre com o link oficial.", c, [
               ("Qualquer empresa pode participar de leilão público?", "Depende do edital. Alguns lotes aceitam pessoa física e jurídica, outros são só para empresas. O edital também diz quais documentos e certidões são exigidos."),
@@ -416,7 +416,7 @@ def pg_licitacoes():
          '<p>É a primeira vez? Veja <a href="/artigos/como-participar-de-licitacao-mei-pequena-empresa/">como participar de licitação sendo MEI ou pequena empresa</a> e o que fazemos em <a href="/areas-de-atuacao/licitacoes-e-contratos-publicos/">licitações e contratos públicos</a>.</p>'
          + cta("Olá! Vi um edital na página de licitações e quero avaliar se a minha empresa pode participar.", "Encontrou um edital para a sua empresa?",
                "Envie o link. Avaliamos as exigências, os documentos e os riscos do contrato antes da proposta. A triagem e a primeira reunião não têm custo.")
-         + '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai de segunda a sábado.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
+         + '<div class="ixnl"><p><b>Quer receber a notícia do dia por e-mail?</b> O Boletim Empresarial Diário sai todos os dias.</p><button type="button" data-nl11>Receber o boletim grátis</button></div>')
     grava("/licitacoes-abertas/", "Licitações abertas por setor e estado", "Editais de pregão e concorrência com proposta aberta em todo o Brasil, separados por setor e estado, com prazo, valor estimado e link do edital oficial.",
           "Licitações abertas por setor", "Editais de prefeituras, estados e União para quem quer vender ao governo, com prazo, valor estimado e o link oficial.", c, [
               ("De onde vêm os editais?", "Do Portal Nacional de Contratações Públicas (PNCP), onde os órgãos publicam as compras feitas pela Lei 14.133/2021. A lista reúne pregões e concorrências eletrônicos e é atualizada uma vez por dia."),

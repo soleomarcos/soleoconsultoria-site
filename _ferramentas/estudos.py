@@ -154,7 +154,7 @@ def decisoes():
             '<p class="lead">Uma decisão muda o preço, a folha ou o crédito antes de virar notícia de economia. Aqui estão as mais recentes, separadas pelo efeito que têm na empresa.</p>'
             '<p>A página é atualizada a cada edição do boletim. Liminar e decisão de primeira instância podem mudar, e muitas valem só para quem entrou com a ação. Quando é o caso, o texto avisa.</p>'
             + ctam(msg, "Quer saber se uma destas decisões vale para o seu caso? Envie a decisão e conte o que a sua empresa faz.") + blocos
-            + f'<h2>Receba as próximas</h2><p>O <a href="{SITE}/boletim/">Boletim Empresarial Diário</a> sai de segunda a sábado. Os estudos que explicam o efeito da Justiça na economia estão em <a href="{SEC}">{NOME}</a>.</p>'
+            + f'<h2>Receba as próximas</h2><p>O <a href="{SITE}/boletim/">Boletim Empresarial Diário</a> sai todos os dias. Os estudos que explicam o efeito da Justiça na economia estão em <a href="{SEC}">{NOME}</a>.</p>'
             + ad.cta(msg, "Uma decisão pode reduzir ou aumentar o seu custo. A primeira conversa é gratuita.") + "</main>")
     pagina("decisoes-e-economia/index.html", "Decisões judiciais e economia: efeito nas empresas", desc, DEC, "tempo-para-cobrar-contrato-na-justica-por-estado", ld_pag("Decisões e economia", desc, DEC, [(f'{SITE}/boletim/{d["slug"]}/', n["titulo"]) for d, n in un[:20]]), body)
     return len(un)

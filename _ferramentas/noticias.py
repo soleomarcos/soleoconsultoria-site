@@ -73,8 +73,8 @@ def bloco_home(e, xs):
     m, menores = xs[0], xs[1:5]
     li = "".join(f'<li><a href="{esc(x["url"])}"><span>{esc(x["selo"])}</span>{esc(x["titulo"])}</a></li>' for x in menores)
     muda = "".join(f"<li>{esc(x)}</li>" for x in e.get("o_que_muda", []))
-    muda = f'<div class="nt-e"><h4>{B.MUDA}</h4><ul>{muda}</ul></div>' if muda else ""
-    return (f'<div class="nth"><h3>Notícias do dia</h3><p class="nt-d"><time datetime="{e["data"]}">{B.extenso(e["data"]).capitalize()}</time></p>'
+    muda = f'<div class="nt-e"><h4>{B.muda_titulo(e)}</h4><ul>{muda}</ul></div>' if muda else ""
+    return (f'<div class="nth"><h3>{B.rotulos(e)["radar"] if B.domingo(e) else "Notícias do dia"}</h3><p class="nt-d"><time datetime="{e["data"]}">{B.extenso(e["data"]).capitalize()}</time></p>'
             f'<a class="nt-m" href="{esc(m["url"])}"><span>{esc(m["selo"])}</span><b>{esc(m["titulo"])}</b><em>{esc(m["resumo"])}</em></a>{muda}'
             f'<ul class="nt-o">{li}</ul><p class="nt-l"><a href="/boletim/{e["slug"]}/">Ler a edição completa</a> <a href="/boletim/#inscrever">Receber por e-mail</a></p></div>')
 

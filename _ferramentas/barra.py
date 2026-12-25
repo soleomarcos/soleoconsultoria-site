@@ -18,7 +18,7 @@ T = {
     "pt": dict(
         nl="Boletim e notícias",
         t="Boletim diário",
-        p="As notícias que mudam o dia da empresa, de segunda a sábado.",
+        p="As notícias que mudam o dia da empresa, todos os dias.",
         e="Seu melhor e-mail",
         c="Quero receber o boletim e li a",
         pp="Política de Privacidade",
@@ -36,7 +36,7 @@ T = {
     "pt-pt": dict(
         nl="Boletim e notícias",
         t="Boletim diário",
-        p="O que mudou hoje para as empresas no Brasil, de segunda a sábado.",
+        p="O que mudou hoje para as empresas no Brasil, todos os dias.",
         e="O seu e-mail",
         c="Quero receber o boletim e li a",
         pp="Política de Privacidade",
@@ -98,7 +98,7 @@ def boletim(lang, origem, setor=None):
     x = T[lang]
     p = x["p"]
     if setor:
-        origem, p = f"setor-{setor[0]}", f"Economia, tributos e tribunais, de segunda a sábado, para quem trabalha no setor de {esc(setor[1])}."
+        origem, p = f"setor-{setor[0]}", f"Economia, tributos e tribunais, todos os dias, para quem trabalha no setor de {esc(setor[1])}."
     # link oficial do Google para marcar o site como favorito; fora da página inicial, onde o campo fica em grade
     fonte = f'<a class="fp18" href="{FONTE}" target="_blank" rel="noopener">Marcar nosso site como favorito no Google</a>' if lang == "pt" and origem != "inicio" else ""
     return (

@@ -67,6 +67,7 @@ TRIB_CLS = {
 
 # Formato de noticiário (segunda a sexta, desde INICIO_NOTICIARIO). Ordem de exibição das editorias.
 INICIO_NOTICIARIO = "2026-12-28"
+INICIO_ACADEMICO = "2026-12-26"  # padrão da skill revisao-academica-soleo
 EDITORIAS = {
     "brasil": "Brasil",
     "mundo": "Mundo",
@@ -436,11 +437,45 @@ def hora_pub(e):
     return "T08:00:00-03:00" if e["data"] >= INICIO_NOTICIARIO or semanal(e) or domingo(e) else "T07:00:00-03:00"
 
 
+def texto_noticia(n):
+    return strip_tags(n["resumo"] + " " + n.get("texto", "") + " " + n.get("impacto", ""))
+
+
+def figuras(e, h):
+    """Troca [[tabela N]] e [[grafico N]] pelos blocos de artigo.tabelas e artigo.graficos."""
+    def tabela(m):
+        i = int(m[1])
+        t = e["artigo"]["tabelas"][i - 1]
+        cab = "".join(f'<th scope="col">{esc(c)}</th>' for c in t["cabecalho"])
+        lin = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in x) + "</tr>" for x in t["linhas"])
+        return f'<p><b>Tabela {i} – {esc(t["titulo"])}</b></p><table><thead><tr>{cab}</tr></thead><tbody>{lin}</tbody></table><p class="note">Fonte: {esc(t["fonte"])}</p>'
+
+    def grafico(m):
+        i = int(m[1])
+        g = e["artigo"]["graficos"][i - 1]
+        mx = max(b[1] for b in g["barras"])  # mesmo bloco dos artigos (graf em artigos_empresa.py)
+        li = "".join(
+            f'<li{" class=on" if len(b) > 3 and b[3] else ""}><span class="rt">{esc(b[0])}</span><span class="br"><i style="width:{max(b[1] / mx * 100, .6):.1f}%"></i></span><b>{esc(b[2])}</b></li>'
+            for b in g["barras"]
+        )
+        return f'<figure class="graf"><figcaption><b>Gráfico {i} – {esc(g["titulo"])}</b><span>{esc(g["unidade"])}</span></figcaption><ul>{li}</ul><p class="ft">Fonte: {esc(g["fonte"])}</p></figure>'
+
+    return re.sub(r"\[\[grafico (\d)\]\]", grafico, re.sub(r"\[\[tabela (\d)\]\]", tabela, h))
+
+
+def referencias_html(e):
+    li = "".join(
+        f'<li>{esc(r["texto"])} Disponível em: <a href="{esc(r["url"])}" target="_blank" rel="noopener">{esc(re.sub(r"^https?://(www[.])?", "", r["url"]).split("/")[0])}</a>. Acesso em: {esc(r["acesso"])}.</li>'
+        for r in e.get("referencias", [])
+    )
+    return li and f'<section class="src"><h2 id="referencias">Referências</h2><ul>{li}</ul></section>'
+
+
 def words(e):
     t = " ".join(
         [e["artigo"]["lead"]]
         + [s["html"] for s in e["artigo"]["secoes"]]
-        + [n["resumo"] + " " + n.get("impacto", "") for n in e["noticias"]]
+        + [texto_noticia(n) for n in e["noticias"]]
         + [o["texto"] for o in e.get("opinioes", [])]
         + [e.get("historia", {}).get("html", "")]
         + e.get("o_que_muda", [])
@@ -459,7 +494,7 @@ def qa(e):
     ]
     blobs += [s["h2"] + " " + s["html"] for s in e["artigo"]["secoes"]]
     blobs += [
-        n["titulo"] + " " + n["resumo"] + " " + n.get("impacto", "")
+        n["titulo"] + " " + texto_noticia(n)
         for n in e["noticias"]
     ]
     blobs += [o["texto"] for o in e.get("opinioes", [])] + e.get("o_que_muda", [])
@@ -482,6 +517,8 @@ def qa(e):
         erros += qa_domingo(e)
     elif noticiario(e):
         erros += qa_noticiario(e)
+    if e["data"] >= INICIO_ACADEMICO:
+        erros += qa_academico(e)
     if any(re.search(r"curiosidade", strip_tags(b), re.I) for b in blobs):
         erros.append('não usar a palavra "curiosidade"')
     if hits:
@@ -491,6 +528,29 @@ def qa(e):
     for n in e["noticias"]:
         if not n.get("fonte", "").startswith("https://"):
             erros.append("notícia sem fonte https: " + n["titulo"][:50])
+    return erros
+
+
+def qa_academico(e):
+    """O que dá para conferir por máquina da skill revisao-academica-soleo (o resto vai na ficha da edição)."""
+    a, erros = e["artigo"], []
+    corpo = " ".join(s["html"] for s in a["secoes"])
+    n = len(strip_tags(re.sub(r"\[\[[^\]]+\]\]", " ", a["lead"] + " " + corpo)).split())
+    if not 900 <= n <= (2000 if semanal(e) else 1200):
+        erros.append(f"matéria principal com {n} palavras (de 900 a 1.200; sábado, até 2.000)")
+    for k, nome in (("tabelas", "tabela"), ("graficos", "grafico")):
+        if not a.get(k):
+            erros.append(f"falta {nome} na matéria principal")
+        for i, x in enumerate(a.get(k, []), 1):
+            if f"[[{nome} {i}]]" not in corpo or not (x.get("titulo") and x.get("fonte")):
+                erros.append(f"{nome} {i} sem título, fonte ou lugar no texto")
+    for x in e["noticias"]:
+        p = len(texto_noticia(x).split())
+        if not 180 <= p <= 300:
+            erros.append(f"notícia com {p} palavras (de 180 a 300): " + x["titulo"][:50])
+    refs = e.get("referencias", [])
+    if len(refs) < 3 or any(not (r.get("texto") and r.get("acesso") and r.get("url", "").startswith("https://")) for r in refs):
+        erros.append('"referencias" precisa de texto ABNT, link https e data de acesso')
     return erros
 
 
@@ -626,7 +686,7 @@ def news_html(e, ad_slot):
         out.append(
             f'<article class="nw" id="n{i+1}"><div class="top"><span class="badge {cls}">{esc(rot)}</span>'
             f'<span>{quando}</span></div>'
-            f'<h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>{imp}'
+            f'<h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>{n.get("texto", "")}{imp}'
             f'<p class="src"><a href="{esc(n["fonte"])}" target="_blank" rel="noopener">Fonte: {esc(n.get("fonte_nome", rot))} ↗</a></p></article>'
         )
     return '<div class="radar">' + "".join(out) + "</div>"
@@ -639,7 +699,7 @@ def edition_page(e, prev, nxt, cfg, parts):
     secs = e["artigo"]["secoes"]
     body_secs = []
     for i, s in enumerate(secs):
-        body_secs.append(f'<h2 id="s{i+1}">{esc(s["h2"])}</h2>{s["html"]}')
+        body_secs.append(f'<h2 id="s{i+1}">{esc(s["h2"])}</h2>{figuras(e, s["html"])}')
         if i == 1:
             body_secs.append(AD.format(slot="2386684593"))
     toc = "".join(
@@ -665,6 +725,8 @@ def edition_page(e, prev, nxt, cfg, parts):
         toc += f'<li><a href="#radar">{rot["radar"]} ({len(e["noticias"])})</a></li>'
     else:
         toc += f'<li><a href="#radar">{rot["radar"]} ({len(e["noticias"])} decisões)</a></li>'
+    if e.get("referencias"):
+        toc += '<li><a href="#referencias">Referências</a></li>'
     fontes = "".join(
         f'<li><a href="{esc(f["url"])}" target="_blank" rel="noopener">{esc(f["nome"])}</a></li>'
         for f in e.get("fontes", [])
@@ -749,9 +811,10 @@ def edition_page(e, prev, nxt, cfg, parts):
         + f'<nav class="ed-toc" aria-label="Nesta edição"><b>Nesta edição</b><ol>{toc}</ol></nav>'
         + miolo
         + f'<section class="nl-inline" aria-labelledby="nlin"><h2 id="nlin">Receba a próxima edição no seu e-mail</h2><p>De segunda a sexta, às {HORA}, as principais notícias de economia, mercados e tribunais, com o efeito para a empresa. No sábado, o resumo da semana. No domingo, a agenda da semana que começa. Gratuito; cancele quando quiser.</p>{form_html(cfg, "edicao-" + e["data"], compact=True)}</section>'
+        + referencias_html(e)
         + (
             f'<section class="src"><h2>Fontes</h2><ul>{fontes}</ul><p class="note">Conteúdo informativo elaborado a partir das fontes oficiais citadas, em {br(e["data"])}.</p></section>'
-            if fontes
+            if fontes and not e.get("referencias")
             else ""
         )
         + f'<div class="cta"><h2>Quer avaliar o efeito na sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
@@ -759,7 +822,7 @@ def edition_page(e, prev, nxt, cfg, parts):
         + "</article></main>"
     )
     return page(
-        head + ADS_JS,
+        head + ADS_JS + ('<link rel="stylesheet" href="/assets/estudos.css">' if e["artigo"].get("graficos") else ""),
         header,
         footer,
         title=e.get("title_seo") or e["titulo"],

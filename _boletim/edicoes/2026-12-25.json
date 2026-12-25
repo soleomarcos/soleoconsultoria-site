@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-25",
+ "slug": "2026-12-25-simples-nacional-fim-regime-de-caixa",
+ "tema": "Simples Nacional",
+ "titulo": "Simples Nacional: venda a prazo que você ainda não recebeu entra na guia de dezembro",
+ "title_seo": "Fim do regime de caixa no Simples: a guia de dezembro de 2026",
+ "descricao": "O regime de caixa do Simples acaba em 31/12/2026. O que não foi recebido até essa data entra na apuração de dezembro. Veja a conta, o prazo e o checklist.",
+ "assunto": "Simples: o que falta receber entra na guia de dezembro",
+ "preheader": "O regime de caixa acaba em 31/12 e a guia vence em 20 de janeiro. E mais: nota fiscal em janeiro e liminar no lucro presumido.",
+ "artigo": {
+  "lead": "A empresa do Simples Nacional que paga imposto pelo regime de caixa tem até 31 de dezembro para levantar o que falta receber. Todo esse saldo, inclusive as parcelas que só vencem em 2027, entra na base de cálculo de dezembro. A guia vence em 20 de janeiro e pode sair bem maior que a dos outros meses.",
+  "secoes": [
+   {
+    "h2": "O que muda na virada do ano",
+    "html": "<p>No regime de caixa, o imposto do Simples é calculado sobre o que entrou na conta. Essa opção termina em 31 de dezembro de 2026. A partir de janeiro, a regra geral passa a ser o faturamento, que é a emissão do documento fiscal, mesmo que o cliente pague meses depois.</p><p>Para fechar a transição, a Resolução CGSN 196/2026 criou o art. 144-C. Quem usou o regime de caixa em 2026 soma à base de dezembro as vendas e os serviços realizados até o dia 31 e ainda não recebidos. Quando o cliente pagar, em 2027, o valor não será tributado outra vez.</p><p>Se a sua empresa já apura pelo regime de competência, essa soma não existe, porque a venda foi tributada no mês em que ocorreu.</p>"
+   },
+   {
+    "h2": "Quanto a guia pode aumentar",
+    "html": "<p>Veja o caso de uma loja do Anexo I que faturou R$ 600 mil em 12 meses. A alíquota efetiva dela é de 7,19%. Em dezembro, recebeu R$ 50 mil dos clientes e ainda tem R$ 80 mil em parcelas a vencer.</p><table><thead><tr><th>Base de dezembro</th><th>Valor</th><th>Imposto a 7,19%</th></tr></thead><tbody><tr><td>Recebido no mês</td><td>R$ 50.000</td><td>R$ 3.595</td></tr><tr><td>Saldo a receber em 31/12</td><td>R$ 80.000</td><td>R$ 5.752</td></tr><tr><td>Total</td><td>R$ 130.000</td><td>R$ 9.347</td></tr></tbody></table><p>O imposto sobre os R$ 80 mil seria pago de qualquer forma, conforme as parcelas entrassem. Só que agora ele vem antes. A loja paga R$ 5.752 em janeiro e recebe dos clientes ao longo do ano, e quem vende em 10 ou 12 vezes sente mais essa diferença.</p><p>O saldo também não deve ser somado de novo à receita acumulada que define a faixa do Simples. Essa receita já é contada pela data da venda, e a repetição poderia elevar a alíquota sem motivo.</p>"
+   },
+   {
+    "h2": "Cancelamento, devolução e cliente que não paga",
+    "html": "<p>Se uma venda tributada em dezembro for cancelada ou devolvida em 2027, a correção é feita no período de apuração original. Guarde o documento que comprova o motivo.</p><p>Para o cliente que simplesmente não paga, não localizamos ajuste semelhante na regra de transição. Por isso vale revisar a carteira ainda nesta semana. Uma venda que foi desfeita, mas continua aberta no sistema, vai gerar imposto sobre dinheiro que não vai entrar. Só cancele o que de fato foi cancelado, com registro.</p>"
+   },
+   {
+    "h2": "O adiamento da CBS e do IBS não mudou esse prazo",
+    "html": "<p>O acordo homologado no STF levou a cobrança da CBS e do IBS para 1º de março de 2027. Ele não trata do regime de caixa do Simples. Depois do acordo, em 22 de dezembro, foi publicada a Resolução CGSN 199, que altera outros pontos da norma. Nas análises que consultamos, o art. 144-C não aparece entre os trechos alterados ou revogados.</p><p>A Receita Federal avisou que vai adequar atos já publicados nos próximos dias. Até o fechamento desta edição, não encontramos adiamento para a apuração de dezembro. Confirme com o contador antes de transmitir.</p><p>A Resolução 199 traz duas outras informações úteis. A entrada pelo gov.br passa a ser exigida em 5 de abril de 2027. E quem sai do MEI em 2027 e continua no Simples usa, no início, a primeira faixa da tabela, com acerto posterior.</p>"
+   },
+   {
+    "h2": "Checklist até 20 de janeiro",
+    "html": "<ol><li>Perguntar ao contador se a empresa usou o regime de caixa em 2026.</li><li>Tirar, no dia 31, o relatório de tudo o que falta receber: boletos, cartão, cheques e serviços já prestados.</li><li>Separar as vendas canceladas ou devolvidas e juntar os documentos.</li><li>Pedir uma simulação da guia de dezembro na primeira semana de janeiro.</li><li>Reservar o valor antes de definir retirada de sócios e compras de janeiro.</li><li>Marcar no sistema as parcelas já tributadas, para que não entrem de novo na base em 2027.</li><li>Rever prazos de venda e contratos: a partir de janeiro, o imposto vem com a nota.</li></ol><p>A declaração anual do Simples referente a 2026, a Defis, deve ser entregue até 31 de março. Se a venda a prazo pesa no seu caixa, nossa área de <a href=\"/areas-de-atuacao/contabilidade-consultiva-e-financas/\">contabilidade consultiva e finanças</a> trabalha com essa projeção.</p>"
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "tribunal": "Receita Federal",
+   "tema": "Reforma tributária",
+   "data": "2026-12-24",
+   "titulo": "Nota fiscal destaca CBS e IBS em janeiro, mas nada é recolhido até março",
+   "resumo": "Em comunicado conjunto, a Receita Federal e o Comitê Gestor do IBS confirmaram o início da cobrança em 1º de março de 2027. Em janeiro e fevereiro, o destaque nas notas serve só de teste. Segundo análises do comunicado, as alíquotas indicadas são de 10,4% para a CBS e 0,1% para o IBS, com os redutores de cada operação. PIS, Cofins, IPI e IOF-Seguros continuam como hoje.",
+   "impacto": "Numa venda de R$ 1.000 sem redução, a nota mostra R$ 104 de CBS e R$ 1 de IBS, e a empresa não paga esses valores. Erros de destaque não geram responsabilização até 28 de fevereiro para quem cumprir o programa de conformidade, que exige emissão crescente de notas corretas.",
+   "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "fonte_nome": "Receita Federal"
+  },
+  {
+   "tribunal": "Receita Federal",
+   "tema": "Documentos fiscais",
+   "data": "2026-12-23",
+   "titulo": "Simples, aluguéis e condomínios ganham prazo até março para a nota com CBS e IBS",
+   "resumo": "O Ato Conjunto RFB/CGIBS 27 passou para 1º de março de 2027 a obrigação de emitir documento fiscal com CBS e IBS para optantes do Simples que não escolheram o regime regular, locações de bens móveis e imóveis, e condomínios. Alguns fornecimentos de bens imateriais também entraram.",
+   "impacto": "Para o prestador de serviço do Simples, a data anterior era 1º de janeiro. Os demais serviços sujeitos ao ISS, prestados por empresas fora do Simples, seguem com início em janeiro. As notas que a empresa já emite continuam obrigatórias.",
+   "fonte": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797",
+   "fonte_nome": "Atlas Público"
+  },
+  {
+   "tribunal": "JFSP",
+   "tema": "Lucro presumido",
+   "data": "2026-12-18",
+   "titulo": "Liminar suspende aumento da base do lucro presumido para empresas de São Paulo",
+   "resumo": "A 7ª Vara Cível Federal de São Paulo afastou o acréscimo de 10% nos percentuais de presunção sobre a receita anual acima de R$ 5 milhões, e também o de 20% previsto na LC 239/2026 (5042031-50.2026.4.03.6100). Para a juíza, o lucro presumido é um método de cálculo da base, o que impede o aumento por essa via.",
+   "impacto": "A liminar vale só para as empresas que entraram com a ação e pode ser revista. Para as demais, o acréscimo de 20% começa em 1º de janeiro no IRPJ e em 1º de março na CSLL. Quem fatura acima do limite deve refazer a comparação com o lucro real.",
+   "fonte": "https://rotadajurisprudencia.com.br/2026/12/justica-federal-de-sao-paulo-suspende-aumento-dos-percentuais-do-lucro-presumido-ampliado-para-20-pela-lc-239-2026/",
+   "fonte_nome": "Rota da Jurisprudência"
+  },
+  {
+   "tribunal": "TJGO",
+   "tema": "Consumidor",
+   "data": "2026-12-22",
+   "titulo": "Prazo de 30 dias para conserto não recomeça a cada ida do carro à oficina",
+   "resumo": "A 19ª Vara Cível de Goiânia desfez a venda de um carro usado de R$ 63 mil com defeito no câmbio (5652075-57.2024.8.09.0051). Os períodos de reparo foram somados e passaram de 30 dias. A revenda também não informou ao comprador que o câmbio já tinha histórico de conserto. Terá de devolver o que foi pago e pagar R$ 10 mil por dano moral.",
+   "impacto": "É decisão de primeira instância, noticiada em 22/12. Revendas e lojas de produtos duráveis devem somar os dias de cada conserto e entregar por escrito o histórico de reparos que conhecem.",
+   "fonte": "https://www.migalhas.com.br/quentes/471091/juiza-desfaz-compra-de-carro-por-falha-no-cambio-nao-sanada-em-30-dias",
+   "fonte_nome": "Migalhas"
+  },
+  {
+   "tribunal": "ANPD",
+   "tema": "Proteção de dados",
+   "data": "2026-12-22",
+   "titulo": "ANPD define o que vai regular em 2027 e 2028, de consentimento a biometria",
+   "resumo": "A Resolução CD/ANPD 37 lista 21 temas. No primeiro semestre de 2027 estão previstas consultas sobre direitos dos titulares, relatório de impacto e consentimento, além das minutas das regras de fiscalização e de cálculo de multas. Biometria vai a consulta no segundo semestre de 2027, e inteligência artificial generativa, em 2028.",
+   "impacto": "A agenda não cria obrigação nova, mas mostra os próximos temas da fiscalização. Quem usa reconhecimento facial na portaria ou no cadastro de clientes já pode registrar por que coleta esse dado e por quanto tempo o guarda.",
+   "fonte": "https://lbca.com.br/anpd-define-o-calendario-regulatorio-de-2027-e-2028-o-que-sua-empresa-precisa-antecipar/",
+   "fonte_nome": "LBCA"
+  },
+  {
+   "tribunal": "STF",
+   "tema": "Previdência",
+   "data": "2026-12-22",
+   "titulo": "STF vai decidir se uma única contribuição garante o salário-maternidade",
+   "resumo": "O tribunal reconheceu a repercussão geral do Tema 1.502 (RE 1619727). A discussão envolve contribuintes individuais, facultativas e seguradas especiais que pagaram apenas uma contribuição ao INSS pouco antes do parto. O julgamento ainda não tem data.",
+   "impacto": "Interessa a sócias, autônomas e prestadoras de serviço que contribuem por conta própria. A empregada com carteira assinada não está nessa discussão. Enquanto não há decisão, manter a contribuição em dia é o caminho mais seguro.",
+   "fonte": "https://www.ibdp.org.br/2026/12/22/stf-vai-decidir-se-gestante-tem-direito-a-salario-maternidade-com-apenas-uma-contribuicao/",
+   "fonte_nome": "IBDP"
+  }
+ ],
+ "fontes": [
+  {
+   "nome": "LegisWeb · Resolução CGSN nº 196/2026",
+   "url": "https://www.legisweb.com.br/legislacao/?id=504837"
+  },
+  {
+   "nome": "CRCMT · Novas regras do Simples e o encerramento de 2026",
+   "url": "https://www.crcmt.org.br/noticias/novas-regras-do-simples-nacional-impactam-o-encerramento-de-2026-e-o-planejamento-tributario-para-2027.html"
+  },
+  {
+   "nome": "Sincomavi · Regime de caixa e a apuração de dezembro de 2026",
+   "url": "https://sincomavi.org.br/?p=17683"
+  },
+  {
+   "nome": "Contmatic · Como fechar dezembro de 2026 no Simples",
+   "url": "https://blog.contmatic.com.br/simples-nacional-como-fechar-dezembro-de-2026-com-a-resolucao-cgsn-no-196/"
+  },
+  {
+   "nome": "Atlas Público · Resolução CGSN nº 199/2026",
+   "url": "https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214"
+  },
+  {
+   "nome": "Portal do RI · Adiamento para 1º de março continua valendo",
+   "url": "https://portaldori.com.br/2026/12/23/stf-julgamento-do-acordo-que-adia-a-cbs-e-o-ibs-vai-para-o-plenario-presencial-apos-destaque-de-flavio-dino-adiamento-para-1o-de-marco-de-2027-continua-valendo/"
+  },
+  {
+   "nome": "Tributário nos Bastidores · Comunicado conjunto sobre o adiamento",
+   "url": "https://tributarionosbastidores.com.br/2026/12/comunicado-conjunto-sobre-adiamento-da-reforma-tributaria/"
+  },
+  {
+   "nome": "Contadores.cnt.br · LC 239/2026 no lucro presumido",
+   "url": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/lc-239-2026-no-lucro-presumido-acrescimo-de-20-a-partir-de-janeiro-no-irpj-e-de-marco-na-csll-no-meio-do-trimestre.html"
+  }
+ ]
+}

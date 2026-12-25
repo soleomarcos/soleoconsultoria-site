@@ -55,3 +55,7 @@ Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 ## Negócios em Dados em inglês e espanhol
 
 `estudos_idiomas.py` gera `/en/insights/` e `/es/estudios/` a partir de `_dados/estudos_en.py` e `_dados/estudos_es.py`. O campo `pt` aponta o artigo original, de onde saem capa, data e fontes (rótulos em `_dados/fontes_idiomas.json`). Todo artigo novo em português entra nos dois arquivos.
+
+## Dados estruturados
+
+`jsonld.py` confere o JSON-LD de todas as páginas dentro do `qa_estatico` (propriedade repetida, campos que o Google exige, datas, trilha, perguntas visíveis, endereços). O workflow `conferir.yml` roda o `qa_estatico` a cada publicação e pull request. As páginas iniciais têm JSON-LD editado à mão: rodar o `qa_estatico` depois de mexer nelas.

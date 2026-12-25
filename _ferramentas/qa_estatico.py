@@ -4,6 +4,8 @@ Uso: python3 _ferramentas/qa_estatico.py .   (sai com erro se achar problema)"""
 import html, json, re, sys
 from pathlib import Path
 from urllib.parse import unquote
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from jsonld import confere as jsonld, corpo  # noqa: E402
 R = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 S = "https://www.soleoconsultoria.com.br"
 pg = {f: f.read_text(encoding="utf-8") for f in [*R.rglob("index.html"), R / "404.html"] if not re.match(r"_|\.git|boletim/email", f.relative_to(R).as_posix())}
@@ -24,9 +26,7 @@ for f, t in pg.items():
         if u and (u.endswith("/") or alvo.is_dir()): alvo = alvo / "index.html"
         if not alvo.exists(): e(f"link quebrado {h}")
         elif a and alvo.resolve() in ids and unquote(a) not in ids[alvo.resolve()] and not re.search(rf"['\"]{re.escape(a)}['\"]", pg[alvo.resolve()]): e(f"âncora inexistente {h}")
-    for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
-        try: json.loads(j)
-        except ValueError as x: e(f"JSON-LD inválido {x}")
+    for x in jsonld(t, corpo(limpo[f]), R): e(x)
     if len(re.findall(r"<h1\b", limpo[f])) != 1: e("h1 != 1")
     if "noindex" in t.split("</head>")[0]: continue
     T = html.unescape(re.search(r"<title>(.*?)</title>", t, re.S)[1]).strip(); D = html.unescape((re.search(r'<meta name="description" content="([^"]*)"', t) or [0, ""])[1])
@@ -51,4 +51,6 @@ for l in ("", "en/", "es/", "pt-pt/"):  # as quatro páginas iniciais têm a mes
     h = (R / l / "index.html").read_text(encoding="utf-8")
     pos = [h.find(f'id="{i}"') for i in ("escritorio", "areas", "economia", "identifica", "sobre", "contato")]
     if -1 in pos or pos != sorted(pos): err.append(f"{l}index.html: ordem das seções {pos}")
+for f in sorted((R / "boletim/email").glob("*.html")):  # e-mails do boletim: só o JSON-LD
+    err += [f"{f.relative_to(R)}: {x}" for x in jsonld(f.read_text(encoding="utf-8"), None, R)]
 print(len(pg), "páginas;", len(err), "achados"); print("\n".join(err)); sys.exit(bool(err))

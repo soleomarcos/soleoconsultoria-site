@@ -90,15 +90,24 @@ T = {
 }
 
 
-def boletim(lang, origem):
+FONTE = "https://www.google.com/preferences/favorites?q=soleoconsultoria.com.br"
+
+
+def boletim(lang, origem, setor=None):
+    """setor = (slug, nome): nas páginas de setor, o convite cita o setor e a inscrição guarda de onde veio."""
     x = T[lang]
+    p = x["p"]
+    if setor:
+        origem, p = f"setor-{setor[0]}", f"Economia, tributos e tribunais, de segunda a sábado, para quem trabalha no setor de {esc(setor[1])}."
+    # link oficial do Google para marcar o site como favorito; fora da página inicial, onde o campo fica em grade
+    fonte = f'<a class="fp18" href="{FONTE}" target="_blank" rel="noopener">Marcar nosso site como favorito no Google</a>' if lang == "pt" and origem != "inicio" else ""
     return (
-        f'<form class="nl15" data-nl15 novalidate><b>{x["t"]}</b><p>{x["p"]}</p>'
+        f'<form class="nl15" data-nl15 novalidate><b>{x["t"]}</b><p>{p}</p>'
         f'<input type="email" name="email" required autocomplete="email" placeholder="{x["e"]}" aria-label="{x["e"]}">'
         '<input class="hp11" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
         f'<input type="hidden" name="origem" value="barra-{origem}{"" if lang == "pt" else "-" + lang}">'
         f'<label><input type="checkbox" name="aceite" value="sim" required><span>{x["c"]} <a href="/politica-de-privacidade/">{x["pp"]}</a>.</span></label>'
-        f'<button type="submit">{x["b"]}</button><p class="ms15" role="status"></p></form>'
+        f'<button type="submit">{x["b"]}</button><p class="ms15" role="status"></p></form>{fonte}'
     )
 
 

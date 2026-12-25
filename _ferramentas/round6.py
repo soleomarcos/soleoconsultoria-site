@@ -531,6 +531,8 @@ def leitura(n):
     )
     links.append((f"{SITE}/simulador-cbs-ibs/", "Simulador de CBS e IBS"))
     extra = []
+    if n["slug"] == "comercio-de-veiculos-usados":
+        extra.append(("impostos-revenda-de-veiculos-usados", "Impostos na revenda de usados: Simples ou lucro presumido"))
     if n["regime"] == "agro" or n["slug"] in FAMILIA:
         extra.append(("holding-familiar-o-que-e-como-funciona", "Holding familiar: o que é e quando compensa"))
     if n["slug"] in MARCA:

@@ -509,7 +509,7 @@ PLAN["body"] = (
     f'<li><b>Tratamento do setor</b>Verificar se a atividade tem redução de 30%, 60% ou alíquota zero em {a}/reforma-tributaria-por-setor/">reforma tributária por setor</a>.</li></ol>'
     "<h2>Calendário das escolhas de 2027</h2>"
     "<table><thead><tr><th>Prazo</th><th>Decisão</th></tr></thead><tbody>"
-    "<tr><td>Encerrado em 15/10/2026</td><td>Entrada no Simples Nacional para 2027. A opção saiu de janeiro e passou para o ano anterior.</td></tr>"
+    "<tr><td>Encerrado em 15/10/2026</td><td>Entrada no Simples Nacional para 2027. A opção saiu de janeiro e passou para o ano anterior.</td></tr><tr><td>Até 31/12/2026</td><td>Saída do Simples para 2027. Desde a LC 227/2026, o pedido feito em janeiro só vale no ano seguinte. Veja <a href=\"https://www.soleoconsultoria.com.br/artigos/sair-do-simples-nacional-2027-prazo/\">as contas e o roteiro</a>.</td></tr>"
     "<tr><td>Até 28 de fevereiro</td><td>Preço, contratos e sistema prontos para a CBS.</td></tr>"
     "<tr><td>1º a 31 de março</td><td>Empresa do Simples escolhe recolher CBS e IBS fora do DAS no segundo semestre.</td></tr>"
     "<tr><td>Primeiro pagamento do ano</td><td>Lucro presumido ou lucro real: a opção vale para o ano inteiro.</td></tr>"

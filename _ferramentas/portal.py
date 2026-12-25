@@ -2,7 +2,8 @@
 """Formato de portal: menu lateral que abre em todas as páginas em português e capa de jornal em /artigos/.
 
 Uso: python3 _ferramentas/portal.py .   (depois de idiomas, en_empresas, indices e noticias; antes do paleta)
-O menu é montado por assets/portal.js, gerado aqui: só entram páginas que existem.
+Menus com fotos em _dados/menu.py: faixa do topo no computador, menu lateral e barra do celular.
+Os painéis são montados por assets/portal.js, gerado aqui: só entram páginas que existem e a foto só baixa quando o painel abre.
 """
 import hashlib
 import json
@@ -13,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path[:0] = [str(ROOT / "_ferramentas"), str(ROOT / "_dados")]
+from menu import GRUPOS  # noqa: E402
 from secoes import FIXOS, PADRAO, SECOES  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
@@ -77,56 +79,111 @@ def capa(A):
 
 # ---------- menu ----------
 def menu(A):
-    from round6 import RANK
     sec = {a["sec"] for a in A}
-    home = ler("index.html")
-    eco = re.search(r"<!--(?:indices|noticias)-->\s*<(?!!--/)", home)
-    ok = lambda xs: [[n, u] for n, u in xs if existe(u)]
-    f = lambda i: [["Todos os textos", f"/artigos/#{i}"]] if i in sec else []
-    # oito grupos aprovados pelo Marcos em 23/12; grupo ou item sem página não aparece
-    g = [
-        ["Notícias", 1, ([["Economia hoje", "/#economia"]] if eco else []) + ok([("Boletim diário", "/boletim/"), ("Tribunais e leis", "/decisoes-e-economia/")])],
-        ["Indicadores", 0, ok([("Painel de índices", "/indices-economicos/"), ("Agenda econômica", "/indices-economicos/#agenda")])],
-        ["Artigos", 1, ok([("Manchete e últimas", "/artigos/"), ("Negócios em Dados", "/negocios-em-dados/")])
-         + [[n, f"/artigos/#{i}"] for i, n, _ in SECOES if i in sec and i not in ("dados", "colunas", "pessoas")]
-         + ok([("Trilhas por tema", "/temas/"), ("84 problemas da empresa", "/problemas-da-empresa/")])],
-        ["Colunas", 0, f("colunas")],
-        ["Pessoas e empresas", 0, f("pessoas")],
-        ["Oportunidades", 0, ok([("Bolsa e leilões públicos", "/oportunidades/"), ("Licitações abertas", "/licitacoes-abertas/")])],
-        ["Setores", 0, [["Todos os 100 setores", "/reforma-tributaria-por-setor/"]] + [[n["nome"], f"/reforma-tributaria-por-setor/{n['slug']}/"] for n in RANK[:10]]],
-        ["Ferramentas", 0, ok([("Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("Diagnóstico empresarial", "/diagnostico-empresarial/"), ("Materiais para baixar", "/materiais/"), ("Custo de um funcionário", "/calculadora-custo-funcionario/"), ("Calendário empresarial 2027", "/calendario-empresarial-2027/"), ("Monte seu pacote", "/monte-seu-pacote/"), ("Glossário", "/glossario-reforma-tributaria/"), ("Mapa do site", "/mapa-do-site/")])],
-        ["A consultoria", 2, ok([("Pré-atendimento", "/pre-atendimento/"), ("Serviços", "/servicos/"), ("Áreas de atuação", "/areas-de-atuacao/"), ("Aulas", "/aulas/"), ("Parceiros", "/parceiros/"), ("Sobre", "/sobre/")])],
-    ]
+    eco = re.search(r"<!--(?:indices|noticias)-->\s*<(?!!--/)", ler("index.html"))
+    ids = {i for i, _, _ in SECOES}
+
+    def ok(u):
+        a = u.partition("#")[2]
+        if u == "/#economia":
+            return bool(eco)
+        return existe(u) and (a not in ids or a in sec)
+
+    g = [[n, f, x, u, [i for i in its if ok(i[2])]] for n, f, x, u, its in GRUPOS]
+    for f in {f for x in g for f in [x[1], *(i[0] for i in x[4])]}:
+        assert (ROOT / f"img/menu/{f}-m.webp").exists(), f"foto do menu sem arquivo: {f}"
     return g
 
 
-JS = r"""/* Menu lateral do portal. Gerado por _ferramentas/portal.py: não editar à mão. */
+SETA = '<svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 4.5 4.5L10 1"/></svg>'
+ICONE = lambda d: f'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">{d}</svg>'
+BUSCA = '<form class="bq14" action="/mapa-do-site/" role="search"><input type="search" name="q" aria-label="Buscar no site" placeholder="Ex.: sócio, multa, nota fiscal"><button>Buscar</button></form>'
+
+
+def faixa(G):
+    return ('<div class="mg14" role="navigation" aria-label="Assuntos do site"><div>'
+            + "".join(f'<span><a href="{u}" data-g="{i}">{n}{SETA}</a></span>' for i, (n, _, _, u, _) in enumerate(G)) + "</div></div>")
+
+
+def barra(G, url):
+    fer = next(i for i, g in enumerate(G) if g[0] == "Ferramentas")
+    xs = [("Início", "/", "", '<path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8"/>'),
+          ("Meu setor", "/reforma-tributaria-por-setor/", " data-setor", '<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6"/>'),
+          ("Resolver", "/problemas-da-empresa/", "", '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>'),
+          ("Calcular", "/calculadora-custo-funcionario/", f' data-abre="{fer}"', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2"/>'),
+          ("Menu", "/mapa-do-site/", ' data-abre=""', '<path d="M4 6h16M4 12h16M4 18h16"/>')]
+    return ('<div class="bx14" role="navigation" aria-label="Atalhos">'
+            + "".join(f'<a href="{u}"{d}{" aria-current=" + chr(34) + "page" + chr(34) if u == url and "abre" not in d else ""}>{ICONE(i)}{n}</a>' for n, u, d, i in xs) + "</div>")
+
+
+JS = r"""/* Menus do portal. Gerado por _ferramentas/portal.py a partir de _dados/menu.py: não editar à mão. */
 (()=>{const G=__G__;
-const bs=document.querySelectorAll('.pm14');if(!bs.length||!window.HTMLDialogElement)return;let d;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const foto=(f,m)=>{const i=el('img');i.src='/img/menu/'+f+(m?'-m':'')+'.webp';i.alt='';i.width=m?184:640;i.height=m?124:427;i.decoding='async';return i};
+const ev=(g,t,o)=>{if(window.gtag)gtag('event','menu_clique',{menu_grupo:g,menu_item:t,menu_origem:o})};
+const aqui=(a,h)=>{if(h===location.pathname)a.setAttribute('aria-current','page')};
+/* faixa do topo, no computador */
+const mg=document.querySelector('.mg14');
+if(mg){const as=[...mg.querySelectorAll('a[data-g]')];let ab=-1,tm;
+const abre=i=>{clearTimeout(tm);if(i===ab)return;ab=i;as.forEach((a,j)=>{a.setAttribute('aria-expanded',j===i);let p=a.nextElementSibling;
+if(j===i&&!p){const g=G[i];p=el('div','pn14');p.id='pn14-'+i;const w=el('div'),f=el('a','pf14');f.href=g[3];f.append(foto(g[1]),el('b','',g[2]));f.onclick=()=>ev(g[0],g[2],'faixa');const l=el('div','pl14');
+for(const [ft,t,h] of g[4]){const k=el('a');k.href=h;k.append(foto(ft,1),el('span','',t));aqui(k,h);k.onclick=()=>{ev(g[0],t,'faixa');abre(-1)};l.append(k)}
+w.append(f,l);p.append(w);a.after(p)}
+if(p)p.hidden=j!==i})};
+as.forEach((a,i)=>{a.setAttribute('role','button');a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls','pn14-'+i);if(G[i][3]===location.pathname||G[i][4].some(k=>k[2]===location.pathname))a.classList.add('on');
+a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();abre(e.detail||ab!==i?i:-1)};
+a.onkeydown=e=>{if(e.key===' '){e.preventDefault();a.click()}};
+a.onpointerenter=e=>{if(e.pointerType==='mouse'){clearTimeout(tm);tm=setTimeout(()=>abre(i),130)}}});
+mg.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){clearTimeout(tm);tm=setTimeout(()=>abre(-1),260)}});
+mg.addEventListener('pointerover',e=>{if(e.target.closest('.pn14'))clearTimeout(tm)});
+mg.addEventListener('focusout',e=>{if(e.relatedTarget&&!mg.contains(e.relatedTarget))abre(-1)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ab>=0){const a=as[ab];abre(-1);a.focus()}});
+document.addEventListener('click',e=>{if(ab>=0&&!mg.contains(e.target))abre(-1)})}
+/* menu lateral */
+const bs=[...document.querySelectorAll('.pm14,.bx14 [data-abre]')];if(!bs.length||!window.HTMLDialogElement)return;let d;
 const fecha=()=>d.close();
 function monta(){d=el('dialog','dw14');d.setAttribute('aria-label','Menu do site');
 const h=el('div','dh14');const c=el('a','in14','Página inicial');c.href='/';c.insertAdjacentHTML('afterbegin','<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8M10 20v-6h4v6"/></svg>');c.onclick=e=>{fecha();if(location.pathname==='/'){e.preventDefault();scrollTo(0,0)}};h.append(c);const x=el('button','','×');x.type='button';x.setAttribute('aria-label','Fechar menu');x.onclick=fecha;h.append(x);d.append(h);
 const f=el('form');f.action='/mapa-do-site/';f.setAttribute('role','search');const l=el('label','','Buscar no site');l.htmlFor='q14';const w=el('div');const i=el('input');i.id='q14';i.name='q';i.type='search';i.placeholder='Ex.: sócio, multa, nota fiscal';const s=el('button','','Buscar');w.append(i,s);f.append(l,w);d.append(f);
-for(const [n,o,ls] of G){if(!ls.length)continue;const g=el('details');g.open=!!o||ls.some(k=>k[1]===location.pathname);g.append(el('summary','',n));const u=el('ul');for(const [t,h] of ls){const a=el('a','',t);a.href=h;if(h===location.pathname)a.setAttribute('aria-current','page');a.onclick=fecha;const li=el('li');li.append(a);u.append(li)}g.append(u);if(o===2){g.className='fx14';const w=el('a','fc14','Fale conosco');w.href='__WA__';w.target='_blank';w.rel='noopener';g.append(w)}d.append(g)}
+for(const [n,ft,x,u0,ls] of G){const g=el('details');const s=el('summary');s.append(foto(ft,1),el('span','',n));g.append(s);const u=el('ul');for(const [,t,h] of ls){const a=el('a','',t);a.href=h;aqui(a,h);a.onclick=()=>{ev(n,t,'lateral');fecha()};const li=el('li');li.append(a);u.append(li)}g.append(u);g.addEventListener('toggle',()=>{if(g.open)d.querySelectorAll('details[open]').forEach(o=>{if(o!==g)o.open=false})});d.append(g)}
+const z=el('a','fc14','Fale conosco');z.href='__WA__';z.target='_blank';z.rel='noopener';d.append(z);
 d.addEventListener('click',e=>{if(e.target===d)fecha()});d.addEventListener('close',()=>bs.forEach(b=>b.setAttribute('aria-expanded','false')));document.body.append(d)}
-bs.forEach(b=>b.addEventListener('click',()=>{if(!d)monta();d.showModal();b.setAttribute('aria-expanded','true')}))})();
+bs.forEach(b=>{if(b.dataset.abre!=null){b.setAttribute('role','button');b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false')}
+b.addEventListener('click',e=>{e.preventDefault();if(!d)monta();const k=b.dataset.abre?+b.dataset.abre:G.findIndex(g=>g[4].some(l=>l[2]===location.pathname));d.querySelectorAll('details').forEach((x,j)=>x.open=j===k);d.showModal();d.scrollTop=0;if(b.dataset.abre)d.querySelectorAll('details')[k].scrollIntoView({block:'center'});b.setAttribute('aria-expanded','true')})})})();
 """
 
-CSS = """/* Portal: botão e menu lateral, capa de /artigos/. Gerado por _ferramentas/portal.py. */
-.pm14{display:inline-flex;align-items:center;gap:9px;flex:none;min-width:44px;min-height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.25);border-radius:4px;background:transparent;color:#fff;font:600 14.5px/1 Inter,system-ui,sans-serif;cursor:pointer}
-.pm14:hover{border-color:#c89f54}.pm14:focus-visible,.dw14 :focus-visible{outline:3px solid #c89f54;outline-offset:2px}
+CSS = """/* Portal: menus com fotos, barra do celular, menu lateral e capa de /artigos/. Gerado por _ferramentas/portal.py. */
+.pm14{display:inline-flex;align-items:center;gap:9px;flex:none;min-width:44px;min-height:44px;padding:0 13px;border:1px solid #6b7280;border-radius:6px;background:#132a55;color:#fff;font:600 15.5px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.pm14:hover{border-color:#c89f54}.pm14:focus-visible,.mg14 a:focus-visible,.bx14 a:focus-visible,.dw14 :focus-visible{outline:3px solid #c89f54;outline-offset:-3px}
 .pm14 i{display:block;width:18px;height:12px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}.pm14 i::after{content:"";position:absolute;left:0;right:0;top:3px;height:2px;background:currentColor}
-header .tog8,header .menu-tog{display:none!important}header.top .brand,header.hd8 .brand8{margin-right:auto}
-@media(max-width:1230px){header.top #site-nav{display:none!important}header.top .hdr-cta{display:inline-flex}}
-@media(max-width:620px){.pm14{padding:0 12px}.pm14 span{display:none}header.top .hdr-cta{display:none}}
-.dw14{position:fixed;inset:0 auto 0 0;margin:0;width:min(360px,88vw);height:100%;max-height:none;box-sizing:border-box;border:0;border-right:3px solid #c89f54;padding:0 22px 40px;background:#fff;color:#1f2937;overflow-y:auto;overscroll-behavior:contain;font:400 16px/1.4 Inter,system-ui,sans-serif}
+header .tog8,header .menu-tog,header.hd8 #nav8,header.top #site-nav{display:none!important}header.top .brand,header.hd8 .brand8{margin-right:auto}
+header.top .hdr-cta,header.hd8 .cta8m{display:inline-flex}
+header.hd8 .w8,header.top .wrap{height:66px;gap:14px}
+.bq14{display:flex;flex:1;max-width:430px;margin:0;min-width:0}.bq14 input{flex:1;min-width:0;height:44px;box-sizing:border-box;border:1px solid #6b7280;border-right:0;border-radius:6px 0 0 6px;background:#fff;color:#1f2937;padding:0 14px;font:400 16px/1.3 Inter,system-ui,sans-serif}.bq14 button{height:44px;border:1px solid #c89f54;border-radius:0 6px 6px 0;background:#132a55;color:#fff;font:600 15.5px/1 Inter,system-ui,sans-serif;padding:0 14px;cursor:pointer}.bq14 button:hover{background:#0b1220}
+.mg14{border-top:1px solid #132a55;background:#0b1d40}.mg14>div{display:flex;max-width:1240px;margin:0 auto;padding:0 16px}.mg14>div>span{flex:1 1 auto;display:block}
+.mg14>div>span>a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 8px;border-bottom:3px solid transparent;color:#fff;font:600 16px/1.2 Inter,system-ui,sans-serif;white-space:nowrap;text-decoration:none}.mg14>div>span>a svg{color:#c89f54;flex:none}
+.mg14>div>span>a:hover,.mg14>div>span>a[aria-expanded=true]{background:#132a55;border-color:#c89f54}.mg14>div>span>a.on{border-color:#c89f54}
+.pn14{position:absolute;left:0;right:0;top:100%;background:#fff;color:#1f2937;border-bottom:3px solid #c89f54;box-shadow:var(--bs2);max-height:calc(100vh - 130px);overflow-y:auto;text-align:left}.pn14[hidden]{display:none}
+.pn14>div{display:grid;grid-template-columns:320px minmax(0,1fr);gap:26px;max-width:1240px;margin:0 auto;padding:22px 24px 24px;box-sizing:border-box}
+.pf14{position:relative;display:block;min-height:216px;border-radius:8px;overflow:hidden;box-shadow:var(--bs);background:#0b1d40}.pf14 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pf14 b{position:absolute;inset:auto 0 0;padding:54px 16px 14px;color:#fff;background:linear-gradient(transparent,#0b1220);font:600 20px/1.22 "Playfair Display",Georgia,serif}.pf14:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pl14{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}.pl14 a{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid #cbd5e1;border-radius:8px;background:#fafafa;color:#0b1d40;font:600 16px/1.25 Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 1px 3px rgba(11,29,64,.14)}.pl14 a:hover,.pl14 a[aria-current]{border-color:#c89f54;box-shadow:var(--bs)}.pl14 img{width:74px;height:50px;object-fit:cover;border-radius:5px;flex:none}
+.bx14{display:none}
+@media(max-width:1180px){.mg14>div{padding:0 8px}.mg14>div>span>a{font-size:15px;gap:6px;padding:0 5px}}
+@media(min-width:1000px){html:root{--pilha:calc(var(--topo,113px) + var(--faixa,44px))}
+html .au15{top:var(--topo,113px);height:var(--faixa,44px);margin:calc(var(--faixa,44px)*-1) 0 0 auto;width:max-content;z-index:49;box-shadow:none;border-left:1px solid #c89f54;box-sizing:border-box}html .au15 span{display:none}html .au15 a{display:flex;align-items:center;gap:8px;height:100%;padding:0 22px;box-sizing:border-box;font-size:15px}html .au15 u{margin:0;color:#d8b371}
+html .ixf>div{max-width:none;margin-right:340px;justify-content:safe flex-end;gap:4px}}
+@media(max-width:999px){.mg14,.bq14,header .pm14{display:none!important}html body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.bx14{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:58;background:#0b1d40;border-top:2px solid #c89f54;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 16px rgba(11,29,64,.28)}.bx14 a{display:grid;justify-items:center;align-content:center;gap:4px;min-height:62px;color:#fff;font:600 13.5px/1.1 Inter,system-ui,sans-serif;text-decoration:none;text-align:center}.bx14 svg{color:#d8b371}.bx14 a[aria-current]{background:#132a55}
+html .wa11{bottom:calc(78px + env(safe-area-inset-bottom))}html .nl11{bottom:calc(76px + env(safe-area-inset-bottom));max-height:calc(100vh - 100px)}html .tray{bottom:76px}}
+@media(max-width:620px){header.top .hdr-cta{display:none}header.hd8 .w8,header.top .wrap{height:60px;gap:8px}}
+@media print{.mg14,.bx14,.bq14{display:none!important}}
+.dw14{position:fixed;inset:0 auto 0 0;margin:0;width:min(390px,92vw);height:100%;max-height:none;box-sizing:border-box;border:0;border-right:3px solid #c89f54;padding:0 18px 40px;background:#fff;color:#1f2937;overflow-y:auto;overscroll-behavior:contain;font:400 16px/1.4 Inter,system-ui,sans-serif}
 .dw14::backdrop{background:rgba(11,29,64,.55)}
-.dh14{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;padding:14px 0 10px;z-index:1}.dh14{gap:10px}.in14{display:flex;flex:1;align-items:center;justify-content:center;gap:10px;min-height:46px;border-radius:6px;border:1px solid #c89f54;background:#0b1d40;color:#fff;font-weight:600;text-decoration:none;box-shadow:var(--bb)}.in14 svg{color:#c89f54;flex:none}.in14:hover{background:#132a55}.dh14 button{width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:#0b1d40;cursor:pointer}
-.dw14 form{margin:4px 0 14px}.dw14 label{display:block;font-size:14px;font-weight:600;margin:0 0 6px;color:#0b1d40}.dw14 form div{display:flex}.dw14 input{flex:1;min-width:0;font:400 16px/1.3 Inter,system-ui,sans-serif;border:1px solid #6b7280;border-radius:4px 0 0 4px;padding:10px 12px}.dw14 form button{border:0;background:#0b1d40;color:#fff;font:600 15px/1 Inter,system-ui,sans-serif;padding:0 14px;border-radius:0 4px 4px 0;cursor:pointer}
-.dw14 details{border-top:1px solid #cbd5e1}.dw14 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:700;color:#0b1d40}.dw14 summary::-webkit-details-marker{display:none}.dw14 summary::after{content:"+";font-size:22px;font-weight:400;color:#86662c}.dw14 details[open] summary::after{content:"–"}
-.fx14{background:#f4ead6;margin:18px -22px 0;padding:4px 22px 20px}.fc14{display:block;text-align:center;background:#0b1d40;color:#fff;font-weight:600;text-decoration:none;border-radius:4px;padding:14px}.fc14:hover{background:#132a55}
-.dw14 ul{list-style:none;margin:0;padding:0 0 12px}.dw14 li a{display:block;padding:10px 0 10px 12px;border-left:2px solid #cbd5e1;color:#1f2937;text-decoration:none;text-align:left}.dw14 li a:hover,.dw14 li a[aria-current]{border-color:#c89f54;color:#0b1d40;font-weight:600}
+.dh14{display:flex;gap:10px;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;padding:14px 0 10px;z-index:1}.in14{display:flex;flex:1;align-items:center;justify-content:center;gap:10px;min-height:46px;border-radius:6px;border:1px solid #c89f54;background:#0b1d40;color:#fff;font-weight:600;text-decoration:none;box-shadow:var(--bb)}.in14 svg{color:#c89f54;flex:none}.in14:hover{background:#132a55}.dh14 button{width:46px;height:46px;border:1px solid #cbd5e1;border-radius:6px;background:#fafafa;font-size:28px;line-height:1;color:#0b1d40;cursor:pointer}
+.dw14 form{margin:4px 0 16px}.dw14 label{display:block;font-size:14.5px;font-weight:600;margin:0 0 6px;color:#0b1d40}.dw14 form div{display:flex}.dw14 input{flex:1;min-width:0;font:400 16px/1.3 Inter,system-ui,sans-serif;border:1px solid #6b7280;border-radius:4px 0 0 4px;padding:10px 12px}.dw14 form button{border:0;background:#0b1d40;color:#fff;font:600 15px/1 Inter,system-ui,sans-serif;padding:0 14px;border-radius:0 4px 4px 0;cursor:pointer}
+.dw14 details{border:1px solid #cbd5e1;border-radius:8px;margin:0 0 10px;overflow:hidden;background:#fafafa;box-shadow:0 1px 3px rgba(11,29,64,.18)}.dw14 summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:13px;padding-right:14px;font:700 17px/1.2 Inter,system-ui,sans-serif;color:#0b1d40}.dw14 summary img{width:92px;height:62px;object-fit:cover;flex:none}.dw14 summary::-webkit-details-marker{display:none}.dw14 summary::after{content:"+";margin-left:auto;font-size:23px;font-weight:400;color:#86662c}.dw14 details[open] summary::after{content:"–"}
+.dw14 ul{list-style:none;margin:0;padding:0}.dw14 li a{display:block;padding:12px 14px;border-top:1px solid #e5e7eb;color:#1f2937;font-weight:600;text-decoration:none;text-align:left}.dw14 li a:hover,.dw14 li a[aria-current]{background:#fff;color:#0b1d40;box-shadow:inset 4px 0 0 #c89f54}
+.fc14{display:block;text-align:center;background:#c89f54;color:#0b1d40;font-weight:700;text-decoration:none;border-radius:6px;padding:15px;margin-top:18px;box-shadow:var(--bb)}.fc14:hover{background:#d8b371}
 main.m8 .cp14 h2,main.m8 .nt14 h2,main.m8 .sc14 h2{margin:0}
 .cp14{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:44px;padding-bottom:34px}
 .mc14{display:block;color:#1f2937;text-decoration:none}.mc14 img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:16px}.mc14 h2{font-size:38px!important;line-height:1.15!important;margin:6px 0 10px!important}.mc14:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}.mc14 p{margin:0 0 8px;font-size:18px;line-height:1.55;text-align:left}
@@ -151,7 +208,8 @@ def main():
     t = re.sub(r'(<main class="idx[^>]*>)', lambda m: m[1] + bl(capa(A)), t, count=1)
     f.write_text(t, encoding="utf-8")
     from round8 import WA_MSG, wa
-    js = JS.replace("__WA__", wa(WA_MSG)).replace("__G__", json.dumps(menu(A), ensure_ascii=False, separators=(",", ":")))
+    G = menu(A)
+    js = JS.replace("__WA__", wa(WA_MSG)).replace("__G__", json.dumps(G, ensure_ascii=False, separators=(",", ":")))
     (ROOT / "assets/portal.js").write_text(js, encoding="utf-8")
     (ROOT / "assets/portal.css").write_text(CSS, encoding="utf-8")
     v = lambda s: hashlib.md5(s.encode()).hexdigest()[:8]
@@ -164,10 +222,14 @@ def main():
             continue
         o = t = f.read_text(encoding="utf-8")
         corpo = rel != "artigos/index.html"
-        t = tira(t) if corpo else re.sub(r"<!--pt14--><(?:link|button).*?<!--/pt14-->", "", t, flags=re.S)
+        t = tira(t) if corpo else re.sub(r"<!--pt14--><(?:link|button|form|div class=\"(?:mg|bx)14).*?<!--/pt14-->", "", t, flags=re.S)
         n = re.sub(r'(<header class="(?:top|hd8)".*?)(<a class="brand)', lambda m: m[1] + bt + m[2], t, count=1, flags=re.S)
         if n == t:
             continue
+        n = re.sub(r'<div class="(?:right8|hdr-right)">', lambda m: bl(BUSCA) + m[0], n, count=1)
+        n = n.replace("</header>", bl(faixa(G)) + "</header>", 1)
+        a, z, r = n.rpartition("</body>")
+        n = a + bl(barra(G, "/" + rel.replace("index.html", ""))) + z + r
         t = n.replace("</head>", cab + "</head>", 1)
         k += 1
         if t != o:

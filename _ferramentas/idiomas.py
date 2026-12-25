@@ -18,7 +18,7 @@ from capas_icones import capa_de  # noqa: E402
 from idiomas import ANOS, EXTERNAS, GUIAS, PAGINAS, TEXTOS, UI  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
-HOJE = "2026-12-23"
+HOJE = "2026-12-25"
 esc = lambda s: html.escape(s, quote=True)
 bl = lambda s: "<!--r12-->" + s + "<!--/r12-->"
 ver = lambda n: hashlib.md5((ROOT / "assets" / n).read_bytes()).hexdigest()[:8]

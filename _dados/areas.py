@@ -224,7 +224,7 @@ AREAS = [
   slug="contabilidade-consultiva-e-financas", nome="Consultoria financeira e contábil para empresas", curto="Contábil e finanças",
   title="Consultoria financeira e contábil para empresas",
   desc="Indicadores, fluxo de caixa, precificação, BPO financeiro e escolha de regime, com a contabilidade ajudando na decisão.",
-  h1="Contabilidade consultiva: números para decidir",
+  h1="Consultoria financeira e contábil: números para decidir",
   lead="O Brasil tem 21 milhões de MEIs e empresas do Simples, e em março de 2027 boa parte delas precisa decidir como vai recolher CBS e IBS. Para decidir bem é preciso saber a margem e para quem se vende. Muita empresa não tem esses números.",
   nota=dict(demanda=8, urgencia=8, espaco=4, aderencia=9, recorrencia=10),
   kpis=[("14,1 mi", "MEIs ativos", "rfb"), ("7,0 mi", "empresas no Simples Nacional", "rfb"), ("1º–31/3/2027", "janela de opção do Simples", "senado")],

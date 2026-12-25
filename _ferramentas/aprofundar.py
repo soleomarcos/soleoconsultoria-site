@@ -304,7 +304,7 @@ for g in ("boletim/index.html", "_ferramentas/boletim.py"):
     rep(g, ("Todos os dias, por volta das 7h (horário de Brasília), inclusive fins de semana com o resumo dos temas da semana.", "De segunda a sexta, por volta das 7h (horário de Brasília)."), todos=True)
 rep("aulas/index.html", ("3.600 buscas por mês, clique entre os mais caros da área e nenhuma página do site sobre o tema ainda.", "3.600 buscas por mês. Já temos um guia com as oito decisões para revisar antes de março; a aula mostra a conta com números de empresa."))
 rep("sobre/index.html",
- ("Novos conteúdos são publicados em ritmo semanal, depois de conferidas as fontes.", "O boletim sai de segunda a sábado, e os artigos e guias são publicados e revisados ao longo da semana, depois de conferidas as fontes."),
+ ("Novos conteúdos são publicados em ritmo semanal, depois de conferidas as fontes.", "O boletim sai todos os dias, e os artigos e guias são publicados e revisados ao longo da semana, depois de conferidas as fontes."),
  ("<h2>O que a consultoria faz e o que não faz</h2>",
   '<h2>Quem mais atende</h2><div class="prof"><img src="/img/autores/mariana-ehlers-160.webp" alt="Retrato de Mariana Ehlers Pinto" width="160" height="160" loading="lazy" decoding="async"><div><p><b>Mariana Ehlers Pinto</b> é consultora da Soléo Consultoria Empresarial e cuida da rotina fiscal, das notas e da implantação de processos. É quem transforma o parecer em tarefa, com responsável e prazo.</p></div></div><h2>O que a consultoria faz e o que não faz</h2>'),
  ("em tributos (CBS, IBS e escolha de regime), contratos, crédito e preço. Veja um",

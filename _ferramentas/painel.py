@@ -119,7 +119,7 @@ def hoje():
     ed = f"/boletim/{e['slug']}/"
     nt = "".join(f'<li><a class="bl" href="{esc(x["url"])}">{foto(f, "(max-width:760px) 116px, 280px")}<span><small>{esc(x["selo"])}</small><b>{esc(x["titulo"])}</b></span></a></li>' for x, f in zip(xs[1:], fs[1:]))
     return (
-        f'<section class="pn16" id="economia"><div class="wrap"><div class="hd16"><h2>{"O que mudou na semana" if e.get("tipo") == "semana" else "O que mudou para a sua empresa"}</h2>'
+        f'<section class="pn16" id="economia"><div class="wrap"><div class="hd16"><h2>{"O que a semana traz para a sua empresa" if B.domingo(e) else "O que mudou na semana" if e.get("tipo") == "semana" else "O que mudou para a sua empresa"}</h2>'
         f'<a href="{ed}">Ler a edição completa</a><p><time datetime="{e["data"]}">{B.extenso(e["data"]).capitalize()}</time></p></div>'
         f'<div class="hj16"><div><a class="mc16 bl" href="{esc(m["url"])}">{foto(fs[0], "(max-width:760px) 100vw, 480px")}<span><small>{esc(m["selo"])}</small><b>{esc(m["titulo"])}</b><em>{esc(curto)}</em></span></a><ul class="nt16">{nt}</ul></div>'
         f'<div class="la16">{barra.boletim("pt", "inicio")}{prazos(dt.date.fromisoformat(e["data"]))}</div></div>'

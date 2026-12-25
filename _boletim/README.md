@@ -62,14 +62,27 @@ Horários: site até as 8h; e-mail a partir das 10h (`JANELA_INICIO` no Apps Scr
 
 ## Sábado: resumo da semana
 
-De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com `"tipo": "semana"` e o mesmo esquema. Domingo não tem edição. O `--qa` barra o que fugir disso.
+De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com `"tipo": "semana"` e o mesmo esquema. O `--qa` barra o que fugir disso.
 
 - `artigo.lead`: a semana em 2 ou 3 frases (também é o texto do post no WhatsApp).
-- `artigo.secoes`: o que mudou para a empresa, agrupado por assunto; os prazos dos próximos dias; checklist da semana.
+- `artigo.secoes`: o que mudou para a empresa, agrupado por assunto. Prazos e providências da semana seguinte ficam para o domingo.
 - `noticias`: as 4 a 6 decisões ou normas da semana com mais efeito, com situação conferida de novo.
 - `slug`: `AAAA-MM-DD-resumo-da-semana-palavras-chave`.
 - `notas_semana` (opcional): `{"AAAA-MM-DD": "o que mudou"}` para a edição cuja informação foi superada na própria semana; o aviso sai ao lado do título dela.
 - A lista das edições de segunda a sexta (página e e-mail) é montada pelo gerador; não escrever à mão.
+
+## Domingo: a semana que começa (desde 27/12/2026)
+
+`"tipo": "domingo"`, com os campos do noticiário. O sábado conta o que passou; o domingo trata só do que vem de segunda a domingo e não repete as notícias do resumo.
+
+- `titulo`: a semana que começa, com o fato ou prazo principal. `artigo.lead`: a semana em 2 ou 3 frases.
+- `o_que_muda`: três providências para a semana, cada uma com até 160 caracteres ("Para resolver nesta semana").
+- `agenda`: pelo menos 5 linhas, dia a dia (prazos, divulgações, feriados). Abre a edição e o e-mail.
+- `noticias`: 5 destaques do que vai acontecer, na ordem de importância, com `editoria`, `impacto` e fonte. `data` é a da publicação da fonte.
+- `artigo`: texto curto para planejar a semana, com exemplo em reais (`titulo`, 2 seções).
+- `historia`: leitura mais longa que a dos outros dias, de 200 palavras ou mais, sobre a criação de uma empresa ou de um produto.
+- `numeros` e `opinioes`: opcionais.
+- `slug`: `AAAA-MM-DD-semana-palavras-chave`.
 
 ## Rotina diária
 

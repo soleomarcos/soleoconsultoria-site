@@ -22,6 +22,7 @@ import round5 as r5  # noqa: E402  (reaproveita head, CSS, GA, rodapé)
 from nichos import NICHOS, REGIMES, GRUPOS  # noqa: E402
 from busca_setor import BUSCA, H1, TITULO_TESTE  # noqa: E402  (nome do setor como se digita no Google)
 from setores import S  # noqa: E402  (conteúdo próprio de cada setor)
+from texto_setor import TEXTO  # noqa: E402  (texto completo dos setores já revisados)
 from areas import AREAS  # noqa: E402
 
 ROOT, SITE, esc, wa, write = r5.ROOT, r5.SITE, r5.esc, r5.wa, r5.write
@@ -406,20 +407,39 @@ def conta(ex):
     return f, rec, com, deb, cre, deb - cre, hoje
 
 
-def exemplo_html(n):
+def tabela_conta(n, titulo=""):
+    """Tabela da conta do mês. Com título, sai numerada, com subtotais e fonte (textos revisados)."""
     ex = S[n["slug"]]["ex"]
-    f, rec, com, deb, cre, saldo, hoje = conta(ex)
+    f, rec, com, deb, cre, saldo, _ = conta(ex)
     lin = lambda r: "".join(  # noqa: E731
         f'<tr><td>{esc(t)}</td><td class="n">{reais(v)}</td><td class="n">{dec(ALIQ * (1 - x) * 100)}%</td><td class="n">{reais(f(v, x))}</td></tr>'
         for t, v, x in r
     )
+    sub = lambda t, v, i: f'<tr><th scope="row">{t}</th><th class="n">{reais(v)}</th><th></th><th class="n">{reais(i)}</th></tr>' if titulo else ""  # noqa: E731
     res = ("Imposto a recolher no mês", saldo) if saldo >= 0 else ("Crédito que sobra no mês", -saldo)
-    comp = ""
-    if hoje is not None:
-        reg = "3,65% sobre a receita, no lucro presumido" if ex["hoje"] == "p" else "9,25% com crédito das compras, no lucro real"
-        if ex.get("fora"):
-            reg += f", sem contar {reais(ex['fora'][0])} de {ex['fora'][1]}, que hoje não pagam essas contribuições na venda"
-        comp = (f" Hoje, a mesma empresa paga cerca de <b>{reais(hoje)}</b> de PIS e Cofins ({reg}). ICMS e ISS não entram na comparação, porque só começam a cair em 2029.")
+    return (
+        (f'<p class="lg7" id="tabela-1"><b>Tabela 1 – {esc(titulo)}</b></p>' if titulo else "")
+        + '<div class="rk-wrap"><table class="cmp ex6"><thead><tr><th scope="col">Item</th><th class="n" scope="col">Valor sem imposto</th><th class="n" scope="col">Alíquota</th><th class="n" scope="col">CBS + IBS</th></tr></thead><tbody>'
+        f'<tr class="g"><th colspan="4" scope="rowgroup">Vendas (débito)</th></tr>{lin(ex["itens"])}{sub("Total do débito", rec, deb)}'
+        f'<tr class="g"><th colspan="4" scope="rowgroup">Compras (crédito)</th></tr>{lin(ex["compras"])}{sub("Total do crédito", com, cre)}'
+        f'</tbody><tfoot><tr><th scope="row" colspan="3">{res[0]}</th><td class="n"><b>{reais(res[1])}</b></td></tr></tfoot></table></div>'
+        + ('<p class="ft7">Fonte: elaboração própria, com valores hipotéticos e alíquotas de Brasil (2025).</p>' if titulo else "")
+    )
+
+
+def hoje_txt(ex):
+    hoje = conta(ex)[-1]
+    if hoje is None:
+        return ""
+    reg = "3,65% sobre a receita, no lucro presumido" if ex["hoje"] == "p" else "9,25% com crédito das compras, no lucro real"
+    if ex.get("fora"):
+        reg += f", sem contar {reais(ex['fora'][0])} de {ex['fora'][1]}, que hoje não pagam essas contribuições na venda"
+    return f" Hoje, a mesma empresa paga cerca de <b>{reais(hoje)}</b> de PIS e Cofins ({reg}). ICMS e ISS não entram na comparação, porque só começam a cair em 2029."
+
+
+def exemplo_html(n):
+    ex = S[n["slug"]]["ex"]
+    comp = hoje_txt(ex)
     rot = " ".join(t for t, _, _ in ex["compras"]).lower()
     notas = []
     if "aluguel" in rot or "coworking" in rot:
@@ -432,12 +452,63 @@ def exemplo_html(n):
     return (
         "<h2>A conta de um mês, com números</h2>"
         "<p>Empresa hipotética no regime regular, com as alíquotas de 2027 (CBS de 10,4% e IBS de 0,1%). Troque pelos seus valores.</p>"
-        '<div class="rk-wrap"><table class="cmp ex6"><thead><tr><th scope="col">Item</th><th class="n" scope="col">Valor sem imposto</th><th class="n" scope="col">Alíquota</th><th class="n" scope="col">CBS + IBS</th></tr></thead><tbody>'
-        f'<tr class="g"><th colspan="4" scope="rowgroup">Vendas (débito)</th></tr>{lin(ex["itens"])}'
-        f'<tr class="g"><th colspan="4" scope="rowgroup">Compras (crédito)</th></tr>{lin(ex["compras"])}'
-        f'</tbody><tfoot><tr><th scope="row" colspan="3">{res[0]}</th><td class="n"><b>{reais(res[1])}</b></td></tr></tfoot></table></div>'
-        f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>")
+        + tabela_conta(n)
+        + f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>")
         + nota
+    )
+
+
+def md7(p):
+    p = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", re.sub(r"\[([^\]]+)\]\((\S+?)\)", r'<a href="\2">\1</a>', esc(p)))
+    p = re.sub(r"&lt;(https://\S+?)&gt;", r'<a href="\1" target="_blank" rel="noopener">\1</a>', p)
+    return p.replace("R$ ", "R$\u00a0")
+
+
+def grafico_html(n):
+    """Saldo do mês conforme o custo de uma compra, calculado com a mesma conta da tabela."""
+    g, ex = TEXTO[n["slug"]]["grafico"], S[n["slug"]]["ex"]
+    base = conta(ex)[5]
+    _, c0, red = ex["compras"][g["compra"]]
+    val = lambda c: base + (c0 - c) * ALIQ * (1 - red)  # noqa: E731
+    W, H, L, T, B = 440, 300, 50, 14, 250
+    ys = [val(g["de"]), val(g["ate"])] + ([g["ref"][1]] if g.get("ref") else [])
+    lo, hi = min(ys) // 1000 * 1000, -(-max(ys) // 1000) * 1000
+    X = lambda c: round(L + 12 + (c - g["de"]) / (g["ate"] - g["de"]) * (W - L - 34), 1)  # noqa: E731
+    Y = lambda v: round(B - (v - lo) / (hi - lo) * (B - T), 1)  # noqa: E731
+    s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in range(int(lo), int(hi) + 1, 1000))
+    s += "".join(f'<text x="{X(c)}" y="{B + 20}" text-anchor="middle">{br(c)}</text>' for c in range(g["de"], g["ate"] + 1, g["passo"]))
+    if g.get("ref"):
+        s += f'<path class="r" d="M{L} {Y(g["ref"][1])}H{W - 8}"/><text x="{W - 10}" y="{Y(g["ref"][1]) - 7}" text-anchor="end">{esc(g["ref"][0])}: {br(g["ref"][1])}</text>'
+    s += f'<path class="l" d="M{X(g["de"])} {Y(val(g["de"]))}L{X(g["ate"])} {Y(val(g["ate"]))}"/>'
+    for c in g["pontos"]:
+        d = (-8, 18, "end") if g.get("ref") and abs(val(c) - g["ref"][1]) < (hi - lo) * .05 else (8, -8, "start")
+        s += f'<circle cx="{X(c)}" cy="{Y(val(c))}" r="5"><title>Custo de R$ {br(c)}: imposto de R$ {br(val(c))}</title></circle><text class="v" x="{X(c) + d[0]}" y="{Y(val(c)) + d[1]}" text-anchor="{d[2]}">{br(val(c))}</text>'
+    alt = "; ".join(f"custo de R$ {br(c)}, imposto de R$ {br(val(c))}" for c in g["pontos"])
+    return (f'<figure class="gf7" id="grafico-1"><figcaption><b>Gráfico 1 – {esc(g["titulo"])}</b><span>CBS e IBS a recolher no mês (R$)</span></figcaption>'
+            f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(g["titulo"])}: {alt}">{s}<text x="{(L + W) / 2}" y="{H - 6}" text-anchor="middle">{esc(g["x"])}</text></svg>'
+            '<p class="ft7">Fonte: elaboração própria, com os dados da Tabela 1.</p></figure>')
+
+
+CSS7 = """<style id="tx7">.lg7{margin:22px 0 0;text-align:left!important}.lg7+.rk-wrap{margin:8px 0 6px;content-visibility:visible}
+.ft7{font-size:14px;color:var(--t2);margin:4px 0 24px;text-align:left!important}
+.gf7{margin:22px 0}.gf7 figcaption b{display:block;text-align:left}.gf7 figcaption span{display:block;font-size:14.5px;color:var(--t2);margin-top:3px}
+.gf7 svg{display:block;width:100%;max-width:620px;height:auto;margin:10px 0 4px}.gf7 text{font:13px "Source Sans 3",system-ui,sans-serif;fill:var(--t2)}.gf7 .v{font-weight:700;fill:var(--tf)}
+.gf7 path{fill:none}.gf7 .g{stroke:var(--lin);stroke-width:1}.gf7 .r{stroke:var(--to);stroke-width:2;stroke-dasharray:6 4}.gf7 .l{stroke:var(--tf);stroke-width:2.5}.gf7 circle{fill:var(--tf);stroke:var(--sup);stroke-width:2}
+.rf7{padding-left:20px;font-size:15px}.rf7 li{margin:8px 0;text-align:left;overflow-wrap:anywhere}</style>"""
+
+
+def texto_html(n):
+    """Partes do texto revisado, na ordem de texto_setor.py; o próximo passo vem depois da conclusão."""
+    x = TEXTO[n["slug"]]
+    saldo = reais(abs(conta(S[n["slug"]]["ex"])[5])).replace("R$", "").strip("\u00a0 ")
+    if saldo not in x["resumo"]:
+        sys.exit(f"texto_setor.py {n['slug']}: o resumo não traz o saldo da conta ({saldo})")
+    peca = {"{tabela}": lambda: tabela_conta(n, x["tabela"]), "{grafico}": lambda: grafico_html(n)}
+    return (
+        "".join(f"<h2>{esc(h)}</h2>" + "".join(peca[p]() if p in peca else f"<p>{md7(p)}</p>" for p in ps) for h, ps in x["partes"])
+        + passo_html(n)
+        + '<h2>Fontes consultadas</h2><ul class="rf7">' + "".join(f"<li>{md7(r)}</li>" for r in x["refs"]) + "</ul>"
+        + "<h2>O que você paga hoje e o que muda até 2033</h2><p class=\"lg7\"><b>Tabela 2 – Tributos sobre a venda, antes e durante a transição</b></p>"
     )
 
 
@@ -653,7 +724,7 @@ def page_nicho(n):
     if prox:
         d = r5.parse(prox["inicio"])
         aula = f' <a class="alt" href="{SITE}/aulas/#{prox["id"]}">Ou venha à aula gratuita de {d:%d/%m} →</a>'
-    ex = S[n["slug"]]
+    ex, tx = S[n["slug"]], TEXTO.get(n["slug"])
     simples = (
         f"<p><b>Está no Simples?</b> {pct(n['p_simples'])} das empresas do setor estão. A escolha entre manter tudo no DAS ou recolher CBS e IBS por fora no segundo semestre é feita de 1º a 31 de março de 2027. "
         f'<a href="{SITE}/artigos/reforma-tributaria-simples-nacional-o-que-muda/">Veja quando cada opção compensa</a>.</p>'
@@ -664,15 +735,14 @@ def page_nicho(n):
         f'<article><p><span class="reg">{esc(reg["rotulo"])}</span></p>'
         f"<h1>Reforma Tributária para {esc(H1.get(n["slug"]) or (low(nm) if nm[0].isupper() and not nm.isupper() else nm)).replace("e-commerce", '<span style="white-space:nowrap">e-commerce</span>')}: o que muda em 2027</h1>"
         f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {REV_BR}</p>'
-        f'<p class="lead">{esc(n["muda"])}</p>'
+        f'<p class="lead">{md7(tx["resumo"]) if tx else esc(n["muda"])}</p>'
         + kpis(n)
-        + "<h2>As regras que decidem o seu imposto</h2>"
-        + "".join(f"<h3>{esc(a)}</h3><p>{esc(b)}</p>" for a, b in ex["regras"])
+        + (texto_html(n) if tx else "<h2>As regras que decidem o seu imposto</h2>"
+        + "".join(f"<h3>{esc(a)}</h3><p>{esc(b)}</p>" for a, b in ex["regras"]))
         + f'<table class="cmp"><thead><tr><th scope="col">Hoje</th><th scope="col">Na transição, de 2027 a 2033</th></tr></thead>'
         f"<tbody><tr><td>{esc(trib_hoje(n))}</td><td>{esc(depois(n))}</td></tr></tbody></table>"
         f'<p class="note"><b>Base legal:</b> {esc(reg["artigos"])}, com as mudanças da LC 227/2026 e da LC 242/2026.</p>'
-        + exemplo_html(n)
-        + passo_html(n)
+        + (f"<p>{hoje_txt(ex['ex']).strip()}</p>" if tx else exemplo_html(n) + passo_html(n))
         + simples
         + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
@@ -691,7 +761,7 @@ def page_nicho(n):
         + f'<p><a href="{HUB_URL}">← Ver os 100 negócios mais afetados</a> · <a href="{SITE}/servicos/">Serviços</a> · <a href="{SITE}/monte-seu-pacote/">Monte seu pacote</a></p>'
         "</article></main>"
     )
-    return head6(title, desc, url, ld) + body + autores_html() + r5.FOOTER
+    return head6(title, desc, url, ld).replace("</head>", CSS7 + "</head>" if tx else "</head>", 1) + body + autores_html() + r5.FOOTER
 
 
 CAT = {

@@ -24,18 +24,10 @@ jobs:
       - run: pip install --quiet openpyxl
       - name: Coletar os números
         run: python3 _ferramentas/coleta_indices.py .
-      - name: Atualizar as páginas de índices e de oportunidades
-        run: python3 _ferramentas/indices.py . --dados
-      - name: Publicar
+      - name: Atualizar as páginas e publicar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add dados indices-economicos/index.html oportunidades/index.html licitacoes-abertas/index.html
-          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "Atualiza índices econômicos e leilões"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          bash _ferramentas/publica_dados.sh "Atualiza índices econômicos e leilões"
           # commit feito pelo GITHUB_TOKEN não dispara o GitHub Pages sozinho: pede a publicação
           gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"

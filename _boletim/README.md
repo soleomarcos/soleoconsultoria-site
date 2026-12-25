@@ -60,6 +60,16 @@ Pasta não publicada (o Jekyll do GitHub Pages ignora pastas com `_`).
 
 Horários: site até as 8h; e-mail a partir das 10h (`JANELA_INICIO` no Apps Script, igual a `HORA` no boletim.py).
 
+## Padrão acadêmico (todas as edições, desde 26/12/2026)
+
+Todo texto passa pela skill `revisao-academica-soleo` em esforço alto. No JSON:
+
+- `noticias[].resumo`: primeira frase da notícia, com o fato, quem decidiu e quando (vai também para o e-mail, a página inicial e a lateral, então tem de 25 a 50 palavras). `noticias[].texto`: HTML com o restante, em dois ou três parágrafos: o que valia antes e a quem interessa, termos explicados, ato citado em autor-data, número com origem ou exemplo em reais, e o que ainda pode mudar. `impacto`: a conclusão, o que a empresa faz. Os três somam de 180 a 300 palavras.
+- `artigo.secoes`: a matéria principal, com as oito partes (o resumo é o `lead`; as referências são as da edição), de 900 a 1.200 palavras; até 2.000 no resumo de sábado. Inclui exemplo internacional, estudo citado e teste de premissa. Os nomes acadêmicos das partes (introdução, conceitos, fundamento, conclusão) são só da ficha interna: os subtítulos publicados são comerciais e falam do efeito na empresa do leitor.
+- `artigo.tabelas`: `[{"titulo", "cabecalho": [], "linhas": [[]], "fonte"}]`, no texto como `[[tabela 1]]`. `artigo.graficos`: `[{"titulo", "unidade", "fonte", "barras": [["nome", 12.5, "R$ 12,50", true]]}]`, como `[[grafico 1]]` (o `true` destaca a barra).
+- `referencias`: `[{"texto": "BRASIL. Lei nº …, em ABNT NBR 6023, sem marcação", "url", "acesso": "27 dez. 2026"}]`, só com o que foi citado. Substitui `fontes`.
+- A ficha da edição, com os 30 itens, fica em `/mnt/project-files/revisao_academica/fichas/boletim-AAAA-MM-DD.md`, fora do repositório.
+
 ## Sábado: resumo da semana
 
 De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com `"tipo": "semana"` e o mesmo esquema. O `--qa` barra o que fugir disso.

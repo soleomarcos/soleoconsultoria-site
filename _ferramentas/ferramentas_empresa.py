@@ -71,8 +71,8 @@ def escolha(rot, nome, ops, nota=""):
 
 
 def pg_custo():
-    title = "Calculadora: quanto custa um funcionário em 2027"
-    desc = "Calcule o custo mensal de um funcionário CLT no Simples, no Lucro Presumido e no Lucro Real: salário, INSS, FGTS, 13º, férias, benefícios e reserva para rescisão."
+    title = "Quanto custa um funcionário em 2027: calculadora CLT"
+    desc = "Calcule o custo mensal de um funcionário CLT no Simples, no Lucro Presumido e no Lucro Real: salário, INSS, FGTS, 13º, férias, benefícios e rescisão."
     msg = "Olá! Usei a calculadora de custo de um funcionário e quero falar sobre a contratação na minha empresa."
     s, iv, p = (custo(2500, r) for r in ("s", "iv", "p"))
     pct = lambda v: f"{(v / 2500 - 1) * 100:.1f}".replace(".", ",") + "%"

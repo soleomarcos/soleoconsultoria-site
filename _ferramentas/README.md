@@ -64,3 +64,7 @@ Capas publicadas: `/img/capas/<slug>.webp`, `<slug>-640.webp`, `<slug>.jpg`.
 ## Título das páginas de setor no Google
 
 O `<title>` e a descrição usam o nome do setor como as pessoas digitam no Google, em `_dados/busca_setor.py` ("reforma tributária para ..."). Setor novo precisa de uma linha ali, com título final de até 62 caracteres.
+
+## Menus com fotos
+
+Grupos, itens e fotos em `_dados/menu.py`. O `portal.py` põe a faixa de menus no topo (a partir de 1.000 px), o menu lateral e a barra do celular em todas as páginas em português. Foto nova: acrescentar o número do Pexels em `FOTOS` e rodar `python3 _ferramentas/fotos_menu.py .` (fora da cadeia). Cliques vão ao Google Analytics no evento `menu_clique` (`menu_grupo`, `menu_item`, `menu_origem`).

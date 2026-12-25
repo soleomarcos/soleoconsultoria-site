@@ -18,7 +18,7 @@ T = {
     "pt": dict(
         nl="Boletim e notícias",
         t="Boletim diário",
-        p="As notícias que mudam o dia da empresa, de segunda a sábado.",
+        p="Economia, tributos e tribunais no seu e-mail, às 10h.",
         e="Seu melhor e-mail",
         c="Quero receber o boletim e li a",
         pp="Política de Privacidade",

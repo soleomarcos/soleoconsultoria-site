@@ -1,4 +1,4 @@
-/* Painel do dia: setor lembrado, prazos com contagem, pergunta do dia e página inicial do navegador. HTML em _ferramentas/painel.py. */
+/* Painel do dia: setor lembrado, prazos com contagem, conteúdo que muda a cada dia e página inicial do navegador. HTML em _ferramentas/painel.py. */
 (function () {
   "use strict";
   var d = document, $ = function (s, e) { return (e || d).querySelector(s); }, $$ = function (s, e) { return [].slice.call((e || d).querySelectorAll(s)); };
@@ -6,9 +6,11 @@
   function le(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function grava(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
-  /* cumprimento pela hora do aparelho */
+  /* cumprimento pela hora e data do aparelho */
   var h = new Date(), hr = h.getHours(), ola = $("#ola16");
-  if (ola) ola.textContent = (hr >= 5 && hr < 12 ? "Bom dia" : hr >= 12 && hr < 18 ? "Boa tarde" : "Boa noite") + ". Veja o que importa para a sua empresa hoje";
+  if (ola) ola.textContent = (hr >= 5 && hr < 12 ? "Bom dia" : hr >= 12 && hr < 18 ? "Boa tarde" : "Boa noite") + ". Hoje é " + h.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" }) + ".";
+  var dia = Math.floor(Date.UTC(h.getFullYear(), h.getMonth(), h.getDate()) / 864e5);
+  function json(s) { var e = $(s); return e ? JSON.parse(e.textContent) : null; }
 
   /* setor */
   var bs = $$(".st16 button");
@@ -42,11 +44,26 @@
     if (!l.hidden) { n++; $("em", l).textContent = q === 0 ? "É hoje" : q === 1 ? "É amanhã" : "Faltam " + q + " dias"; }
   });
 
+  /* dúvidas e leituras do dia */
+  var R = json("#r16"), L = json("#l16");
+
+  if (R) $$(".rs16 a").forEach(function (a, i) { var x = R[i][(dia + i) % R[i].length]; a.href = x[1]; $("b", a).textContent = x[0]; });
+  if (L) {
+    var cr = [];
+    $$(".hs16 a").forEach(function (a, i) {
+      var x = L[(dia * 3 + i) % L.length], g = $("img", a);
+      a.href = x[2]; $("span", a).textContent = x[1];
+      if (g.getAttribute("src") !== x[0]) g.src = x[0];
+      if (x[3]) cr.push(x[3]);
+    });
+    $(".cr16 span").textContent = cr.join(" ");
+  }
+
   /* pergunta do dia */
-  var qs = $("#q16");
-  if (qs) {
-    var Q = JSON.parse(qs.textContent), cx = $(".qz16"), op = $(".op16"), rp = $(".rp16"), im = $("img", cx);
-    var k = Math.floor(Date.UTC(h.getFullYear(), h.getMonth(), h.getDate()) / 864e5) % Q.length;
+  var Q = json("#q16");
+  if (Q) {
+    var cx = $(".qz16"), op = $(".op16"), rp = $(".rp16"), im = $("img", cx);
+    var k = dia % Q.length;
     var responde = function (o) {
       var p = Q[k];
       $$("button", op).forEach(function (b, i) { b.disabled = true; if (i === p.c) b.className = "ok"; else if (i === o) b.className = "no"; });
@@ -68,27 +85,41 @@
     mostra();
   }
 
+  /* visita que veio da página inicial do navegador ou do ícone na tela: o endereço das instruções traz ?inicio=1. Conta uma por dia */
+  var INI = "www.soleoconsultoria.com.br/?inicio=1", icone = navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+  if ((icone || /[?&]inicio=1(&|$)/.test(location.search)) && le("inicio") !== String(dia)) {
+    ev("visita_pagina_inicial", { origem: icone ? "icone" : "navegador", primeira: le("inicio") ? "nao" : "sim" });
+    grava("inicio", String(dia));
+  }
+
   /* como usar o site como página inicial */
   var bt = $("#ini16");
   if (bt && window.HTMLDialogElement) {
     var P = {
-      Computador: ["No Chrome, abra o menu de três pontos e entre em Configurações.", "Clique em Inicialização.", "Escolha abrir uma página específica.", "Adicione www.soleoconsultoria.com.br."],
-      Android: ["No Chrome, abra o menu de três pontos e entre em Configurações.", "Toque em Página inicial e ative a opção.", "Escolha o endereço personalizado.", "Digite www.soleoconsultoria.com.br."],
-      iPhone: ["Abra o site no Safari e toque em Compartilhar.", "Escolha Adicionar à Tela de Início.", "Toque em Adicionar. O brasão fica na tela, como um aplicativo."]
+      Computador: ["No Chrome, abra o menu de três pontos e entre em Configurações.", "Clique em Inicialização.", "Escolha abrir uma página específica.", "Cole o endereço abaixo."],
+      Android: ["No Chrome, abra o menu de três pontos e entre em Configurações.", "Toque em Página inicial e ative a opção.", "Escolha o endereço personalizado.", "Cole o endereço abaixo."],
+      iPhone: ["Abra o site no Safari e toque em Compartilhar.", "Escolha Adicionar à Tela de Início.", "Toque em Adicionar. O brasão passa a ficar na tela, como um aplicativo."]
     }, dl;
     var passo = function (a) {
       $$(".ab16 button", dl).forEach(function (b) { b.setAttribute("aria-pressed", b.textContent === a); });
+      $(".en16", dl).hidden = a === "iPhone";
       $("ol", dl).innerHTML = P[a].map(function (x) { return "<li>" + x + "</li>"; }).join("");
     };
+    var copia = function (b) {
+      var ok = function () { b.textContent = "Copiado"; ev("pagina_inicial_copiou", { aparelho: apar }); };
+      var sel = function () { var r = d.createRange(); r.selectNodeContents($("code", dl)); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+      if (navigator.clipboard) navigator.clipboard.writeText("https://" + INI).then(ok, sel); else sel();
+    }, apar = /iPhone|iPad/.test(navigator.userAgent) ? "iPhone" : /Android/.test(navigator.userAgent) ? "Android" : "Computador";
     bt.addEventListener("click", function () {
       if (!dl) {
         dl = d.createElement("dialog"); dl.className = "in16"; dl.setAttribute("aria-labelledby", "in16-t");
-        dl.innerHTML = '<h2 id="in16-t">Abrir o navegador já nesta página</h2><p>Leva menos de um minuto. O caminho muda conforme o aparelho.</p><div class="ab16">' + Object.keys(P).map(function (x) { return '<button type="button">' + x + "</button>"; }).join("") + '</div><ol></ol><button type="button" class="fx16">Entendi</button>';
+        dl.innerHTML = '<h2 id="in16-t">Abra o navegador já nesta página</h2><p>Leva menos de um minuto. O caminho depende do aparelho.</p><div class="ab16">' + Object.keys(P).map(function (x) { return '<button type="button">' + x + "</button>"; }).join("") + '</div><ol></ol><p class="en16"><code>' + INI + '</code><button type="button" class="cp16">Copiar</button></p><button type="button" class="fx16">Fechar</button>';
         d.body.appendChild(dl);
-        dl.addEventListener("click", function (e) { if (e.target === dl || e.target.className === "fx16") dl.close(); else if (P[e.target.textContent]) passo(e.target.textContent); });
-        passo(/iPhone|iPad/.test(navigator.userAgent) ? "iPhone" : /Android/.test(navigator.userAgent) ? "Android" : "Computador");
+        dl.addEventListener("click", function (e) { if (e.target === dl || e.target.className === "fx16") dl.close(); else if (e.target.className === "cp16") copia(e.target); else if (P[e.target.textContent]) passo(e.target.textContent); });
+        passo(apar);
+        if (apar === "iPhone") history.replaceState(null, "", "/?inicio=1"); /* o Safari guarda no ícone o endereço aberto */
       }
-      dl.showModal(); ev("pagina_inicial", { passo: "abriu" });
+      dl.showModal(); ev("pagina_inicial", { passo: "abriu", aparelho: apar });
     });
   } else if (bt) bt.hidden = true;
 })();

@@ -252,6 +252,18 @@ S["transacao-pgfn-divida-ativa-desconto"] = ("credito", "", f"""
 S["tributacao-de-dividendos-acima-de-50-mil"] = ("consult", "", f"""
 <g filter="url(#sh)">{_pilha(330, 500, 10, GOLD)}{_pilha(560, 500, 6, GOLD)}</g>{arrow(690, 380, 800, 380)}
 {coin(940, 330, 125, "10%", fill="url(#cream)", fs=84)}""")
+S["contrato-de-prestacao-de-servicos-modelo-e-clausulas"] = ("contratos", "", f"""
+{doc(250, 130, 330, 400, 9)}<g fill="none" stroke="{INK}" stroke-width="7"><rect x="272" y="216" width="286" height="44" rx="8"/><rect x="272" y="330" width="286" height="44" rx="8"/></g>
+<g transform="rotate(38 720 330)" filter="url(#sh)"><rect x="696" y="150" width="48" height="290" rx="10" fill="url(#gold)"/><path d="M696 440 h48 l-24 62 z" fill="url(#cream)"/><path d="M712 482 h16 l-8 20 z" fill="{INK}"/></g>{coin(980, 330, 104, "50%", fs=70)}""")
+S["termo-de-exclusao-do-simples-nacional"] = ("consult", "", f"""
+<g filter="url(#sh)"><path d="M210 210 h360 v250 h-360 z" fill="url(#cream)"/><path d="M210 210 l180 140 l180 -140" fill="none" stroke="{INK}" stroke-width="9"/></g><circle cx="570" cy="210" r="46" fill="url(#gold)"/>{_txt(570, 228, "!", 56)}
+{arrow(630, 335, 740, 335)}{_cal(790, 185, "JAN 2027", "1º")}""")
+S["divida-de-fgts-como-negociar"] = ("credito", "", f"""
+{doc(210, 140, 310, 380, 7)}<g transform="rotate(-12 365 390)"><rect x="255" y="342" width="220" height="84" rx="10" fill="none" stroke="{INK}" stroke-width="9"/>{_txt(365, 402, "FGTS", 54)}</g>
+{coin(640, 330, 84, "12x", fs=58)}{_cal(790, 185, "JAN 2027", "29")}""")
+S["acordo-de-socios-o-que-incluir"] = ("contratos", "", f"""
+<g transform="translate(330 330)" filter="url(#sh)"><path d="M0 0 L0 -160 A160 160 0 0 1 152 49 Z" fill="url(#gold)"/><path d="M-12 8 L140 57 A160 160 0 1 1 -12 -152 Z" fill="url(#cream)"/></g>
+{arrow(530, 330, 640, 330)}{doc(690, 140, 300, 380, 6)}<path d="M730 465 q26 -46 50 0 t50 0" fill="none" stroke="{INK}" stroke-width="7"/><path d="M860 465 q26 -46 50 0 t40 0" fill="none" stroke="{INK}" stroke-width="7"/>""")
 
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):

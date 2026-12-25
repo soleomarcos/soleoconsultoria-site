@@ -68,3 +68,7 @@ O `<title>` e a descrição usam o nome do setor como as pessoas digitam no Goog
 ## Menus com fotos
 
 Grupos, itens e fotos em `_dados/menu.py`. O `portal.py` põe a faixa de menus no topo (a partir de 1.000 px), o menu lateral e a barra do celular em todas as páginas em português. Foto nova: acrescentar o número do Pexels em `FOTOS` e rodar `python3 _ferramentas/fotos_menu.py .` (fora da cadeia). Cliques vão ao Google Analytics no evento `menu_clique` (`menu_grupo`, `menu_item`, `menu_origem`).
+
+## Página inicial em português: painel do dia
+
+`painel.py` (depois de `noticias` e antes de `portal`) preenche os marcadores `pn16` do `index.html`: empresa, setor, notícias e prazos, problemas, pergunta do dia, ferramentas e leitura. Setores, perguntas, fotos das notícias e artigos ficam em `_dados/painel_dados.py`; as respostas saem de `_dados/problemas.py`. Aparência em `assets/painel.css`, comportamento em `assets/painel.js`. A seção `#economia` muda com a edição do boletim. As páginas iniciais em inglês, espanhol e PT-PT seguem com a estrutura própria. Eventos no Google Analytics: `setor_escolha`, `contato_setor`, `pergunta_dia` e `pagina_inicial`.

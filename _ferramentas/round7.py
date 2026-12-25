@@ -315,6 +315,11 @@ def patch_home():
     )
     h = h.replace("</head>", css + "</head>", 1)
     # logo depois do texto que diz o que é a Soléo Consultoria Empresarial
+    if "<!--pn16:areas-->" in h:  # painel do dia: as áreas vêm depois dos problemas
+        h = h.replace("<!--pn16:areas-->", "<!--pn16:areas-->" + bloco_icones().rstrip() + "\n      ", 1)
+        p.write_text(h, encoding="utf-8")
+        print("home: bloco áreas")
+        return
     i = h.index("<section", h.index('id="escritorio"'))
     b = r5.PROXIMAS and h.find('<div class="r5bar"', h.index('id="escritorio"'), i)
     i = b if b and b > 0 else i

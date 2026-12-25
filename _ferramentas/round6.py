@@ -915,6 +915,9 @@ def patch_home_section():
     p = ROOT / "index.html"
     h = p.read_text(encoding="utf-8")
     h = re.sub(r'<section class="r6home" data-r6>.*?</section>\s*', "", h, flags=re.S)
+    if "<!--pn16:topo-->" in h:  # painel do dia: os setores são a primeira seção
+        p.write_text(re.sub(r'<style id="r6-home">.*?</style>', "", h, flags=re.S), encoding="utf-8")
+        return
     li = "".join(
         f'<li><a href="/{HUB}/{n["slug"]}/"><b>{n["pos"]}º</b> {esc(n["nome"])}</a></li>'
         for n in RANK[:6]

@@ -80,7 +80,7 @@ def capa(A):
 # ---------- menu ----------
 def menu(A):
     sec = {a["sec"] for a in A}
-    eco = re.search(r"<!--(?:indices|noticias)-->\s*<(?!!--/)", ler("index.html"))
+    eco = re.search(r'id="economia"', ler("index.html"))
     ids = {i for i, _, _ in SECOES}
 
     def ok(u):
@@ -139,6 +139,8 @@ mg.addEventListener('pointerover',e=>{if(e.target.closest('.pn14'))clearTimeout(
 mg.addEventListener('focusout',e=>{if(e.relatedTarget&&!mg.contains(e.relatedTarget))abre(-1)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&ab>=0){const a=as[ab];abre(-1);a.focus()}});
 document.addEventListener('click',e=>{if(ab>=0&&!mg.contains(e.target))abre(-1)})}
+/* barra do celular: "Meu setor" abre o setor escolhido na página inicial */
+const ms=document.querySelector('.bx14 [data-setor]');if(ms){let s;try{s=localStorage.getItem('setor')}catch(e){}if(location.pathname==='/')ms.href='#setor';else if(s&&/^[\w-]+$/.test(s)&&!location.pathname.includes(s))ms.href+=s+'/'}
 /* menu lateral */
 const bs=[...document.querySelectorAll('.pm14,.bx14 [data-abre]')];if(!bs.length||!window.HTMLDialogElement)return;let d;
 const fecha=()=>d.close();

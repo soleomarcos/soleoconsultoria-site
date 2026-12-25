@@ -445,7 +445,8 @@ def homes_e_artigos():
     for lang, rel in (("pt", "index.html"), ("en", "en/index.html"), ("es", "es/index.html"), ("pt-pt", "pt-pt/index.html")):
         f = ROOT / rel
         t = limpa(f.read_text(encoding="utf-8"))
-        assert "<!--indices--><!--/indices-->" in t, rel
+        # a página inicial em português mostra os índices pelo painel.py
+        assert "<!--indices--><!--/indices-->" in t or "<!--pn16:topo-->" in t, rel
         t = t.replace("<!--indices--><!--/indices-->", f"<!--indices-->{barra.boletim(lang, 'inicio')}{bloco_home(lang)}<!--/indices-->", 1)
         t = t.replace("</header>", "</header>" + faixa(lang), 1)
         f.write_text(arquivos(t), encoding="utf-8")

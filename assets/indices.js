@@ -25,6 +25,7 @@
       }
       if (q) q.textContent = dia(x.data, l, q.textContent);
     });
+    d.dispatchEvent(new CustomEvent("indices", { detail: J.indices }));
     $$("[data-g]").forEach(function (g) { var x = J.indices[g.getAttribute("data-g")]; if (x && x.serie.length > 2) grafico(g, x.serie); });
   }
 

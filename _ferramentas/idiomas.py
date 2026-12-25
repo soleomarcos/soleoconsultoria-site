@@ -56,7 +56,7 @@ def itens_temas(t):
 def home(f, t, base):
     a = ANOS[f]
     m = re.search(r"const YEARS=\[\n(.*?)\n\s*\];", t, re.S)
-    linhas = m[1].split("\n")
+    linhas = m[1].split("\n") if m else []  # a página em português não tem mais o calendário da reforma
     for i, l in enumerate(linhas):
         if l.strip().startswith(("['2026'", "['2027'")):
             cab, corpo = re.match(r"(\s*\['\d+','[^']*',\[)(.*)(\]\],?)$", l).group(1, 2)
@@ -67,7 +67,8 @@ def home(f, t, base):
             else:
                 its = [a["cbs"], a["is"], its[2], a["marco"]]
             linhas[i] = cab + ",".join(f"'{x}'" for x in its) + fim
-    t = t[:m.start(1)] + "\n".join(linhas) + t[m.end(1):]
+    if m:
+        t = t[:m.start(1)] + "\n".join(linhas) + t[m.end(1):]
     t = re.sub(r"(<p class=\"fonte-cal\">.*?)12/11/2026", r"\g<1>23/12/2026", t, flags=re.S)
     # contato repetido: a segunda linha de WhatsApp tinha o mesmo número
     t = re.sub(r'\s*<div class="row">\s*<small>WhatsApp \((?:alternativo|alternate)\)</small\s*>.*?</div>', "", t, flags=re.S)

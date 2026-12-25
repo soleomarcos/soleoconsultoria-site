@@ -19,9 +19,24 @@
   /* ---- WhatsApp: balão aparece uma vez e, fechado, some por 7 dias ---- */
   var bal = $(".bal11");
   if (bal) {
-    if (Date.now() - (+get("s11_bal") || 0) > 7 * DIA) setTimeout(function () { bal.classList.add("v"); }, 3500);
+    /* só depois da primeira tela: antes disso o balão cobria os botões de contato do topo no celular */
+    if (Date.now() - (+get("s11_bal") || 0) > 7 * DIA) setTimeout(function () {
+      var mostra = function () { if (w.scrollY > innerHeight * .6) { bal.classList.add("v"); removeEventListener("scroll", mostra); } };
+      addEventListener("scroll", mostra, { passive: true }); mostra();
+    }, 3500);
     $("button", bal).addEventListener("click", function () { bal.classList.remove("v"); set("s11_bal", Date.now()); });
   }
+
+  /* ---- contato: a mensagem pronta diz de que página a pessoa veio; clique na agenda é medido ---- */
+  var pag = bal && (/\(página "(.+?)"\)/.exec(decodeURIComponent($("a", bal).href)) || [])[1], GER = "Gostaria de agendar um atendimento para a minha empresa.";
+  if (lg === "pt" && pag) $$('a[href*="wa.me/"]').forEach(function (a) {
+    if (decodeURIComponent(a.href).slice(-GER.length) === GER) a.href += encodeURIComponent(' (página "' + pag + '")');
+  });
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href]"); if (!a) return;
+    if (a.href.indexOf("wa.me/55") > -1) set("s11_ct", "ok");
+    if (a.href.indexOf("calendar.app.google") > -1) ev("agenda_click", { page_path: P });
+  });
 
   /* ---- anúncio bloqueado pelo navegador: não deixa espaço vazio ---- */
   w.addEventListener("load", function () { setTimeout(function () { var q = w.adsbygoogle; if ($(".ad") && !(q && q.loaded)) d.documentElement.classList.add("semad11"); }, 2500); });
@@ -152,13 +167,38 @@
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && cx && cx.classList.contains("v")) fecha(); });
   $$("[data-nl11]").forEach(function (b) { b.addEventListener("click", function () { abre(true); }); });
 
-  var st = get("s11_nl");
+  /* ---- convite de contato: setores, serviços, áreas e problemas ----
+     Quem lê essas páginas procura solução para a própria empresa: o convite automático é para conversar, e o boletim fica como segunda opção.
+     Mesmo gatilho do boletim. Fechou: 30 dias sem repetir. Já chamou no WhatsApp: nunca mais. */
+  var ct = null, ctOn = lg === "pt" && pag && /^\/(reforma-tributaria-por-setor|servicos|areas-de-atuacao|problemas-da-empresa)\//.test(P);
+  function abreCt() {
+    var setor = /^\/reforma-tributaria-por-setor\/.+/.test(P);
+    ct = d.createElement("div"); ct.className = "nl11 ct16"; ct.setAttribute("role", "dialog"); ct.setAttribute("aria-labelledby", "ct16-t");
+    ct.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="ct16-t">' + (setor ? "Quer fazer esta conta com os números da sua empresa?" : "Quer analisar este assunto no caso da sua empresa?") + '</h2><p>Conte o caso em poucas linhas. A triagem e a primeira reunião não têm custo.</p>' +
+      '<a class="ev11" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><a class="ev11 ol16">Responder ao formulário</a><button type="button" class="nao11">Prefiro só receber o boletim</button>';
+    var a = $$("a", ct); a[0].href = $("a", bal).href; a[1].href = "/pre-atendimento/?pauta=" + encodeURIComponent(pag);
+    var sai = function () { ct.classList.remove("v"); if (get("s11_ct") !== "ok") set("s11_ct", Date.now()); };
+    a.forEach(function (x, i) { x.addEventListener("click", function () { ev("contato_convite", { acao: i ? "formulario" : "whatsapp", page_path: P }); set("s11_ct", "ok"); sai(); }); });
+    $(".x11", ct).addEventListener("click", sai);
+    $(".nao11", ct).addEventListener("click", function () { sai(); abre(true); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && ct.classList.contains("v")) sai(); });
+    d.body.appendChild(ct); requestAnimationFrame(function () { ct.classList.add("v"); });
+    ev("contato_convite", { acao: "exibido", page_path: P });
+  }
+
+  var st = get(ctOn ? "s11_ct" : "s11_nl");
   if (st === "ok" || Date.now() - (+st || 0) < 30 * DIA || !$("main") || /^\/(boletim\/|politica-de-privacidade\/|mapa-do-site\/|404)$/.test(P) || $("form.nl-form")) return;
   var n = 0; try { n = (+sessionStorage.getItem("s11_n") || 0) + 1; sessionStorage.setItem("s11_n", n); } catch (e) {}
   var seg = 0, rel = setInterval(function () {
     if (d.hidden) return;
     seg++;
     var h = d.documentElement; prof = Math.max(prof, (h.scrollTop + innerHeight * .5) / h.scrollHeight);
-    if (((seg >= 40 && prof > .45) || (n >= 3 && seg >= 20 && prof > .3)) && !digitando() && !$(".hd8.open") && !$(".tray.show") && !$("dialog[open]")) { clearInterval(rel); if (!cx || !cx.classList.contains("v")) abre(false); }
+    if (((seg >= 40 && prof > .45) || (n >= 3 && seg >= 20 && prof > .3)) && !digitando() && !$(".hd8.open") && !$(".tray.show") && !$("dialog[open]")) {
+      clearInterval(rel);
+      if (cx && cx.classList.contains("v")) return;
+      /* um convite automático por visita, seja qual for */
+      try { if (sessionStorage.getItem("s11_pop")) return; sessionStorage.setItem("s11_pop", "1"); } catch (e) {}
+      if (ctOn) abreCt(); else abre(false);
+    }
   }, 1000);
 })();

@@ -292,16 +292,34 @@
   "area": "contabilidade-consultiva-e-financas",
   "tema": "Quantos dias de caixa a empresa aguenta: o dado de 597 mil empresas",
   "base": "JPMorgan Chase Institute; Coface Brasil",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
+ },
+ {
+  "data": "2027-01-05",
+  "area": "consultoria-tributaria",
+  "tema": "Carro comprado de pessoa física gera crédito de CBS e IBS?",
+  "base": "LC 214, crédito presumido na compra de usado; complementa impostos-revenda-de-veiculos-usados",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "comercio-de-veiculos-usados"
  },
  {
   "data": "2027-01-06",
   "area": "consultoria-tributaria",
   "tema": "Nota Fiscal Paulista: o que aconteceu com a receita declarada",
   "base": "estudo de Joana Naritomi",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
+ },
+ {
+  "data": "2027-01-06",
+  "area": "consultoria-tributaria",
+  "tema": "Emolumento de cartório: quem paga CBS e IBS?",
+  "base": "LC 214; Lei 10.169; regras do CNJ sobre repasses",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "cartorios"
  },
  {
   "data": "2027-01-07",
@@ -316,15 +334,24 @@
   "area": "gestao-administrativa-e-processos",
   "tema": "Quantas empresas chegam a cinco anos no Brasil",
   "base": "Sebrae 2026",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
+ },
+ {
+  "data": "2027-01-08",
+  "area": "consultoria-tributaria",
+  "tema": "Locadora: crédito na compra da frota e imposto na venda do seminovo",
+  "base": "LC 214; dados do setor",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "locadoras-de-veiculos"
  },
  {
   "data": "2027-01-11",
   "area": "responsabilidade-civil",
   "tema": "Quanto uma estrela na avaliação vale em faturamento",
   "base": "Michael Luca, Harvard",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
  },
  {
@@ -336,11 +363,20 @@
   "tipo": "economia dos estados"
  },
  {
+  "data": "2027-01-11",
+  "area": "consultoria-tributaria",
+  "tema": "Autopeças: o que fazer com o estoque monofásico na virada",
+  "base": "LC 214, transição de PIS e Cofins; Lei 10.485",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "autopecas"
+ },
+ {
   "data": "2027-01-12",
   "area": "contratos-empresariais",
   "tema": "Split payment na Europa: o efeito no caixa das empresas",
   "base": "Comissão Europeia",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
  },
  {
@@ -350,6 +386,15 @@
   "base": "texto só sai com a aprovação de quem assina",
   "situacao": "pautado",
   "tipo": "coluna Marcos Soléo"
+ },
+ {
+  "data": "2027-01-12",
+  "area": "consultoria-tributaria",
+  "tema": "Usado na troca pelo novo: a conta da concessionária",
+  "base": "LC 214, crédito presumido; dados do setor",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "concessionarias-de-veiculos"
  },
  {
   "data": "2027-01-13",
@@ -388,15 +433,24 @@
   "area": "holding-e-sucessao",
   "tema": "As empresas mais antigas do mundo e como passaram de geração",
   "base": "dados do Japão",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
+ },
+ {
+  "data": "2027-01-15",
+  "area": "contratos-empresariais",
+  "tema": "Contrato com a distribuidora: multa, galonagem e saída do posto",
+  "base": "Código Civil; decisões do STJ; ANP. Não repetir reforma-tributaria-postos-de-combustiveis",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "postos-de-combustiveis"
  },
  {
   "data": "2027-01-18",
   "area": "direito-rural-e-agronegocio",
   "tema": "A produtividade agrícola mundial perdeu velocidade",
   "base": "USDA",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
  },
  {
@@ -406,6 +460,15 @@
   "base": "IBGE, Caged e governo do estado",
   "situacao": "pautado",
   "tipo": "economia dos estados"
+ },
+ {
+  "data": "2027-01-18",
+  "area": "contratos-empresariais",
+  "tema": "Venda de carro em consignação: contrato, nota e quem responde",
+  "base": "Código Civil; CDC; regras de nota fiscal",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "comercio-de-veiculos-usados"
  },
  {
   "data": "2027-01-19",
@@ -428,7 +491,7 @@
   "area": "marcas-e-propriedade-intelectual",
   "tema": "Muitas opções vendem menos? O que as pesquisas dizem hoje",
   "base": "Iyengar e Lepper; metanálise",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
  },
  {
@@ -438,6 +501,15 @@
   "base": "documentos públicos da empresa e imprensa",
   "situacao": "pautado",
   "tipo": "quem é o dono"
+ },
+ {
+  "data": "2027-01-20",
+  "area": "consultoria-tributaria",
+  "tema": "Cartório: a empresa cliente toma crédito dos emolumentos?",
+  "base": "LC 214; conferir a resposta curta que já está na página do setor",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "cartorios"
  },
  {
   "data": "2027-01-21",
@@ -460,7 +532,16 @@
   "area": "reestruturacao-e-credito",
   "tema": "Empresas brasileiras no Paraguai: o que os números mostram",
   "base": "Ministério da Indústria do Paraguai",
-  "situacao": "pautado",
+  "situacao": "reserva para fevereiro",
   "tipo": "artigo"
+ },
+ {
+  "data": "2027-01-22",
+  "area": "responsabilidade-civil",
+  "tema": "Acidente com carro alugado: quando a locadora responde",
+  "base": "Súmula 492 do STF; decisões do STJ",
+  "situacao": "pautado",
+  "tipo": "artigo de setor",
+  "setor": "locadoras-de-veiculos"
  }
 ]

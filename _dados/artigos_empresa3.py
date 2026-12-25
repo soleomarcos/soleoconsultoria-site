@@ -298,7 +298,7 @@ O Edital PGDAU 6/2026, prorrogado pelo Edital 10/2026, vale para débitos tribut
 
 Contribuições ao INSS, como a parte patronal, têm teto de 60 parcelas ao todo. O limite de 60 salários mínimos usa o valor em vigor na publicação do edital, o que dá R$ 97.260. Ele é medido por inscrição, e não pela soma da dívida. A regra de pequeno valor é só para pessoa física, MEI, micro e pequena empresa.
 
-O débito que ainda está na Receita Federal fica fora desse edital. Tributo estadual e municipal também. O FGTS e o MEI têm editais próprios, abertos até a mesma data.
+O débito que ainda está na Receita Federal fica fora desse edital. Tributo estadual e municipal também. O [FGTS](/artigos/divida-de-fgts-como-negociar/) e o MEI têm editais próprios, abertos até a mesma data.
 
 ## Uma dívida de R$ 40 mil, em cinco formas de pagar
 Uma pequena empresa tem uma inscrição de R$ 40 mil, de 2024. Ela se encaixa no pequeno valor, e o desconto é menor conforme o prazo aumenta.
@@ -450,6 +450,397 @@ AD
          ("https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/agosto/receita-federal-orienta-sobre-recolhimento-do-imposto-retido-na-fonte-sobre-lucros-e-dividendos", "Ministério da Fazenda, recolhimento da retenção sobre lucros"),
          ("https://www.grupofiscoplan.com.br/tributacao-de-dividendos-minuta-in-receita/", "Fiscoplan, análise da minuta de instrução normativa e da liminar do STF")],
  leia=["pro-labore-o-que-e-como-calcular", "holding-familiar-o-que-e-como-funciona", "saida-de-socio-como-calcular-haveres"]),
+dict(slug="contrato-de-prestacao-de-servicos-modelo-e-clausulas", data="2026-12-25", chip=("contratos", "Contratos"), crumb="Contrato de prestação de serviços",
+ title="Contrato de prestação de serviços: modelo e cláusulas",
+ h1="Contrato de prestação de serviços: o que escrever em cada cláusula e quanto custa encerrar antes do prazo",
+ desc="Modelo comentado de contrato de prestação de serviços entre empresas: escopo, preço, reajuste, rescisão, multa e assinatura, com a conta de sair antes do fim.",
+ alt="Contrato de serviço com duas cláusulas marcadas e um lápis ao lado",
+ llms="cláusulas do contrato de serviço entre empresas, regra da metade do que faltava (art. 603 e STJ), aviso de 8 dias, limite de 4 anos, multa, CBS em março de 2027 e assinatura eletrônica.",
+ curta="o contrato de prestação de serviços entre empresas precisa dizer o que será entregue, por quanto, até quando e como cada parte pode sair. Se o prazo é determinado e o cliente encerra sem motivo, a lei o obriga a pagar metade do que faltava, mesmo que o contrato não fale disso. Em 2027, inclua também quem arca com a CBS e o IBS.",
+ corpo="""
+Quem procura um modelo quer resolver logo a assinatura. O modelo ajuda, desde que você troque o que é seu. Dois pontos merecem mais tempo do que os outros: o escopo, que muitas vezes tem uma linha só, e o custo de interromper o serviço antes do fim.
+
+## O que não pode faltar
+Se você quer um arquivo para preencher, temos [modelos em Word comentados](/materiais/modelos-de-contrato-comentados/), e um deles é o de prestação de serviço. Use a tabela para conferir se o seu contrato responde às perguntas certas.
+
+| Cláusula | A pergunta que ela responde |
+| Escopo | O que está incluído, o que está fora e quando o serviço é considerado entregue? |
+| Preço | Quanto, em que dia, com qual nota e com quais impostos? |
+| Reajuste | Qual índice, em que mês, e o que acontece se um tributo mudar? |
+| Prazo | Quando começa, quando termina e se renova sozinho? |
+| Saída | Quantos dias de aviso e quanto se paga? |
+| Responsabilidade | Quem responde pelo quê, e até que valor? |
+| Equipe | Quem executa e se pode haver subcontratação? |
+| Dados e sigilo | Quais informações são trocadas e o que fazer com elas no fim? |
+
+### Um escopo que evita discussão
+Compare duas redações para o mesmo serviço.
+
+- **Fraca:** "prestação de serviços de marketing digital".
+- **Melhor:** "gestão de anúncios em duas plataformas, até 12 peças por mês, uma reunião mensal e relatório até o dia 10. Criação de site e produção de vídeo não estão incluídas e serão orçadas à parte".
+
+A segunda permite saber, em um minuto, se o pedido novo do cliente já está pago. Isso protege os dois lados, porque o cliente também pode cobrar a décima segunda peça.
+
+## Quanto custa encerrar antes da hora
+O Código Civil trata do assunto no artigo 603. Se o cliente dispensa o prestador sem justa causa, paga o que está vencido e metade do que ele receberia até o fim do contrato. Em 2025, a Terceira Turma do STJ decidiu que a regra vale também entre empresas, e que não precisa estar escrita no contrato (REsp 2.206.604).
+
+Um contrato de R$ 8 mil por mês, de 12 meses, encerrado sem motivo no fim do quinto mês, tem sete meses pela frente. São R$ 56 mil. A metade é R$ 28 mil.
+
+GRAF|Quanto o cliente paga para sair sem motivo|Contrato de R$ 8 mil por mês, 12 meses, sem cláusula de saída|Cálculo da Soléo Consultoria Empresarial, com o art. 603 do Código Civil
+: Sai no fim do 3º mês = 36000 | R$ 36.000
+: Sai no fim do 5º mês = 28000 | R$ 28.000 | *
+: Sai no fim do 9º mês = 12000 | R$ 12.000
+: Sai no fim do 11º mês = 4000 | R$ 4.000
+
+O prestador que abandona o contrato sem motivo também responde, por perdas e danos. Nesse caso, a lei não traz valor pronto, e o cliente precisa provar o prejuízo.
+
+Por isso, combine a saída antes. Uma redação comum entre empresas permite que qualquer parte encerre com 30 ou 60 dias de aviso, com pagamento do que foi feito e das despesas já assumidas. Se você é o prestador e contratou gente para aquele cliente, o aviso precisa cobrir o tempo de reorganizar a equipe.
+
+### E se o contrato não tem prazo?
+Aí qualquer lado pode sair com aviso. Para pagamento mensal, a lei fala em apenas oito dias, muito pouco para quem depende daquela receita. Escreva um prazo maior. Quando o prestador fez investimento alto para atender o cliente, o encerramento pode ter de esperar um tempo compatível com esse gasto.
+
+AD
+
+## Prazo, renovação e o limite de quatro anos
+O Código Civil limita a prestação de serviço a quatro anos. Para relações mais longas, preveja uma nova contratação ao final e revise preço e escopo nessa data.
+
+A renovação automática merece atenção. Se o contrato de 12 meses se renova por mais 12, quem perde a data de aviso fica preso por outro ano, com a conta do gráfico recomeçando do zero. Uma saída equilibrada é renovar por prazo indeterminado, com aviso de 60 dias.
+
+## O preço em 2027
+Em 1º de março de 2027, a CBS e o IBS passam a ser cobrados, a 10,4% e 0,1%, no lugar do PIS e da Cofins. Um serviço de R$ 8 mil prestado por empresa do lucro presumido carrega hoje R$ 292 de PIS e Cofins dentro do preço. Com a nova regra, a nota mostra R$ 840 calculados por fora, salvo se a atividade tiver redução.
+
+O contrato precisa dizer se os R$ 8 mil são com ou sem esses tributos. Se o cliente é empresa do regime regular, ele pode tomar crédito do valor, e a conversa tende a ser simples. Se não toma crédito, o aumento cai sobre alguém, e é melhor que o contrato diga sobre quem. Reunimos as redações possíveis em [cláusulas para contratos de longo prazo](/artigos/contratos-longo-prazo-reforma-tributaria-clausulas/).
+
+Separe também duas coisas que costumam vir misturadas. O reajuste anual corrige a inflação, pelo índice escolhido. A revisão por mudança de tributo trata de um fato específico e pode ocorrer em qualquer mês.
+
+AD
+
+## Multa, atraso e limite de responsabilidade
+São três cláusulas com funções diferentes.
+
+- **Atraso no pagamento.** Entre empresas, é comum prever multa de 2%, juros de 1% ao mês e correção. Diga também após quantos dias o serviço pode ser suspenso.
+- **Descumprimento.** A multa pode ser exigida sem prova de prejuízo, mas não pode passar do valor da obrigação principal. E o juiz reduz a que for exagerada ou a que ignore a parte já cumprida.
+- **Limite de responsabilidade.** Um teto, como a soma de seis ou doze mensalidades, evita que um contrato pequeno gere uma dívida enorme. Deixe fora do teto o dano causado de propósito e a quebra de sigilo.
+
+Se quiser cobrar um prejuízo maior do que a multa, o contrato precisa dizer isso. Sem essa frase, a multa é o máximo que você recebe.
+
+## Quando o prestador é uma pessoa só
+Contrato bem escrito não resolve uma rotina que parece emprego. Horário controlado, ordens diretas e trabalho sempre pela mesma pessoa pesam mais do que o título do documento. O STF ainda vai definir a tese sobre contratação por pessoa jurídica, no Tema 1.389, e as ações voltaram a andar nas primeiras instâncias em junho de 2026. Se esse é o seu caso, revise a rotina junto com o papel.
+
+## A assinatura que facilita a cobrança
+O contrato assinado eletronicamente, com integridade conferida pelo provedor, dispensa as duas testemunhas para valer como título executivo. Na prática, a empresa cobra o valor vencido direto na execução, sem antes discutir em uma ação comum se ele é devido.
+
+Guarde o que prova a entrega: ordem de serviço, aceite por e-mail, relatório e nota. O contrato mostra o que foi combinado. São esses documentos que mostram que foi feito.
+
+Escolha o foro ligado ao endereço de uma das partes ou ao lugar do serviço. Desde 2024, a escolha de uma cidade sem relação com o contrato pode ser recusada pelo juiz.
+
+## Antes de assinar
+1. **Leia só o escopo e pergunte o que falta.** Peça a alguém que não participou da venda para fazer isso.
+2. **Calcule a saída.** Quanto custa encerrar no terceiro, no sexto e no nono mês?
+3. **Confira quem assina.** O contrato social mostra quem pode representar a empresa e se precisa de duas assinaturas.
+4. **Defina o tributo.** Uma linha sobre CBS e IBS evita uma renegociação em março.
+5. **Marque o aviso de renovação na agenda.** De preferência, 90 dias antes do fim.
+""",
+ pitch="Lemos o contrato que você usa hoje, apontamos o que está em aberto e reescrevemos escopo, reajuste, saída e tributos para o seu serviço. Também conferimos os contratos que os seus clientes e fornecedores enviam para assinar.",
+ msg="Olá! Li o artigo sobre contrato de prestação de serviços e quero revisar o contrato da minha empresa.",
+ chamada="Conte qual é o serviço, o valor mensal, o prazo e se você contrata ou presta. Se já tem um contrato, diga o que mais preocupa.",
+ faq=[("Contrato de prestação de serviços precisa de testemunhas?", "Para ser válido, não. As duas testemunhas servem para executar a dívida diretamente na Justiça. Na assinatura eletrônica conferida por provedor, elas são dispensadas."),
+      ("Precisa reconhecer firma ou registrar em cartório?", "Em regra, não. O reconhecimento de firma ajuda a provar quem assinou no papel, e o registro serve para dar conhecimento a terceiros."),
+      ("Qual é a multa por encerrar o contrato antes do prazo?", "É a que o contrato previr, dentro dos limites da lei. Se ele tem prazo certo e nada diz, o cliente que encerra sem motivo paga metade do que o prestador receberia até o fim."),
+      ("Contrato de serviço pode ter prazo indeterminado?", "Pode. Nesse caso, combine um aviso de 30 a 90 dias, porque o prazo da lei para pagamento mensal é de apenas oito dias."),
+      ("Contrato por e-mail ou WhatsApp vale?", "Pode valer, porque a lei não exige forma especial para a maior parte dos serviços. O difícil é provar escopo, preço e prazo depois. Um documento curto assinado resolve.")],
+ fontes=[("https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html", "Código Civil, arts. 412, 413, 416, 473 e 593 a 609 (Câmara dos Deputados)"),
+         ("https://www.lex.com.br/indenizacao-legal-por-encerramento-de-contrato-pode-beneficiar-pessoa-juridica-prestadora-de-servico/", "STJ, REsp 2.206.604, notícia reproduzida pela Lex"),
+         ("https://www.migalhas.com.br/quentes/390105/lei-sancionada-dispensa-testemunhas-em-titulos-executivos-eletronicos", "Migalhas, Lei 14.620/2023 e a assinatura eletrônica sem testemunhas"),
+         ("https://www.vitorlima.adv.br/artigos/pejotizacao-tema-1389/", "Andamento do Tema 1.389 do STF, análise de novembro de 2026")],
+ leia=["contratos-longo-prazo-reforma-tributaria-clausulas", "cliente-nao-pagou-como-cobrar-notificacao-extrajudicial", "tempo-para-cobrar-contrato-na-justica-por-estado"]),
+dict(slug="termo-de-exclusao-do-simples-nacional", data="2026-12-25", chip=("consult", "Tributário"), crumb="Termo de exclusão do Simples",
+ title="Termo de exclusão do Simples: prazo, defesa e o que fazer",
+ h1="Termo de exclusão do Simples Nacional: como saber se a sua empresa sai em janeiro e o que ainda dá para fazer",
+ desc="A Receita notificou 1,1 milhão de CNPJs em 2026. Quem não regularizou sai do Simples em 1º/01/2027. Veja como conferir, contestar, se preparar e voltar.",
+ alt="Aviso de exclusão do Simples ao lado de um calendário de 1º de janeiro",
+ llms="termos de março de 2026, contagem de 45 e 90 dias, verificação em dezembro, contestação, custo da saída, MEI em janeiro e volta ao Simples em 2028.",
+ curta="quem recebeu o termo de exclusão da Receita em março de 2026 tinha 90 dias, contados da ciência, para pagar ou parcelar tudo o que estava na lista. Quem não fez isso sai do Simples em 1º de janeiro de 2027. Confira a situação ainda em dezembro. Se a saída estiver confirmada, prepare o novo regime agora, porque a empresa em geral só consegue voltar em 2028.",
+ corpo="""
+O aviso não chega pelo correio. Ele fica em uma caixa eletrônica no Portal do Simples, o DTE-SN, e vale mesmo que ninguém abra. Por isso, algumas empresas só descobrem a exclusão em janeiro, quando o sistema não gera mais o DAS.
+
+## Quem foi notificado
+Entre 20 e 23 de março de 2026, a Receita enviou termos a 1.102.924 CNPJs com débitos na própria Receita ou na Procuradoria da Fazenda. Desse total, 404.368 são MEI e 698.556 são micro e pequenas empresas.
+
+O prazo começa na leitura da mensagem. Quem não leu foi considerado avisado no 45º dia. Depois, contam-se 90 dias. Era 30 até 2025, e a Lei Complementar 216 aumentou.
+
+| Etapa | Data nos termos de março |
+| Envio ao DTE-SN | 20 a 23 de março de 2026 |
+| Ciência automática, para quem não abriu | Começo de maio |
+| Fim dos 90 dias, no caso mais tardio | Começo de agosto |
+| Saída do Simples, sem regularização | 1º de janeiro de 2027 |
+
+Ou seja, para os termos da Receita enviados em março, o prazo de regularizar já acabou. Estados e municípios também podem excluir, em datas próprias. Se o seu termo é deles e chegou no segundo semestre, conte os 90 dias a partir da ciência antes de concluir que perdeu.
+
+## Como conferir a sua situação hoje
+1. **Abra o DTE-SN.** O acesso é pelo Portal do Simples Nacional ou pelo e-CAC. Procure o termo de exclusão e o relatório de pendências.
+2. **Anote a data da ciência.** É ela que define todos os prazos.
+3. **Compare cada débito com o que foi pago.** Se todos foram pagos ou parcelados dentro dos 90 dias, o termo perdeu o efeito sozinho. A Receita não exige pedido.
+4. **Consulte os optantes.** A página de consulta do Portal do Simples mostra a situação do CNPJ e os eventos futuros. Uma exclusão com data de 31 de dezembro aparece ali.
+5. **Guarde as provas.** Salve o termo, o relatório, os comprovantes e a tela da consulta.
+
+Cuidado com a regularização incompleta. Uma guia esquecida de R$ 90 mantém a exclusão, porque a lei exige a lista inteira.
+
+AD
+
+## O que ainda dá para fazer, caso a caso
+| A sua situação | O caminho |
+| Pagou ou parcelou tudo no prazo, e a exclusão continua | Pedir a correção à Receita, com comprovantes e a data da ciência |
+| Contestou no prazo de 20 dias úteis e ainda não houve decisão | A empresa segue no Simples até a decisão definitiva |
+| O débito não existe, prescreveu ou estava suspenso, mas o prazo passou | Avaliar pedido de revisão do débito e ação judicial |
+| Pagou depois dos 90 dias | O pagamento reduz a dívida, mas não cancela o termo |
+| Pediu nova opção até 15 de outubro | Conferir o resultado. Se foi negada, ver o prazo no termo de indeferimento |
+| Nada foi feito | Preparar a saída em 1º de janeiro |
+
+A contestação tem um efeito que pouca gente considera. Enquanto ela corre, a empresa continua no Simples. Se perder no final, a saída pode valer desde a data original, com cobrança da diferença de impostos. Conteste quando houver fundamento, e faça uma reserva.
+
+## Quanto custa sair
+Depende da folha e da margem. Tome uma empresa de serviços com receita de R$ 1,2 milhão por ano e folha de R$ 360 mil. No Simples, pelo Anexo III, ela paga R$ 156.360 por ano. No lucro presumido, R$ 306.840. São R$ 12.540 a mais por mês, já com o INSS da empresa sobre a folha.
+
+GRAF|O mesmo faturamento, fora do Simples|Tributos por mês de uma empresa de serviços com receita de R$ 100 mil e folha de R$ 30 mil|Cálculo da Soléo Consultoria Empresarial, com o Anexo III da LC 123/2006 e as regras de janeiro e fevereiro de 2027
+: Simples Nacional = 13030 | R$ 13.030
+: Lucro presumido = 25570 | R$ 25.570 | *
+
+Agora compare com a dívida que gerou o termo. Se ela era menor do que dois ou três meses dessa diferença, o parcelamento teria saído mais barato.
+
+Nem toda saída é ruim. Serviço com folha baixa e comércio de margem pequena às vezes pagam menos fora do regime. Mostramos três contas no artigo sobre [sair do Simples em 2027](/artigos/sair-do-simples-nacional-2027-prazo/).
+
+AD
+
+## Se a saída é certa, prepare janeiro
+- **Escolha o regime.** Presumido e real têm contas diferentes, e a escolha vale para o ano. Quem tem margem muito baixa ou prejuízo deve comparar com o real.
+- **Troque o cadastro do emissor de notas.** O código do regime, o ICMS e o ISS mudam em 1º de janeiro. Nota emitida como Simples depois dessa data sai errada.
+- **Avise os clientes que retêm impostos.** Muitos deixavam de reter porque você era do Simples.
+- **Refaça o preço.** Se a carga dobra, a tabela antiga pode dar prejuízo em um único contrato. Comece pelos contratos com preço fixo.
+- **Separe o dinheiro do trimestre.** Imposto de renda e CSLL do primeiro trimestre vencem em abril.
+- **Programe a folha.** A contribuição da empresa ao INSS passa a ser paga à parte.
+
+E resolva a dívida. Sair do Simples não apaga o débito. O que já foi para a Procuradoria pode entrar na [negociação com desconto](/artigos/transacao-pgfn-divida-ativa-desconto/), aberta até 29 de janeiro de 2027.
+
+## Como e quando voltar
+A exclusão por dívida não traz castigo de anos. Quitada ou parcelada a pendência, a empresa pode pedir a opção de novo. O que mudou foi a época do pedido. Desde 2026, ele é feito no ano anterior, em regra em setembro, e vale a partir de janeiro. A janela para 2027 fechou em 15 de outubro. A próxima leva ao Simples de 2028.
+
+O MEI tem uma chance mais próxima. O pedido de enquadramento continua em janeiro, até o dia 29 em 2027. Mas ele precisa estar sem débitos, o que significa regularizar já nos primeiros dias do mês.
+
+## Para não receber o próximo termo
+Abra o DTE-SN uma vez por mês e cadastre um e-mail e um celular da empresa para os alertas. Coloque o parcelamento em débito automático, porque a parcela esquecida derruba o acordo. Em agosto, antes da janela de setembro, tire a certidão de regularidade federal, a estadual e a municipal. As três valem para o Simples.
+""",
+ pitch="Conferimos o termo, a contagem do prazo e cada débito da lista. Se houver fundamento, preparamos a contestação ou a medida cabível. Se a saída for certa, comparamos os regimes, revisamos preços e contratos e montamos o plano para voltar.",
+ msg="Olá! Li o artigo sobre o termo de exclusão do Simples e quero conferir a situação da minha empresa.",
+ chamada="Informe a data em que abriu o termo, o valor aproximado dos débitos e se algum deles já foi pago ou parcelado.",
+ faq=[("Recebi o termo de exclusão e paguei tudo. Preciso avisar a Receita?", "Não, se a regularização total ocorreu dentro dos 90 dias. O termo perde o efeito de forma automática. Confira na consulta de optantes e guarde os comprovantes."),
+      ("Parcelar a dívida evita a exclusão?", "Sim, desde que o parcelamento inclua todos os débitos da lista e seja feito dentro do prazo. O pagamento das parcelas precisa continuar em dia."),
+      ("Não abri a mensagem. O prazo correu mesmo assim?", "Correu. Sem leitura, a ciência é considerada feita no 45º dia depois do envio, e os 90 dias começam ali."),
+      ("Empresa excluída por dívida pode voltar ao Simples?", "Pode, depois de regularizar. Para a empresa já em atividade, o pedido é feito em regra em setembro e vale a partir de janeiro do ano seguinte."),
+      ("O MEI excluído perde o CNPJ?", "Não. O CNPJ continua ativo, mas a empresa passa a pagar impostos pelas regras comuns. O pedido para voltar ao MEI em 2027 pode ser feito em janeiro, sem débitos pendentes.")],
+ fontes=[("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/marco/receita-federal-emite-termo-de-exclusao-para-devedores-do-simples-nacional-incluindo-mei", "Receita Federal, envio dos termos de exclusão de 2026"),
+         ("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/marco/receita-federal-emite-termo-de-exclusao-para-devedores-do-simples-nacional-incluindo-mei/perguntas-e-respostas-contribuinte-2026.pdf", "Receita Federal, perguntas e respostas sobre a exclusão em 2026"),
+         ("https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html", "Lei Complementar 123/2006, arts. 17, 29, 31 e 32 (Câmara dos Deputados)"),
+         ("https://keycont.com.br/opcao-simples-nacional-2027/", "Keycont, datas da opção pelo Simples de 2027 e do MEI em janeiro")],
+ leia=["sair-do-simples-nacional-2027-prazo", "transacao-pgfn-divida-ativa-desconto", "reforma-tributaria-simples-nacional-o-que-muda"]),
+dict(slug="divida-de-fgts-como-negociar", data="2026-12-25", chip=("credito", "Dívidas"), crumb="Dívida de FGTS",
+ title="Dívida de FGTS da empresa: como negociar até 29/01",
+ h1="Dívida de FGTS da empresa: o que tem desconto, o que não tem e como negociar até 29 de janeiro",
+ desc="O edital da PGFN para FGTS vai até 29/01/2027 e agora parcela o valor das rescisões em 12 vezes. Veja a conta de uma dívida de R$ 60 mil e os cuidados.",
+ alt="Guia de FGTS, selo de doze parcelas e calendário de 29 de janeiro",
+ llms="Edital PGDAU 12/2026: datas, descontos só sobre acréscimos, rescisório em 12 parcelas, conta de R$ 60 mil, individualização em 30 dias e onde parcelar o que não está inscrito.",
+ curta="até as 19h de 29 de janeiro de 2027, a PGFN negocia dívidas de FGTS inscritas na dívida ativa até 17 de julho de 2026. O desconto alcança multa, encargos e a parte dos juros que não vai para o trabalhador. O depósito do empregado é pago inteiro. A novidade é que o valor ligado às rescisões, antes exigido de uma vez, pode ser dividido em até 12 parcelas.",
+ corpo="""
+O FGTS atrasado costuma aparecer na pior hora. A empresa vai assinar um financiamento ou disputar uma licitação, pede o certificado de regularidade e ele não sai. O edital aberto permite resolver a dívida antiga, mas funciona de um jeito diferente do que vale para impostos.
+
+## Primeiro, descubra onde está a dívida
+O caminho muda conforme a fase da cobrança. Só a dívida ativa entra na negociação com desconto.
+
+| Onde está o débito | Onde se resolve | Tem desconto? |
+| Meses até fevereiro de 2024, sem inscrição | Caixa Econômica Federal | Não, só parcelamento |
+| Meses a partir de março de 2024, sem inscrição | FGTS Digital | Não, só parcelamento |
+| Inscrito em dívida ativa | Portal Regularize, da PGFN | Pode ter, pelo edital |
+
+O FGTS Digital ainda não parcelava débitos de MEI e de empregador doméstico quando o módulo foi lançado, em julho de 2025. Confira no sistema se o seu caso já é atendido.
+
+## O que o edital oferece
+O Edital PGDAU 12/2026 aceita dívidas de até R$ 45 milhões por empregador. A condição depende do porte e da capacidade de pagamento que a PGFN atribui à empresa.
+
+| Quem | Limite do desconto | Prazo do saldo |
+| Pessoa física, MEI, micro e pequena empresa, entre outros | 70% do total | Até 133 parcelas |
+| Demais empregadores | 65% do total | Até 108 parcelas |
+| Quem a PGFN considera capaz de pagar | Sem desconto | Prazo comum, menor |
+
+O valor devido a trabalhadores por causa de rescisão, ou que já podem sacar o FGTS, é pago nas 12 primeiras parcelas, sem desconto. O prazo do saldo se soma a elas. A parcela mínima é de R$ 100, ou de R$ 25 para o MEI.
+
+## Por que o desconto real é menor do que o anunciado
+Os 70% são um teto sobre o total. O abatimento só pode sair de uma parte da dívida. Veja uma pequena empresa que deve R$ 60 mil, classificada sem capacidade de pagamento.
+
+GRAF|Só um terço desta dívida pode ter desconto|Dívida de FGTS de R$ 60 mil, por tipo de valor|Exemplo da Soléo Consultoria Empresarial, com as regras do Edital PGDAU 12/2026
+: Depósitos do trabalhador, sem desconto = 28000 | R$ 28.000
+: Valores de rescisões, sem desconto = 12000 | R$ 12.000
+: Multa, encargos e juros do Fundo = 20000 | R$ 20.000 | *
+
+Com o desconto máximo, os R$ 20 mil de acréscimos desaparecem. O abatimento é de 33%, menos da metade do teto.
+
+| Pagamento | Sem negociar | Com o desconto máximo |
+| Rescisões | R$ 12.000 | 12 vezes de R$ 1.000 |
+| Depósitos | R$ 28.000 | 133 vezes de cerca de R$ 211 |
+| Acréscimos | R$ 20.000 | Zero |
+| Total, antes da Selic | R$ 60.000 | R$ 40.000 |
+
+O primeiro ano pesa mais, porque concentra as rescisões. Uma empresa que demitiu muito e deve quase só esses valores terá parcelas altas e pouco desconto. Para ela, o ganho do edital está no prazo de 12 meses. As parcelas são corrigidas pela Selic, com mais 1% no mês do pagamento.
+
+AD
+
+## O detalhe que derruba o acordo: dizer de quem é o dinheiro
+Pagar a guia não basta. A empresa tem 30 dias, contados do primeiro pagamento, para individualizar os valores, ou seja, informar quanto pertence a cada trabalhador e a qual mês. Sem isso, o acordo é rescindido.
+
+Para uma dívida de 2018, com funcionários que já saíram e outro escritório de contabilidade, esse levantamento pode levar semanas. Faça antes de aderir.
+
+- Relação de empregados por mês, com CPF e PIS.
+- Folhas e termos de rescisão do período.
+- Guias pagas em atraso e acordos trabalhistas.
+- Saldo por inscrição, tirado do Regularize.
+
+## Confira a dívida antes de reconhecer
+A adesão significa aceitar o débito. Se há ação discutindo o valor, a empresa precisa desistir dela e comprovar em 60 dias. Três pontos merecem conferência.
+
+- **Pagamento em acordo trabalhista.** O STJ decidiu, no Tema 1.176, que vale o FGTS pago direto ao empregado em acordo homologado pela Justiça do Trabalho. A União ainda pode cobrar multa, correção e juros devidos ao Fundo. O valor já pago não deveria estar na lista.
+- **Prescrição.** O prazo para cobrar FGTS é de cinco anos, com regra de transição para débitos anteriores a novembro de 2014. É preciso olhar as datas e o que interrompeu a contagem.
+- **Erro de cadastro.** Funcionário transferido, competência duplicada e guia com código errado são exemplos do que procurar em débitos antigos.
+
+Se achar erro, peça a revisão no Regularize antes. Calcule o tempo, porque o edital não espera a resposta.
+
+AD
+
+## Como aderir sem perder o prazo
+1. **Entre no Regularize e veja a classificação da empresa.** A nota de capacidade de pagamento decide se há desconto. Dá para pedir revisão, com balanço e fluxo de caixa.
+2. **Simule todas as inscrições.** Em regra, não se escolhe só uma. A adesão precisa incluir todas as que se encaixam.
+3. **Teste o caixa do primeiro ano.** Some a parcela das rescisões e o FGTS do mês corrente. A parcela do saldo vem depois.
+4. **Informe o grupo econômico.** Empresas ligadas precisam ser declaradas logo depois da adesão.
+5. **Pague a primeira parcela no mês da adesão.** Em janeiro, o último dia útil é o próprio dia 29.
+6. **Individualize em 30 dias.** Marque a data no dia do pagamento.
+
+Quem tem parcelamento na Caixa pode migrar, mas precisa desistir do atual. Se a empresa depende do certificado de regularidade para receber de um cliente público, escolha o momento com cuidado, porque pode haver um intervalo entre um acordo e outro.
+
+## Depois do acordo
+Três parcelas em atraso, seguidas ou não, levam à rescisão. A dívida volta ao valor cheio, descontado o que foi pago, e a empresa fica dois anos sem poder fazer outra transação. FGTS novo que ficar em aberto também precisa ser resolvido, em até 90 dias.
+
+O FGTS do mês vence no dia 20 do mês seguinte. Se a empresa não consegue pagar o corrente e o acordo juntos, a parcela é só parte do problema. Nesse caso, reveja a [necessidade de capital de giro](/artigos/financiamento-ou-capital-de-giro-custo-total/) antes de assumir 145 meses de compromisso. Para dívidas de impostos, veja também a [negociação da dívida ativa](/artigos/transacao-pgfn-divida-ativa-desconto/), que tem regras próprias e o mesmo prazo final.
+""",
+ pitch="Levantamos a dívida por origem, conferimos prescrição e pagamentos já feitos, simulamos o acordo no caixa e organizamos a individualização com o seu contador. Você decide sabendo quanto paga em cada mês.",
+ msg="Olá! Li o artigo sobre dívida de FGTS e quero avaliar a negociação antes de 29 de janeiro.",
+ chamada="Informe o valor aproximado, se a dívida já está no Regularize, se há valores de rescisão e se a empresa precisa do certificado de regularidade.",
+ faq=[("Dívida de FGTS tem desconto?", "Pode ter, quando está inscrita em dívida ativa e a PGFN entende que a empresa não consegue pagar tudo. O desconto alcança multa, encargos e juros que não vão para o trabalhador."),
+      ("Dá para parcelar o FGTS da rescisão?", "Pelo edital aberto até 29 de janeiro de 2027, sim, em até 12 parcelas mensais e sem desconto. Antes, esse valor era exigido na primeira prestação."),
+      ("Paguei o FGTS direto ao funcionário. Vale?", "O pagamento direto por conta própria não quita o FGTS. O STJ reconhece o que foi pago em acordo homologado pela Justiça do Trabalho, e a União pode cobrar os acréscimos devidos ao Fundo."),
+      ("O certificado de regularidade sai depois do acordo?", "O certificado é emitido pela Caixa e depende de não haver outra pendência. Em geral, é preciso pagar a primeira parcela e aguardar a atualização dos sistemas."),
+      ("Empresa fechada pode negociar?", "Pode. O edital trata dívidas de empresas com CNPJ baixado em certas situações como de difícil recuperação, o que afeta o desconto. É preciso conferir o motivo da baixa.")],
+ fontes=[("https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-lanca-edital-para-negociar-dividas-de-fgts-e-contribuicoes-sociais-de-ate-r-45-mi", "PGFN, negociação de dívidas de FGTS pelo Edital PGDAU 12/2026"),
+         ("https://www.legisweb.com.br/legislacao/?id=502381", "Edital PGDAU 12/2026, texto no portal LegisWeb"),
+         ("https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/comunicados/fgts-digital-libera-modulo-de-parcelamento-de-debitos", "Ministério do Trabalho e Emprego, parcelamento no FGTS Digital"),
+         ("https://www.manasseslopes.com/post/edital-pgfn-12-2026-divida-de-fgts", "Análise do edital, com prescrição, Tema 1.176 do STJ e certificado de regularidade")],
+ leia=["transacao-pgfn-divida-ativa-desconto", "financiamento-ou-capital-de-giro-custo-total", "recuperacao-judicial-o-que-e-como-funciona"]),
+dict(slug="acordo-de-socios-o-que-incluir", data="2026-12-25", chip=("contratos", "Societário"), crumb="Acordo de sócios",
+ title="Acordo de sócios: o que incluir e quando registrar",
+ h1="Acordo de sócios: o que incluir, o que precisa ir para o contrato social e quando registrar",
+ desc="O acordo de sócios define voto, saída, preço das quotas e dividendos antes do conflito. Veja oito cláusulas, a conta de uma saída e o que levar à Junta.",
+ alt="Círculo dividido em duas quotas ao lado de um documento com duas assinaturas",
+ llms="diferença entre acordo de sócios e contrato social, oito cláusulas, empate em 50/50, conta de saída de 25%, registro, sigilo e efeito entre sócios.",
+ curta="o acordo de sócios é um contrato em que os donos combinam como votar, quanto retirar, como sair e por qual preço. Ele vale entre quem assina e pode ficar reservado. Para valer contra terceiros, algumas regras precisam estar no contrato social registrado na Junta. Faça enquanto todos se entendem. Depois do primeiro conflito, cada cláusula vira uma disputa.",
+ corpo="""
+Muitas sociedades começam com confiança e um contrato social padrão, feito para abrir o CNPJ. Ele diz quem são os sócios, qual é o capital e quem administra. Pouco fala sobre o que separa sócios: quem trabalha mais, quanto cada um retira e o que acontece quando um quer sair.
+
+## Contrato social e acordo têm funções diferentes
+| | Contrato social | Acordo de sócios |
+| Quem pode ler | Qualquer pessoa, na Junta | Só quem assina, se não for registrado |
+| Quem fica obrigado | Sócios, empresa e terceiros | Quem assinou |
+| Para mudar | Alteração registrada, com a maioria exigida | O que o próprio acordo definir |
+| Serve para | Capital, administração, regras públicas | Voto, metas, preço, saída, sigilo |
+
+Os dois precisam combinar. O Código Civil diz que o pacto separado, contrário ao contrato social, não tem efeito contra terceiros. Se o contrato social permite que um sócio assine sozinho e o acordo exige duas assinaturas, o banco que recebeu uma só assinatura tende a estar protegido. A discussão fica entre os sócios.
+
+## Três regras que devem ir para o contrato social
+- **Exclusão por falta grave.** A lei permite que a maioria exclua um sócio sem processo judicial quando o contrato social prevê essa possibilidade. Em 2025, a Terceira Turma do STJ aceitou a exclusão com base em documento não registrado, porque todos os sócios o tinham assinado. Foi um caso com particularidades. Não conte com a exceção.
+- **Regras da S.A. como apoio.** Uma frase no contrato social pode adotar a lei das sociedades anônimas para o que faltar. Isso reforça o uso do acordo, porque essa lei trata dele de forma expressa e permite exigir na Justiça o cumprimento do que foi combinado.
+- **Lucro diferente da participação.** Se quem tem 30% vai receber 40% do lucro, a previsão deve estar no contrato social. Sem ela, vale a proporção das quotas.
+
+AD
+
+## Oito pontos para o acordo
+| Ponto | O que decidir |
+| Voto | Quais decisões exigem mais do que a maioria: dívida, imóvel, sócio novo |
+| Trabalho | Quem dedica tempo integral, com qual função e qual pró-labore |
+| Lucro | Quanto fica na empresa e quando se distribui |
+| Venda de quotas | Preferência dos sócios e prazo para responder |
+| Venda conjunta | Se um vender, os outros podem ou devem vender junto |
+| Saída | Aviso, critério de preço, parcelas e garantia |
+| Morte e divórcio | Se herdeiros entram ou recebem em dinheiro |
+| Concorrência | Atividade, região e tempo da restrição |
+
+Não copie os oito de um modelo. Uma clínica com dois médicos precisa de regras de trabalho e de saída. Uma empresa com investidor precisa de voto e de venda conjunta.
+
+### Quando são dois, com metade cada um
+A sociedade de 50% e 50% é a que mais precisa de acordo. A lei manda contar o número de sócios quando há empate. Com dois, o empate continua, e a decisão vai para o juiz. A empresa fica parada enquanto isso.
+
+O acordo pode criar uma saída em etapas: reunião em sete dias, mediação em 30 e, no fim, a oferta de compra e venda. Nessa última, um sócio dá o preço, e o outro escolhe se vende ou se compra pelo mesmo valor. Se Ana oferece R$ 800 mil pela metade de Bruno, precisa estar pronta para receber R$ 800 mil pela dela. O mecanismo incentiva um preço justo, mas favorece quem tem mais dinheiro. Se os sócios têm recursos muito diferentes, preveja prazo de pagamento.
+
+## A conta que justifica o acordo
+Uma empresa avaliada em R$ 2 milhões tem um sócio com 25% que decide sair. A parte dele vale R$ 500 mil. Sem regra combinada, a lei manda pagar em dinheiro, em 90 dias depois de apurado o valor.
+
+GRAF|A mesma saída, com e sem prazo combinado|Quanto a empresa paga por mês pela quota de R$ 500 mil|Cálculo da Soléo Consultoria Empresarial, sem correção, com o art. 1.031 do Código Civil
+: Sem acordo, em 90 dias = 166667 | R$ 166.667
+: Acordo com 24 parcelas = 20833 | R$ 20.833
+: Acordo com 48 parcelas = 10417 | R$ 10.417 | *
+
+Dividimos os 90 dias por três meses para comparar. Na prática, o valor inteiro vence no fim do prazo. Uma empresa que gera R$ 40 mil por mês suporta a segunda ou a terceira opção. A primeira pode levá-la a um empréstimo caro ou à venda de um bem.
+
+O preço também precisa de critério. Escreva a fórmula e faça uma conta de exemplo no anexo, com números reais do último ano. Explicamos os métodos no artigo sobre [saída de sócio e cálculo dos haveres](/artigos/saida-de-socio-como-calcular-haveres/).
+
+AD
+
+## Registrar ou guardar?
+O registro na Junta torna o acordo público. Isso ajuda quando a regra precisa valer contra quem compra as quotas ou negocia com a empresa. Atrapalha quando o texto traz preço, metas e remuneração.
+
+Uma solução usual separa os documentos. O contrato social registrado leva as regras que terceiros precisam conhecer, como a preferência na venda, a exclusão e a administração. O acordo reservado fica com valores, metas e procedimentos.
+
+Mesmo sem registro, tome três cuidados:
+
+1. **Todos os sócios assinam.** Quem não assina não está obrigado.
+2. **A empresa assina como ciente.** Assim, ela não pode alegar que desconhecia a regra de voto ou de transferência. Guarde uma via na sede.
+3. **Os cônjuges tomam ciência.** Isso importa quando o regime de bens alcança as quotas. É no divórcio e no inventário que a falta dessa assinatura aparece.
+
+## Prazo, revisão e descumprimento
+Defina um prazo, como dez anos, ou a duração da sociedade. Acordo sem prazo abre a discussão sobre a possibilidade de sair dele com um simples aviso.
+
+Preveja o que acontece com quem descumpre. Multa ajuda, mas há obrigações que interessam mais do que dinheiro, como transferir a quota ou votar do modo combinado. Diga que elas podem ser exigidas na Justiça ou em arbitragem. Em empresa pequena, compare antes o custo da arbitragem, que pode superar o valor em disputa.
+
+Reveja o texto quando entrar sócio, quando alguém deixar de trabalhar na empresa e quando o faturamento mudar de patamar. A tributação dos lucros acima de R$ 50 mil por mês também pede ajuste nas [regras de distribuição](/artigos/tributacao-de-dividendos-acima-de-50-mil/).
+
+## Como começar em uma reunião
+Marque duas horas, só entre os sócios. Cada um responde por escrito, antes de ouvir os outros:
+
+- Quanto preciso retirar por mês, e por quanto tempo?
+- O que me faria sair?
+- Se eu morrer, quero que a minha família entre na empresa ou receba em dinheiro?
+- Qual decisão eu não aceito que tomem sem mim?
+
+As respostas iguais viram cláusula. As diferentes são a pauta da próxima conversa, e é muito melhor conhecê-las agora.
+""",
+ pitch="Conduzimos a conversa entre os sócios, mostramos em números o efeito de cada regra e redigimos o acordo junto com a alteração do contrato social, para que os dois digam a mesma coisa.",
+ msg="Olá! Li o artigo sobre acordo de sócios e quero preparar o da minha empresa.",
+ chamada="Conte quantos sócios são, qual a participação de cada um, quem trabalha na empresa e qual ponto gera mais dúvida.",
+ faq=[("Acordo de sócios é obrigatório?", "Não. Sem ele, valem o contrato social e a lei, que em muitos pontos traz soluções difíceis para o caixa, como pagar o sócio que sai em 90 dias."),
+      ("Sociedade limitada pode ter acordo de sócios?", "Pode. A lei trata do acordo nas sociedades anônimas, e ele é usado também nas limitadas. Convém prever no contrato social a aplicação da lei das S.A. ao que faltar."),
+      ("Precisa registrar na Junta Comercial?", "Entre quem assinou, em regra não. O registro serve para dar conhecimento a terceiros e torna o conteúdo público."),
+      ("O acordo vale para quem entrar depois?", "Só se o novo sócio aderir. Preveja que a venda de quotas depende da assinatura de um termo de adesão."),
+      ("Dá para fazer o acordo com a empresa já funcionando?", "Dá, e é o caso mais comum. Um bom momento é a entrada de um sócio, um financiamento grande ou a primeira distribuição relevante de lucro.")],
+ fontes=[("https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html", "Código Civil, arts. 997, 1.007, 1.010, 1.028, 1.031, 1.053 e 1.085 (Câmara dos Deputados)"),
+         ("https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.html", "Lei 6.404/1976, art. 118, acordo de acionistas (Câmara dos Deputados)"),
+         ("https://www.lex.com.br/terceira-turma-considera-valida-exclusao-extrajudicial-de-socio-baseada-em-estatuto-sem-registro/", "STJ, exclusão de sócio com base em documento sem registro, notícia reproduzida pela Lex"),
+         ("https://www.conjur.com.br/2022-mai-11/bezerra-menezes-acordo-quotistas/", "Consultor Jurídico, acordo de quotistas em sociedade limitada")],
+ leia=["saida-de-socio-como-calcular-haveres", "tributacao-de-dividendos-acima-de-50-mil", "holding-familiar-o-que-e-como-funciona"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

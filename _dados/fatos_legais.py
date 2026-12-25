@@ -18,6 +18,8 @@ FATOS = [
     ("Construção civil, corretagem e administração de imóvel", "alíquota reduzida em 50% (5,25% em 2027)", "LC 214/2025, arts. 252 e 261", "2026-12-25", "2027-12-01"),
     ("Saída do Simples Nacional por opção", "comunicada até 31/12 vale em 1º de janeiro seguinte; em janeiro já não retroage", "LC 123/2006, arts. 30 e 31, com o § 4º revogado pela LC 227/2026 em 30/11/2026; Resolução CGSN 190/2026", "2026-12-25", "2027-01-04"),
     ("Transação da dívida ativa da União", "adesão até 29/1/2027, 19h", "Editais PGDAU 6/2026 e 10/2026", "2026-12-25", "2027-01-25"),
+    ("Transação de dívida de FGTS", "adesão até 29/1/2027, 19h; inscrição até 17/7/2026; rescisório em até 12 parcelas", "Edital PGDAU 12/2026", "2026-12-25", "2027-01-25"),
+    ("Termo de exclusão do Simples por débitos", "90 dias da ciência para regularizar; termos de março de 2026 excluem em 1º/1/2027", "LC 123/2006, art. 31, § 2º, com a LC 216/2025; Receita Federal, março de 2026", "2026-12-25", "2027-03-15"),
     ("Retenção de 10% sobre dividendos", "acima de R$ 50 mil por mês, por empresa e por sócio, sobre o total", "Lei 15.270/2025, art. 6º-A da Lei 9.250/1995; instrução normativa em consulta até 9/12/2026", "2026-12-25", "2027-01-15"),
     ("Jornada semanal", "42 horas desde 16/12/2026; 40 horas a partir de 16/12/2027", "Emenda Constitucional 141/2026", "2026-12-25", "2027-12-01"),
     ("Divisor da hora de trabalho", "210 desde 16/12/2026; 200 a partir de 16/12/2027", "Emenda Constitucional 141/2026 e Portaria MTE 2.041", "2026-12-25", "2027-12-01"),

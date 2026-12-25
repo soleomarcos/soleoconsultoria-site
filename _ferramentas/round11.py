@@ -267,13 +267,21 @@ def indice(t, area):
     return t[:i] + m + t[j:], itens
 
 
+def setor_de(g):
+    m = re.fullmatch(r"/reforma-tributaria-por-setor/([^/]+)/", g.url)
+    if not m:
+        return None
+    nm = SETOR[m[1]]["nome"]
+    return m[1], nm if nm.split()[0].isupper() else nm[0].lower() + nm[1:]
+
+
 def lateral(g, C, itens):
     toc = "".join(f'<li{" class=\"s11\"" if n == "3" else ""}><a href="#{k}">{esc(x)}</a></li>' for k, x, n in itens)
     sug = sugestoes(g, C, {proximo(g, C).url}, 8)[3:] or sugestoes(g, C, set(), 5)
     sug = ([proximo(g, C)] + sug)[:5]
     th = lambda k: f'<img src="{k.capa}" width="72" height="54" alt="" loading="lazy" decoding="async">' if k.capa else f'<span class="ph11 t">{esc(ROT[k.tipo].split()[0])}</span>'
     lat = (
-        '<aside class="lat11 dir15" aria-label="Boletim, busca e notícias"><div class="st11">' + barra.boletim("pt", "artigo") +
+        '<aside class="lat11 dir15" aria-label="Boletim, busca e notícias"><div class="st11">' + barra.boletim("pt", "artigo", setor_de(g)) +
         '<form class="bus11" action="/mapa-do-site/" method="get" role="search"><label for="q11">Buscar no site</label><div><input id="q11" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal" autocomplete="off"><button type="submit" aria-label="Buscar">Buscar</button></div></form>'
         f'{barra.NOTICIAS}<div class="tags11">{etiquetas(g, 4)}</div>{barra.contato("pt")}</div></aside>'
         '<aside class="lat11 esq15" aria-label="Índices, sugestões e mapa do site"><div class="st11">'

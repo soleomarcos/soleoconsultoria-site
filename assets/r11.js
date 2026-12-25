@@ -153,7 +153,8 @@
       '<form novalidate><label>' + N.e + '<input type="email" name="email" required autocomplete="email"></label><label>' + N.n + '<input type="text" name="nome" autocomplete="name"></label><input class="hp11" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="hidden" name="origem" value="popup' + (lg === "pt" ? "" : "-" + lg) + '">' +
       '<label class="ck11"><input type="checkbox" name="aceite" value="sim" required><span>' + N.c + ' <a href="/politica-de-privacidade/">' + N.pp + '</a>.</span></label><button type="submit" class="ev11">' + N.b + '</button><p class="ms11" role="status"></p></form>' + (N.fl ? '<button type="button" class="nao11 fl11" data-in12>' + N.fl + "</button>" : "") + '<button type="button" class="nao11 nn11">' + N.nao + '</button>';
     d.body.appendChild(cx);
-    var f = $("form", cx), m = $(".ms11", cx);
+    var f = $("form", cx), m = $(".ms11", cx), bs = $('form[data-nl15] [name="origem"][value^="barra-setor-"]');
+    if (bs) { f.origem.value = bs.value.replace("barra", "popup"); $("p", cx).textContent = $("p", bs.form).textContent + " É gratuito."; }
     $(".x11", cx).addEventListener("click", fecha); $$(".nao11", cx).forEach(function (b) { b.addEventListener("click", function () { fecha(); if (b.hasAttribute("data-in12") && !w.soleo12) location.hash = "contact"; }); });
     envia(f, m, $(".ev11", cx), "popup", function () { $(".nn11", cx).textContent = N.f; });
   }

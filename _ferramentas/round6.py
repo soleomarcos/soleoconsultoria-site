@@ -22,6 +22,7 @@ import round5 as r5  # noqa: E402  (reaproveita head, CSS, GA, rodapé)
 from nichos import NICHOS, REGIMES, GRUPOS  # noqa: E402
 from busca_setor import BUSCA, H1, TITULO_TESTE  # noqa: E402  (nome do setor como se digita no Google)
 from setores import S  # noqa: E402  (conteúdo próprio de cada setor)
+from explicacao_setor import EXPLICA  # noqa: E402  (raciocínio por trás da conta)
 from areas import AREAS  # noqa: E402
 
 ROOT, SITE, esc, wa, write = r5.ROOT, r5.SITE, r5.esc, r5.wa, r5.write
@@ -406,6 +407,14 @@ def conta(ex):
     return f, rec, com, deb, cre, deb - cre, hoje
 
 
+def explica_html(slug):
+    import importlib.util as iu  # pelo caminho: _dados/ tem um arquivo de mesmo nome
+    sp = iu.spec_from_file_location("gerador_artigos_empresa", HERE / "artigos_empresa.py")
+    g = iu.module_from_spec(sp)
+    sp.loader.exec_module(g)
+    return g.md(EXPLICA[slug]).replace("<table>", '<div class="rk-wrap"><table class="cmp">').replace("</table>", "</table></div>").replace("R$ ", "R$\u00a0")
+
+
 def exemplo_html(n):
     ex = S[n["slug"]]["ex"]
     f, rec, com, deb, cre, saldo, hoje = conta(ex)
@@ -436,7 +445,7 @@ def exemplo_html(n):
         f'<tr class="g"><th colspan="4" scope="rowgroup">Vendas (débito)</th></tr>{lin(ex["itens"])}'
         f'<tr class="g"><th colspan="4" scope="rowgroup">Compras (crédito)</th></tr>{lin(ex["compras"])}'
         f'</tbody><tfoot><tr><th scope="row" colspan="3">{res[0]}</th><td class="n"><b>{reais(res[1])}</b></td></tr></tfoot></table></div>'
-        f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>")
+        + (explica_html(n["slug"]) if n["slug"] in EXPLICA else f'<p>{comp} {esc(ex["obs"])}</p>'.replace("<p> ", "<p>"))
         + nota
     )
 

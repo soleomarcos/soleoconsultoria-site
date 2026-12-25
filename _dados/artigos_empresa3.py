@@ -252,11 +252,11 @@ O papel precisa acompanhar a prática. Se a loja paga o dono antes de vender, as
 AD
 
 ## O que muda com a CBS em março de 2027
-A CBS e o IBS substituem PIS e Cofins em 1º de março, a 10,4% e 0,1%. No regime regular, eles incidem sobre o preço, mas a loja tem crédito presumido sobre o valor do carro comprado de pessoa física ou de MEI. Na prática, o imposto fica sobre a margem.
+A partir de 1º de março, a CBS e o IBS passam a incidir sobre a venda, a 10,4% e 0,1%, e a CBS toma o lugar de PIS e Cofins. No regime regular, a base é o preço do carro. Para que a loja não pague sobre o valor inteiro, a lei concede um crédito presumido na compra de pessoa física ou de MEI, calculado sobre o que ela pagou (LC 214/2025, art. 171). O resultado se aproxima de um imposto sobre a margem.
 
-No carro do exemplo, 10,5% sobre R$ 9 mil dá R$ 945. Hoje, PIS e Cofins somam R$ 328,50. A carga aumenta, com desconto do crédito das despesas da loja que tenham imposto destacado, como anúncio, vistoria e energia.
+Veja no carro do exemplo, comprado por R$ 51 mil e vendido por R$ 60 mil. Como o cliente paga um preço final, os R$ 60 mil já incluem o imposto. Divididos por 1,105, eles correspondem a R$ 54.299 de carro e R$ 5.701 de CBS e IBS. O crédito é de 10,5% sobre os R$ 51 mil, ou R$ 5.355, e a loja recolhe a diferença, de R$ 346. Hoje, PIS e Cofins somam R$ 328,50 sobre a margem de R$ 9 mil. Neste exemplo, portanto, os dois sistemas chegam a valores próximos, e o crédito das despesas com imposto destacado, como anúncio e vistoria, ainda reduz a conta nova.
 
-O crédito depende de documento. Sem prova do valor da compra, a loja paga sobre R$ 60 mil, ou R$ 6.300, quase todo o ganho do carro. Registrar a compra por menos também sai caro, porque reduz o crédito. Os carros comprados de empresa seguem outra regra, detalhada na nossa página sobre [revendas de veículos usados](/reforma-tributaria-por-setor/comercio-de-veiculos-usados/).
+A comparação só se mantém com o documento da compra, porque o crédito é calculado sobre o valor registrado nele. Sem esse registro, a loja perde os R$ 5.355 e recolhe os R$ 5.701 inteiros, o que consome mais da metade da margem de R$ 9 mil. Declarar um valor menor do que o pago tem o mesmo efeito, em proporção. Nossa página sobre [revendas de veículos usados](/reforma-tributaria-por-setor/comercio-de-veiculos-usados/) desenvolve essa conta etapa por etapa e trata do carro comprado de empresa.
 
 ## O que fazer agora
 1. **Separe as vendas por tipo.** Compra e venda, consignação e comissão de financiamento têm tratamentos diferentes. A comissão da financeira é receita de serviço.

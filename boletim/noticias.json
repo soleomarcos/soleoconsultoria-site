@@ -1,32 +1,36 @@
 {
- "data": "2026-12-26",
- "edicao": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/",
- "o_que_muda": [],
+ "data": "2026-12-27",
+ "edicao": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/",
+ "o_que_muda": [
+  "Pague ou agende até quarta o que depende de agência. Na quinta não há atendimento ao público, mas o boleto que vence no dia continua a vencer.",
+  "Se a empresa vai aderir aos editais 9 ou 10 da Receita Federal, faça o pedido até quarta, 30 de dezembro.",
+  "Atualize a folha de janeiro com o mínimo de R$ 1.743 e confira o índice dos aluguéis que fazem aniversário no mês."
+ ],
  "itens": [
   {
-   "selo": "STF",
-   "titulo": "Acordo no STF leva a cobrança da CBS e do IBS para 1º de março",
-   "url": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/#n1"
+   "selo": "Empresas",
+   "titulo": "Bancos atendem ao público até quarta, mas a quinta ainda conta como dia útil",
+   "url": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/#n1"
+  },
+  {
+   "selo": "Imóveis",
+   "titulo": "IGP-M de dezembro sai na terça e define parte dos aluguéis de janeiro",
+   "url": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/#n2"
   },
   {
    "selo": "Brasil",
-   "titulo": "Nota fiscal mostra CBS e IBS em janeiro, mas só como teste",
-   "url": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/#n2"
+   "titulo": "Prazo de dois acordos com a Receita Federal termina na quarta",
+   "url": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/#n3"
   },
   {
-   "selo": "JFSP",
-   "titulo": "Liminar livra duas empresas do aumento no lucro presumido",
-   "url": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/#n3"
-  },
-  {
-   "selo": "Mundo",
-   "titulo": "Estados Unidos e China mantêm tarifas congeladas até julho",
-   "url": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/#n6"
+   "selo": "Energia e combustíveis",
+   "titulo": "Tributo federal zerado na gasolina vale até quinta, e janeiro segue sem definição",
+   "url": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/#n4"
   },
   {
    "selo": "Brasil",
-   "titulo": "Decreto regulamenta a licença-paternidade de 10 dias",
-   "url": "/boletim/2026-12-26-resumo-da-semana-cbs-marco-simples-regime-de-caixa/#n4"
+   "titulo": "Salário mínimo de R$ 1.743 começa a valer na sexta",
+   "url": "/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/#n5"
   }
  ]
 }

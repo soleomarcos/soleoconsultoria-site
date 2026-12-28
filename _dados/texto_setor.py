@@ -45,6 +45,7 @@ TEXTO = {
                 "A decisão a tomar é de preço: repassar o imposto, absorvê-lo ou dividir o efeito. Ela pede, para cada bebida, o custo na última nota, o preço atual e o imposto destacado pelo fornecedor. Convém reunir esses dados antes de 1º de março de 2027, data prevista para o início da cobrança da CBS.",
             ]),
         ],
+        "alem_h": "Dois assuntos que também pesam no caixa do bar",
         "tabela": "CBS e IBS de um bar em um mês de 2027",
         # saldo do mês conforme o custo da compra de índice "compra"; a venda fica igual
         "grafico": {
@@ -54,6 +55,8 @@ TEXTO = {
         },
         "refs": [
             "BENZARTI, Youssef; CARLONI, Dorian. Who really benefits from consumption tax cuts? Evidence from a large VAT reform in France. **American Economic Journal: Economic Policy**, v. 11, n. 1, p. 38-63, 2019. Versão de trabalho disponível em: <https://www.nber.org/papers/w23848>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
             "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
             "HOTREC. **VAT rates in the hospitality sector**. [Tabela de alíquotas em 1º jan. 2026]. Disponível em: <https://www.wko.at/tourismus-freizeitwirtschaft/gastronomie/hotrec-table-rates.pdf>. Acesso em: 25 dez. 2026.",
         ],
@@ -130,6 +133,84 @@ TEXTO = {
             "KOCH, Deonísio. **Tratamento para o setor de revenda de veículos usados na reforma tributária**. São Paulo: Colégio Notarial do Brasil, 3 fev. 2025. Disponível em: <https://cnbsp.org.br/2025/02/03/artigo-tratamento-para-o-setor-de-revenda-de-veiculos-usados-na-reforma-tributaria-por-deonisio-koch/>. Acesso em: 25 dez. 2026.",
             "RECEITA FEDERAL. **Perguntas e respostas pessoa jurídica 2021**: capítulo XXII, contribuição para o PIS/Pasep e Cofins incidentes sobre a receita ou o faturamento. Brasília, DF, 2021. Disponível em: <https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf/perguntas-e-respostas-pessoa-juridica-2021-arquivos/capitulo-xxii-contribuicao-para-o-pis-pasep-e-cofins-incidentes-sobre-a-receita-ou-o-faturamento-2021.pdf>. Acesso em: 25 dez. 2026.",
             "UNIÃO EUROPEIA. **Diretiva 2006/112/CE do Conselho, de 28 de novembro de 2006**. Título XII, capítulo 4, arts. 311 a 343. Texto em inglês disponível em: <https://www.legislation.gov.uk/eudr/2006/112/title/XII/chapter/4>. Acesso em: 25 dez. 2026.",
+        ],
+    },
+    "produtores-rurais-pj": {
+        "resumo": "Em 2027, o produtor rural com receita abaixo de R$ 3,6 milhões por ano fica fora da CBS e do IBS, mas pode optar por entrar. No nosso exemplo, com R$ 250.000 de soja por mês, as duas escolhas quase empatam: ficar fora rende R$ 238 a mais. O resultado depende de quanto você gasta além de adubo, semente e defensivo e de como o comprador trata o imposto na formação do preço.",
+        "partes": [
+            ("Entrar ou ficar de fora: o que muda na sua receita", [
+                "Você fecha a venda da safra olhando a cotação, o frete e o prazo de pagamento. A partir de 2027, a mesma carga pode valer mais ou menos para o comprador conforme a sua situação no imposto, porque dela depende o valor que ele consegue descontar. A sua condição tributária passa, assim, a fazer parte da conversa sobre preço.",
+                "Vale a pena optar por pagar CBS e IBS quando a lei permite ficar de fora? A pergunta interessa ao produtor, pessoa física ou empresa fora do Simples, que recebe menos de R$ 3,6 milhões por ano. Acima desse valor não há escolha.",
+            ]),
+            ("CBS, IBS e crédito, na linguagem da fazenda", [
+                "A CBS é a contribuição federal que substitui o PIS e a Cofins. O IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Os dois incidem sobre a venda e somam 10,5% em 2027: 10,4% de CBS e 0,1% de IBS.",
+                "Contribuinte é quem cobra esse imposto na venda e o entrega ao governo. Débito é o imposto da venda. Crédito é o imposto que veio nas compras e pode ser descontado do débito. Quem não é contribuinte não cobra nada na venda e, em troca, não desconta o que pagou nas compras, que vira custo da lavoura.",
+                "Para que esse custo não se perca, existe o crédito presumido. É um desconto dado a quem compra do produtor não contribuinte, calculado por um percentual que o governo fixa a cada ano. O crédito pertence ao comprador, e por isso só chega à fazenda se aparecer no preço.",
+            ]),
+            ("O que a lei dá a quem fica fora e a quem entra", [
+                "O produtor com receita anual inferior a R$ 3,6 milhões não é contribuinte, e o limite é corrigido pelo IPCA (Brasil, 2025, arts. 164 e 167). Ele pode optar a qualquer tempo. A opção vale a partir do mês seguinte ao pedido, não pode ser desfeita no mesmo ano e continua nos anos seguintes até a renúncia (Brasil, 2025, arts. 165 e 166).",
+                "Quem entra vende produto in natura, isto é, sem industrialização, com alíquota 60% menor, de 4,2% (Brasil, 2025, art. 137). A redução da venda não diminui o crédito das compras (Brasil, 2025, art. 47, § 10). Energia, peças, frete e serviços podem, portanto, gerar crédito de 10,5% contra um débito de 4,2%.",
+                "Adubo, semente e defensivo seguem outra regra, que interfere na escolha. No fornecimento entre contribuintes, o imposto desses insumos é diferido, ou seja, fica para uma etapa posterior (Brasil, 2025, art. 138, § 2º). Como nada é cobrado na compra, também não há crédito (Brasil, 2025, art. 49; Calcini, 2025). O adiamento alcança ainda quem não é contribuinte, desde que declare que a produção irá para comprador com direito ao crédito presumido (Brasil, 2026, art. 214, § 3º). O maior gasto da lavoura fica, assim, quase neutro na decisão.",
+            ]),
+            ("A conta de um mês de soja, passo a passo", [
+                "O exemplo é de uma fazenda que vende R$ 250.000 de soja por mês, ou R$ 3 milhões por ano. Ela gasta R$ 90.000 com insumos de imposto adiado e R$ 60.000 com energia, peças, frete e serviços, mais R$ 6.300 de imposto destacado nessas notas. A Tabela 1 supõe um comprador contribuinte, para quem o custo final da carga é o mesmo nos dois casos: R$ 250.000 depois do desconto.",
+                "{tabela}",
+                "Na primeira coluna, o comprador desconta o crédito presumido da soja, de 2,615% em 2027 (Valente, 2026). O percentual incide sobre o valor já sem o crédito, o que permite pagar R$ 256.538, descontar R$ 6.538 e ficar com o custo de R$ 250.000. Na segunda, ele paga R$ 260.500 e desconta os R$ 10.500 destacados na nota. O produtor abate desse débito os R$ 6.300 das compras e recolhe R$ 4.200.",
+                "A diferença de R$ 238 vem de uma comparação simples. Quem opta recupera o imposto das próprias compras, de R$ 6.300. Quem não opta perde esse valor e recebe no preço o crédito presumido, de R$ 6.538. O percentual oficial é uma média do setor, e a fazenda ganha com a opção quando gasta com itens tributados mais do que essa média supõe.",
+            ]),
+            ("E se o comprador, a compra ou a cultura mudar?", [
+                "O gasto com itens tributados é a primeira variável, como mostra o Gráfico 1. As linhas se cruzam perto de R$ 62.300 por mês. Com gasto de R$ 80.000, a opção recupera R$ 8.400 e passa a render R$ 1.863 a mais; com R$ 40.000, ficar fora rende R$ 2.338 a mais.",
+                "{grafico}",
+                "O preço é a segunda variável, e pode inverter a conclusão. Faria (2026) observa que o produtor de commodity costuma aceitar o preço do mercado. Se o comprador pagar R$ 250.000 nos dois casos, com o imposto incluído, quem optou deve R$ 10.077 de débito e recolhe R$ 3.777. Ficar fora rende, então, esses R$ 3.777 a mais.",
+                "A cultura também importa. O percentual é de 2,342% para o leite cru e de 4,118% para o milho (Valente, 2026). Para a mesma venda, o empate ocorre com gastos perto de R$ 55.800 no leite e de R$ 98.000 no milho, que exige mais compras tributadas para a opção compensar.",
+                "Costa (2026) entende que a opção tende a favorecer quem investe em insumos e máquinas. Pela nossa leitura, depende do item: o insumo com imposto adiado não gera crédito, e as máquinas agrícolas listadas no regulamento têm alíquota zero para o produtor não contribuinte (Brasil, 2025, art. 110). A exportação direta favorece a opção, porque a venda não paga imposto e os créditos são mantidos (Brasil, 2025, art. 79).",
+                "A Irlanda oferece escolha parecida. O agricultor sem registro no imposto sobre valor agregado recebe do comprador um acréscimo de 4,5% em 2026, contra 5,1% em 2025 (O'Sullivan, 2026), e o governo anunciou 4,8% para 2027 (O'Donnell, 2026). Lá o acréscimo é pago ao agricultor; aqui o crédito fica com o comprador. Nos dois países o percentual muda, e a conta precisa ser refeita todo ano.",
+                "O fornecedor do Simples transfere crédito limitado ao que pagou nesse regime (Brasil, 2025, art. 47, § 9º), e o do diesel é o valor registrado na nota, e não 10,5% do preço (Brasil, 2025, art. 47, § 5º). O início da cobrança em 1º de março de 2027 ainda depende do plenário do STF (Advocacia-Geral da União, 2026).",
+            ]),
+            ("O que decidir antes de 1º de março", [
+                "No exemplo, optar e não optar quase empatam quando o comprador preserva o valor do crédito no preço. A opção compensa quando os gastos tributados passam do ponto de empate da cultura ou na exportação direta. Se o comprador paga o mesmo preço total nos dois casos, ficar fora rende mais.",
+                "Antes de decidir, peça ao comprador, por escrito, o preço para cada situação e some, nas notas de doze meses, o imposto das compras fora da lista de insumos. Para a opção valer em março, o pedido precisa ser feito até fevereiro. Como ela vale pelo ano todo, convém calcular a safra inteira.",
+            ]),
+        ],
+        "alem_h": "Dois cuidados que protegem a safra e a fazenda",
+        "tabela": {
+            "titulo": "Um mês de venda de soja em 2027, sem e com a opção (em R$)",
+            "cab": ["Etapa", "Sem optar", "Optando"],
+            "linhas": [
+                ["O comprador paga", "256.538", "260.500"],
+                ["O comprador desconta", "6.538", "10.500"],
+                ["Custo final do comprador", "250.000", "250.000"],
+                ["Débito: 4,2% de 250.000", "0", "10.500"],
+                ["Crédito: 10,5% de 60.000", "0", "6.300"],
+                ["Imposto a recolher", "0", "4.200"],
+            ],
+            "total": ["Sobra para a fazenda", "100.238", "100.000"],
+            "fonte": "elaboração própria, com valores hipotéticos, alíquotas de Brasil (2025) e percentual de Valente (2026). A sobra é o que o comprador paga menos os insumos (90.000), as demais compras com imposto (66.300) e o valor recolhido; dela ainda saem mão de obra, arrendamento, Funrural e imposto de renda.",
+        },
+        # opção: 10,5% × gasto tributado; fora: 250.000 × 2,615% = 6.538; empate em 62.262
+        "grafico": {
+            "titulo": "Quanto cada escolha devolve à fazenda, conforme o gasto tributado",
+            "sub": "Em R$ por mês, com venda de R$ 250.000 em soja",
+            "x": "Gasto com energia, peças, frete e serviços (R$)", "eixo_x": [20000, 40000, 60000, 80000, 100000], "eixo_y": [0, 3000, 6000, 9000, 12000],
+            "alt": ("gasto", "valor"),
+            "linhas": [
+                ("Optando: imposto das compras recuperado", "l", [(20000, 2100), (100000, 10500)], [(40000, 4200), (60000, 6300), (80000, 8400)]),
+                ("Sem optar: crédito presumido no preço", "r", [(20000, 6538), (100000, 6538)], [(100000, 6538)]),
+            ],
+        },
+        "refs": [
+            "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 8.870, de 15 de abril de 1994** [1994a]. Texto compilado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8870.htm>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 8.929, de 22 de agosto de 1994** [1994b]. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1994/lei-8929-22-agosto-1994-349613-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "CALCINI, Fábio Pallaretti. Reforma tributária e o diferimento para CBS/IBS no agronegócio (parte 1). **Consultor Jurídico**, São Paulo, 18 jul. 2025. Disponível em: <https://www.conjur.com.br/2025-jul-18/reforma-tributaria-e-o-diferimento-para-cbs-ibs-no-agronegocio-parte-1/>. Acesso em: 28 dez. 2026.",
+            "COSTA, Bruna Etiane. Produtor rural: vale a pena ser contribuinte? **Notícias Agrícolas**, 16 jun. 2026. Disponível em: <https://www.noticiasagricolas.com.br/noticia/422863>. Acesso em: 28 dez. 2026.",
+            "FARIA, Luciano. **O creditamento na compra do produtor rural**: os dois caminhos e a necessidade de planejamento com a reforma tributária. São Paulo: Colégio Notarial do Brasil, 14 ago. 2026. Disponível em: <https://cnbsp.org.br/2026/08/14/artigo-o-creditamento-na-compra-do-produtor-rural-os-dois-caminhos-e-a-necessidade-de-planejamento-com-a-reforma-tributaria-por-luciano-faria/>. Acesso em: 28 dez. 2026.",
+            "O'DONNELL, Charles. Budget 2027: farmer VAT flat rate to increase to 4.8%. **Agriland**, 6 out. 2026. Disponível em: <https://www.agriland.ie/farming-news/budget-2027-farmer-vat-flat-rate-to-increase-to-4-8/>. Acesso em: 28 dez. 2026.",
+            "O'SULLIVAN, Kathleen. How is the VAT flat rate for farmers calculated? **Agriland**, 16 jul. 2026. Disponível em: <https://www.agriland.ie/farming-news/how-is-the-vat-flat-rate-for-farmers-calculated>. Acesso em: 28 dez. 2026.",
+            "VALENTE, Fernanda. Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos. **Consultor Jurídico**, São Paulo, 18 dez. 2026. Disponível em: <https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/>. Acesso em: 28 dez. 2026.",
         ],
     },
 }

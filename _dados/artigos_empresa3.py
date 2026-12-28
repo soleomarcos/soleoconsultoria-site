@@ -886,6 +886,119 @@ As respostas iguais viram cláusula. As diferentes são a pauta da próxima conv
          ("https://www.lex.com.br/terceira-turma-considera-valida-exclusao-extrajudicial-de-socio-baseada-em-estatuto-sem-registro/", "STJ, exclusão de sócio com base em documento sem registro, notícia reproduzida pela Lex"),
          ("https://www.conjur.com.br/2022-mai-11/bezerra-menezes-acordo-quotistas/", "Consultor Jurídico, acordo de quotistas em sociedade limitada")],
  leia=["saida-de-socio-como-calcular-haveres", "tributacao-de-dividendos-acima-de-50-mil", "holding-familiar-o-que-e-como-funciona"]),
+dict(slug="locacao-comercial-prazo-renovacao-multa", data="2026-12-28", chip=("preco", "Imobiliário"), crumb="Locação comercial",
+ title="Locação comercial: prazo, renovação e multa por sair antes",
+ h1="Locação comercial: que prazo assinar, como garantir a renovação e quanto custa sair antes",
+ desc="Contrato de cinco anos dá à empresa o direito de renovar. Veja a conta entre três e cinco anos, o peso do índice de reajuste e a multa para sair antes.",
+ alt="Loja de rua com calendário marcando cinco anos",
+ llms="prazo de três ou cinco anos com conta e ponto de virada, ação renovatória e janela de um ano a seis meses, multa proporcional, IGP-M e IPCA de 2020 a 2024, venda do imóvel e comparação com a Inglaterra.",
+ curta="a locação comercial não tem prazo mínimo, mas o direito de exigir a renovação na Justiça depende de contratos escritos que somem cinco anos e de três anos no mesmo ramo. O pedido é feito entre um ano e seis meses antes do fim do prazo. No nosso exemplo, com obra de R$ 180 mil e aluguel 7,5% maior no contrato longo, os cinco anos compensam quando a chance de o proprietário pedir a loja no terceiro ano passa de 30%.",
+ corpo="""
+## O endereço que a sua empresa valoriza
+Você aluga uma loja, reforma o piso e a fachada e divulga o endereço. Depois de alguns anos, o cliente já sabe onde encontrar a empresa. Esse valor foi criado pelo seu trabalho, mas está ligado a um imóvel que pertence a outra pessoa, e é o contrato de locação que define por quanto tempo você pode contar com ele.
+
+Vale a pena assinar cinco anos ou é melhor um prazo menor, com liberdade para sair? A pergunta interessa a quem vai abrir, mudar ou renovar uma loja, um consultório, um galpão ou um escritório. Interessa também ao proprietário, porque o prazo que protege o inquilino limita a retomada do imóvel. A resposta depende do que foi gasto na obra, da multa para sair e do índice que corrige o aluguel.
+
+## Prazo, renovação e reajuste em linguagem de contrato
+O locador é quem cede o imóvel, e o locatário é a empresa que aluga. O contrato tem prazo determinado quando traz a data em que termina. Se essa data passa, a empresa continua no imóvel e o locador não se opõe em trinta dias, a locação segue por prazo indeterminado, isto é, sem data para acabar.
+
+Ponto comercial é a vantagem que o lugar dá ao negócio, como a clientela que já conhece o endereço. A lei protege essa vantagem com a ação renovatória, o processo em que a empresa pede ao juiz que o contrato seja renovado mesmo contra a vontade do locador.
+
+Dois mecanismos alteram o valor do aluguel. O reajuste aplica, em geral uma vez por ano, o índice de preços escolhido no contrato. A revisão judicial leva o aluguel ao preço de mercado e pode ser pedida por qualquer das partes depois de três anos de contrato ou do último acordo (Brasil, 1991, art. 19). O prazo, portanto, define a segurança para investir, e o índice define quanto essa segurança vai custar ao longo dos anos.
+
+## Quando a empresa pode exigir a renovação
+A lei pede três condições ao mesmo tempo: contrato escrito e com prazo determinado; prazo de cinco anos, em um só contrato ou na soma de contratos seguidos; e três anos sem interrupção no mesmo ramo (Brasil, 1991, art. 51). A ação só pode ser proposta entre um ano e seis meses antes do fim do contrato (art. 51, § 5º). Em um contrato de janeiro de 2027 a dezembro de 2031, essa janela vai de 31 de dezembro de 2030 a 30 de junho de 2031. Depois disso, a renovação passa a depender da vontade do locador.
+
+A regra existe porque, sem ela, o locador poderia ficar com o valor criado pelo locatário. Por isso a lei anula a cláusula que afasta o direito de renovar e a que cobra um pagamento em troca dele (art. 45). Calças e Silva (2017) observam que os tribunais são rigorosos com os requisitos, porque a renovação restringe a propriedade de outra pessoa, e entendem que o atraso no aluguel pesa contra o locatário mesmo depois de quitado. O histórico de pagamento em dia faz parte, portanto, do direito de ficar.
+
+O prazo escrito também protege contra duas situações comuns. Na locação por prazo indeterminado, o locador pode pedir o imóvel com trinta dias para a saída (arts. 56 e 57). E, se o imóvel for vendido, o comprador pode encerrar o contrato com noventa dias, a menos que ele tenha prazo determinado, cláusula de vigência em caso de venda e averbação na matrícula, que é o registro do imóvel no cartório (art. 8º).
+
+## Três ou cinco anos: a conta de uma loja
+No exemplo, uma loja vai gastar R$ 180 mil em obras que não podem ser levadas embora. O proprietário oferece duas opções: 36 meses com aluguel de R$ 12.000 ou 60 meses com R$ 12.900, ou 7,5% a mais. A multa para sair é de três aluguéis nas duas. Os valores estão em reais de hoje, sem reajuste.
+
+TAB|Aluguel, obra e multa somados, em cada situação (em R$)|elaboração própria, com valores hipotéticos e a multa proporcional de Brasil (1991, art. 4º).
+| Situação | Contrato de 36 meses | Contrato de 60 meses |
+| A loja fica cinco anos no ponto | 900.000 | 954.000 |
+| O proprietário pede o imóvel no fim do 3º ano | 1.080.000 | 954.000 |
+| A loja encerra as atividades no fim do 3º ano | 612.000 | 659.880 |
+
+Na primeira linha, o contrato curto é renovado por acordo, pelo mesmo aluguel. São 60 aluguéis de R$ 12.000 mais a obra, contra 60 de R$ 12.900 mais a obra. A diferença de R$ 54.000 é o preço da garantia de ficar.
+
+Na segunda linha, o contrato de 36 meses termina, e o locador não quer renovar. Como os contratos não somam cinco anos, a empresa não pode exigir a renovação. Ela aluga outro ponto pelo mesmo valor e refaz a obra, o que acrescenta R$ 180 mil. No contrato de 60 meses, o locador não pode retomar a loja antes do fim do prazo (Brasil, 1991, art. 4º), e a conta não se altera.
+
+A comparação das duas linhas dá o ponto de virada. O contrato longo custa R$ 54.000 a mais e evita um gasto de R$ 180 mil. Dividindo um valor pelo outro, chega-se a 30%. Se a chance de o locador pedir o imóvel for maior do que essa, os cinco anos saem mais baratos em média; se for menor, o prazo curto é a melhor escolha.
+
+A terceira linha mostra o risco contrário. Se a loja fechar depois de 36 meses, o contrato longo custa R$ 47.880 a mais, dos quais R$ 32.400 vêm do aluguel maior e R$ 15.480 da multa, calculada na Tabela 2. Quem ainda está testando o endereço ou o produto deve dar mais peso a essa linha do que à segunda.
+
+O tamanho da obra é a premissa que mais desloca o ponto de virada. Com R$ 360 mil, ele cai para 15%. Com R$ 60 mil, sobe para 90%, e o contrato longo só se justificaria por outra razão, como a clientela do endereço. E, se metade da segunda obra ainda servir depois do quinto ano, a perda real é de R$ 90 mil, e a virada ocorre em 60%.
+
+AD
+
+## O índice pode custar mais do que o prazo
+A diferença de R$ 54.000 parece alta até ser comparada com o efeito do índice de reajuste. O Gráfico 1 aplica os índices reais de 2020 a 2023 a um aluguel de R$ 12.000 contratado em janeiro de 2020 e corrigido todo mês de janeiro.
+
+{grafico}
+
+Pelo IGP-M, o aluguel do quinto ano é de R$ 17.773; pelo IPCA, de R$ 15.277. Nos cinco anos, a empresa que assinou com o IGP-M teria pago R$ 145 mil a mais, quase o triplo do custo do prazo longo no nosso exemplo. A explicação está no que cada índice mede. No IGP-M, 60% do peso vem dos preços do atacado, sensíveis ao dólar e às matérias-primas, enquanto o IPCA acompanha o consumo das famílias (Banco Central do Brasil, 2016). Em 2020, o primeiro subiu 23,14%, e o segundo, 4,52%.
+
+Esse resultado não se repete em qualquer período. O IGP-M caiu em 2023 e em 2025, anos em que favoreceu o locatário. O que a comparação mostra é que ele oscila mais. Para quem precisa prever o custo fixo da loja, o IPCA ou um teto de reajuste escrito no contrato reduz essa incerteza. O reajuste pelo dólar e pelo salário mínimo é proibido (Brasil, 1991, art. 17).
+
+## Quanto se paga para sair antes
+O locatário pode devolver o imóvel antes do fim, pagando a multa combinada na proporção do prazo que falta (Brasil, 1991, art. 4º). A Tabela 2 mostra a conta no contrato de 60 meses, em que três aluguéis somam R$ 38.700.
+
+TAB|Multa proporcional no contrato de 60 meses (em R$)|elaboração própria, com base em Brasil (1991, art. 4º).
+| Saída no fim do | Meses que faltam | Multa |
+| 1º ano | 48 | 30.960 |
+| 2º ano | 36 | 23.220 |
+| 3º ano | 24 | 15.480 |
+| 4º ano | 12 | 7.740 |
+
+A proporção é o ponto de partida, e o juiz pode chegar a outro valor. Em 2018, o Superior Tribunal de Justiça julgou o caso de uma loja de shopping devolvida depois de 14 dos 36 meses, com multa de seis aluguéis. O cálculo pelos meses restantes daria 3,7 aluguéis. O tribunal fixou quatro, porque a loja vazia prejudica o conjunto do shopping e a redução deve seguir a equidade, isto é, o que é justo no caso (Superior Tribunal de Justiça, 2018).
+
+A regra muda quando o locador compra, constrói ou reforma o imóvel sob medida para a empresa. Nesse caso, a multa pode chegar à soma de todos os aluguéis que faltam (Brasil, 1991, art. 54-A, § 2º). Cinco anos representam, então, um compromisso muito maior do que os R$ 38.700 do exemplo.
+
+## O que limita o direito de renovar
+Mesmo com os requisitos cumpridos, o locador pode recusar a renovação se for usar o imóvel ou transferir para ele um negócio da família com mais de um ano, desde que em outro ramo; se tiver de fazer obras que aumentem o valor do imóvel; ou se receber proposta melhor de outra empresa (Brasil, 1991, arts. 52 e 72). A última hipótese pode ser igualada pelo locatário. Se a loja sair por causa dela, tem direito a indenização pela mudança, pela perda do lugar e pela desvalorização do negócio (art. 52, § 3º).
+
+A renovação também não congela o aluguel. O valor passa a ser o de mercado, sem contar a valorização que o próprio locatário trouxe ao lugar (art. 72, II). E cada renovação judicial vai até cinco anos, ainda que o contrato anterior tenha sido de dez, com possibilidade de novo pedido no fim do período (Superior Tribunal de Justiça, 2022).
+
+A Inglaterra adota uma regra parecida desde 1954, com a mesma janela de seis a doze meses para os avisos (Reino Unido, 1954, arts. 25 e 26). A diferença é que lá a empresa pode abrir mão da proteção antes de assinar, depois de receber um aviso formal sobre as consequências. Em compensação, quando a recusa se deve à obra ou ao uso próprio do locador, a indenização segue uma tabela ligada ao valor de referência do imóvel e dobra depois de 14 anos de ocupação (Law Commission, 2026). No Brasil, a renúncia não vale, e a indenização depende de prova do prejuízo. Por isso, guardar as notas da obra e o faturamento da loja ajuda a sustentar o pedido.
+
+## Como decidir antes de assinar
+Nas premissas do exemplo, o contrato de cinco anos compensa quando a obra é cara e há risco real de o imóvel ser pedido de volta. Com obra pequena ou negócio ainda em teste, o prazo menor custa menos. Em qualquer dos dois, o índice de reajuste merece tanta atenção quanto o prazo.
+
+Antes de assinar, reúna o orçamento da obra, a matrícula do imóvel e a minuta do contrato, e refaça a Tabela 1 com esses números. Confira se a minuta traz a multa proporcional, a cláusula de vigência em caso de venda, o destino das obras no fim do prazo e quem paga a [CBS e o IBS sobre o aluguel](/artigos/reforma-tributaria-aluguel-venda-imoveis/), cobrados a partir de 1º de março de 2027. Se o contrato já está em vigor, anote a data que fica um ano antes do fim, porque é nela que o pedido de renovação passa a ser possível.
+""",
+ # IGP-M (SGS 189) e IPCA (SGS 433), acumulado de janeiro a dezembro: 2020 23,14/4,52; 2021 17,79/10,06; 2022 5,46/5,78; 2023 -3,18/4,62
+ graficos=[{
+  "titulo": "Aluguel de R$ 12.000 corrigido por dois índices", "sub": "Em R$ por mês, contrato iniciado em janeiro de 2020",
+  "x": "Ano do contrato (1º ano = 2020)", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [10000, 12000, 14000, 16000, 18000, 20000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com as séries 189 (IGP-M, da FGV) e 433 (IPCA, do IBGE) do Banco Central do Brasil (2026).",
+  "linhas": [
+   ("IGP-M", "l", [(1, 12000), (2, 14776.69), (3, 17405.83), (4, 18355.92), (5, 17772.51)], [(2, 14777), (3, 17406), (4, 18356, (0, -12, "middle")), (5, 17773, (4, -12, "middle"))]),
+   ("IPCA", "r", [(1, 12000), (2, 12542.08), (3, 13803.95), (4, 14602.48), (5, 15277.28)], [(1, 12000, (4, 20, "middle")), (2, 12542, (0, 22, "middle")), (3, 13804, (4, 22, "middle")), (4, 14602, (4, 22, "middle")), (5, 15277, (2, 22, "middle"))]),
+  ]}],
+ refs=[
+  "BANCO CENTRAL DO BRASIL. **Price indices in Brazil**. Brasília, DF, 2016. Disponível em: <https://www.bcb.gov.br/conteudo/home-en/FAQs/FAQ%2002-Price%20Indices.pdf>. Acesso em: 28 dez. 2026.",
+  "BANCO CENTRAL DO BRASIL. **Sistema Gerenciador de Séries Temporais**: séries 189 e 433. Brasília, DF, 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.245, de 18 de outubro de 1991**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1991/lei-8245-18-outubro-1991-322506-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+  "CALÇAS, M. de Q. P.; SILVA, R. M. J. de A. P. e. Reflexões sobre os requisitos legais da ação renovatória. **Revista Jurídica**, Curitiba, v. 2, n. 47, p. 1-14, 2017. Disponível em: <https://revista.unicuritiba.edu.br/index.php/RevJur/article/download/2050/1324>. Acesso em: 28 dez. 2026.",
+  "LAW COMMISSION. **Business tenancies**: the right to renew: summary of Consultation Paper 2. Londres, 2026. Disponível em: <https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2026/06/Business_Tenancies_Summary_Jun_26.pdf>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. **Landlord and Tenant Act 1954**. Part II. Texto atualizado. Disponível em: <https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/part/II/crossheading/continuation-and-renewal-of-tenancies/data.pdf>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Quarta Turma adota equidade para fixar cláusula penal por descumprimento de contrato de locação em shopping**: REsp 1.353.927. Brasília, DF, 28 maio 2018. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-28_06-59_Quarta-Turma-adota-equidade-para-fixar-clausula-penal-por-descumprimento-de-contrato-de-locacao-em-shopping.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 1.971.600/RJ**. Relatora: Min. Nancy Andrighi. Terceira Turma, 2022. Resumo em: INSTITUTO DE REGISTRO IMOBILIÁRIO DO BRASIL. Disponível em: <https://www.irib.org.br/prazo-maximo-para-renovacao-do-contrato-de-locacao-comercial-e-de-cinco-anos/>. Acesso em: 28 dez. 2026.",
+  "SUPREMO TRIBUNAL FEDERAL. **Recurso Extraordinário nº 1.307.334/SP**. Relator: Min. Alexandre de Moraes. Plenário, 8 mar. 2022. Notícia em: MIGALHAS. Disponível em: <https://www.migalhas.com.br/quentes/360784/stf-permite-penhora-de-bem-de-familia-do-fiador-em-aluguel-comercial>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Lemos a minuta antes da assinatura, refazemos a conta do prazo com o orçamento da sua obra e propomos a redação de multa, reajuste, venda do imóvel e benfeitorias. Em contrato que já está em vigor, conferimos os requisitos da renovação e preparamos a proposta ao proprietário dentro da janela da lei.",
+ msg="Olá! Li o artigo sobre locação comercial e quero revisar o contrato do imóvel da minha empresa.",
+ chamada="Informe a data de início e o prazo do contrato, o valor do aluguel, o índice de reajuste e quanto pretende gastar ou já gastou em obras.",
+ faq=[("Contrato de locação comercial pode ter menos de 30 meses?", "Pode. A regra dos trinta meses vale para a locação residencial, e a lei não fixa prazo mínimo para a comercial. Um contrato de 12, 24 ou 36 meses é válido e termina na data escrita, sem necessidade de aviso (Brasil, 1991, art. 56). A consequência aparece na renovação, porque só contratos escritos e seguidos que somem cinco anos permitem exigi-la na Justiça (art. 51). O prazo curto serve bem a quem está testando um endereço e gastou pouco na instalação. Quem prevê obra cara pode negociar, no próprio contrato, uma opção de prorrogação com o valor do aluguel já definido."),
+      ("Quando o contrato comercial se renova sozinho?", "Se o prazo termina, a empresa continua no imóvel por mais de trinta dias e o proprietário não se opõe, a locação é prorrogada nas mesmas condições, mas sem prazo determinado (Brasil, 1991, art. 56). O aluguel e as garantias seguem valendo. A segurança, porém, diminui, porque o proprietário passa a poder pedir o imóvel por escrito, com trinta dias para a saída (art. 57), e um período sem contrato escrito não conta para os cinco anos da renovatória. Por isso, vale assinar o novo contrato antes do vencimento, com data de início no dia seguinte ao fim do anterior."),
+      ("Quem compra o imóvel pode tirar a loja?", "Em regra, sim. O comprador pode encerrar a locação e dar noventa dias para a saída, desde que faça isso em até noventa dias do registro da compra (Brasil, 1991, art. 8º). O locatário fica protegido quando três pontos estão presentes: contrato com prazo determinado, cláusula que garanta a vigência em caso de venda e averbação do contrato na matrícula do imóvel. A averbação é necessária porque é nela que o comprador toma conhecimento do contrato. O pedido é feito no cartório de registro de imóveis da região, e convém que o contrato diga quem paga essa despesa. Antes da venda, a empresa locatária também tem preferência para comprar nas mesmas condições (art. 27)."),
+      ("O fiador de aluguel comercial pode perder a casa?", "Pode. Em março de 2022, o Supremo Tribunal Federal decidiu, por 7 votos a 4, que a moradia do fiador pode ser penhorada para pagar dívida de aluguel comercial, como já ocorria no residencial (Supremo Tribunal Federal, 2022). A razão é que a pessoa assume a fiança por vontade própria e oferece o patrimônio como garantia. O contrato pode usar outra garantia, como caução, seguro-fiança ou quotas de fundo de investimento, e a lei proíbe exigir mais de uma no mesmo contrato (Brasil, 1991, art. 37). Antes de pedir que um sócio ou parente assine como fiador, compare o custo do seguro."),
+      ("As obras da loja são indenizadas no fim do contrato?", "Depende do tipo de obra e do contrato. As necessárias, que conservam o imóvel, são indenizáveis mesmo sem autorização. As úteis, que melhoram o uso, só o são se o proprietário autorizou. As que apenas embelezam não são indenizadas, mas podem ser retiradas se isso não danificar o imóvel (Brasil, 1991, arts. 35 e 36). A lei permite que o contrato disponha de outro modo, e muitas minutas trazem a renúncia à indenização. Nesse caso, a obra precisa ser paga pelo tempo de uso da loja, o que reforça a importância do prazo. Peça a autorização por escrito e guarde o orçamento e as notas.")],
+ fontes=[],
+ leia=["reforma-tributaria-aluguel-venda-imoveis", "acordo-de-socios-o-que-incluir", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

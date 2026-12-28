@@ -265,6 +265,9 @@ S["acordo-de-socios-o-que-incluir"] = ("contratos", "", f"""
 <g transform="translate(330 330)" filter="url(#sh)"><path d="M0 0 L0 -160 A160 160 0 0 1 152 49 Z" fill="url(#gold)"/><path d="M-12 8 L140 57 A160 160 0 1 1 -12 -152 Z" fill="url(#cream)"/></g>
 {arrow(530, 330, 640, 330)}{doc(690, 140, 300, 380, 6)}<path d="M730 465 q26 -46 50 0 t50 0" fill="none" stroke="{INK}" stroke-width="7"/><path d="M860 465 q26 -46 50 0 t40 0" fill="none" stroke="{INK}" stroke-width="7"/>""")
 
+S["locacao-comercial-prazo-renovacao-multa"] = ("preco", "", f"""
+{store(250, 200, 1.35)}{arrow(640, 330, 750, 330)}{_cal(800, 180, "ANOS", "5")}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

@@ -196,87 +196,132 @@ Não saia por precaução. Uma troca errada custa o ano todo, e a volta depende 
          ("https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm", "Resolução CGSN 190/2026, que altera a exclusão por opção"),
          ("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade", "Receita Federal, prazos do Simples Nacional para 2027")],
  leia=["reforma-tributaria-simples-nacional-o-que-muda", "planejamento-tributario-2027-empresas", "impostos-revenda-de-veiculos-usados"]),
-dict(slug="impostos-revenda-de-veiculos-usados", data="2026-12-25", chip=("consult", "Tributário"), crumb="Impostos na revenda de usados",
+dict(slug="impostos-revenda-de-veiculos-usados", data="2026-12-25", atual="28/12/2026", chip=("consult", "Tributário"), crumb="Impostos na revenda de usados",
  title="Impostos na revenda de veículos usados: qual regime escolher",
  h1="Impostos na revenda de veículos usados: quanto se paga em cada regime e o que muda em 2027",
  desc="No Simples, a revenda paga sobre o preço inteiro do carro. No lucro presumido, parte da margem. Veja a conta com quatro carros por mês e o que muda em 2027.",
  alt="Carro com etiqueta de preço dividida entre custo e margem",
- llms="Simples sobre o preço, lucro presumido sobre a margem, divergência de 32% e 8%/12% entre Receita e STJ, consignação, CBS e IBS com crédito presumido em 2027.",
- curta="no Simples Nacional, a loja que compra e revende paga o DAS sobre o preço inteiro do carro. No lucro presumido, PIS, Cofins, imposto de renda e CSLL partem da diferença entre a venda e a compra. Por isso, a loja que vende bastante com margem pequena costuma pagar menos fora do Simples. Para mudar já em 2027, a saída precisa ser comunicada até 31 de dezembro de 2026.",
+ llms="Simples sobre o preço, lucro presumido sobre a margem, ponto de equilíbrio em carros por ano, 32% ou 8%/12% entre Receita e STJ, consignação, CBS e IBS com crédito presumido em 2027.",
+ curta="no Simples Nacional, a loja que compra e revende carros paga sobre o preço inteiro de cada venda. No lucro presumido, PIS, Cofins, imposto de renda e CSLL partem da margem, isto é, da diferença entre a venda e a compra. Com carros de R$ 60 mil, margem de 15% e folha de R$ 15 mil por mês, os dois regimes custam o mesmo perto de 18 vendas por ano. Abaixo disso, o Simples sai mais barato; acima, o lucro presumido. Para trocar em 2027, a saída precisa ser comunicada até 31 de dezembro de 2026.",
  corpo="""
-Uma loja compra um carro por R$ 51 mil e vende por R$ 60 mil. Ganhou R$ 9 mil, antes de lavagem, garantia, comissão e aluguel. A pergunta que decide o resultado do ano é sobre qual desses números o imposto vai ser cobrado.
+## Qual regime deixa mais dinheiro na sua loja
+Você compra um carro por R$ 51 mil, vende por R$ 60 mil e avalia o negócio pelos R$ 9 mil de diferença, porque é dela que saem a preparação do carro, a comissão do vendedor, o aluguel e os tributos. O regime tributário define se a maior parte dos tributos será calculada sobre esses R$ 9 mil ou sobre os R$ 60 mil. Por isso, duas lojas com as mesmas vendas podem terminar o ano com sobras diferentes.
 
-## No Simples, o imposto olha o preço do carro
-A Lei 9.716/1998 permite que a revenda de usados trate a compra e venda como consignação e pague tributo sobre a margem. Só que a Receita entende, na Solução de Consulta Cosit 98/2017, que essa regra não vale para quem está no Simples. A receita bruta é o valor total da venda, tributado no Anexo I.
+A partir de quantos carros por ano compensa trocar o Simples pelo lucro presumido, e o que muda nessa conta em 2027? A pergunta interessa à revenda que fatura até R$ 4,8 milhões por ano, porque é ela que pode estar no Simples. Ela tem data para ser respondida: quem quiser começar 2027 em outro regime precisa comunicar a saída até 31 de dezembro de 2026 (Brasil, 2006, arts. 30 e 31).
 
-Há ainda um segundo efeito. O limite do Simples, de R$ 4,8 milhões por ano, também é contado pelo preço cheio. Com carros de R$ 60 mil, ele é atingido com 80 vendas, menos de sete por mês. A loja parece grande para a lei com um lucro de empresa pequena.
+## Simples, lucro presumido e margem em linguagem de loja
+O Simples Nacional reúne em uma guia mensal, o DAS, os tributos federais sobre a venda e o lucro, o ICMS e a contribuição da empresa ao INSS. A alíquota é aplicada sobre a receita bruta, que é o total das vendas, e cresce conforme a receita dos doze meses anteriores. O cálculo depende só de quanto a loja vendeu.
+
+No lucro presumido, cada tributo é calculado e pago em separado. PIS e Cofins somam 3,65% da receita. Para o imposto de renda e a CSLL, a contribuição social sobre o lucro, a lei presume que uma porcentagem da receita seja lucro e aplica 15% e 9% sobre essa parte. O ICMS segue a regra do estado, e a contribuição ao INSS incide sobre a folha de salários.
+
+Margem é a diferença entre o preço de venda e o de compra. No exemplo, são R$ 9 mil em R$ 60 mil, ou 15% do preço. É ela que permite comparar os regimes: quando a margem é pequena em relação ao preço, um tributo calculado sobre o preço consome uma parte maior do ganho da loja.
+
+## Por que a mesma venda tem duas bases de cálculo
+A empresa que tem a compra e venda de veículos no contrato social pode tratar a venda do usado, para fins tributários, como consignação (Brasil, 1998, art. 5º). Nesse caso, a receita considerada é a diferença entre o preço de venda e o custo de aquisição (Receita Federal, 2017b). A regra tem duas condições: a atividade precisa estar no contrato social, e cada carro precisa de nota de entrada e de nota de saída.
+
+A Receita Federal entende que essa equiparação não vale para quem está no Simples. Na venda por conta própria, a receita é o produto da venda, tributado pelo Anexo I, o do comércio (Receita Federal, 2017a). Em nossa leitura, a razão está na lei do próprio regime, que define receita bruta como o produto das vendas e só permite retirar as canceladas e os descontos dados na nota sem depender de condição (Brasil, 2006, art. 3º, § 1º).
+
+A definição tem um segundo efeito. O teto de R$ 4,8 milhões por ano também é medido pelo preço cheio e, com carros de R$ 60 mil, corresponde a 80 vendas. A loja chega ao limite do regime quando sua margem anual ainda é de R$ 720 mil.
 
 ## A conta de uma loja que vende quatro carros por mês
-Quatro carros de R$ 60 mil por mês somam R$ 2,88 milhões por ano. Com margem de 15%, sobram R$ 432 mil para pagar tudo, inclusive imposto.
+No exemplo, a loja vende 48 carros por ano, comprados de pessoas físicas, com nota de entrada. A receita é de R$ 2,88 milhões, e a margem, de R$ 432 mil. A folha é de R$ 15 mil por mês, mais o décimo terceiro, e a contribuição sobre ela foi estimada em 27,8%: 20% da empresa (Brasil, 1991, art. 22), 2% de risco do trabalho e 5,8% de outras entidades. Para o ICMS, usamos 1,8% do preço, a carga paulista citada pela FecomercioSP (2025).
 
-| Tributos no ano | Simples | Lucro presumido |
-| DAS, com ICMS e INSS da empresa | R$ 324.540 | Não há |
-| PIS e Cofins, 3,65% da margem | No DAS | R$ 15.768 |
-| Imposto de renda e CSLL sobre a margem | No DAS | R$ 33.178 |
-| ICMS, na hipótese de 1,8% do preço | No DAS | R$ 51.840 |
-| INSS da empresa, folha de R$ 15 mil por mês | No DAS | R$ 54.210 |
-| Total | R$ 324.540 | R$ 154.996 |
+TAB|Tributos de uma revenda com 48 vendas por ano (em R$)|elaboração própria, com valores hipotéticos, a tabela do Anexo I de Brasil (2006) e as premissas descritas no texto.
+| Tributo | Simples | Lucro presumido |
+| DAS | 324.540 | não há |
+| PIS e Cofins: 3,65% da margem | no DAS | 15.768 |
+| Imposto de renda e CSLL: 24% de 32% da margem | no DAS | 33.178 |
+| ICMS: 1,8% do preço | no DAS | 51.840 |
+| INSS: 27,8% da folha | no DAS | 54.210 |
+=| Total no ano | 324.540 | 154.996 |
 
-GRAF|Quanto da margem vai para tributos|Loja com vendas de R$ 2,88 milhões e margem de R$ 432 mil por ano|Cálculo da Soléo Consultoria Empresarial, com o Anexo I da LC 123/2006 e o art. 5º da Lei 9.716/1998
-: Simples Nacional = 75.1 | 75,1% | *
-: Lucro presumido, regra da Receita = 35.9 | 35,9%
-: Lucro presumido, entendimento do STJ = 30.5 | 30,5%
+No Simples, a receita de R$ 2,88 milhões está na quinta faixa do Anexo I. A lei manda aplicar 14,3% e descontar R$ 87.300, valor que impede a alíquota maior de alcançar a parte da receita que pertence às faixas anteriores. O resultado equivale a 11,27% do preço. Como a margem é de 15% do preço, o DAS fica com 75,1% dela.
 
-No Simples, três quartos da margem viram imposto. O ICMS é o item que mais muda a conta fora dele, porque cada estado tem a sua redução para usados. Refaça a tabela com a regra do seu. E uma loja que vende um ou dois carros por mês cai em faixas menores do Simples, em que a diferença diminui e pode até se inverter.
+No lucro presumido, o imposto de renda e a CSLL partem de 32% da margem, percentual adotado pela Receita, ou R$ 138.240. Sobre esse valor incidem 15% e 9%, que dão R$ 33.178. Somados os demais tributos, a loja paga 35,9% da margem. O ICMS e o INSS respondem por 68% do total, e por isso a regra do estado e o tamanho da folha merecem ser conferidos primeiro.
 
-AD
-
-## A discussão que vale 5,4% da margem
-No lucro presumido, falta saber que percentual da margem conta como lucro. A Receita aplica 32%, como se a revenda fosse prestação de serviço. O STJ tem decidido de outra forma. Em julho de 2026, no REsp 2.169.322, a ministra Maria Thereza de Assis Moura manteve os percentuais do comércio, de 8% para o imposto de renda e 12% para a CSLL. A decisão cita julgados da Primeira e da Segunda Turma no mesmo sentido.
-
-| Sobre a margem | Regra da Receita | Entendimento do STJ |
-| Imposto de renda | 4,80% | 1,20% |
-| CSLL | 2,88% | 1,08% |
-| Soma | 7,68% | 2,28% |
-
-Na loja do exemplo, a diferença é de R$ 23.328 por ano. As decisões valem para quem foi à Justiça, e não há julgamento que obrigue a Receita a seguir o mesmo caminho. Quem aplica 8% e 12% por conta própria corre o risco de autuação. Com ação, também é possível discutir o que foi pago nos últimos cinco anos.
-
-## Consignação só ajuda com contrato e nota certos
-"Consignado" é usado para dois negócios diferentes, e o imposto não é o mesmo.
-
-- **Contrato estimatório.** O dono deixa o carro, combina quanto quer receber, e a loja vende em nome próprio. No Simples, a Receita tributa o preço inteiro, no Anexo I.
-- **Contrato de comissão.** A loja vende por conta do dono e recebe uma comissão combinada. No Simples, só a comissão é receita, no Anexo III.
-
-O papel precisa acompanhar a prática. Se a loja paga o dono antes de vender, assume o risco do carro e fica com a diferença que conseguir, o contrato de comissão não descreve o que aconteceu. Extrato bancário, transferência e nota mostram isso ao fiscal em poucos minutos.
+A diferença entre os regimes é de R$ 169.544 por ano, cerca de R$ 3.530 por carro. Ela vem da base de cálculo, porque no Simples também são tributados os R$ 51 mil que apenas repõem o que a loja pagou pelo carro.
 
 AD
 
-## O que muda com a CBS em março de 2027
-A CBS e o IBS substituem PIS e Cofins em 1º de março, a 10,4% e 0,1%. No regime regular, eles incidem sobre o preço, mas a loja tem crédito presumido sobre o valor do carro comprado de pessoa física ou de MEI. Na prática, o imposto fica sobre a margem.
+## Com quantos carros por ano o resultado se inverte
+O Gráfico 1 repete a conta para outros volumes, com o mesmo preço, a mesma margem e a mesma folha. Os regimes se igualam perto de 18 carros por ano. Com 12 carros, o Simples custa R$ 54.540, e o lucro presumido, R$ 79.406, porque a contribuição sobre a folha é devida mesmo quando a loja vende pouco. Com 24 carros, a ordem já se inverteu: R$ 131.580 contra R$ 104.603.
 
-No carro do exemplo, 10,5% sobre R$ 9 mil dá R$ 945. Hoje, PIS e Cofins somam R$ 328,50. A carga aumenta, com desconto do crédito das despesas da loja que tenham imposto destacado, como anúncio, vistoria e energia.
+{grafico}
 
-O crédito depende de documento. Sem prova do valor da compra, a loja paga sobre R$ 60 mil, ou R$ 6.300, quase todo o ganho do carro. Registrar a compra por menos também sai caro, porque reduz o crédito. Os carros comprados de empresa seguem outra regra, detalhada na nossa página sobre [revendas de veículos usados](/reforma-tributaria-por-setor/comercio-de-veiculos-usados/).
+A folha é a premissa que mais desloca esse ponto. Com R$ 25 mil por mês em salários, a troca só compensa a partir de 27 carros; com R$ 10 mil, a partir de 14. O ICMS vem em seguida. Em Minas Gerais, a venda interna de usado paga 5% da diferença entre venda e compra até 2028 (Minas Gerais, 2023, Anexo II, item 15.7). No exemplo, seriam R$ 21.600 em vez de R$ 51.840, e a troca compensaria a partir de 16 carros.
 
-## O que fazer agora
-1. **Separe as vendas por tipo.** Compra e venda, consignação e comissão de financiamento têm tratamentos diferentes. A comissão da financeira é receita de serviço.
-2. **Calcule a margem real de doze meses.** Use preço de compra e de venda de cada carro, com documento.
-3. **Compare os regimes antes de 31 de dezembro.** Depois dessa data, a [saída do Simples](/artigos/sair-do-simples-nacional-2027-prazo/) só vale em 2028.
-4. **Arrume a entrada dos carros.** Nota de entrada, comprovante de pagamento ao vendedor e transferência precisam mostrar o mesmo valor.
-5. **Troque o contrato de consignação.** Defina quem é o dono, quanto a loja recebe, quem responde por defeito e quando o dinheiro é repassado.
+Um estudo de 2023 chegou a outra conclusão. Carvalho (2023) comparou os regimes em uma loja de veículos novos e seminovos de Bacabal, no Maranhão, e encontrou o Simples mais barato, em 1,4% no ano de 2016 e em 13,4% no de 2017. Refizemos as contas publicadas: o imposto de renda e a CSLL de 2016 só se reproduzem quando os 32% são aplicados à receita inteira, de R$ 1,07 milhão, e o ICMS não aparece no lado do lucro presumido. Como a loja também vendia carros novos, sujeitos a outra regra, os dados não permitem refazer a comparação só para os usados. Por isso, ao receber um comparativo, confira primeiro sobre qual valor cada percentual foi aplicado.
+
+A nossa conta também tem limites, porque não inclui o custo das declarações que o Simples dispensa, nem o lucro real, regime em que o imposto de renda incide sobre o lucro apurado na contabilidade, com os ajustes da lei. Se o lucro da sua loja, depois das despesas, for menor do que 32% da margem, peça também essa simulação.
+
+## A discussão na Justiça sobre os 32%
+A Receita aplica à margem o percentual dos serviços, 32%, porque trata a venda como consignação. O Superior Tribunal de Justiça tem decidido que essa equiparação não transforma a venda em serviço e manteve, sobre a mesma diferença, os percentuais do comércio, de 8% para o imposto de renda e 12% para a CSLL (Superior Tribunal de Justiça, 2026).
+
+TAB|Imposto de renda e CSLL em cada leitura (em % da margem)|elaboração própria, com base em Brasil (1995, arts. 15 e 20) e Superior Tribunal de Justiça (2026).
+| Tributo | Receita Federal | STJ |
+| Imposto de renda: 15% do lucro presumido | 4,80 | 1,20 |
+| CSLL: 9% do lucro presumido | 2,88 | 1,08 |
+=| Soma | 7,68 | 2,28 |
+
+Na loja do exemplo, a distância entre as duas leituras é de R$ 23.328 por ano, e o lucro presumido passaria a compensar com 16 carros, em vez de 18. A decisão de julho de 2026 é individual da relatora e cita julgados das duas turmas que tratam de tributos, mas não obriga a Receita a mudar de posição. Por isso, faça a escolha do regime com os 32% e trate os 8% e 12% como ganho que depende de ação própria. O prazo para pedir de volta o que foi pago a mais é de cinco anos (Brasil, 1966, art. 168).
+
+## Carro que continua no nome do dono: comissão ou compra
+Muitas lojas também vendem carros de terceiros, e o contrato define o imposto. No contrato de comissão, a loja vende por conta do dono e recebe um valor combinado (Brasil, 2002, art. 693). No Simples, só essa comissão é receita, tributada pelo Anexo III, o dos serviços. No contrato estimatório, o dono fixa quanto quer receber, e a loja pode vender o carro ou devolvê-lo no prazo (Brasil, 2002, art. 534). No Simples, a receita passa a ser o preço inteiro, no Anexo I (Receita Federal, 2017a).
+
+O contrato precisa corresponder ao que acontece. Se a loja paga o dono antes da venda ou fica com toda a diferença que conseguir, o negócio se aproxima do contrato estimatório, ainda que o papel fale em comissão. Para quem permanece no Simples e vende muitos carros de terceiros, a comissão combinada antes e cumprida depois reduz a base de cálculo sem troca de regime.
+
+AD
+
+## O que a CBS e o IBS mudam a partir de março de 2027
+A CBS substitui o PIS e a Cofins a partir de 1º de março de 2027, data do acordo homologado no STF, junto com a cobrança inicial do IBS, o imposto de estados e municípios (Advocacia-Geral da União, 2026). Somadas, as alíquotas são de 10,5%. No lucro presumido, a loja desconta um crédito presumido, calculado como se o antigo dono tivesse cobrado o imposto na venda, desde que ele seja pessoa física ou MEI e que o valor esteja documentado (Brasil, 2025, art. 171).
+
+Quem compra usado costuma comparar o preço final. Se os R$ 60 mil já incluírem os dois tributos, a base é de R$ 54.299, resultado de 60.000 ÷ 1,105, e o imposto da venda é de R$ 5.701. Descontado o crédito de 10,5% sobre os R$ 51 mil da compra, que é de R$ 5.355, restam R$ 346. Hoje, PIS e Cofins somam R$ 328,50 no mesmo carro. Em 48 vendas, a diferença é de R$ 857 por ano, e a escolha entre os regimes continua a mesma. Sem o documento da compra, porém, o crédito deixa de existir, e o carro recolhe os R$ 5.701. A regra completa está na página sobre [revendas de veículos usados](/reforma-tributaria-por-setor/comercio-de-veiculos-usados/).
+
+No Simples, a tabela do comércio para 2027 e 2028 mantém os 14,3% e os R$ 87.300 da quinta faixa (Brasil, 2025, Anexo XVIII). Existe um caminho intermediário: continuar no regime e recolher CBS e IBS fora da guia, opção que se faz em março, para o segundo semestre, e em setembro, para o primeiro semestre seguinte (Brasil, 2006, art. 13, §§ 9º e 10). No exemplo, os dois tributos representam 15,5% do DAS. Em um ano inteiro, a loja pagaria R$ 274.236 na guia e R$ 16.625 fora dela. O total de R$ 290.861 fica abaixo do DAS completo, mas ainda distante dos R$ 155.853 do lucro presumido já com a CBS e o IBS.
+
+O Reino Unido oferece escolha parecida. O pequeno negócio pode recolher o imposto sobre o consumo por um percentual único de tudo o que recebe, no Flat Rate Scheme, e o revendedor de usados pode pagar um sexto da margem, no Margin Scheme (HM Revenue & Customs, 2025, 2026). Os dois não podem ser usados juntos, e o próprio governo avisa que o regime simplificado custa mais para quem vende usados. A comparação tem um limite: lá o regime simplificado só alcança o imposto sobre o consumo, enquanto o Simples inclui imposto de renda, ICMS e INSS. Por isso, a folha pesa na sua decisão e não pesa na do lojista britânico.
+
+## O que decidir até 31 de dezembro
+Nas premissas do exemplo, a loja que vende até cerca de 18 carros por ano paga menos no Simples, e a que vende mais paga menos no lucro presumido. A CBS e o IBS não alteram essa ordem. O ponto exato depende da folha, do ICMS do estado e da margem.
+
+Para decidir, reúna as notas de entrada e de saída dos últimos doze meses, a folha e a regra de ICMS do seu estado, e refaça a Tabela 1 com esses números. Se o lucro presumido sair mais barato, registre a [saída do Simples](/artigos/sair-do-simples-nacional-2027-prazo/) até 31 de dezembro de 2026. Comunicada depois disso, ela só produz efeito em 2028, e resta para 2027 a opção de março pela CBS e pelo IBS fora da guia.
 """,
- pitch="Analisamos as vendas da loja, comparamos os regimes com o ICMS do seu estado e revisamos os contratos de compra e de consignação. Se a discussão dos 8% e 12% fizer sentido, mostramos o valor em jogo, o custo e os riscos antes de qualquer medida.",
+ # 48 carros = R$ 2,88 milhões. Simples: Anexo I por faixa (dobra em 12 e 30 carros). Presumido: 54.210 + 2.099,70 por carro
+ graficos=[{
+  "titulo": "Tributos no ano conforme o número de carros vendidos", "sub": "Em R$ mil, com carros de R$ 60 mil, margem de 15% e folha de R$ 15 mil por mês",
+  "x": "Carros vendidos por ano", "eixo_x": [6, 18, 30, 42, 54], "eixo_y": [0, 100, 200, 300, 400],
+  "rot": ("{} carros", "R$ {} mil"), "fonte": "elaboração própria, com as premissas da Tabela 1.",
+  "linhas": [
+   ("Simples Nacional", "l", [(6, 20.3), (12, 54.54), (30, 170.1), (54, 376.02)], [(12, 54.54, (8, 16, "start")), (18, 93.1, (-9, -9, "end")), (30, 170.1), (48, 324.54)]),
+   ("Lucro presumido", "r", [(6, 66.8), (54, 167.6)], [(6, 66.8, (4, -9, "start")), (30, 117.2, (0, 20, "middle")), (48, 155, (0, 20, "middle"))]),
+  ]}],
+ refs=[
+  "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 25 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html>. Acesso em: 27 dez. 2026.",
+  "BRASIL. **Lei nº 8.212, de 24 de julho de 1991**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1991/lei-8212-24-julho-1991-363647-normaatualizada-pl.html>. Acesso em: 27 dez. 2026.",
+  "BRASIL. **Lei nº 9.249, de 26 de dezembro de 1995**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1995/lei-9249-26-dezembro-1995-349062-normaatualizada-pl.html>. Acesso em: 27 dez. 2026.",
+  "BRASIL. **Lei nº 9.716, de 26 de novembro de 1998**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1998/lei-9716-26-novembro-1998-372325-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Código Civil. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 27 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html>. Acesso em: 27 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+  "CARVALHO, B. S. Planejamento tributário considerando a análise dos impactos econômicos e tributários em uma microempresa. **Cadernos de Gestão e Empreendedorismo**, v. 11, n. 1, jan./abr. 2023. Disponível em: <https://periodicos.uff.br/cge/article/download/57569/34423/206095>. Acesso em: 27 dez. 2026.",
+  "FECOMERCIOSP. **Entidades apoiam a redução da base de cálculo do ICMS para veículos usados**. São Paulo, 21 nov. 2025. Disponível em: <https://www.fecomercio.com.br/noticia/entidades-apoiam-a-reducao-da-base-de-calculo-do-icms-para-veiculos-usados>. Acesso em: 27 dez. 2026.",
+  "HM REVENUE & CUSTOMS. **Flat Rate Scheme for small businesses (VAT Notice 733)**. Londres, 2025. Atualizado em 18 dez. 2025. Disponível em: <https://www.gov.uk/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2>. Acesso em: 27 dez. 2026.",
+  "HM REVENUE & CUSTOMS. **VAT margin schemes**: how to work out your VAT. Londres, 2026. Disponível em: <https://www.gov.uk/vat-margin-schemes/how-to-work-out-your-vat>. Acesso em: 27 dez. 2026.",
+  "MINAS GERAIS. **Regulamento do ICMS de 2023**: Anexo II, redução da base de cálculo. Belo Horizonte: Secretaria de Estado de Fazenda, 2023. Texto atualizado. Disponível em: <https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/anexoii2023_2.html>. Acesso em: 27 dez. 2026.",
+  "RECEITA FEDERAL. **Solução de Consulta Cosit nº 42, de 17 de janeiro de 2017**. Brasília, DF, 2017a. Disponível em: <http://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-42-2017.htm>. Acesso em: 27 dez. 2026.",
+  "RECEITA FEDERAL. **Solução de Consulta Cosit nº 543, de 19 de dezembro de 2017**. Brasília, DF, 2017b. Disponível em: <https://www.ibet.com.br/solucao-de-consulta-cosit-no-543-de-19-de-dezembro-de-2017/>. Acesso em: 27 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 2.169.322/RS**. Relatora: Min. Maria Thereza de Assis Moura. Decisão de 8 jul. 2026. Disponível em: <https://rotadajurisprudencia.com.br/wp-content/uploads/2026/07/202403408910.pdf>. Acesso em: 27 dez. 2026.",
+ ],
+ pitch="Analisamos as vendas da loja, comparamos os regimes com o ICMS do seu estado e revisamos os contratos de compra e de consignação. Se a discussão dos 8% e 12% fizer sentido para o seu volume, mostramos o valor em jogo, o custo e os riscos antes de qualquer medida.",
  msg="Olá! Tenho uma revenda de veículos usados, li o artigo sobre impostos e quero comparar os regimes.",
  chamada="Informe o estado, quantos carros vende por mês, o preço médio, a margem e se trabalha com consignação.",
- faq=[("Revenda de carros usados paga imposto sobre o valor total ou sobre o lucro?", "No Simples, sobre o valor total da venda, no Anexo I. No lucro presumido, PIS, Cofins, imposto de renda e CSLL partem da diferença entre a venda e a compra."),
-      ("Quantos carros posso vender no Simples?", "O limite é de R$ 4,8 milhões de receita por ano, contado pelo preço de venda. Com preço médio de R$ 60 mil, são 80 carros por ano."),
-      ("Consignação de veículo paga menos imposto?", "Depende do contrato. No Simples, a comissão é tributada sobre o valor recebido pela loja. No contrato estimatório, a tributação alcança o preço inteiro."),
-      ("O percentual de 8% no lucro presumido já é garantido?", "Não. O STJ tem decidido a favor das revendas, mas a Receita continua a aplicar 32%. Para usar 8% e 12% com segurança, é preciso decisão judicial própria."),
-      ("Preciso guardar o comprovante de compra do carro?", "Sim. A partir da CBS e do IBS, o crédito presumido é calculado sobre o valor registrado em documento. Sem ele, o imposto passa a recair sobre o preço inteiro.")],
- fontes=[("https://rotadajurisprudencia.com.br/wp-content/uploads/2026/07/202403408910.pdf", "STJ, REsp 2.169.322/RS, decisão de 8 de julho de 2026"),
-         ("https://tributodevido.com.br/portal/tributacao-no-simples-nacional-para-comercio-de-veiculos-usados-e-em-consignacao/", "Solução de Consulta Cosit 98/2017, resumo do portal Tributo Devido"),
-         ("https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html", "Lei Complementar 123/2006, Anexos I e III (Câmara dos Deputados)"),
-         ("https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html", "Lei Complementar 214/2025, art. 171, crédito presumido de bem usado (Câmara dos Deputados)")],
+ faq=[("Revenda de carros usados paga imposto sobre o valor total ou sobre o lucro?", "Depende do regime. No Simples, o imposto é calculado sobre o valor total da venda, pelo Anexo I, porque a Receita entende que a equiparação à consignação não vale ali (Receita Federal, 2017a). No lucro presumido, PIS, Cofins, imposto de renda e CSLL partem da diferença entre a venda e a compra (Brasil, 1998, art. 5º), desde que a atividade esteja no contrato social e cada carro tenha nota de entrada. Essa diferença é a margem antes das despesas, de modo que aluguel, comissão e oficina não são descontados. A loja com despesas altas paga, portanto, sobre um valor maior do que o seu lucro."),
+      ("Quantos carros posso vender no Simples?", "O limite é de R$ 4,8 milhões de receita por ano, contado pelo preço de venda (Brasil, 2006, art. 3º). Com preço médio de R$ 60 mil, são 80 carros; com R$ 40 mil, 120. Acima de R$ 3,6 milhões, o ICMS sai da guia única e passa a ser pago pela regra do estado (art. 13-A). Se a receita passar dos R$ 4,8 milhões, a empresa deixa o Simples no mês seguinte, quando o excesso for maior do que 20%, ou em janeiro do outro ano, quando for menor (art. 31). Vale acompanhar a soma antes de fechar as vendas de dezembro, porque elas podem definir o regime do ano seguinte."),
+      ("Consignação de veículo paga menos imposto?", "No Simples, depende do contrato. Na comissão, um carro de R$ 60 mil vendido com remuneração combinada de R$ 5 mil gera receita de R$ 5 mil, tributada pelo Anexo III. No contrato estimatório, em que a loja promete um valor ao dono e fica com a diferença, a receita é de R$ 60 mil, pelo Anexo I (Receita Federal, 2017a). A razão é que, na comissão, a loja vende por conta de outra pessoa e recebe por esse serviço. Para sustentar a base menor, o contrato, o repasse ao dono e a nota da comissão precisam contar a mesma história."),
+      ("O percentual de 8% no lucro presumido já é garantido?", "Não. O STJ tem mantido, para a revenda de usados, os percentuais do comércio, de 8% no imposto de renda e 12% na CSLL, sobre a margem (Superior Tribunal de Justiça, 2026). A Receita Federal continua a usar 32%, e as decisões conhecidas valem para as empresas que foram à Justiça. A loja que quer pagar pelos percentuais menores com segurança precisa de decisão própria. Em uma margem de R$ 432 mil por ano, a diferença é de R$ 23.328, valor que deve ser comparado com o custo e o prazo do processo antes de decidir."),
+      ("Preciso guardar o comprovante de compra do carro?", "Sim, por duas razões. No lucro presumido, a margem só pode ser usada como base se o carro tiver nota de entrada, que prova o custo de aquisição (Brasil, 1998, art. 5º). A partir da cobrança da CBS e do IBS, o crédito presumido também será calculado sobre o valor da compra registrado em documento (Brasil, 2025, art. 171). No carro de R$ 60 mil comprado por R$ 51 mil, a prova reduz o recolhimento de R$ 5.701 para R$ 346. Guarde junto a nota de entrada, o comprovante de pagamento ao vendedor e o documento de transferência, com o mesmo valor nos três.")],
+ fontes=[],
  leia=["sair-do-simples-nacional-2027-prazo", "planejamento-tributario-2027-empresas", "credito-de-cbs-e-ibs-como-funciona"]),
 dict(slug="transacao-pgfn-divida-ativa-desconto", data="2026-12-25", chip=("credito", "Dívidas"), crumb="Dívida ativa com desconto",
  title="Dívida ativa da União: como negociar com desconto até 29/01",

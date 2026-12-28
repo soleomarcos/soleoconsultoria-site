@@ -1744,6 +1744,137 @@ No primeiro dia, peça ao banco o número do processo e o valor da ordem. Até o
       ("O bloqueio pode alcançar a conta dos sócios?", "Não de forma automática, porque a empresa e os sócios são pessoas diferentes. Alcança quando o sócio também é devedor, por ter assinado aval ou fiança, ou quando o juiz autoriza a cobrança contra ele, em situações como abuso da pessoa jurídica ou infração à lei tributária. Nesses casos, o sócio tem defesa própria. Se a conta pessoal foi bloqueada sem que o nome constasse do processo, esse é o primeiro ponto a apresentar ao juiz, com o contrato social e a cópia da cobrança.")],
  fontes=[],
  leia=["transacao-pgfn-divida-ativa-desconto", "cliente-nao-pagou-como-cobrar-notificacao-extrajudicial", "financiamento-ou-capital-de-giro-custo-total"]),
+dict(slug="execucao-fiscal-quando-o-socio-responde", data="2026-12-28", chip=("credito", "Dívidas"), crumb="Execução fiscal e sócio",
+ title="Execução fiscal: quando o sócio responde pela dívida",
+ h1="Execução fiscal contra a empresa: quando o sócio responde e o que registrar antes de sair ou de fechar",
+ desc="Quem administra, quem saiu e quem só investiu respondem de formas diferentes pelo tributo da empresa. Veja o exemplo com três sócios e a conta da dívida.",
+ alt="Uma loja, um documento de cobrança e três círculos com as letras A, B e C, um para cada sócio",
+ llms="responsabilidade do sócio e do administrador na execução fiscal, art. 135 do CTN, Súmulas 430 e 435 e Temas 103, 444, 962, 981 e 1.209 do STJ, baixa com débito (LC 123, art. 9º, § 5º), exemplo com três sócios, evolução de uma dívida federal de 2019 a 2026 com a Selic real, prazo de cinco anos, defesa sem garantia e comparação com os Estados Unidos.",
+ curta="a falta de pagamento, sozinha, não transfere ao sócio o tributo da empresa. A cobrança alcança quem administrava quando o negócio foi fechado sem comunicação, ou quem agiu contra a lei ou o contrato. Quem saiu antes, com registro na Junta Comercial, e quem só investiu ficam, em regra, fora. No nosso exemplo, um tributo de R$ 180 mil vencido em 2018 chega a R$ 420,8 mil em dezembro de 2026, e por isso convém decidir cedo entre pagar, negociar e se defender.",
+ corpo="""
+## Até onde vai a dívida da empresa
+Quem abre uma sociedade limitada separa o patrimônio pessoal do patrimônio do negócio. Na cobrança de tributos essa separação também vale, mas a lei prevê situações em que ela deixa de proteger o sócio. O tema acompanha a empresa por muito tempo: havia 16,4 milhões de cobranças desse tipo na Justiça no fim de 2025, e as que terminam duram, em média, oito anos e dois meses (Vital, 2026).
+
+Quando a cobrança contra a empresa pode chegar aos bens de um sócio, e que documentos evitam isso? A pergunta interessa a quem administra, a quem vendeu a participação, a quem apenas investiu e a quem pensa em encerrar um negócio com tributos em aberto. A resposta depende do papel de cada pessoa e da forma como a empresa parou.
+
+## Quem é quem na cobrança
+A execução fiscal é o processo em que a União, o estado ou o município cobra na Justiça uma dívida já registrada em seu cadastro, a dívida ativa. Quem cobra é chamado de Fazenda. O documento que inicia o processo é a certidão de dívida ativa, que informa o devedor, a origem e o valor, e a citação é o aviso formal de que ele começou.
+
+Sócio é quem tem participação na empresa. Administrador é quem a dirige e assina por ela, seja sócio ou não. A diferença decide boa parte dos casos, porque a regra tributária considera quem tomava as decisões, e ter quotas não significa ter esse poder.
+
+Redirecionamento é o pedido da Fazenda para que a execução, aberta contra a empresa, passe a alcançar também uma pessoa. O motivo mais discutido nos tribunais superiores é a dissolução irregular, isto é, a empresa que para de funcionar no endereço registrado sem comunicar o fato. O caminho regular tem dissolução registrada na Junta Comercial, pagamento das dívidas com os bens disponíveis e só então a baixa.
+
+## O que a lei exige para chegar ao sócio
+Na limitada, cada sócio responde até o valor de suas quotas, desde que o capital prometido no contrato tenha sido entregue por todos (Brasil, 2002, art. 1.052). O Código Tributário Nacional abre uma exceção para diretores, gerentes e representantes que ajam com excesso de poderes ou infração de lei, contrato ou estatuto (Brasil, 1966, art. 135, III). A Lei Complementar nº 236, de 2026, mudou vários pontos do Código, mas manteve esse artigo.
+
+O Superior Tribunal de Justiça (STJ) definiu o que cabe nessa exceção. Deixar de pagar o tributo não basta (Súmula 430). Fechar sem comunicar basta para presumir a irregularidade, e a presunção admite prova em contrário (Súmula 435). Nesse caso, responde quem administrava na data do fechamento, ainda que não estivesse na empresa quando o tributo surgiu (Tema 981). Quem saiu antes, de forma regular, e não deu causa ao fechamento fica fora (Tema 962). As quatro orientações estão reunidas em STJ (2024).
+
+A lógica, em nossa leitura, é separar o insucesso da conduta. O negócio que não consegue pagar já é uma perda para os sócios, e a lei não a transforma em punição. O fechamento sem aviso impede o credor de saber o que havia para receber, e quem decidiu assim passa a responder.
+
+A regra se combina com a da certidão. Se o nome do sócio já consta dela, cabe a ele provar que não praticou nenhum desses atos (STJ, 2009a). Se não consta, a Fazenda precisa demonstrar o motivo para incluí-lo. Por isso, a primeira providência é ler a certidão.
+
+## A confecção e seus três sócios
+Uma confecção de pequeno porte deve R$ 180 mil de tributos federais vencidos em outubro de 2018, e a empresa foi citada na execução em 2019. Ana administrava naquela época. Em 2021, vendeu suas quotas a Bruno e registrou a mudança na Junta. Bruno assumiu a administração e, em dezembro de 2023, fechou a loja sem comunicar ninguém. Carla tem 10% desde a abertura, entregou sua parte do capital e nunca administrou.
+
+A Tabela 1 mostra a posição de cada um no que ocorreu e em uma alternativa: a baixa do CNPJ pedida com a dívida ainda em aberto, que a lei permite.
+
+TAB|Posição de cada sócio conforme a forma de encerramento|elaboração própria, com base em Brasil (1966; 2006) e STJ (2024).
+| Pessoa | Fechou sem aviso | Baixa com a dívida |
+| Ana, saiu em 2021 | Fora | Pode ser cobrada |
+| Bruno, administrador | Responde | Discutível |
+| Carla, 10%, sem gestão | Fora | Pode ser cobrada |
+
+Na primeira coluna, só Bruno responde. Ele administrava na data do fechamento, e isso basta, embora o tributo seja de 2018. Ana saiu com registro e não participou da decisão. Carla não tinha poder de gestão, que é a condição do art. 135.
+
+Na segunda, a posição se altera. A lei dispensa a quitação para a baixa e, em troca, torna solidários os sócios e os administradores do período em que os tributos surgiram (Brasil, 2006, art. 9º, § 5º). Solidário é quem pode ser cobrado pelo total. Em 2018, eram Ana e Carla. Bruno ainda não estava na empresa, mas o Código menciona também os sócios na liquidação de certas sociedades (art. 134, VII), e a Segunda Turma do STJ já aplicou esse artigo a pequenos negócios (STJ, 2024). Por isso, a situação dele é discutível.
+
+Há argumento contrário em favor de Carla. Em 2016, a Primeira Turma entendeu que a lei da baixa apenas remete às hipóteses do Código, sem criar outra (Passamani, 2026). Enquanto as leituras convivem, a baixa com dívida protege Bruno da presunção de irregularidade, mas expõe à discussão a sócia que apenas investiu.
+
+## Quanto a espera acrescenta
+O valor também importa para a decisão. Ao tributo somam-se a multa de mora, que chega a 20% (R$ 36 mil), e os juros, iguais à soma da Selic mensal desde o mês seguinte ao vencimento, com mais 1% no mês do pagamento (Brasil, 1996, art. 61). Pelas taxas do Banco Central (2026), essa soma é de 74,81% para quem paga em dezembro de 2026, o que resulta em R$ 134,7 mil.
+
+Sobre o total de R$ 350,7 mil incide um encargo de 20%, que ocupa o lugar dos honorários do advogado da União (Brasil, 1969; 1978). São mais R$ 70,1 mil.
+
+TAB|Composição da dívida em três datas (em milhares de R$)|elaboração própria, com base em Brasil (1969; 1996) e Banco Central (2026).
+| Parcela | Dez. 2019 | Dez. 2023 | Dez. 2026 |
+| Tributo | 180,0 | 180,0 | 180,0 |
+| Multa de mora | 36,0 | 36,0 | 36,0 |
+| Juros | 13,3 | 68,4 | 134,7 |
+| Encargo de 20% | 45,9 | 56,9 | 70,1 |
+=| Total | 275,2 | 341,3 | 420,8 |
+
+O tributo e a multa não mudam. O que cresce são os juros e, por consequência, o encargo calculado sobre eles. Em 2026, o tributo original é 43% do total. Desde o fechamento da loja, a dívida aumentou R$ 79,5 mil, cerca de R$ 2,2 mil por mês. O Gráfico 1 mostra que esse ritmo não foi constante.
+
+{grafico}
+
+AD
+
+De 2019 a 2021, com juros básicos baixos, a dívida cresceu R$ 14,4 mil. De 2024 a 2026, cresceu R$ 57,2 mil, quase o quádruplo, também em dois anos. O custo de esperar depende, portanto, da Selic, e com a taxa atual a negociação antecipada vale mais do que valia em 2020. As opções de desconto e prazo estão em [transação com a PGFN](/artigos/transacao-pgfn-divida-ativa-desconto/).
+
+## O que faria Bruno ficar fora
+Suponha que Bruno tivesse encerrado a empresa pelo caminho completo. Ele registraria a dissolução, faria inventário e balanço, venderia máquinas e estoque, pagaria o que fosse possível e prestaria contas (Brasil, 2002, art. 1.103). A Fazenda poderia não receber tudo, mas o motivo do redirecionamento deixaria de existir.
+
+O registro do distrato, documento em que os sócios encerram a sociedade, pode não ser suficiente sem essas etapas. Em agosto de 2026, uma decisão individual do STJ admitiu a cobrança dos administradores porque a empresa havia registrado o distrato sem liquidar bens nem pagar tributos (STJ, 2026). A Segunda Turma, no caso já citado, não considerou irregular a baixa de pequena empresa sem certidão fiscal. Como as duas orientações convivem, guardar o balanço e os comprovantes é mais seguro do que confiar apenas no registro.
+
+O endereço merece o mesmo cuidado. Em pesquisa do Ipea sobre processos federais encerrados em 2009, o devedor não foi encontrado em 46,2% dos casos (Cunha; Klin; Pessoa, 2011). Os dados são antigos, mas explicam o peso da presunção: a empresa que mudou de sede e continuou trabalhando pode ser tratada como fechada se não atualizar o cadastro. Nesse caso, notas fiscais, folha e contrato de aluguel provam a atividade.
+
+## Prazo de cinco anos e a questão ainda aberta
+A Fazenda tem cinco anos para pedir a inclusão do sócio. Se a irregularidade ocorreu antes da citação da empresa, o prazo começa na citação. Se ocorreu depois, começa no ato que mostrou a intenção de frustrar a cobrança (STJ, 2019). No exemplo, a citação é de 2019 e a loja fechou em dezembro de 2023, de modo que o prazo iria até dezembro de 2028. A perda do prazo exige ainda que a Fazenda tenha ficado parada, e um processo em andamento normal não se beneficia dela.
+
+Falta definir o rito. O STJ decidirá, no Tema 1.209, se o sócio deve ser ouvido em um procedimento próprio, chamado incidente de desconsideração, antes de entrar na execução fiscal. O julgamento estava pendente em dezembro de 2026 (Farias, 2026). Se a resposta for positiva, a defesa tende a vir antes da penhora, que é a reserva de um bem para pagar a dívida. Até lá, convém pedir esse procedimento e apresentar, ao mesmo tempo, as provas.
+
+## A regra americana olha para quem escolheu o que pagar
+Nos Estados Unidos, quem tinha poder para decidir os pagamentos e deixou de repassar o tributo descontado dos empregados responde por todo o valor retido, seja sócio, diretor ou funcionário. Pagar outros credores enquanto esse tributo está em aberto indica que a escolha foi consciente (IRS, 2026).
+
+A diferença é que lá a preferência por outro credor pode bastar, enquanto aqui a falta de pagamento, sozinha, não basta. Os dois sistemas se aproximam quando o tributo foi descontado de terceiros, como o imposto retido do empregado. A lei brasileira trata a falta de repasse como crime (Brasil, 1990a, art. 2º, II), o que, em nossa interpretação, reforça o argumento de infração de lei. Se o caixa não cobre tudo, esses valores devem vir primeiro.
+
+## O que registrar, conforme o seu papel
+O sócio responde quando administrava e a empresa parou sem o encerramento regular, ou quando praticou ato contra a lei ou o contrato. Pode ainda ser cobrado se a baixa foi pedida com dívidas do período em que participava. Fora dessas situações, a cobrança fica, em regra, com a empresa.
+
+Quem sai deve registrar a alteração na Junta no mesmo mês e guardar a certidão que a comprova. Quem investe deve comprovar que entregou sua parte do capital e, antes de assinar uma baixa, pedir o relatório de débitos. Quem administra deve atualizar o endereço e negociar os tributos antes de fechar. Se a citação já chegou, são cinco dias para pagar ou garantir a dívida, com depósito, seguro, fiança ou bens (Brasil, 1980, arts. 8º e 9º). A defesa provada só com documentos pode ser apresentada sem garantia (STJ, 2009b).
+""",
+ # juros = soma da Selic mensal (SGS 4390) de nov/2018 ao mes anterior ao pagamento + 1: dez/19 7,40; dez/21 14,07; dez/23 37,99; dez/24 48,33; dez/26 74,81; total = (180 + 36 + juros) x 1,2
+ graficos=[{
+  "titulo": "Dívida de R$ 180 mil vencida em outubro de 2018, em dezembro de cada ano", "sub": "Em milhares de R$",
+  "x": "Dezembro de cada ano", "anos": True, "eixo_x": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], "eixo_y": [0, 100, 200, 300, 400, 500],
+  "rot": ("{}", "R$ {} mil"), "fonte": "elaboração própria, com a Selic mensal acumulada do Banco Central (2026), multa de 20% e encargo de 20%.",
+  "linhas": [
+   ("Total com multa, juros e encargo", "l", [(2019, 275.2), (2020, 281.5), (2021, 289.6), (2022, 314.2), (2023, 341.3), (2024, 363.6), (2025, 392.1), (2026, 420.8)], [(2019, 275.2, (0, -12, "start")), (2021, 289.6, (0, -12, "middle")), (2024, 363.6, (0, -12, "end")), (2026, 420.8, (0, -12, "end"))]),
+   ("Tributo original", "r", [(2019, 180), (2026, 180)], [(2026, 180, (0, 18, "end"))]),
+  ]}],
+ refs=[
+  "BANCO CENTRAL DO BRASIL. **Taxa de juros Selic acumulada no mês**. Série 4390 do Sistema Gerenciador de Séries Temporais. 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01/11/2018&dataFinal=31/12/2026>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-lei nº 1.025, de 21 de outubro de 1969**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1025.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-lei nº 1.645, de 11 de dezembro de 1978**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1645.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 6.830, de 22 de setembro de 1980**. Cobrança judicial da dívida ativa. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6830.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.137, de 27 de dezembro de 1990**. 1990a. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/L8137.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.009, de 29 de março de 1990**. 1990b. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8009.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.430, de 27 de dezembro de 1996**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9430.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Contestar procedimento administrativo de reconhecimento de responsabilidade**. Portal gov.br, 15 jul. 2026. Disponível em: <https://www.gov.br/pt-br/servicos/contestar-procedimento-administrativo-de-reconhecimento-de-responsabilidade>. Acesso em: 28 dez. 2026.",
+  "CUNHA, A. dos S.; KLIN, I. do V.; PESSOA, O. A. G. **Custo e tempo do processo de execução fiscal promovido pela Procuradoria Geral da Fazenda Nacional**. Brasília, DF: Ipea, 2011. Disponível em: <https://repositorio.ipea.gov.br/server/api/core/bitstreams/2d1647b8-68cc-4f9e-807a-a6c55041ff0b/content>. Acesso em: 28 dez. 2026.",
+  "FARIAS, M. **Redirecionamento da execução fiscal**: quando o sócio responde com o patrimônio. Jettax, 21 dez. 2026. Disponível em: <https://www.jettax.com.br/blog/redirecionamento-da-execucao-fiscal-quando-o-socio-responde-com-o-patrimonio/>. Acesso em: 28 dez. 2026.",
+  "IRS. **Employment taxes and the trust fund recovery penalty (TFRP)**. Washington: Internal Revenue Service, 11 out. 2026. Disponível em: <https://irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp>. Acesso em: 28 dez. 2026.",
+  "PASSAMANI, L. Baixa de micro e pequena empresa com débito fiscal é dissolução regular. **Consultor Jurídico**, 23 nov. 2026. Sobre o REsp 1.591.419/DF. Disponível em: <https://conjur.com.br/2026-nov-23/baixa-de-micro-e-pequena-empresa-com-debito-fiscal-e-dissolucao-regular/>. Acesso em: 28 dez. 2026.",
+  "STJ. **Tema 103**. 2009a. Disponível em: <https://tesesesumulas.com.br/tese/stj/103>. Acesso em: 28 dez. 2026.",
+  "STJ. **Súmula 393**. 2009b. Disponível em: <https://scon.stj.jus.br/SCON/sumstj/doc.jsp?sumula=393>. Acesso em: 28 dez. 2026.",
+  "STJ. **Tema 444**. 2019. Disponível em: <https://tesesesumulas.com.br/tese/stj/444>. Acesso em: 28 dez. 2026.",
+  "STJ. **Vai a empresa, ficam os impostos**: a responsabilidade tributária na dissolução e na sucessão empresarial. 25 fev. 2024. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/25022024-Vai-a-empresa--ficam-os-impostos-a-responsabilidade-tributaria-na-dissolucao-e-na-sucessao-empresarial.aspx>. Acesso em: 28 dez. 2026.",
+  "STJ. **REsp 2.262.800/DF**. Decisão individual. Relator: Min. Paulo Sérgio Domingues. 4 ago. 2026. Notícia em: <https://rotadajurisprudencia.com.br/2026/08/stj-autoriza-redirecionamento-de-execucao-fiscal-apos-baixa-irregular-de-empresa/>. Acesso em: 28 dez. 2026.",
+  "VITAL, D. Acervo de execuções fiscais cai 40% em três anos com política do CNJ. **Consultor Jurídico**, 2 jul. 2026. Disponível em: <https://conjur.com.br/2026-jul-02/acervo-de-execucoes-fiscais-cai-40-em-tres-anos-com-politica-do-cnj/>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Lemos a certidão de dívida ativa, os contratos sociais e a data de cada mudança para indicar quem responde e por quê. Depois comparamos defesa, negociação e encerramento regular com os números da empresa, e preparamos os documentos do caminho escolhido.",
+ msg="Olá! Recebi uma cobrança de tributos da empresa e quero saber se respondo como sócio.",
+ chamada="Informe seu papel na empresa, as datas de entrada e de saída, se ela ainda funciona e o número do processo ou da notificação, se houver.",
+ faq=[("Sócio minoritário responde por dívida tributária da empresa?", "Em regra, não, se ele nunca administrou e se o capital foi integralizado, isto é, entregue como o contrato previa. A regra que transfere a dívida alcança diretores, gerentes e representantes (Brasil, 1966, art. 135, III), e a participação de 10% ou de 40% não muda isso. Há duas situações de atenção. A primeira é constar no contrato como administrador sem exercer a função, porque o documento pesa contra quem o assinou. A segunda é a baixa do CNPJ com tributos em aberto, que pode tornar solidários os sócios do período da dívida (Brasil, 2006, art. 9º, § 5º)."),
+      ("Meu nome está na certidão de dívida ativa. O que muda?", "Muda quem precisa provar. Quando o nome do sócio consta da certidão, cabe a ele demonstrar que não agiu com excesso de poderes nem contra a lei ou o contrato (STJ, 2009a). Os documentos mais úteis são os contratos sociais de todo o período, a prova da saída registrada na Junta e os sinais de que a empresa funcionava, como notas e folha. Se eles resolvem a questão sem perícia nem testemunha, a defesa pode ser apresentada sem garantir a dívida (STJ, 2009b). Se for preciso produzir outras provas, o caminho são os embargos, a defesa completa do devedor, que exigem garantia (Brasil, 1980, art. 16)."),
+      ("A Procuradoria pode me responsabilizar antes do processo?", "Pode, nas dívidas federais. A Procuradoria-Geral da Fazenda Nacional abre um procedimento para apurar a responsabilidade de terceiros, e a dissolução irregular é um motivo comum. O notificado tem 15 dias corridos para contestar pelo portal Regularize, com o próprio CPF, e 10 dias para recorrer se a contestação for rejeitada (Brasil, 2026). A contestação deve mostrar que a empresa não fechou de forma irregular ou que a pessoa não a administrava naquela data. Vale consultar a caixa de mensagens do portal, porque o prazo pode começar por ela."),
+      ("A casa do sócio pode ser penhorada por dívida da empresa?", "O imóvel próprio em que a família mora é protegido, inclusive contra dívida fiscal (Brasil, 1990b, art. 1º). A proteção tem exceções listadas em lei, entre elas os tributos do próprio imóvel, como o IPTU, e a hipoteca dada pela família (art. 3º). Outros bens, como imóvel alugado, veículo e aplicações, podem ser alcançados se o sócio for incluído na execução. A prova da moradia é simples, com contas e declaração de imposto de renda, e deve ser apresentada logo na primeira manifestação."),
+      ("Posso vender um bem depois que a cobrança começou?", "A venda feita por quem já tem dívida tributária inscrita é presumida fraudulenta, salvo se restarem bens suficientes para pagar o total (Brasil, 1966, art. 185). Para o sócio que ainda não foi citado, a Primeira Turma do STJ admitiu, em agosto de 2026, reconhecer a fraude quando ele já sabia da decisão de incluí-lo (Farias, 2026). O efeito é a venda não valer contra a Fazenda, o que atinge também o comprador. Antes de vender ou doar, compare o valor da dívida com os bens que permanecem e guarde essa conta.")],
+ fontes=[],
+ leia=["como-dar-baixa-no-cnpj-encerrar-empresa", "transacao-pgfn-divida-ativa-desconto", "recuperacao-judicial-o-que-e-como-funciona"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

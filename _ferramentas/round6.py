@@ -486,13 +486,14 @@ def grafico_linhas(g):
     Y = lambda v: round(B - (v - ey[0]) / (ey[-1] - ey[0]) * (B - T), 1)  # noqa: E731
     s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in ey)
     s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{br(v)}</text>' for v in ex)
+    ax, ay = g.get("alt", ("preço", "imposto"))
     alt = []
     for nome, cl, reta, pts in g["linhas"]:
         s += f'<path class="{cl}" d="M' + "L".join(f"{X(a)} {Y(b)}" for a, b in reta) + '"/>'
         for a, b in pts:
-            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: preço de R$ {br(a)}, imposto de R$ {br(b)}</title></circle>' if cl == "l" else ""
+            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: {ax} de R$ {br(a)}, {ay} de R$ {br(b)}</title></circle>' if cl == "l" else ""
             s += f'{bola}<text class="{"v" if cl == "l" else ""}" x="{X(a) - 9}" y="{Y(b) - 9 if cl == "l" else Y(b) + 20}" text-anchor="end">{br(b)}</text>'
-        alt.append(f"{nome}: " + "; ".join(f"preço de R$ {br(a)}, imposto de R$ {br(b)}" for a, b in pts))
+        alt.append(f"{nome}: " + "; ".join(f"{ax} de R$ {br(a)}, {ay} de R$ {br(b)}" for a, b in pts))
     leg = "".join(f'<span class="k7 {cl}">{esc(nome)}</span>' for nome, cl, _, _ in g["linhas"])
     return (f'<figure class="gf7" id="grafico-1"><figcaption><b>Gráfico 1 – {esc(g["titulo"])}</b><span>{esc(g["sub"])}</span><span class="kg7">{leg}</span></figcaption>'
             f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(g["titulo"])}. {esc(". ".join(alt))}">{s}<text x="{(L + W) / 2}" y="{H - 6}" text-anchor="middle">{esc(g["x"])}</text></svg>'
@@ -786,7 +787,7 @@ def page_nicho(n):
         + simples
         + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
-        + "<h2>Além do imposto: o que mais tira dinheiro do setor</h2>"
+        + f"<h2>{esc((tx or {}).get('alem_h', 'Além do imposto: o que mais tira dinheiro do setor'))}</h2>"
         + "".join(
             f'<h3>{esc(a)}</h3><p>{esc(b)} <a href="{SITE}/areas-de-atuacao/{c}/">Ver {esc(AREA_NOME[c])}</a>.</p>'
             for a, b, c in ex["alem"]

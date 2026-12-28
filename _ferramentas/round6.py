@@ -484,11 +484,12 @@ def grafico_linhas(g, num=1):
     """Linhas prontas de texto_setor.py ou de artigo, com valor nos pontos rotulados.
     rot = como ler x e y no texto alternativo; um ponto pode trazer (dx, dy, âncora) do rótulo."""
     W, H, L, T, B = 440, 300, 50, 22, 250
+    bx = str if g.get("anos") else br  # ano no eixo x sai sem ponto de milhar
     ex, ey = g["eixo_x"], g["eixo_y"]
     X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731
     Y = lambda v: round(B - (v - ey[0]) / (ey[-1] - ey[0]) * (B - T), 1)  # noqa: E731
     s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in ey)
-    s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{br(v)}</text>' for v in ex)
+    s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{bx(v)}</text>' for v in ex)
     ax, ay = g.get("alt", ("preço", "imposto"))
     rx, ry = g.get("rot", (ax + " de R$ {}", ay + " de R$ {}"))
     alt = []
@@ -496,9 +497,9 @@ def grafico_linhas(g, num=1):
         s += f'<path class="{cl}" d="M' + "L".join(f"{X(a)} {Y(b)}" for a, b in reta) + '"/>'
         for a, b, *d in pts:
             dx, dy, anc = d[0] if d else (-9, -9 if cl == "l" else 20, "end")
-            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: {rx.format(br(a))}, {ry.format(br(b))}</title></circle>' if cl == "l" else ""
+            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: {rx.format(bx(a))}, {ry.format(br(b))}</title></circle>' if cl == "l" else ""
             s += f'{bola}<text class="{"v" if cl == "l" else ""}" x="{round(X(a) + dx, 1)}" y="{round(Y(b) + dy, 1)}" text-anchor="{anc}">{br(b)}</text>'
-        alt.append(f"{nome}: " + "; ".join(f"{rx.format(br(a))}, {ry.format(br(b))}" for a, b, *_ in pts))
+        alt.append(f"{nome}: " + "; ".join(f"{rx.format(bx(a))}, {ry.format(br(b))}" for a, b, *_ in pts))
     leg = "".join(f'<span class="k7 {cl}">{esc(nome)}</span>' for nome, cl, _, _ in g["linhas"])
     return (f'<figure class="gf7" id="grafico-{num}"><figcaption><b>Gráfico {num} – {esc(g["titulo"])}</b><span>{esc(g["sub"])}</span><span class="kg7">{leg}</span></figcaption>'
             f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(g["titulo"])}. {esc(". ".join(alt))}">{s}<text x="{(L + W) / 2}" y="{H - 6}" text-anchor="middle">{esc(g["x"])}</text></svg>'

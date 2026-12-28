@@ -49,7 +49,7 @@ TEMAS = [
   desc="Como escolher o regime tributário para 2027, o que muda no Simples com CBS e IBS, limite do MEI, exclusão do Simples e planejamento tributário.",
   intro=["O regime que você escolhe decide quanto a empresa paga, quanto crédito o cliente toma e quanta obrigação tem para entregar por mês. Em 2027 tem uma data nova no calendário. De 1º a 31 de março, a empresa do Simples decide se recolhe CBS e IBS fora do DAS no segundo semestre.",
          "Leia primeiro o que muda no Simples. Depois veja as oito decisões do planejamento de 2027 e, se a sua empresa presta serviço, a comparação por tipo de atividade."],
-  trilha=[A+"sair-do-simples-nacional-2027-prazo/", A+"termo-de-exclusao-do-simples-nacional/", A+"impostos-revenda-de-veiculos-usados/", A+"reforma-tributaria-simples-nacional-o-que-muda/", A+"planejamento-tributario-2027-empresas/", A+"reforma-tributaria-prestadores-de-servicos/", A+"reforma-tributaria-2027-o-que-muda/"],
+  trilha=[A+"sair-do-simples-nacional-2027-prazo/", A+"lucro-presumido-ou-lucro-real-2027/", A+"termo-de-exclusao-do-simples-nacional/", A+"impostos-revenda-de-veiculos-usados/", A+"reforma-tributaria-simples-nacional-o-que-muda/", A+"planejamento-tributario-2027-empresas/", A+"reforma-tributaria-prestadores-de-servicos/", A+"reforma-tributaria-2027-o-que-muda/"],
   mais=[R+"consultoria-tributaria/", R+"contabilidade-consultiva-e-financas/", SIM, A+"credito-de-cbs-e-ibs-como-funciona/"],
   problemas=["simples-ou-lucro-presumido", "simples-por-dentro-ou-por-fora", "passei-do-limite-do-mei", "exclusao-do-simples"]),
  dict(slug="caixa-credito-e-dividas", nome="Caixa, crédito e dívidas", curto="Caixa e dívidas",
@@ -65,7 +65,7 @@ TEMAS = [
   desc="Contrato social, saída de sócio, distribuição de lucros, holding familiar, ITBI, doação de quotas e o que acontece com a empresa na sucessão.",
   intro=["Quando a sociedade começa, ninguém quer falar de saída. Mas um dia alguém vai perguntar quanto vale a parte de quem sai, quem decide no empate, o que acontece se um sócio morrer e como a empresa passa para os filhos sem parar.",
          "Comece pela holding familiar, que reúne quase todas elas. Depois veja as regras de entrada e saída de sócios e o que mudou no imposto sobre dividendos, doação e ITBI em 2026."],
-  trilha=[A+"pro-labore-o-que-e-como-calcular/", A+"tributacao-de-dividendos-acima-de-50-mil/", A+"acordo-de-socios-o-que-incluir/", A+"saida-de-socio-como-calcular-haveres/", A+"holding-familiar-o-que-e-como-funciona/", A+"itcmd-2027-doacao-de-quotas/", R+"holding-e-sucessao/", R+"societario-e-governanca/", A+"planejamento-tributario-2027-empresas/"],
+  trilha=[A+"pro-labore-o-que-e-como-calcular/", A+"tributacao-de-dividendos-acima-de-50-mil/", A+"acordo-de-socios-o-que-incluir/", A+"saida-de-socio-como-calcular-haveres/", A+"holding-familiar-o-que-e-como-funciona/", A+"itcmd-2027-doacao-de-quotas/", A+"como-calcular-o-valor-de-uma-empresa-para-venda/", R+"holding-e-sucessao/", R+"societario-e-governanca/", A+"planejamento-tributario-2027-empresas/"],
   mais=[S+"holdings/", A+"reforma-tributaria-aluguel-venda-imoveis/", DIA],
   problemas=["socio-quer-sair", "briga-entre-socios", "pro-labore-ou-lucro", "bens-pessoais-do-socio", "itbi-na-holding", "doar-quotas-aos-filhos"]),
  dict(slug="equipe-e-trabalho", nome="Equipe e relações de trabalho", curto="Equipe",
@@ -159,6 +159,8 @@ PRINCIPAL = {
  A+"recuperacao-de-creditos-tributarios-empresas/": "credito-e-nota-fiscal",
  A+"itcmd-2027-doacao-de-quotas/": "socios-e-sucessao",
  A+"conta-da-empresa-bloqueada-judicialmente/": "caixa-credito-e-dividas",
+ A+"como-calcular-o-valor-de-uma-empresa-para-venda/": "socios-e-sucessao",
+ A+"lucro-presumido-ou-lucro-real-2027/": "simples-nacional-e-regimes",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

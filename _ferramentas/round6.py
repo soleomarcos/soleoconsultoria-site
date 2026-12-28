@@ -481,13 +481,14 @@ def md7(p):
 def grafico_linhas(g, num=1):
     """Linhas prontas de texto_setor.py ou de artigo, com valor nos pontos rotulados.
     rot = como ler x e y no texto alternativo; um ponto pode trazer (dx, dy, âncora) do rótulo."""
-    rx, ry = g.get("rot", ("preço de R$ {}", "imposto de R$ {}"))
     W, H, L, T, B = 440, 300, 50, 22, 250
     ex, ey = g["eixo_x"], g["eixo_y"]
     X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731
     Y = lambda v: round(B - (v - ey[0]) / (ey[-1] - ey[0]) * (B - T), 1)  # noqa: E731
     s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in ey)
     s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{br(v)}</text>' for v in ex)
+    ax, ay = g.get("alt", ("preço", "imposto"))
+    rx, ry = g.get("rot", (ax + " de R$ {}", ay + " de R$ {}"))
     alt = []
     for nome, cl, reta, pts in g["linhas"]:
         s += f'<path class="{cl}" d="M' + "L".join(f"{X(a)} {Y(b)}" for a, b in reta) + '"/>'
@@ -789,7 +790,7 @@ def page_nicho(n):
         + simples
         + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
-        + "<h2>Além do imposto: o que mais tira dinheiro do setor</h2>"
+        + f"<h2>{esc((tx or {}).get('alem_h', 'Além do imposto: o que mais tira dinheiro do setor'))}</h2>"
         + "".join(
             f'<h3>{esc(a)}</h3><p>{esc(b)} <a href="{SITE}/areas-de-atuacao/{c}/">Ver {esc(AREA_NOME[c])}</a>.</p>'
             for a, b, c in ex["alem"]

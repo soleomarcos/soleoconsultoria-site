@@ -999,6 +999,130 @@ Antes de assinar, reúna o orçamento da obra, a matrícula do imóvel e a minut
       ("As obras da loja são indenizadas no fim do contrato?", "Depende do tipo de obra e do contrato. As necessárias, que conservam o imóvel, são indenizáveis mesmo sem autorização. As úteis, que melhoram o uso, só o são se o proprietário autorizou. As que apenas embelezam não são indenizadas, mas podem ser retiradas se isso não danificar o imóvel (Brasil, 1991, arts. 35 e 36). A lei permite que o contrato disponha de outro modo, e muitas minutas trazem a renúncia à indenização. Nesse caso, a obra precisa ser paga pelo tempo de uso da loja, o que reforça a importância do prazo. Peça a autorização por escrito e guarde o orçamento e as notas.")],
  fontes=[],
  leia=["reforma-tributaria-aluguel-venda-imoveis", "acordo-de-socios-o-que-incluir", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
+dict(slug="contratar-pj-sem-vinculo-de-emprego", data="2026-12-28", chip=("consult", "Trabalhista"), crumb="Contratar PJ",
+ title="Contratar PJ sem vínculo de emprego: regras e conta em 2027",
+ h1="Contratar PJ ou CLT: o que a rotina define e como fazer a conta antes de assinar",
+ desc="O contrato PJ é válido quando a rotina é de prestador. Veja os sinais que o juiz examina, o custo de PJ e CLT e o valor do vínculo reconhecido em dois anos.",
+ alt="Contrato de prestação de serviços e um prestador com a sigla PJ",
+ llms="sinais de autonomia e de emprego, custo de CLT e PJ dentro e fora do Simples, valor das verbas se o vínculo for reconhecido em 24 meses, regra dos 18 meses, situação do Tema 1.389 do STF e comparação com a IR35 britânica.",
+ curta="contratar PJ é permitido, inclusive para a atividade principal da empresa, desde que o prestador trabalhe com autonomia. Se a rotina for de empregado, o juiz pode reconhecer o vínculo, qualquer que seja o nome do contrato. No nosso exemplo, um PJ de R$ 10.500 economiza R$ 70.886 em dois anos diante de um salário de R$ 8.000, e as verbas de um vínculo reconhecido somam R$ 92.176. Para empresas do Simples, a economia do mesmo exemplo é de R$ 202 por mês.",
+ corpo="""
+## O profissional que você quer contratar por nota fiscal
+A empresa precisa de um profissional de tecnologia, vendas, projeto ou gestão, e ele propõe trabalhar com nota fiscal. A proposta costuma agradar aos dois lados: o profissional recebe um valor mensal maior, e a empresa troca a folha de pagamento por uma despesa mais simples. O formato se espalhou. Entre os profissionais com renda acima do dobro do teto do INSS, a parcela contratada como PJ passou de cerca de 22%, entre 2012 e 2019, para 43% em 2025 (Marconi; Brancher, 2026).
+
+Quando essa contratação é segura, e quanto ela economiza de fato? A resposta interessa a quem vai contratar o primeiro prestador fixo, a quem já paga notas mensais às mesmas pessoas e a quem pensa em converter empregados em PJ. Ela depende de dois pontos que são examinados a seguir: a rotina do trabalho e o regime tributário da empresa que contrata.
+
+## Prestador ou empregado: o que muda entre um e outro
+PJ é a sigla de pessoa jurídica. Na contratação PJ, a empresa compra um serviço de outra empresa, que emite nota fiscal, paga os próprios tributos e decide como executar o que vendeu. No emprego, regido pela Consolidação das Leis do Trabalho (CLT), a empresa contrata a pessoa, dirige o trabalho dela e assume os riscos do negócio.
+
+Vínculo de emprego é essa relação reconhecida pela lei, com ou sem carteira assinada. O nome pejotização é usado quando alguém trabalha como empregado, mas recebe por meio de uma PJ. Nesse caso, o juiz pode reconhecer o vínculo, isto é, declarar que o emprego existiu e mandar pagar o que a CLT garante.
+
+O conceito que separa as duas situações é a subordinação: a empresa define como, quando e onde a pessoa trabalha, e ela obedece. O prestador responde pelo resultado combinado, e o empregado, pelo cumprimento das ordens. Por isso, a mesma função pode ser exercida das duas formas, e o cargo escrito no contrato não basta para saber qual delas existe.
+
+## A regra que o juiz aplica
+A CLT considera empregado quem reúne quatro características ao mesmo tempo: é pessoa física e presta o serviço pessoalmente; trabalha de forma habitual; recebe salário; e atua sob a dependência do empregador (Brasil, 1943, arts. 2º e 3º). A dependência é a subordinação, e ordens por aplicativo ou sistema contam como as dadas pessoalmente (art. 6º, parágrafo único). Se faltar uma das quatro, não há emprego.
+
+Duas leis reconhecem a contratação sem vínculo. A Lei nº 6.019 permite transferir a outra empresa qualquer atividade, inclusive a principal, se a contratada tiver capacidade econômica para executá-la (Brasil, 1974, art. 4º-A). A CLT admite o autônomo que cumpre as formalidades legais, com ou sem exclusividade e de forma contínua ou não (Brasil, 1943, art. 442-B). Atender um só cliente por anos, portanto, não cria sozinho o vínculo.
+
+O limite está no art. 9º da CLT, que anula os atos praticados para fraudar a aplicação dela. A nosso ver, os dispositivos se completam: a lei protege o contrato de quem é autônomo e retira o efeito do contrato que só dá outro nome a um emprego. É por essa razão que o processo discute mensagens, agendas e testemunhas, e o texto assinado entra como uma das provas.
+
+## A conta de PJ e CLT, com todos os encargos
+No exemplo, uma empresa fora do Simples Nacional compara um empregado com salário de R$ 8.000 e um prestador que cobra R$ 10.500 por mês. Usamos os percentuais de Marconi e Brancher (2026), que somam 68,17% do salário: 28,8% de contribuições sobre a folha; 12% de FGTS, o fundo do trabalhador, e reserva para a multa; 19,44% de 13º e férias com um terço; e 7,93% das mesmas contribuições sobre essas duas parcelas.
+
+O empregado custa R$ 13.453,60 por mês, resultado de R$ 8.000 multiplicados por 1,6817. A diferença para o prestador é de R$ 2.953,60 por mês, ou R$ 70.886 em dois anos. Se o serviço é autônomo, essa economia é real, porque o prestador assume as próprias férias, a previdência e o risco de ficar sem contrato.
+
+A Tabela 1 mostra o que ocorre se a rotina era de emprego e o vínculo é reconhecido depois de 24 meses. Partimos da hipótese de que o juiz adota os R$ 10.500 da nota como salário, sem horas extras, juros e correção.
+
+TAB|Verbas do trabalhador depois de 24 meses, com salário de R$ 10.500 (em R$)|elaboração própria, com base em Brasil (1943, 1988, 1990 e 2011).
+| Verba | Como se calcula | Valor |
+| 13º salário | 2 × 10.500 | 21.000 |
+| Férias com um terço | 2 × 14.000 | 28.000 |
+| FGTS | 8% de 273.000 | 21.840 |
+| Multa do FGTS | 40% de 21.840 | 8.736 |
+| Aviso prévio | 36 dias × 350 | 12.600 |
+=| Total | | 92.176 |
+
+As duas primeiras linhas repõem o que não foi pago em cada ano. A base do FGTS soma os 24 meses, que dão R$ 252.000, aos dois 13ºs. A multa de 40% supõe dispensa sem justa causa (Brasil, 1990, art. 18, § 1º), e o aviso tem 30 dias mais três por ano completo (Brasil, 2011, art. 1º). O total supera a economia do período em R$ 21.290.
+
+Há ainda as contribuições sobre a folha, que não entram na tabela porque não pertencem ao trabalhador. Sobre os mesmos R$ 273.000, os 28,8% representam R$ 78.624. A Justiça do Trabalho executa a parte ligada ao que ela condena a pagar, e a parte dos valores já pagos durante o contrato depende de cobrança da União (Santos, 2016). Se tudo fosse exigido, a conta chegaria a R$ 170.800.
+
+AD
+
+## O tempo de contrato não dilui a diferença
+Seria razoável esperar que uma economia mensal, repetida por anos, acabasse cobrindo as verbas. O Gráfico 1 mostra o contrário nos cinco primeiros anos.
+
+{grafico}
+
+As duas linhas crescem quase no mesmo ritmo porque dependem do mesmo contrato. Cada mês economiza R$ 2.953,60 e acrescenta R$ 3.315,67 em 13º, férias, FGTS e multa. O aviso prévio completa a diferença. A partir do quinto ano, as verbas mensais param de se acumular, porque o trabalhador só pode cobrar os cinco anos anteriores à ação, proposta em até dois anos depois do fim do contrato (Brasil, 1988, art. 7º, XXIX). Por causa desse limite, a economia só alcançaria as verbas no sétimo ano, sem contar contribuições, horas extras e juros.
+
+A premissa que mais altera o resultado é o salário adotado pelo juiz. Se ele usar R$ 8.000, valor do cargo no exemplo, em vez dos R$ 10.500 da nota, as verbas de 24 meses caem para R$ 70.229, praticamente o que foi economizado. Se as férias vencidas não tiverem sido concedidas no prazo, a remuneração delas é devida em dobro (Brasil, 1943, art. 137), e a soma aumenta.
+
+## No Simples, a vantagem do PJ quase desaparece
+A conclusão muda com o regime tributário. Na maior parte das atividades do Simples Nacional, a contribuição patronal já está na guia mensal, e a empresa é dispensada das contribuições ao sistema S (Brasil, 2006, art. 13, VI e § 3º). Sem os 28,8%, os encargos do exemplo caem para 33,77%, e o empregado de R$ 8.000 custa R$ 10.701,82. A diferença para o PJ passa de R$ 2.953,60 para R$ 201,82 por mês. Em dois anos, são R$ 4.844 de economia, contra as mesmas verbas da Tabela 1.
+
+O ponto de equilíbrio é o honorário que iguala os dois custos: R$ 13.453,60 fora do Simples e R$ 10.701,82 dentro dele. Acima desse valor, o PJ custa mais do que o empregado. Serviços como limpeza, vigilância, obras e advocacia são exceção no Simples, porque recolhem a contribuição patronal em separado, e a conta deles se aproxima da primeira.
+
+## O que observar na rotina
+A Tabela 2 reúne fatos que costumam aparecer nos processos. Nenhum decide sozinho; o conjunto é que indica quem dirige o trabalho.
+
+TAB|Fatos da rotina e o que eles indicam|elaboração própria, com base em Brasil (1943, arts. 2º, 3º, 6º e 442-B).
+| Fato | Indica prestador | Indica emprego |
+| Horário | Prazo de entrega ou reunião combinada | Jornada fixa, ponto e autorização para sair |
+| Quem executa | A PJ pode enviar outra pessoa | Só aquela pessoa pode trabalhar |
+| Orientação | Escopo e resultado definidos no contrato | Ordens diárias de um chefe |
+| Recursos | Equipamento e custos do prestador | Equipamento, e-mail e despesas da empresa |
+| Preço | Por projeto, entrega ou pacote de horas | Valor fixo, com “férias” e “13º” informais |
+
+A primeira e a terceira linhas tratam da subordinação, que é o ponto mais discutido. A segunda trata da pessoalidade: se a empresa aceita um substituto, ela comprou o serviço, e não o trabalho de alguém. As duas últimas mostram quem assume o risco do negócio. Um caso noticiado em dezembro de 2026 ilustra a leitura conjunta: uma vara de São Paulo reconheceu o vínculo de um mecânico de aeronaves que recebia R$ 5 mil fixos, trabalhava ao menos seis dias por semana, seguia cronogramas e usava ferramentas da contratante (Migalhas, 2026b).
+
+## O que o Supremo ainda vai decidir
+O Supremo Tribunal Federal (STF) analisa, no Tema 1.389, três questões: qual Justiça julga essas fraudes, em que condições a contratação de PJ é lícita e quem precisa provar a irregularidade. Até a data deste artigo, não havia decisão final. Desde junho de 2026, os processos voltaram a andar na primeira instância e nos tribunais regionais e param depois disso, à espera da tese (Migalhas, 2026a). Em julho, o relator suspendeu até a execução de uma condenação definitiva sobre o assunto (Confederação Nacional da Indústria, 2026).
+
+A tese pode mudar o juiz competente e a distribuição da prova. Em qualquer dos desfechos, a empresa que consegue demonstrar a autonomia do prestador fica em posição melhor, e é essa documentação que ela controla hoje.
+
+O Reino Unido resolveu parte da dúvida antes do conflito. Pela regra conhecida como IR35, o cliente médio ou grande deve decidir se o prestador seria empregado caso fosse contratado diretamente e entregar a ele uma declaração com os motivos (Reino Unido, 2026). Se não entregar, o imposto e a contribuição passam a ser responsabilidade do cliente (Reino Unido, 2024). A regra é tributária, enquanto no Brasil a discussão envolve também férias, 13º e FGTS. O procedimento, porém, pode ser aproveitado: escrever, antes de contratar, por que aquele trabalho é autônomo e revisar a resposta uma vez por ano.
+
+## Como decidir antes de assinar
+O PJ é a escolha adequada quando a empresa compra uma entrega e aceita que o prestador decida como fazê-la. Se ela precisa de horário, presença e comando diário, a CLT é o formato correspondente, e a economia do exemplo não compensa as verbas de um vínculo reconhecido. No Simples, a diferença de custo pode ser pequena demais para influenciar a decisão.
+
+Antes de assinar, calcule os dois custos na [calculadora de custo de funcionário](/calculadora-custo-funcionario/), preencha a Tabela 2 com a rotina prevista e confira se o [contrato de prestação de serviços](/artigos/contrato-de-prestacao-de-servicos-modelo-e-clausulas/) descreve essa mesma rotina. Para quem já trabalha como PJ, faça o exercício com os fatos dos últimos meses. Se a maioria indicar emprego, a mudança da rotina ou do contrato pode ser planejada antes da próxima renovação.
+""",
+ # CLT: 8.000 x 1,6817 = 13.453,60 (Marconi; Brancher: 23% + 12% + 5,8% + 19,44% + 7,93%). Simples: 1 + 0,12 + 0,1944 + 0,12 x 0,1944 = 1,337728
+ # verbas por mês com 10.500: 13º 875 + férias 1.166,67 + FGTS 910 + multa 364 = 3.315,67; aviso = 350 x (30 + 3 por ano completo)
+ graficos=[{
+  "titulo": "Economia do PJ e verbas do vínculo reconhecido", "sub": "Em R$ acumulados, honorário de R$ 10.500 e salário de R$ 8.000, fora do Simples",
+  "x": "Anos completos de contrato", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [0, 50000, 100000, 150000, 200000, 250000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com as premissas do texto e o cálculo da Tabela 1.",
+  "linhas": [
+   ("Verbas do trabalhador", "l", [(1, 51338), (2, 92176), (3, 133014), (4, 173852), (5, 214690)], [(1, 51338, (6, -12, "middle")), (2, 92176), (3, 133014), (4, 173852), (5, 214690, (4, -12, "middle"))]),
+   ("Economia com o PJ", "r", [(1, 35443.2), (2, 70886.4), (3, 106329.6), (4, 141772.8), (5, 177216)], [(1, 35443, (8, 22, "middle")), (2, 70886, (10, 22, "middle")), (3, 106330, (12, 22, "middle")), (4, 141773, (12, 22, "middle")), (5, 177216, (0, 24, "middle"))]),
+  ]}],
+ refs=[
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-Lei nº 5.452, de 1º de maio de 1943**. Consolidação das Leis do Trabalho. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 6.019, de 3 de janeiro de 1974**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6019.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.036, de 11 de maio de 1990**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 12.506, de 11 de outubro de 2011**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm>. Acesso em: 28 dez. 2026.",
+  "CONFEDERAÇÃO NACIONAL DA INDÚSTRIA. **Tema 1389**: ministro do STF suspende execução baseada em decisão sobre pejotização: Rcl 96.493. Conexão Trabalho, 27 jul. 2026. Disponível em: <https://conexaotrabalho.portaldaindustria.com.br/noticias/detalhe/trabalhista/-geral/tema-1389-ministro-do-stf-suspende-execucao-baseada-em-decisao-sobre-pejotizacao/>. Acesso em: 28 dez. 2026.",
+  "MARCONI, N.; BRANCHER, M. C. **Os impactos da pejotização dos trabalhadores hipersuficientes sobre a arrecadação tributária**. Nota técnica encomendada pela OAB-SP. São Paulo, 2026. Disponível em: <https://www.oabsp.org.br/upload/3044429929.pdf>. Acesso em: 28 dez. 2026.",
+  "MIGALHAS. **STF**: Gilmar libera, nas instâncias inferiores, ações de pejotização. 18 jun. 2026a. Disponível em: <https://www.migalhas.com.br/quentes/458517/stf-gilmar-libera-nas-instancias-inferiores-acoes-de-pejotizacao>. Acesso em: 28 dez. 2026.",
+  "MIGALHAS. **Justiça reconhece vínculo de mecânico de aeronaves contratado como PJ**: processo 1000361-53.2026.5.02.0019. Dez. 2026b. Disponível em: <https://www.migalhas.com.br/quentes/470736/justica-reconhece-vinculo-de-mecanico-de-aeronaves-contratado-como-pj>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. HM Revenue & Customs. **Off-payroll working for clients**. Londres, 2024. Disponível em: <https://www.gov.uk/guidance/off-payroll-working-for-clients>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. HM Revenue & Customs. **Understanding off-payroll working (IR35)**. Londres, 2026. Disponível em: <https://www.gov.uk/guidance/understanding-off-payroll-working-ir35>. Acesso em: 28 dez. 2026.",
+  "SANTOS, G. R. R. de L. Reflexões sobre a Súmula Vinculante nº 53. **Jus Navigandi**, 6 mar. 2016. Disponível em: <https://jus.com.br/artigos/46210/reflexoes-sobre-a-sumula-vinculante-n-53>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Comparamos o custo dos dois formatos no regime da sua empresa, examinamos a rotina de cada prestador e redigimos o contrato que corresponde a ela. Quando os fatos indicam emprego, preparamos a mudança com prazo, valores e documentos.",
+ msg="Olá! Li o artigo sobre contratar PJ e quero avaliar os contratos da minha empresa.",
+ chamada="Informe o regime tributário da empresa, quantos prestadores recebem todo mês, o valor pago a cada um e como é a rotina deles.",
+ faq=[("Contratar PJ é legal?", "É. A empresa pode contratar outra para executar qualquer atividade, inclusive a principal, se a contratada tiver capacidade econômica para o serviço (Brasil, 1974, art. 4º-A). A lei também admite o autônomo que atende um só cliente e de forma contínua (Brasil, 1943, art. 442-B). A irregularidade surge quando o contrato encobre um emprego, isto é, quando a pessoa trabalha pessoalmente, com habitualidade, por salário e sob ordens. Nesse caso, a CLT anula o arranjo (art. 9º), e a empresa responde pelas verbas. A tese do STF sobre os critérios ainda não foi fixada, e por isso convém guardar os registros que mostram a autonomia."),
+      ("O PJ pode ter horário fixo?", "Pode haver horário combinado quando o serviço exige, como um atendimento marcado ou a janela de manutenção de um sistema. O problema é a jornada controlada: ponto, autorização para sair, desconto por atraso e escala definida por um chefe. Esses fatos indicam subordinação, uma das quatro características do emprego (Brasil, 1943, art. 3º), e a lei equipara o controle por sistema ou aplicativo ao presencial (art. 6º, parágrafo único). Se a empresa precisa de alguém disponível das 8h às 18h todos os dias, o contrato de emprego descreve melhor essa necessidade. Se precisa da entrega, o contrato pode fixar prazos e níveis de atendimento no lugar da jornada."),
+      ("Posso demitir o empregado e contratá-lo como PJ?", "Não de imediato. A empresa de prestação de serviços não pode ter como sócio quem trabalhou para a contratante, com ou sem vínculo, nos últimos 18 meses, a menos que essa pessoa seja aposentada (Brasil, 1974, art. 5º-C). O empregado demitido também não pode voltar no mesmo prazo como funcionário de uma prestadora (art. 5º-D). A nosso ver, a regra evita que a troca de contrato seja usada para reduzir encargos sem mudar o trabalho. Mesmo depois dos 18 meses, a rotina continua sendo examinada: se a função, o chefe e o horário forem os mesmos, o prazo cumprido não impede o reconhecimento do vínculo."),
+      ("Até quando o PJ pode entrar com a ação?", "Até dois anos depois do fim do contrato, com cobrança limitada aos cinco anos anteriores à ação (Brasil, 1988, art. 7º, XXIX). Quem prestou serviços de 2020 a 2026 e propõe a ação em janeiro de 2027, por exemplo, cobra o período a partir de janeiro de 2022. O pedido pode incluir 13º, férias com um terço, FGTS com multa, aviso prévio e horas extras, conforme as provas. Por essa razão, a empresa deve guardar contratos, notas, propostas e mensagens sobre entregas dos últimos cinco anos enquanto o contrato durar e por dois anos depois do fim dele."),
+      ("O serviço de PJ gera crédito de CBS e IBS?", "Em regra, sim, para a empresa do regime regular. A CBS e o IBS, cobrados a partir de 1º de março de 2027, permitem descontar o imposto das compras feitas com documento fiscal, depois que o débito do fornecedor for extinto (Brasil, 2025, art. 47). O salário não gera esse crédito, porque o trabalho do empregado está fora dos dois tributos (art. 6º, I). O crédito depende do que o prestador recolhe: se ele estiver no Simples, é limitado ao valor pago nesse regime (art. 47, § 9º). A diferença entra na comparação de custos, mas não altera o exame do vínculo, que continua a depender da rotina.")],
+ fontes=[],
+ leia=["contrato-de-prestacao-de-servicos-modelo-e-clausulas", "escala-5x2-o-que-muda-na-empresa", "trabalho-hibrido-estudo-1612-funcionarios"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

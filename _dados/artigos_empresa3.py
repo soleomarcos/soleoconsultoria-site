@@ -3,9 +3,9 @@
 
 ARTIGOS = [
 dict(slug="escala-5x2-o-que-muda-na-empresa", data="2026-12-24", chip=("consult", "Trabalhista"), crumb="Escala 5x2 na empresa",
- title="Escala 5x2: o que muda na empresa e quanto custa",
+ title="Escala 5x2: como funciona com 42 horas e quanto custa",
  h1="Escala 5x2 na empresa: como montar os turnos, quanto custa e o que conferir até março",
- desc="A escala 5x2 já vale para todas as empresas. Veja quantas pessoas a sua precisa, o novo valor da hora, o custo de cada saída e o que conferir até março de 2027.",
+ desc="Desde 16/12/2026, a escala 5x2 tem 42 horas e duas folgas pagas por semana. Veja quantas pessoas a empresa precisa, o novo valor da hora e o custo por mês.",
  alt="Calendário da semana com cinco dias de trabalho e duas folgas ao lado de um relógio",
  llms="datas das 42 e 40 horas, decisão do STF, conta de pessoas por turno, custo de contratar, valor da hora com divisor 210 e lista de conferência.",
  curta="desde 16 de dezembro de 2026, cada empregado trabalha até 42 horas por semana e tem duas folgas pagas, com o mesmo salário. Em 16 de dezembro de 2027, o limite cai para 40 horas. Vale para empresa de qualquer tamanho. O maior impacto está nos dias descobertos na escala, e a conta para saber se falta gente cabe em uma linha.",

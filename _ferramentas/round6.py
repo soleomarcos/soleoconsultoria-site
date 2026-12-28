@@ -464,8 +464,10 @@ def exemplo_html(n):
 
 
 def tabela_propria(t, num=1):
-    """Tabela numerada de texto_setor.py ou de artigo: primeira coluna de texto, as outras de valores; total é opcional."""
-    cel = lambda r, k, i: f'<{k}{" class=" + chr(34) + "n" + chr(34) if i else ""}{" scope=" + chr(34) + "col" + chr(34) if k == "th" else ""}>{esc(r[i])}</{k}>'  # noqa: E731
+    """Tabela numerada de texto_setor.py ou de artigo: primeira coluna de texto, as outras de valores; total é opcional.
+    Sem nenhum número no começo das células, as colunas são de texto e quebram linha."""
+    num_ = any(re.match(r"[−-]?(R\$ ?)?\d", v) for r in t["linhas"] for v in r[1:])
+    cel = lambda r, k, i: f'<{k}{" class=" + chr(34) + "n" + chr(34) if i and num_ else ""}{" scope=" + chr(34) + "col" + chr(34) if k == "th" else ""}>{esc(r[i])}</{k}>'  # noqa: E731
     lin = lambda r: "<tr>" + "".join(cel(r, "td", i) for i in range(len(r))) + "</tr>"  # noqa: E731
     tot = t.get("total")
     pe = f'<tfoot><tr><th scope="row">{esc(tot[0])}</th>' + "".join(f'<td class="n"><b>{esc(v)}</b></td>' for v in tot[1:]) + "</tr></tfoot>" if tot else ""

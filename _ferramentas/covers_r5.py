@@ -265,6 +265,18 @@ S["acordo-de-socios-o-que-incluir"] = ("contratos", "", f"""
 <g transform="translate(330 330)" filter="url(#sh)"><path d="M0 0 L0 -160 A160 160 0 0 1 152 49 Z" fill="url(#gold)"/><path d="M-12 8 L140 57 A160 160 0 1 1 -12 -152 Z" fill="url(#cream)"/></g>
 {arrow(530, 330, 640, 330)}{doc(690, 140, 300, 380, 6)}<path d="M730 465 q26 -46 50 0 t50 0" fill="none" stroke="{INK}" stroke-width="7"/><path d="M860 465 q26 -46 50 0 t40 0" fill="none" stroke="{INK}" stroke-width="7"/>""")
 
+S["locacao-comercial-prazo-renovacao-multa"] = ("preco", "", f"""
+{store(250, 200, 1.35)}{arrow(640, 330, 750, 330)}{_cal(800, 180, "ANOS", "5")}""")
+
+S["contratar-pj-sem-vinculo-de-emprego"] = ("consult", "", f"""
+{doc(210, 130, 310, 400, 8)}{arrow(560, 330, 670, 330)}<g transform="translate(800 370) scale(1.35)" filter="url(#sh)"><circle cx="0" cy="-70" r="46" fill="url(#cream)"/><path d="M-84 90 q0 -100 84 -100 q84 0 84 100 z" fill="url(#cream)"/></g>{coin(1010, 330, 96, "PJ", fs=74)}""")
+
+S["recuperacao-de-creditos-tributarios-empresas"] = ("credito", "", f"""
+{doc(240, 130, 310, 400, 8)}<path d="M610 250 h210 a70 70 0 0 1 0 150 h-150" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M690 360 l-62 40 l62 40 z" fill="{GOLD}"/>{coin(990, 325, 104, "R$", fs=74)}""")
+
+S["itcmd-2027-doacao-de-quotas"] = ("consult", "", f"""
+{store(200, 190, 1.4)}<path d="M610 330 h170" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M772 292 l66 38 l-66 38 z" fill="{GOLD}"/>{coin(960, 230, 78, "50%", fs=46)}{coin(960, 430, 78, "50%", fs=46)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

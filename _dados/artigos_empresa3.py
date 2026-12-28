@@ -886,6 +886,487 @@ As respostas iguais viram cláusula. As diferentes são a pauta da próxima conv
          ("https://www.lex.com.br/terceira-turma-considera-valida-exclusao-extrajudicial-de-socio-baseada-em-estatuto-sem-registro/", "STJ, exclusão de sócio com base em documento sem registro, notícia reproduzida pela Lex"),
          ("https://www.conjur.com.br/2022-mai-11/bezerra-menezes-acordo-quotistas/", "Consultor Jurídico, acordo de quotistas em sociedade limitada")],
  leia=["saida-de-socio-como-calcular-haveres", "tributacao-de-dividendos-acima-de-50-mil", "holding-familiar-o-que-e-como-funciona"]),
+dict(slug="locacao-comercial-prazo-renovacao-multa", data="2026-12-28", chip=("preco", "Imobiliário"), crumb="Locação comercial",
+ title="Locação comercial: prazo, renovação e multa por sair antes",
+ h1="Locação comercial: que prazo assinar, como garantir a renovação e quanto custa sair antes",
+ desc="Contrato de cinco anos dá à empresa o direito de renovar. Veja a conta entre três e cinco anos, o peso do índice de reajuste e a multa para sair antes.",
+ alt="Loja de rua com calendário marcando cinco anos",
+ llms="prazo de três ou cinco anos com conta e ponto de virada, ação renovatória e janela de um ano a seis meses, multa proporcional, IGP-M e IPCA de 2020 a 2024, venda do imóvel e comparação com a Inglaterra.",
+ curta="a locação comercial não tem prazo mínimo, mas o direito de exigir a renovação na Justiça depende de contratos escritos que somem cinco anos e de três anos no mesmo ramo. O pedido é feito entre um ano e seis meses antes do fim do prazo. No nosso exemplo, com obra de R$ 180 mil e aluguel 7,5% maior no contrato longo, os cinco anos compensam quando a chance de o proprietário pedir a loja no terceiro ano passa de 30%.",
+ corpo="""
+## O endereço que a sua empresa valoriza
+Você aluga uma loja, reforma o piso e a fachada e divulga o endereço. Depois de alguns anos, o cliente já sabe onde encontrar a empresa. Esse valor foi criado pelo seu trabalho, mas está ligado a um imóvel que pertence a outra pessoa, e é o contrato de locação que define por quanto tempo você pode contar com ele.
+
+Vale a pena assinar cinco anos ou é melhor um prazo menor, com liberdade para sair? A pergunta interessa a quem vai abrir, mudar ou renovar uma loja, um consultório, um galpão ou um escritório. Interessa também ao proprietário, porque o prazo que protege o inquilino limita a retomada do imóvel. A resposta depende do que foi gasto na obra, da multa para sair e do índice que corrige o aluguel.
+
+## Prazo, renovação e reajuste em linguagem de contrato
+O locador é quem cede o imóvel, e o locatário é a empresa que aluga. O contrato tem prazo determinado quando traz a data em que termina. Se essa data passa, a empresa continua no imóvel e o locador não se opõe em trinta dias, a locação segue por prazo indeterminado, isto é, sem data para acabar.
+
+Ponto comercial é a vantagem que o lugar dá ao negócio, como a clientela que já conhece o endereço. A lei protege essa vantagem com a ação renovatória, o processo em que a empresa pede ao juiz que o contrato seja renovado mesmo contra a vontade do locador.
+
+Dois mecanismos alteram o valor do aluguel. O reajuste aplica, em geral uma vez por ano, o índice de preços escolhido no contrato. A revisão judicial leva o aluguel ao preço de mercado e pode ser pedida por qualquer das partes depois de três anos de contrato ou do último acordo (Brasil, 1991, art. 19). O prazo, portanto, define a segurança para investir, e o índice define quanto essa segurança vai custar ao longo dos anos.
+
+## Quando a empresa pode exigir a renovação
+A lei pede três condições ao mesmo tempo: contrato escrito e com prazo determinado; prazo de cinco anos, em um só contrato ou na soma de contratos seguidos; e três anos sem interrupção no mesmo ramo (Brasil, 1991, art. 51). A ação só pode ser proposta entre um ano e seis meses antes do fim do contrato (art. 51, § 5º). Em um contrato de janeiro de 2027 a dezembro de 2031, essa janela vai de 31 de dezembro de 2030 a 30 de junho de 2031. Depois disso, a renovação passa a depender da vontade do locador.
+
+A regra existe porque, sem ela, o locador poderia ficar com o valor criado pelo locatário. Por isso a lei anula a cláusula que afasta o direito de renovar e a que cobra um pagamento em troca dele (art. 45). Calças e Silva (2017) observam que os tribunais são rigorosos com os requisitos, porque a renovação restringe a propriedade de outra pessoa, e entendem que o atraso no aluguel pesa contra o locatário mesmo depois de quitado. O histórico de pagamento em dia faz parte, portanto, do direito de ficar.
+
+O prazo escrito também protege contra duas situações comuns. Na locação por prazo indeterminado, o locador pode pedir o imóvel com trinta dias para a saída (arts. 56 e 57). E, se o imóvel for vendido, o comprador pode encerrar o contrato com noventa dias, a menos que ele tenha prazo determinado, cláusula de vigência em caso de venda e averbação na matrícula, que é o registro do imóvel no cartório (art. 8º).
+
+## Três ou cinco anos: a conta de uma loja
+No exemplo, uma loja vai gastar R$ 180 mil em obras que não podem ser levadas embora. O proprietário oferece duas opções: 36 meses com aluguel de R$ 12.000 ou 60 meses com R$ 12.900, ou 7,5% a mais. A multa para sair é de três aluguéis nas duas. Os valores estão em reais de hoje, sem reajuste.
+
+TAB|Aluguel, obra e multa somados, em cada situação (em R$)|elaboração própria, com valores hipotéticos e a multa proporcional de Brasil (1991, art. 4º).
+| Situação | Contrato de 36 meses | Contrato de 60 meses |
+| A loja fica cinco anos no ponto | 900.000 | 954.000 |
+| O proprietário pede o imóvel no fim do 3º ano | 1.080.000 | 954.000 |
+| A loja encerra as atividades no fim do 3º ano | 612.000 | 659.880 |
+
+Na primeira linha, o contrato curto é renovado por acordo, pelo mesmo aluguel. São 60 aluguéis de R$ 12.000 mais a obra, contra 60 de R$ 12.900 mais a obra. A diferença de R$ 54.000 é o preço da garantia de ficar.
+
+Na segunda linha, o contrato de 36 meses termina, e o locador não quer renovar. Como os contratos não somam cinco anos, a empresa não pode exigir a renovação. Ela aluga outro ponto pelo mesmo valor e refaz a obra, o que acrescenta R$ 180 mil. No contrato de 60 meses, o locador não pode retomar a loja antes do fim do prazo (Brasil, 1991, art. 4º), e a conta não se altera.
+
+A comparação das duas linhas dá o ponto de virada. O contrato longo custa R$ 54.000 a mais e evita um gasto de R$ 180 mil. Dividindo um valor pelo outro, chega-se a 30%. Se a chance de o locador pedir o imóvel for maior do que essa, os cinco anos saem mais baratos em média; se for menor, o prazo curto é a melhor escolha.
+
+A terceira linha mostra o risco contrário. Se a loja fechar depois de 36 meses, o contrato longo custa R$ 47.880 a mais, dos quais R$ 32.400 vêm do aluguel maior e R$ 15.480 da multa, calculada na Tabela 2. Quem ainda está testando o endereço ou o produto deve dar mais peso a essa linha do que à segunda.
+
+O tamanho da obra é a premissa que mais desloca o ponto de virada. Com R$ 360 mil, ele cai para 15%. Com R$ 60 mil, sobe para 90%, e o contrato longo só se justificaria por outra razão, como a clientela do endereço. E, se metade da segunda obra ainda servir depois do quinto ano, a perda real é de R$ 90 mil, e a virada ocorre em 60%.
+
+AD
+
+## O índice pode custar mais do que o prazo
+A diferença de R$ 54.000 parece alta até ser comparada com o efeito do índice de reajuste. O Gráfico 1 aplica os índices reais de 2020 a 2023 a um aluguel de R$ 12.000 contratado em janeiro de 2020 e corrigido todo mês de janeiro.
+
+{grafico}
+
+Pelo IGP-M, o aluguel do quinto ano é de R$ 17.773; pelo IPCA, de R$ 15.277. Nos cinco anos, a empresa que assinou com o IGP-M teria pago R$ 145 mil a mais, quase o triplo do custo do prazo longo no nosso exemplo. A explicação está no que cada índice mede. No IGP-M, 60% do peso vem dos preços do atacado, sensíveis ao dólar e às matérias-primas, enquanto o IPCA acompanha o consumo das famílias (Banco Central do Brasil, 2016). Em 2020, o primeiro subiu 23,14%, e o segundo, 4,52%.
+
+Esse resultado não se repete em qualquer período. O IGP-M caiu em 2023 e em 2025, anos em que favoreceu o locatário. O que a comparação mostra é que ele oscila mais. Para quem precisa prever o custo fixo da loja, o IPCA ou um teto de reajuste escrito no contrato reduz essa incerteza. O reajuste pelo dólar e pelo salário mínimo é proibido (Brasil, 1991, art. 17).
+
+## Quanto se paga para sair antes
+O locatário pode devolver o imóvel antes do fim, pagando a multa combinada na proporção do prazo que falta (Brasil, 1991, art. 4º). A Tabela 2 mostra a conta no contrato de 60 meses, em que três aluguéis somam R$ 38.700.
+
+TAB|Multa proporcional no contrato de 60 meses (em R$)|elaboração própria, com base em Brasil (1991, art. 4º).
+| Saída no fim do | Meses que faltam | Multa |
+| 1º ano | 48 | 30.960 |
+| 2º ano | 36 | 23.220 |
+| 3º ano | 24 | 15.480 |
+| 4º ano | 12 | 7.740 |
+
+A proporção é o ponto de partida, e o juiz pode chegar a outro valor. Em 2018, o Superior Tribunal de Justiça julgou o caso de uma loja de shopping devolvida depois de 14 dos 36 meses, com multa de seis aluguéis. O cálculo pelos meses restantes daria 3,7 aluguéis. O tribunal fixou quatro, porque a loja vazia prejudica o conjunto do shopping e a redução deve seguir a equidade, isto é, o que é justo no caso (Superior Tribunal de Justiça, 2018).
+
+A regra muda quando o locador compra, constrói ou reforma o imóvel sob medida para a empresa. Nesse caso, a multa pode chegar à soma de todos os aluguéis que faltam (Brasil, 1991, art. 54-A, § 2º). Cinco anos representam, então, um compromisso muito maior do que os R$ 38.700 do exemplo.
+
+## O que limita o direito de renovar
+Mesmo com os requisitos cumpridos, o locador pode recusar a renovação se for usar o imóvel ou transferir para ele um negócio da família com mais de um ano, desde que em outro ramo; se tiver de fazer obras que aumentem o valor do imóvel; ou se receber proposta melhor de outra empresa (Brasil, 1991, arts. 52 e 72). A última hipótese pode ser igualada pelo locatário. Se a loja sair por causa dela, tem direito a indenização pela mudança, pela perda do lugar e pela desvalorização do negócio (art. 52, § 3º).
+
+A renovação também não congela o aluguel. O valor passa a ser o de mercado, sem contar a valorização que o próprio locatário trouxe ao lugar (art. 72, II). E cada renovação judicial vai até cinco anos, ainda que o contrato anterior tenha sido de dez, com possibilidade de novo pedido no fim do período (Superior Tribunal de Justiça, 2022).
+
+A Inglaterra adota uma regra parecida desde 1954, com a mesma janela de seis a doze meses para os avisos (Reino Unido, 1954, arts. 25 e 26). A diferença é que lá a empresa pode abrir mão da proteção antes de assinar, depois de receber um aviso formal sobre as consequências. Em compensação, quando a recusa se deve à obra ou ao uso próprio do locador, a indenização segue uma tabela ligada ao valor de referência do imóvel e dobra depois de 14 anos de ocupação (Law Commission, 2026). No Brasil, a renúncia não vale, e a indenização depende de prova do prejuízo. Por isso, guardar as notas da obra e o faturamento da loja ajuda a sustentar o pedido.
+
+## Como decidir antes de assinar
+Nas premissas do exemplo, o contrato de cinco anos compensa quando a obra é cara e há risco real de o imóvel ser pedido de volta. Com obra pequena ou negócio ainda em teste, o prazo menor custa menos. Em qualquer dos dois, o índice de reajuste merece tanta atenção quanto o prazo.
+
+Antes de assinar, reúna o orçamento da obra, a matrícula do imóvel e a minuta do contrato, e refaça a Tabela 1 com esses números. Confira se a minuta traz a multa proporcional, a cláusula de vigência em caso de venda, o destino das obras no fim do prazo e quem paga a [CBS e o IBS sobre o aluguel](/artigos/reforma-tributaria-aluguel-venda-imoveis/), cobrados a partir de 1º de março de 2027. Se o contrato já está em vigor, anote a data que fica um ano antes do fim, porque é nela que o pedido de renovação passa a ser possível.
+""",
+ # IGP-M (SGS 189) e IPCA (SGS 433), acumulado de janeiro a dezembro: 2020 23,14/4,52; 2021 17,79/10,06; 2022 5,46/5,78; 2023 -3,18/4,62
+ graficos=[{
+  "titulo": "Aluguel de R$ 12.000 corrigido por dois índices", "sub": "Em R$ por mês, contrato iniciado em janeiro de 2020",
+  "x": "Ano do contrato (1º ano = 2020)", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [10000, 12000, 14000, 16000, 18000, 20000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com as séries 189 (IGP-M, da FGV) e 433 (IPCA, do IBGE) do Banco Central do Brasil (2026).",
+  "linhas": [
+   ("IGP-M", "l", [(1, 12000), (2, 14776.69), (3, 17405.83), (4, 18355.92), (5, 17772.51)], [(2, 14777), (3, 17406), (4, 18356, (0, -12, "middle")), (5, 17773, (4, -12, "middle"))]),
+   ("IPCA", "r", [(1, 12000), (2, 12542.08), (3, 13803.95), (4, 14602.48), (5, 15277.28)], [(1, 12000, (4, 20, "middle")), (2, 12542, (0, 22, "middle")), (3, 13804, (4, 22, "middle")), (4, 14602, (4, 22, "middle")), (5, 15277, (2, 22, "middle"))]),
+  ]}],
+ refs=[
+  "BANCO CENTRAL DO BRASIL. **Price indices in Brazil**. Brasília, DF, 2016. Disponível em: <https://www.bcb.gov.br/conteudo/home-en/FAQs/FAQ%2002-Price%20Indices.pdf>. Acesso em: 28 dez. 2026.",
+  "BANCO CENTRAL DO BRASIL. **Sistema Gerenciador de Séries Temporais**: séries 189 e 433. Brasília, DF, 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.245, de 18 de outubro de 1991**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1991/lei-8245-18-outubro-1991-322506-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+  "CALÇAS, M. de Q. P.; SILVA, R. M. J. de A. P. e. Reflexões sobre os requisitos legais da ação renovatória. **Revista Jurídica**, Curitiba, v. 2, n. 47, p. 1-14, 2017. Disponível em: <https://revista.unicuritiba.edu.br/index.php/RevJur/article/download/2050/1324>. Acesso em: 28 dez. 2026.",
+  "LAW COMMISSION. **Business tenancies**: the right to renew: summary of Consultation Paper 2. Londres, 2026. Disponível em: <https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2026/06/Business_Tenancies_Summary_Jun_26.pdf>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. **Landlord and Tenant Act 1954**. Part II. Texto atualizado. Disponível em: <https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/part/II/crossheading/continuation-and-renewal-of-tenancies/data.pdf>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Quarta Turma adota equidade para fixar cláusula penal por descumprimento de contrato de locação em shopping**: REsp 1.353.927. Brasília, DF, 28 maio 2018. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-28_06-59_Quarta-Turma-adota-equidade-para-fixar-clausula-penal-por-descumprimento-de-contrato-de-locacao-em-shopping.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 1.971.600/RJ**. Relatora: Min. Nancy Andrighi. Terceira Turma, 2022. Resumo em: INSTITUTO DE REGISTRO IMOBILIÁRIO DO BRASIL. Disponível em: <https://www.irib.org.br/prazo-maximo-para-renovacao-do-contrato-de-locacao-comercial-e-de-cinco-anos/>. Acesso em: 28 dez. 2026.",
+  "SUPREMO TRIBUNAL FEDERAL. **Recurso Extraordinário nº 1.307.334/SP**. Relator: Min. Alexandre de Moraes. Plenário, 8 mar. 2022. Notícia em: MIGALHAS. Disponível em: <https://www.migalhas.com.br/quentes/360784/stf-permite-penhora-de-bem-de-familia-do-fiador-em-aluguel-comercial>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Lemos a minuta antes da assinatura, refazemos a conta do prazo com o orçamento da sua obra e propomos a redação de multa, reajuste, venda do imóvel e benfeitorias. Em contrato que já está em vigor, conferimos os requisitos da renovação e preparamos a proposta ao proprietário dentro da janela da lei.",
+ msg="Olá! Li o artigo sobre locação comercial e quero revisar o contrato do imóvel da minha empresa.",
+ chamada="Informe a data de início e o prazo do contrato, o valor do aluguel, o índice de reajuste e quanto pretende gastar ou já gastou em obras.",
+ faq=[("Contrato de locação comercial pode ter menos de 30 meses?", "Pode. A regra dos trinta meses vale para a locação residencial, e a lei não fixa prazo mínimo para a comercial. Um contrato de 12, 24 ou 36 meses é válido e termina na data escrita, sem necessidade de aviso (Brasil, 1991, art. 56). A consequência aparece na renovação, porque só contratos escritos e seguidos que somem cinco anos permitem exigi-la na Justiça (art. 51). O prazo curto serve bem a quem está testando um endereço e gastou pouco na instalação. Quem prevê obra cara pode negociar, no próprio contrato, uma opção de prorrogação com o valor do aluguel já definido."),
+      ("Quando o contrato comercial se renova sozinho?", "Se o prazo termina, a empresa continua no imóvel por mais de trinta dias e o proprietário não se opõe, a locação é prorrogada nas mesmas condições, mas sem prazo determinado (Brasil, 1991, art. 56). O aluguel e as garantias seguem valendo. A segurança, porém, diminui, porque o proprietário passa a poder pedir o imóvel por escrito, com trinta dias para a saída (art. 57), e um período sem contrato escrito não conta para os cinco anos da renovatória. Por isso, vale assinar o novo contrato antes do vencimento, com data de início no dia seguinte ao fim do anterior."),
+      ("Quem compra o imóvel pode tirar a loja?", "Em regra, sim. O comprador pode encerrar a locação e dar noventa dias para a saída, desde que faça isso em até noventa dias do registro da compra (Brasil, 1991, art. 8º). O locatário fica protegido quando três pontos estão presentes: contrato com prazo determinado, cláusula que garanta a vigência em caso de venda e averbação do contrato na matrícula do imóvel. A averbação é necessária porque é nela que o comprador toma conhecimento do contrato. O pedido é feito no cartório de registro de imóveis da região, e convém que o contrato diga quem paga essa despesa. Antes da venda, a empresa locatária também tem preferência para comprar nas mesmas condições (art. 27)."),
+      ("O fiador de aluguel comercial pode perder a casa?", "Pode. Em março de 2022, o Supremo Tribunal Federal decidiu, por 7 votos a 4, que a moradia do fiador pode ser penhorada para pagar dívida de aluguel comercial, como já ocorria no residencial (Supremo Tribunal Federal, 2022). A razão é que a pessoa assume a fiança por vontade própria e oferece o patrimônio como garantia. O contrato pode usar outra garantia, como caução, seguro-fiança ou quotas de fundo de investimento, e a lei proíbe exigir mais de uma no mesmo contrato (Brasil, 1991, art. 37). Antes de pedir que um sócio ou parente assine como fiador, compare o custo do seguro."),
+      ("As obras da loja são indenizadas no fim do contrato?", "Depende do tipo de obra e do contrato. As necessárias, que conservam o imóvel, são indenizáveis mesmo sem autorização. As úteis, que melhoram o uso, só o são se o proprietário autorizou. As que apenas embelezam não são indenizadas, mas podem ser retiradas se isso não danificar o imóvel (Brasil, 1991, arts. 35 e 36). A lei permite que o contrato disponha de outro modo, e muitas minutas trazem a renúncia à indenização. Nesse caso, a obra precisa ser paga pelo tempo de uso da loja, o que reforça a importância do prazo. Peça a autorização por escrito e guarde o orçamento e as notas.")],
+ fontes=[],
+ leia=["reforma-tributaria-aluguel-venda-imoveis", "acordo-de-socios-o-que-incluir", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
+dict(slug="contratar-pj-sem-vinculo-de-emprego", data="2026-12-28", chip=("consult", "Trabalhista"), crumb="Contratar PJ",
+ title="Contratar PJ sem vínculo de emprego: regras e conta em 2027",
+ h1="Contratar PJ ou CLT: o que a rotina define e como fazer a conta antes de assinar",
+ desc="O contrato PJ é válido quando a rotina é de prestador. Veja os sinais que o juiz examina, o custo de PJ e CLT e o valor do vínculo reconhecido em dois anos.",
+ alt="Contrato de prestação de serviços e um prestador com a sigla PJ",
+ llms="sinais de autonomia e de emprego, custo de CLT e PJ dentro e fora do Simples, valor das verbas se o vínculo for reconhecido em 24 meses, regra dos 18 meses, situação do Tema 1.389 do STF e comparação com a IR35 britânica.",
+ curta="contratar PJ é permitido, inclusive para a atividade principal da empresa, desde que o prestador trabalhe com autonomia. Se a rotina for de empregado, o juiz pode reconhecer o vínculo, qualquer que seja o nome do contrato. No nosso exemplo, um PJ de R$ 10.500 economiza R$ 70.886 em dois anos diante de um salário de R$ 8.000, e as verbas de um vínculo reconhecido somam R$ 92.176. Para empresas do Simples, a economia do mesmo exemplo é de R$ 202 por mês.",
+ corpo="""
+## O profissional que você quer contratar por nota fiscal
+A empresa precisa de um profissional de tecnologia, vendas, projeto ou gestão, e ele propõe trabalhar com nota fiscal. A proposta costuma agradar aos dois lados: o profissional recebe um valor mensal maior, e a empresa troca a folha de pagamento por uma despesa mais simples. O formato se espalhou. Entre os profissionais com renda acima do dobro do teto do INSS, a parcela contratada como PJ passou de cerca de 22%, entre 2012 e 2019, para 43% em 2025 (Marconi; Brancher, 2026).
+
+Quando essa contratação é segura, e quanto ela economiza de fato? A resposta interessa a quem vai contratar o primeiro prestador fixo, a quem já paga notas mensais às mesmas pessoas e a quem pensa em converter empregados em PJ. Ela depende de dois pontos que são examinados a seguir: a rotina do trabalho e o regime tributário da empresa que contrata.
+
+## Prestador ou empregado: o que muda entre um e outro
+PJ é a sigla de pessoa jurídica. Na contratação PJ, a empresa compra um serviço de outra empresa, que emite nota fiscal, paga os próprios tributos e decide como executar o que vendeu. No emprego, regido pela Consolidação das Leis do Trabalho (CLT), a empresa contrata a pessoa, dirige o trabalho dela e assume os riscos do negócio.
+
+Vínculo de emprego é essa relação reconhecida pela lei, com ou sem carteira assinada. O nome pejotização é usado quando alguém trabalha como empregado, mas recebe por meio de uma PJ. Nesse caso, o juiz pode reconhecer o vínculo, isto é, declarar que o emprego existiu e mandar pagar o que a CLT garante.
+
+O conceito que separa as duas situações é a subordinação: a empresa define como, quando e onde a pessoa trabalha, e ela obedece. O prestador responde pelo resultado combinado, e o empregado, pelo cumprimento das ordens. Por isso, a mesma função pode ser exercida das duas formas, e o cargo escrito no contrato não basta para saber qual delas existe.
+
+## A regra que o juiz aplica
+A CLT considera empregado quem reúne quatro características ao mesmo tempo: é pessoa física e presta o serviço pessoalmente; trabalha de forma habitual; recebe salário; e atua sob a dependência do empregador (Brasil, 1943, arts. 2º e 3º). A dependência é a subordinação, e ordens por aplicativo ou sistema contam como as dadas pessoalmente (art. 6º, parágrafo único). Se faltar uma das quatro, não há emprego.
+
+Duas leis reconhecem a contratação sem vínculo. A Lei nº 6.019 permite transferir a outra empresa qualquer atividade, inclusive a principal, se a contratada tiver capacidade econômica para executá-la (Brasil, 1974, art. 4º-A). A CLT admite o autônomo que cumpre as formalidades legais, com ou sem exclusividade e de forma contínua ou não (Brasil, 1943, art. 442-B). Atender um só cliente por anos, portanto, não cria sozinho o vínculo.
+
+O limite está no art. 9º da CLT, que anula os atos praticados para fraudar a aplicação dela. A nosso ver, os dispositivos se completam: a lei protege o contrato de quem é autônomo e retira o efeito do contrato que só dá outro nome a um emprego. É por essa razão que o processo discute mensagens, agendas e testemunhas, e o texto assinado entra como uma das provas.
+
+## A conta de PJ e CLT, com todos os encargos
+No exemplo, uma empresa fora do Simples Nacional compara um empregado com salário de R$ 8.000 e um prestador que cobra R$ 10.500 por mês. Usamos os percentuais de Marconi e Brancher (2026), que somam 68,17% do salário: 28,8% de contribuições sobre a folha; 12% de FGTS, o fundo do trabalhador, e reserva para a multa; 19,44% de 13º e férias com um terço; e 7,93% das mesmas contribuições sobre essas duas parcelas.
+
+O empregado custa R$ 13.453,60 por mês, resultado de R$ 8.000 multiplicados por 1,6817. A diferença para o prestador é de R$ 2.953,60 por mês, ou R$ 70.886 em dois anos. Se o serviço é autônomo, essa economia é real, porque o prestador assume as próprias férias, a previdência e o risco de ficar sem contrato.
+
+A Tabela 1 mostra o que ocorre se a rotina era de emprego e o vínculo é reconhecido depois de 24 meses. Partimos da hipótese de que o juiz adota os R$ 10.500 da nota como salário, sem horas extras, juros e correção.
+
+TAB|Verbas do trabalhador depois de 24 meses, com salário de R$ 10.500 (em R$)|elaboração própria, com base em Brasil (1943, 1988, 1990 e 2011).
+| Verba | Como se calcula | Valor |
+| 13º salário | 2 × 10.500 | 21.000 |
+| Férias com um terço | 2 × 14.000 | 28.000 |
+| FGTS | 8% de 273.000 | 21.840 |
+| Multa do FGTS | 40% de 21.840 | 8.736 |
+| Aviso prévio | 36 dias × 350 | 12.600 |
+=| Total | | 92.176 |
+
+As duas primeiras linhas repõem o que não foi pago em cada ano. A base do FGTS soma os 24 meses, que dão R$ 252.000, aos dois 13ºs. A multa de 40% supõe dispensa sem justa causa (Brasil, 1990, art. 18, § 1º), e o aviso tem 30 dias mais três por ano completo (Brasil, 2011, art. 1º). O total supera a economia do período em R$ 21.290.
+
+Há ainda as contribuições sobre a folha, que não entram na tabela porque não pertencem ao trabalhador. Sobre os mesmos R$ 273.000, os 28,8% representam R$ 78.624. A Justiça do Trabalho executa a parte ligada ao que ela condena a pagar, e a parte dos valores já pagos durante o contrato depende de cobrança da União (Santos, 2016). Se tudo fosse exigido, a conta chegaria a R$ 170.800.
+
+AD
+
+## O tempo de contrato não dilui a diferença
+Seria razoável esperar que uma economia mensal, repetida por anos, acabasse cobrindo as verbas. O Gráfico 1 mostra o contrário nos cinco primeiros anos.
+
+{grafico}
+
+As duas linhas crescem quase no mesmo ritmo porque dependem do mesmo contrato. Cada mês economiza R$ 2.953,60 e acrescenta R$ 3.315,67 em 13º, férias, FGTS e multa. O aviso prévio completa a diferença. A partir do quinto ano, as verbas mensais param de se acumular, porque o trabalhador só pode cobrar os cinco anos anteriores à ação, proposta em até dois anos depois do fim do contrato (Brasil, 1988, art. 7º, XXIX). Por causa desse limite, a economia só alcançaria as verbas no sétimo ano, sem contar contribuições, horas extras e juros.
+
+A premissa que mais altera o resultado é o salário adotado pelo juiz. Se ele usar R$ 8.000, valor do cargo no exemplo, em vez dos R$ 10.500 da nota, as verbas de 24 meses caem para R$ 70.229, praticamente o que foi economizado. Se as férias vencidas não tiverem sido concedidas no prazo, a remuneração delas é devida em dobro (Brasil, 1943, art. 137), e a soma aumenta.
+
+## No Simples, a vantagem do PJ quase desaparece
+A conclusão muda com o regime tributário. Na maior parte das atividades do Simples Nacional, a contribuição patronal já está na guia mensal, e a empresa é dispensada das contribuições ao sistema S (Brasil, 2006, art. 13, VI e § 3º). Sem os 28,8%, os encargos do exemplo caem para 33,77%, e o empregado de R$ 8.000 custa R$ 10.701,82. A diferença para o PJ passa de R$ 2.953,60 para R$ 201,82 por mês. Em dois anos, são R$ 4.844 de economia, contra as mesmas verbas da Tabela 1.
+
+O ponto de equilíbrio é o honorário que iguala os dois custos: R$ 13.453,60 fora do Simples e R$ 10.701,82 dentro dele. Acima desse valor, o PJ custa mais do que o empregado. Serviços como limpeza, vigilância, obras e advocacia são exceção no Simples, porque recolhem a contribuição patronal em separado, e a conta deles se aproxima da primeira.
+
+## O que observar na rotina
+A Tabela 2 reúne fatos que costumam aparecer nos processos. Nenhum decide sozinho; o conjunto é que indica quem dirige o trabalho.
+
+TAB|Fatos da rotina e o que eles indicam|elaboração própria, com base em Brasil (1943, arts. 2º, 3º, 6º e 442-B).
+| Fato | Indica prestador | Indica emprego |
+| Horário | Prazo de entrega ou reunião combinada | Jornada fixa, ponto e autorização para sair |
+| Quem executa | A PJ pode enviar outra pessoa | Só aquela pessoa pode trabalhar |
+| Orientação | Escopo e resultado definidos no contrato | Ordens diárias de um chefe |
+| Recursos | Equipamento e custos do prestador | Equipamento, e-mail e despesas da empresa |
+| Preço | Por projeto, entrega ou pacote de horas | Valor fixo, com “férias” e “13º” informais |
+
+A primeira e a terceira linhas tratam da subordinação, que é o ponto mais discutido. A segunda trata da pessoalidade: se a empresa aceita um substituto, ela comprou o serviço, e não o trabalho de alguém. As duas últimas mostram quem assume o risco do negócio. Um caso noticiado em dezembro de 2026 ilustra a leitura conjunta: uma vara de São Paulo reconheceu o vínculo de um mecânico de aeronaves que recebia R$ 5 mil fixos, trabalhava ao menos seis dias por semana, seguia cronogramas e usava ferramentas da contratante (Migalhas, 2026b).
+
+## O que o Supremo ainda vai decidir
+O Supremo Tribunal Federal (STF) analisa, no Tema 1.389, três questões: qual Justiça julga essas fraudes, em que condições a contratação de PJ é lícita e quem precisa provar a irregularidade. Até a data deste artigo, não havia decisão final. Desde junho de 2026, os processos voltaram a andar na primeira instância e nos tribunais regionais e param depois disso, à espera da tese (Migalhas, 2026a). Em julho, o relator suspendeu até a execução de uma condenação definitiva sobre o assunto (Confederação Nacional da Indústria, 2026).
+
+A tese pode mudar o juiz competente e a distribuição da prova. Em qualquer dos desfechos, a empresa que consegue demonstrar a autonomia do prestador fica em posição melhor, e é essa documentação que ela controla hoje.
+
+O Reino Unido resolveu parte da dúvida antes do conflito. Pela regra conhecida como IR35, o cliente médio ou grande deve decidir se o prestador seria empregado caso fosse contratado diretamente e entregar a ele uma declaração com os motivos (Reino Unido, 2026). Se não entregar, o imposto e a contribuição passam a ser responsabilidade do cliente (Reino Unido, 2024). A regra é tributária, enquanto no Brasil a discussão envolve também férias, 13º e FGTS. O procedimento, porém, pode ser aproveitado: escrever, antes de contratar, por que aquele trabalho é autônomo e revisar a resposta uma vez por ano.
+
+## Como decidir antes de assinar
+O PJ é a escolha adequada quando a empresa compra uma entrega e aceita que o prestador decida como fazê-la. Se ela precisa de horário, presença e comando diário, a CLT é o formato correspondente, e a economia do exemplo não compensa as verbas de um vínculo reconhecido. No Simples, a diferença de custo pode ser pequena demais para influenciar a decisão.
+
+Antes de assinar, calcule os dois custos na [calculadora de custo de funcionário](/calculadora-custo-funcionario/), preencha a Tabela 2 com a rotina prevista e confira se o [contrato de prestação de serviços](/artigos/contrato-de-prestacao-de-servicos-modelo-e-clausulas/) descreve essa mesma rotina. Para quem já trabalha como PJ, faça o exercício com os fatos dos últimos meses. Se a maioria indicar emprego, a mudança da rotina ou do contrato pode ser planejada antes da próxima renovação.
+""",
+ # CLT: 8.000 x 1,6817 = 13.453,60 (Marconi; Brancher: 23% + 12% + 5,8% + 19,44% + 7,93%). Simples: 1 + 0,12 + 0,1944 + 0,12 x 0,1944 = 1,337728
+ # verbas por mês com 10.500: 13º 875 + férias 1.166,67 + FGTS 910 + multa 364 = 3.315,67; aviso = 350 x (30 + 3 por ano completo)
+ graficos=[{
+  "titulo": "Economia do PJ e verbas do vínculo reconhecido", "sub": "Em R$ acumulados, honorário de R$ 10.500 e salário de R$ 8.000, fora do Simples",
+  "x": "Anos completos de contrato", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [0, 50000, 100000, 150000, 200000, 250000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com as premissas do texto e o cálculo da Tabela 1.",
+  "linhas": [
+   ("Verbas do trabalhador", "l", [(1, 51338), (2, 92176), (3, 133014), (4, 173852), (5, 214690)], [(1, 51338, (6, -12, "middle")), (2, 92176), (3, 133014), (4, 173852), (5, 214690, (4, -12, "middle"))]),
+   ("Economia com o PJ", "r", [(1, 35443.2), (2, 70886.4), (3, 106329.6), (4, 141772.8), (5, 177216)], [(1, 35443, (8, 22, "middle")), (2, 70886, (10, 22, "middle")), (3, 106330, (12, 22, "middle")), (4, 141773, (12, 22, "middle")), (5, 177216, (0, 24, "middle"))]),
+  ]}],
+ refs=[
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-Lei nº 5.452, de 1º de maio de 1943**. Consolidação das Leis do Trabalho. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 6.019, de 3 de janeiro de 1974**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6019.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.036, de 11 de maio de 1990**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 12.506, de 11 de outubro de 2011**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm>. Acesso em: 28 dez. 2026.",
+  "CONFEDERAÇÃO NACIONAL DA INDÚSTRIA. **Tema 1389**: ministro do STF suspende execução baseada em decisão sobre pejotização: Rcl 96.493. Conexão Trabalho, 27 jul. 2026. Disponível em: <https://conexaotrabalho.portaldaindustria.com.br/noticias/detalhe/trabalhista/-geral/tema-1389-ministro-do-stf-suspende-execucao-baseada-em-decisao-sobre-pejotizacao/>. Acesso em: 28 dez. 2026.",
+  "MARCONI, N.; BRANCHER, M. C. **Os impactos da pejotização dos trabalhadores hipersuficientes sobre a arrecadação tributária**. Nota técnica encomendada pela OAB-SP. São Paulo, 2026. Disponível em: <https://www.oabsp.org.br/upload/3044429929.pdf>. Acesso em: 28 dez. 2026.",
+  "MIGALHAS. **STF**: Gilmar libera, nas instâncias inferiores, ações de pejotização. 18 jun. 2026a. Disponível em: <https://www.migalhas.com.br/quentes/458517/stf-gilmar-libera-nas-instancias-inferiores-acoes-de-pejotizacao>. Acesso em: 28 dez. 2026.",
+  "MIGALHAS. **Justiça reconhece vínculo de mecânico de aeronaves contratado como PJ**: processo 1000361-53.2026.5.02.0019. Dez. 2026b. Disponível em: <https://www.migalhas.com.br/quentes/470736/justica-reconhece-vinculo-de-mecanico-de-aeronaves-contratado-como-pj>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. HM Revenue & Customs. **Off-payroll working for clients**. Londres, 2024. Disponível em: <https://www.gov.uk/guidance/off-payroll-working-for-clients>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. HM Revenue & Customs. **Understanding off-payroll working (IR35)**. Londres, 2026. Disponível em: <https://www.gov.uk/guidance/understanding-off-payroll-working-ir35>. Acesso em: 28 dez. 2026.",
+  "SANTOS, G. R. R. de L. Reflexões sobre a Súmula Vinculante nº 53. **Jus Navigandi**, 6 mar. 2016. Disponível em: <https://jus.com.br/artigos/46210/reflexoes-sobre-a-sumula-vinculante-n-53>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Comparamos o custo dos dois formatos no regime da sua empresa, examinamos a rotina de cada prestador e redigimos o contrato que corresponde a ela. Quando os fatos indicam emprego, preparamos a mudança com prazo, valores e documentos.",
+ msg="Olá! Li o artigo sobre contratar PJ e quero avaliar os contratos da minha empresa.",
+ chamada="Informe o regime tributário da empresa, quantos prestadores recebem todo mês, o valor pago a cada um e como é a rotina deles.",
+ faq=[("Contratar PJ é legal?", "É. A empresa pode contratar outra para executar qualquer atividade, inclusive a principal, se a contratada tiver capacidade econômica para o serviço (Brasil, 1974, art. 4º-A). A lei também admite o autônomo que atende um só cliente e de forma contínua (Brasil, 1943, art. 442-B). A irregularidade surge quando o contrato encobre um emprego, isto é, quando a pessoa trabalha pessoalmente, com habitualidade, por salário e sob ordens. Nesse caso, a CLT anula o arranjo (art. 9º), e a empresa responde pelas verbas. A tese do STF sobre os critérios ainda não foi fixada, e por isso convém guardar os registros que mostram a autonomia."),
+      ("O PJ pode ter horário fixo?", "Pode haver horário combinado quando o serviço exige, como um atendimento marcado ou a janela de manutenção de um sistema. O problema é a jornada controlada: ponto, autorização para sair, desconto por atraso e escala definida por um chefe. Esses fatos indicam subordinação, uma das quatro características do emprego (Brasil, 1943, art. 3º), e a lei equipara o controle por sistema ou aplicativo ao presencial (art. 6º, parágrafo único). Se a empresa precisa de alguém disponível das 8h às 18h todos os dias, o contrato de emprego descreve melhor essa necessidade. Se precisa da entrega, o contrato pode fixar prazos e níveis de atendimento no lugar da jornada."),
+      ("Posso demitir o empregado e contratá-lo como PJ?", "Não de imediato. A empresa de prestação de serviços não pode ter como sócio quem trabalhou para a contratante, com ou sem vínculo, nos últimos 18 meses, a menos que essa pessoa seja aposentada (Brasil, 1974, art. 5º-C). O empregado demitido também não pode voltar no mesmo prazo como funcionário de uma prestadora (art. 5º-D). A nosso ver, a regra evita que a troca de contrato seja usada para reduzir encargos sem mudar o trabalho. Mesmo depois dos 18 meses, a rotina continua sendo examinada: se a função, o chefe e o horário forem os mesmos, o prazo cumprido não impede o reconhecimento do vínculo."),
+      ("Até quando o PJ pode entrar com a ação?", "Até dois anos depois do fim do contrato, com cobrança limitada aos cinco anos anteriores à ação (Brasil, 1988, art. 7º, XXIX). Quem prestou serviços de 2020 a 2026 e propõe a ação em janeiro de 2027, por exemplo, cobra o período a partir de janeiro de 2022. O pedido pode incluir 13º, férias com um terço, FGTS com multa, aviso prévio e horas extras, conforme as provas. Por essa razão, a empresa deve guardar contratos, notas, propostas e mensagens sobre entregas dos últimos cinco anos enquanto o contrato durar e por dois anos depois do fim dele."),
+      ("O serviço de PJ gera crédito de CBS e IBS?", "Em regra, sim, para a empresa do regime regular. A CBS e o IBS, cobrados a partir de 1º de março de 2027, permitem descontar o imposto das compras feitas com documento fiscal, depois que o débito do fornecedor for extinto (Brasil, 2025, art. 47). O salário não gera esse crédito, porque o trabalho do empregado está fora dos dois tributos (art. 6º, I). O crédito depende do que o prestador recolhe: se ele estiver no Simples, é limitado ao valor pago nesse regime (art. 47, § 9º). A diferença entra na comparação de custos, mas não altera o exame do vínculo, que continua a depender da rotina.")],
+ fontes=[],
+ leia=["contrato-de-prestacao-de-servicos-modelo-e-clausulas", "escala-5x2-o-que-muda-na-empresa", "trabalho-hibrido-estudo-1612-funcionarios"]),
+dict(slug="recuperacao-de-creditos-tributarios-empresas", data="2026-12-28", chip=("credito", "Tributário"), crumb="Recuperação de créditos",
+ title="Recuperação de créditos tributários: o que dá para rever",
+ h1="Recuperação de créditos tributários: como saber se a sua empresa pagou a mais e pedir de volta",
+ desc="Imposto pago a mais pode ser pedido de volta em até cinco anos, com Selic. Veja a conta de uma loja do Simples, o que rever em cada regime e como pedir.",
+ alt="Documento e uma seta que mostra um valor em reais voltando para a empresa",
+ llms="prazo de cinco anos, conta de uma autopeça do Simples com PIS, Cofins e ICMS cobrados de novo no DAS, correção pela Selic, restituição ou compensação, o que rever em cada regime, cuidados com propostas sem base e comparação com o Reino Unido.",
+ curta="a empresa pode pedir de volta o tributo que pagou a mais nos últimos cinco anos, corrigido pela Selic, desde que mostre o erro com notas e declarações. No nosso exemplo, uma autopeça do Simples que vende R$ 150 mil por mês pagou de novo o PIS e a Cofins já recolhidos pela fábrica. São R$ 1.318 por mês, ou R$ 104.205 em cinco anos com a correção. Se os produtos não tiverem essa regra, ou se a guia já foi calculada certo, não há o que recuperar.",
+ corpo="""
+## Quando a guia cobra um imposto que já foi pago
+Uma loja cadastra o produto novo, emite a nota e deixa que o sistema calcule o imposto. Se o cadastro não informa que aquele produto já foi tributado na fábrica, a guia do mês cobra outra vez. Ninguém percebe, porque ela vence no dia certo e é paga. O valor é pequeno em um mês, mas se repete enquanto o cadastro não for corrigido.
+
+Quanto a empresa pagou a mais, e como pedir de volta com segurança? A pergunta interessa a quem revende produtos no Simples Nacional, a quem está no lucro presumido ou real e a quem recebeu uma proposta de recuperação e quer conferi-la. O momento favorece a revisão, porque o PIS e a Cofins deixam de ser cobrados em 1º de março de 2027, e os documentos dos últimos anos ainda estão à mão.
+
+## Crédito, restituição e compensação
+Crédito tributário, no uso das empresas, é o valor que o governo deve devolver ou descontar. Ele tem duas origens. A primeira é o pagamento indevido, quando a guia foi calculada acima do que a lei manda. A segunda é o crédito das compras, que as empresas do lucro real descontam do PIS e da Cofins, e que pode ter ficado sem registro.
+
+Há duas formas de receber. Na restituição, o dinheiro volta para a conta da empresa. Na compensação, o valor abate um tributo a pagar. A escolha entre elas depende do que a empresa ainda vai dever, como a conta mostrará.
+
+Também é preciso separar erro de tese. O erro é demonstrado com documentos, como o produto lançado na linha errada. A tese é uma interpretação da lei que a empresa defende na Justiça. Se o tributo está em discussão judicial, ele só pode ser compensado depois da decisão definitiva (Brasil, 1966, art. 170-A). Essa diferença define o prazo, o custo e a segurança do pedido.
+
+## O que a lei garante a quem pagou a mais
+O Código Tributário Nacional dá direito à devolução do tributo pago acima do devido, mesmo que a empresa não tenha reclamado na época (Brasil, 1966, art. 165). O prazo para pedir é de cinco anos contados do pagamento (art. 168, I). Como o prazo corre guia por guia, a de janeiro de 2022 pode ser pedida até janeiro de 2027, e a de fevereiro, até o mês seguinte.
+
+No Simples, a lei manda separar as receitas de produtos com tributação concentrada em uma única etapa, chamada de monofásica, e daqueles em que o ICMS já foi recolhido por substituição tributária (Brasil, 2006, art. 18, § 4º-A, I). Nos dois casos, a fábrica ou o importador paga pela cadeia inteira. A loja que não separa essas vendas paga de novo dentro do DAS, a guia única do regime.
+
+As autopeças mostram como as regras se combinam. A indústria recolhe PIS e Cofins com alíquota maior sobre as peças listadas, e o comerciante vende com alíquota zero (Brasil, 2002, art. 3º). O Simples reconhece essa redução, desde que a receita seja informada em separado na declaração mensal, o PGDAS-D. O direito depende, portanto, de um registro que a própria empresa faz.
+
+## A conta de uma loja de autopeças
+No exemplo, a loja vende R$ 150 mil por mês, ou R$ 1,8 milhão por ano, e 60% da receita vem de peças em que PIS, Cofins e ICMS já foram pagos antes. Durante cinco anos, ela declarou tudo como venda comum.
+
+A primeira etapa é achar a alíquota que a loja paga. Na quarta faixa do comércio, a lei aplica 10,7% sobre a receita do ano, desconta R$ 22.500 e divide o resultado pela mesma receita (Brasil, 2006, Anexo I). Chega-se a 9,45%. A segunda é separar a receita que não deveria pagar de novo: 60% de R$ 150 mil são R$ 90 mil, que geraram R$ 8.505 de DAS por mês. A terceira é ver quanto desse valor corresponde a cada tributo, com os percentuais da mesma tabela da lei.
+
+TAB|Tributos pagos de novo pela loja do exemplo (em R$, sem correção)|elaboração própria, com base em Brasil (2006, art. 18 e Anexo I).
+| Tributo | Parte do DAS | Por mês | Em 60 meses |
+| PIS e Cofins | 15,5% | 1.318 | 79.096,50 |
+| ICMS | 33,5% | 2.849 | 170.950,50 |
+=| Total | 49% | 4.167 | 250.047,00 |
+
+A linha do ICMS é maior porque esse imposto ocupa uma parte maior da guia. Ela só existe se as peças estiverem na substituição tributária do estado, o que varia por produto e por unidade da Federação. Por isso, tratamos daqui em diante da primeira linha, que segue uma lei federal igual para o país.
+
+O valor de PIS e Cofins é corrigido pela Selic desde o mês seguinte ao de cada pagamento, com mais 1% no mês da devolução (Brasil, 2006, art. 21, § 6º). Para um pedido atendido em janeiro de 2027, os R$ 79.096,50 passam a R$ 104.205. Os juros respondem por R$ 25.108, quase um quarto do total.
+
+AD
+
+## Os meses mais antigos valem mais e vencem primeiro
+O Gráfico 1 distribui esses R$ 104.205 pelos cinco anos de pagamento. A linha tracejada é o que a loja pagou a mais em cada ano, e a contínua, o que ela recebe com a correção.
+
+{grafico}
+
+O pagamento de 2022 cresceu 56%, e o de 2026, 7%, porque o primeiro acumulou mais meses de juros. É também o ano que sai primeiro do prazo. A guia de janeiro de 2022, por exemplo, vale R$ 2.125 corrigida e deixa de poder ser pedida cinco anos depois do pagamento. A ordem da revisão decorre desse ponto: começa-se pelas guias mais antigas, enquanto o cadastro é corrigido para as próximas.
+
+A premissa que mais altera a conta é a participação dos produtos já tributados. Com 30% da receita, em vez de 60%, o valor sem correção cai pela metade, para R$ 39.548. O tamanho da empresa também pesa. Uma loja que vende R$ 15 mil por mês paga 4% de Simples, e o mesmo erro custaria R$ 56 por mês, ou R$ 3.348 em cinco anos. Nesse caso, corrigir o cadastro vale a pena, mas a revisão completa pode custar mais do que devolve.
+
+## Receber em dinheiro ou abater da guia
+No Simples, a compensação só pode ser feita com débitos do mesmo tributo e do mesmo ente (Brasil, 2006, art. 21, § 11). Isso muda a escolha. Depois da correção, a loja do exemplo passa a dever R$ 879 por mês de PIS e Cofins sobre os 40% restantes da receita. Para abater R$ 104.205 nesse ritmo, levaria quase dez anos. A restituição em dinheiro atende melhor esse caso. A compensação serve quando o crédito é pequeno em relação ao que a empresa paga todo mês.
+
+O pedido começa pela retificação do PGDAS-D dos meses errados, porque é essa declaração que confessa a dívida. A alteração que reduz o débito depende de prova do erro de preenchimento e não produz efeito depois de iniciada uma fiscalização (Comitê Gestor do Simples Nacional, 2018, art. 39). Em seguida, a empresa pede a parte federal à Receita Federal e a do ICMS, ao estado (Reis, 2026).
+
+## O que rever em cada regime
+O exemplo é do Simples, mas cada regime tem o seu ponto de atenção. A Tabela 2 reúne quatro pontos com regra expressa ou decisão já fixada, incluída a folha, comum a todos.
+
+TAB|Onde costuma haver pagamento a mais|elaboração própria, com base nas normas e decisões citadas.
+| Onde procurar | O que conferir | Base |
+| Simples Nacional | Venda de produto já tributado na indústria | Lei Complementar 123, art. 18 |
+| Lucro presumido | ICMS da nota incluído na base de PIS e Cofins | STF, Tema 69 |
+| Lucro real | Insumo que ficou sem crédito de PIS e Cofins | STJ, Tema 779 |
+| Folha de pagamento | Contribuição sobre aviso prévio indenizado | STJ, Tema 478 |
+
+A primeira linha é a do exemplo. A segunda vem de decisão do Supremo Tribunal Federal (STF): o ICMS destacado na nota não integra a base de PIS e Cofins desde 15 de março de 2017, data que cobre todo o período ainda aberto (Pontieri, 2021). A terceira alcança empresas que descontam créditos das compras. Para o Superior Tribunal de Justiça (STJ), insumo é o bem ou serviço essencial ou relevante para a atividade, e isso é examinado caso a caso (Superior Tribunal de Justiça, 2018). A última trata do aviso que a empresa paga sem que o empregado trabalhe. Como ele não remunera trabalho, a contribuição patronal não incide (Superior Tribunal de Justiça, 2024).
+
+Quem tem saldo de PIS e Cofins no lucro real pode usá-lo depois do fim das duas contribuições para abater a CBS, o tributo que as substitui, se o crédito estiver registrado na escrituração (Brasil, 2025, art. 378). Conferir esse registro antes de março de 2027 evita ter de refazê-lo mais tarde.
+
+## Quando o pedido vira problema
+O crédito precisa existir antes do pedido. Em estudo de caso da Universidade Federal de Juiz de Fora, um restaurante do Simples recebeu de volta R$ 30.306, referentes a 2020 a 2023, depois de separar os produtos monofásicos. Uma loja de materiais hidráulicos, no mesmo estudo, foi autuada porque outra assessoria havia declarado créditos sem base legal (Oliveira, 2025). São só duas empresas, e o resultado não pode ser estendido às demais, mas o contraste mostra que o documento pesa mais do que a estimativa.
+
+A lei separa as duas situações. O valor compensado sem direito é cobrado com juros e multa de mora. Se houver declaração falsa, a multa é de 150% do débito compensado (Brasil, 2006, art. 21, §§ 7º e 8º; Brasil, 1996, art. 44, I). A Receita Federal também cruza esses dados: em 2026, avisou empresas sobre R$ 1,3 bilhão em créditos de PIS e Cofins com divergências (Meira Fernandes, 2026).
+
+Resta uma dúvida no caso do ICMS. Quando o tributo é repassado ao preço, a lei só o devolve a quem prova que suportou o custo (Brasil, 1966, art. 166), e os estados podem pedir essa prova. O Reino Unido tem regra parecida para o imposto sobre o consumo: o prazo é de quatro anos, e o governo pode negar a devolução se ela enriquecer a empresa à custa do cliente (Reino Unido, 1994, art. 80). A diferença é que lá cabe ao governo alegar esse enriquecimento, enquanto aqui a empresa precisa provar que arcou com o tributo. Guardar a formação de preço ajuda a atender a essa exigência.
+
+## Como começar a revisão
+A recuperação compensa quando há um erro que se repete, documentos para prová-lo e um valor que justifica o trabalho. No exemplo, as três condições estão presentes. Em uma empresa pequena, ou com cadastro já correto, a conferência pode terminar sem nenhum pedido, e esse também é um resultado útil.
+
+Para começar, separe as declarações mensais, os extratos do Simples e os arquivos das notas de venda e de compra dos últimos cinco anos. Compare o código fiscal dos produtos mais vendidos com as listas da lei e refaça a Tabela 1 com a sua receita. Se aparecer diferença, corrija primeiro o cadastro, depois as declarações, das mais antigas para as mais novas, e só então faça o pedido. As lojas de [autopeças](/reforma-tributaria-por-setor/autopecas/) devem fazer isso antes de março de 2027, quando a tributação na fábrica termina e o cadastro terá de mudar de novo.
+""",
+ # alíquota efetiva: (1.800.000 x 10,7% - 22.500) / 1.800.000 = 9,45%; 90.000 x 9,45% = 8.505; x 15,5% = 1.318,275; x 33,5% = 2.849,175
+ # Selic mensal: série 4390 do Banco Central, do mês seguinte ao pagamento até dez/2026, mais 1% em jan/2027
+ graficos=[{
+  "titulo": "PIS e Cofins pagos de novo, com e sem correção", "sub": "Em R$ por ano de pagamento, pedido atendido em janeiro de 2027",
+  "x": "Ano do pagamento (1 = 2022, 5 = 2026)", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [14000, 16000, 18000, 20000, 22000, 24000, 26000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com a série 4390 (Selic mensal) do Banco Central do Brasil (2026).",
+  "linhas": [
+   ("Com Selic", "l", [(1, 24663.34), (2, 22676.97), (3, 20918.52), (4, 19051.05), (5, 16895.14)], [(1, 24663, (8, -12, "start")), (2, 22677, (8, -10, "start")), (3, 20919, (8, -10, "start")), (4, 19051, (8, -10, "start")), (5, 16895, (-10, 13, "end"))]),
+   ("Valor pago a mais", "r", [(1, 15819.3), (5, 15819.3)], [(1, 15819, (0, 20, "start")), (5, 15819, (6, 20, "end"))]),
+  ]}],
+ refs=[
+  "BANCO CENTRAL DO BRASIL. **Sistema Gerenciador de Séries Temporais**: série 4390, taxa Selic acumulada no mês. Brasília, DF, 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.430, de 27 de dezembro de 1996**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9430.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.485, de 3 de julho de 2002**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10485.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "COMITÊ GESTOR DO SIMPLES NACIONAL. **Resolução CGSN nº 140, de 22 de maio de 2018**. Texto atualizado. Disponível em: <https://guiatributario.net/wp-content/uploads/2025/10/resolucao-140-cgsn.pdf>. Acesso em: 28 dez. 2026.",
+  "MEIRA FERNANDES. **Receita alerta empresas sobre R$ 1,3 bilhão em créditos de PIS e Cofins**. 17 set. 2026. Disponível em: <https://www.meirafernandes.com.br/noticias/receita-alerta-empresas-sobre-r-13-bilhao-em-creditos-de-pis-e-cofins-prazo-termina-em-novembro/>. Acesso em: 28 dez. 2026.",
+  "OLIVEIRA, M. C. de. **Tributação monofásica de PIS e COFINS**: recuperação de crédito em empresas do Simples Nacional. 2025. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal de Juiz de Fora, Governador Valadares, 2025. Disponível em: <https://repositorio.ufjf.br/jspui/bitstream/ufjf/18504/1/marielecarvalhodeoliveira.pdf>. Acesso em: 28 dez. 2026.",
+  "PONTIERI, A. STF exclui ICMS da base de cálculo do PIS/Cofins a partir de 2017. **Jus Navigandi**, 15 jun. 2021. Disponível em: <https://jus.com.br/artigos/91210/stf-exclui-icms-da-base-de-calculo-do-pis-cofins-a-partir-de-2017>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. **Value Added Tax Act 1994**. Section 80. Texto atualizado. Disponível em: <https://www.legislation.gov.uk/ukpga/1994/23/section/80>. Acesso em: 28 dez. 2026.",
+  "REIS, T. **Simples Nacional**: como restituir ou compensar valor pago a maior. TR Advocacia, 2 set. 2026. Disponível em: <https://www.tradv.com.br/insights/simples-nacional-restituicao-compensacao-pago-a-maior>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Primeira Seção define conceito de insumo para creditamento de PIS e Cofins**: REsp 1.221.170, Tema 779. Brasília, DF, 10 maio 2018. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-10_06-51_Primeira-Secao-define-conceito-de-insumo-para-creditamento-de-PIS-e-Cofins.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **As controvérsias na base de cálculo da contribuição previdenciária do empregador**. Brasília, DF, 6 out. 2024. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/06102024-As-controversias-na-base-de-calculo-da-contribuicao-previdenciaria-do-empregador.aspx>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Conferimos as declarações e as notas dos últimos cinco anos, calculamos a diferença mês a mês e dizemos, por escrito, o que tem base para ser pedido e o que não tem. Depois, preparamos as retificações e o pedido, junto com o contador da sua empresa.",
+ msg="Olá! Li o artigo sobre recuperação de créditos tributários e quero revisar o que a minha empresa pagou.",
+ chamada="Informe o regime tributário, o faturamento mensal, os produtos ou serviços principais e se já houve alguma revisão ou pedido anterior.",
+ faq=[("Quem tem direito à recuperação de créditos tributários?", "A empresa que pagou tributo acima do que a lei manda, em qualquer regime, e consegue demonstrar a diferença (Brasil, 1966, art. 165). O direito nasce do pagamento indevido, e não do porte ou do setor. Na prática, os casos mais claros são os de erro repetido, como produto cadastrado com a tributação errada ou verba incluída na folha sem que devesse. Já o valor que depende de uma discussão na Justiça só pode ser compensado depois da decisão definitiva (art. 170-A). A primeira medida é comparar a declaração com as notas. Se as duas coincidem com a lei, não há crédito a pedir."),
+      ("Empresa do Simples Nacional pode recuperar impostos?", "Pode. O caso mais comum é o da revenda de produtos em que PIS, Cofins ou ICMS já foram pagos em etapa anterior, porque a lei manda separar essa receita e retirar esses tributos da guia (Brasil, 2006, art. 18, §§ 4º-A e 12). O optante do Simples, por outro lado, não desconta créditos das compras, como faz a empresa do lucro real. Quem vende só serviços ou produtos de tributação comum pode não ter nada a rever nesse ponto. Vale verificar o código fiscal dos itens mais vendidos antes de contratar uma revisão completa."),
+      ("Dá para recuperar imposto de quantos anos?", "Dos últimos cinco, contados da data de cada pagamento (Brasil, 1966, art. 168, I). O prazo não é único para a empresa: a cada mês, a guia mais antiga deixa de poder ser pedida. Se o direito depende de uma ação judicial já encerrada, a empresa tem cinco anos, a partir do trânsito em julgado, isto é, do momento em que não cabe mais recurso, para habilitar o valor no órgão que cobra o tributo. Essa regra foi escrita no Código em 2026 (art. 168, §§ 2º e 3º). Guarde notas e declarações por todo o período e até o fim da análise do pedido."),
+      ("O fim do PIS e da Cofins acaba com o meu crédito?", "Não. O direito vem do pagamento feito a mais, e o prazo de cinco anos continua a correr depois de 1º de março de 2027, quando a CBS começa a ser cobrada no lugar das duas contribuições. Para a empresa do lucro real, a lei prevê ainda que o saldo de créditos não utilizado permanece válido e pode abater a CBS, ser compensado com outros tributos federais ou devolvido em dinheiro, conforme as regras de cada forma (Brasil, 2025, art. 378). A condição é que o crédito esteja registrado na escrituração. Por isso, convém conferir os registros antes da mudança."),
+      ("Como avaliar uma proposta de recuperação de créditos?", "Peça quatro informações por escrito: a regra em que o crédito se apoia, a lista de meses e notas, o cálculo de cada mês e quem responde se o pedido for negado. A empresa que declara é a responsável perante o fisco, mesmo que outra pessoa tenha preparado os arquivos, e a compensação sem direito é cobrada com juros e multa (Brasil, 2006, art. 21, § 7º). Um percentual de retorno calculado antes de ver as notas é apenas uma estimativa. No Simples, desconfie também de crédito comprado de outra empresa, porque a lei proíbe a cessão para pagar débitos do regime (art. 21, § 13).")],
+ fontes=[],
+ leia=["credito-de-cbs-e-ibs-como-funciona", "sair-do-simples-nacional-2027-prazo", "transacao-pgfn-divida-ativa-desconto"]),
+dict(slug="itcmd-2027-doacao-de-quotas", data="2026-12-28", chip=("holding", "Sucessão"), crumb="ITCMD e doação de quotas",
+ title="ITCMD 2027: doar as quotas aos filhos agora ou esperar?",
+ h1="ITCMD em 2027: vale a pena doar as quotas da empresa aos filhos agora ou esperar a lei do seu estado?",
+ desc="O imposto sobre doação terá faixas, mas nem toda família vai pagar mais. Veja a conta de uma distribuidora, o ponto de virada e o que definir antes.",
+ alt="Quotas de uma empresa passando de uma geração para outra, com um calendário ao lado",
+ llms="quando a lei estadual nova pode valer, conta da doação de uma distribuidora paulista a dois filhos pelo balanço e pelo valor de mercado, comparação entre 4% e as faixas do PL 7/2024, ponto de virada de R$ 3,8 milhões por filho, usufruto, imposto de renda e comparação com a Alemanha.",
+ curta="depende mais do valor que cabe a cada filho do que do calendário. Em São Paulo, pelo projeto de faixas de 2% a 8%, quem recebe até R$ 3,8 milhões em quotas pagaria o mesmo que hoje ou um pouco menos, e só acima disso o imposto sobe. Se a lei do estado não for publicada até 31 de dezembro de 2026, o aumento só pode ser cobrado a partir de 2028. Há tempo, portanto, para avaliar a empresa, dividir as quotas e escolher as cláusulas antes de assinar.",
+ corpo="""
+## Quando os filhos já trabalham na empresa
+Em muitas empresas familiares, os filhos já compram, vendem e contratam, mas as quotas continuam no nome de quem fundou o negócio. Passá-las em vida organiza a sucessão e evita que a empresa espere o fim do inventário, o procedimento que divide a herança. A mudança no imposto sobre doações acrescenta a essa decisão uma questão de prazo.
+
+Convém doar as quotas antes da lei nova do estado ou esperar por ela? A pergunta interessa sobretudo a quem mora em São Paulo, Minas Gerais ou Paraná, onde a alíquota ainda era única em setembro de 2026 (Lima, 2026). A resposta exige uma conta, porque a mudança aumenta o imposto de algumas famílias e reduz o de outras.
+
+## Os termos que aparecem na conta
+O ITCMD é o imposto estadual sobre herança e doação. Quem paga, na doação, é quem recebe (Brasil, 2026, art. 157, II). A quota é a parte de cada sócio em uma sociedade limitada. Quem doa quotas transfere, portanto, um pedaço da empresa, e não os bens que estão dentro dela.
+
+O imposto resulta de dois números. A base de cálculo é o valor atribuído às quotas, e a alíquota é o percentual aplicado sobre ele. A alíquota é progressiva quando sobe por faixas: cada parte do valor paga o percentual da sua faixa, como no imposto de renda do salário.
+
+Para a base, há dois candidatos. O valor patrimonial é o que está no balanço: bens menos dívidas, pelos registros da contabilidade. O valor de mercado é o que um comprador pagaria, o que inclui o imóvel a preço atual e a clientela formada ao longo dos anos. Uma empresa antiga costuma valer mais no mercado do que no balanço, e é essa distância que mais pesa no resultado.
+
+## O que muda e a partir de quando
+A reforma tributária determinou que o ITCMD seja progressivo em razão do valor recebido (Brasil, 1988, art. 155, § 1º, VI). A Lei Complementar 227, de janeiro de 2026, detalhou a regra: as faixas são obrigatórias, o teto continua a ser o fixado pelo Senado, e a base é o valor de mercado (Brasil, 2026, arts. 152 e 156). Esse teto é de 8% (São Paulo, 2024). O percentual de cada faixa, porém, depende de lei de cada estado.
+
+A lei estadual que aumenta o imposto só vale no ano seguinte ao da publicação e depois de noventa dias (Brasil, 1988, art. 150, III, b e c). A regra existe, em nossa leitura, para que o contribuinte conheça o custo antes de decidir. Ela também alcança a mudança de base que torna o tributo mais pesado (Brasil, 1966, art. 97, § 1º). Assim, uma lei publicada nos últimos dias de 2026 poderia ser cobrada a partir do fim de março de 2027. Publicada em 2027, só em 2028.
+
+Em São Paulo, dois projetos de lei (PL) aguardavam votação em 19 de dezembro: o PL 7/2024, com faixas de 2% a 8%, e o PL 409/2025, de 1% a 4% (Renzi, 2026). No Paraná, a proposta de faixas foi retirada em 2024, e a alíquota de 4% permaneceu (Schwingel, 2026). O que conta é a lei em vigor na data da doação, e, para quotas, a norma geral considera a data do registro na junta comercial (Brasil, 2026, arts. 151, II, g, e 156, § 1º). Um contrato assinado em dezembro e registrado em janeiro pode, por isso, seguir a lei do ano novo.
+
+## A conta de uma distribuidora com dois filhos
+No exemplo, o fundador de uma distribuidora paulista é viúvo e quer doar todas as quotas aos dois filhos, em partes iguais. Ele tem outros bens para viver. O balanço mostra patrimônio de R$ 2 milhões. Uma avaliação, com o galpão a preço atual e a clientela, chega a R$ 5 milhões.
+
+O primeiro passo é dividir por dois, porque o imposto é calculado sobre o que cada filho recebe. São R$ 1 milhão pelo balanço ou R$ 2,5 milhões pelo mercado. O segundo é aplicar a alíquota atual de São Paulo, de 4% (São Paulo, 2000, art. 16). O terceiro é refazer a conta com as faixas do PL 7/2024. Elas são medidas em UFESP, a unidade fiscal do estado, que vale R$ 40,07 em 2027 (Sijur, 2026): 2% até R$ 400.700, 4% até R$ 3.405.950, 6% até R$ 11.219.600 e 8% acima disso.
+
+Com R$ 2,5 milhões, cada filho pagaria 2% sobre os primeiros R$ 400.700, que são R$ 8.014, e 4% sobre os R$ 2.099.300 restantes, que são R$ 83.972. A soma é de R$ 91.986.
+
+TAB|Imposto na doação da distribuidora aos dois filhos (em R$)|elaboração própria, com base em São Paulo (2000, 2024) e na UFESP de 2027.
+| Hipótese | Base por filho | Imposto por filho | Imposto dos dois |
+| Valor do balanço, 4% | 1.000.000 | 40.000 | 80.000 |
+| Valor de mercado, 4% | 2.500.000 | 100.000 | 200.000 |
+| Valor de mercado, faixas do projeto | 2.500.000 | 91.986 | 183.972 |
+
+A passagem da primeira para a segunda linha acrescenta R$ 120 mil sem que a alíquota mude. Já as faixas do projeto, na terceira linha, reduzem o total em R$ 16.028, porque a primeira parte do valor pagaria 2%, e não 4%. Para essa família, a decisão importante é como avaliar a empresa. A lei nova, nos termos do projeto, não seria motivo para antecipar a doação.
+
+AD
+
+## A partir de que valor esperar custa mais
+O resultado se inverte em empresas maiores. O Gráfico 1 mostra o imposto de cada filho conforme o valor das quotas que recebe, com a alíquota atual e com as faixas do projeto.
+
+{grafico}
+
+As linhas se cruzam em R$ 3.806.650 por filho. Até esse ponto, a economia de R$ 8.014 na primeira faixa cobre o que se paga a mais acima de R$ 3.405.950. Dali em diante, a diferença cresce: é de R$ 43.867 para quem recebe R$ 6 milhões e de R$ 123.867 para quem recebe R$ 10 milhões. Com dois filhos, a empresa precisaria valer mais de R$ 7,6 milhões para que doar antes da lei compensasse pelo imposto.
+
+O número de filhos e o tempo também mudam a conta. A distribuidora dividida entre quatro filhos ficaria ainda mais longe do ponto de virada. Se ela dobrar de valor antes da transmissão, cada um dos dois filhos receberá R$ 5 milhões e pagará R$ 223.867 pelas faixas. Doar cedo deixa esse crescimento fora da base, mas tira o dinheiro do imposto do caixa anos antes. Por isso, a comparação deve usar o valor que a família espera para a empresa, e não só o de hoje.
+
+## Balanço ou mercado: a questão ainda em aberto
+Em São Paulo, a lei admite o valor patrimonial para quotas que não são negociadas em bolsa (São Paulo, 2000, art. 14, § 3º). A Secretaria da Fazenda entende que essa permissão não é absoluta e que a base deve refletir o mercado, com apoio na lei complementar (Rota da Jurisprudência, 2026). Esta fixa um piso: o patrimônio a preços atuais, somado ao valor da clientela e do ponto (Brasil, 2026, art. 154, II).
+
+A posição contrária é que o estado precisa antes mudar a própria lei. Ela tem apoio no Código Tributário Nacional, que trata a base mais pesada como aumento. Em dezembro de 2026, uma decisão individual do Superior Tribunal de Justiça (STJ) manteve o cálculo pelo balanço, mas porque o recurso dependia de lei local e não atacou todos os fundamentos (Superior Tribunal de Justiça, 2026). Outra, de outubro, rejeitou a ideia de que o balanço baste sempre (Natal, 2026).
+
+Consideramos mais consistente a tese de que falta lei estadual, mas nenhuma decisão obrigatória a confirmou para quotas. Quem doa pelo balanço deve ter um laudo que explique a diferença e uma reserva para o caso de cobrança, que no exemplo seria de R$ 120 mil, sem multa e juros. No Paraná, a lei também parte do patrimônio líquido (Paraná, 2015, art. 18, II).
+
+## O que combinar com os filhos antes de assinar
+A doação de quotas é difícil de desfazer. O fundador que transfere tudo sem condições perde o voto e os lucros, mesmo que continue à frente do negócio. A Tabela 2 mostra as decisões que evitam esse efeito.
+
+TAB|Decisões da família antes da doação das quotas|elaboração própria, com base em Brasil (2002).
+| O que definir | Efeito da escolha | Código Civil |
+| Quem fica com os lucros e o voto | O usufruto mantém os lucros com o fundador; o voto deve estar escrito | Art. 1.394 |
+| Quanto cabe a cada filho | A doação conta como parte da herança e entra no acerto entre irmãos | Arts. 544 e 2.002 |
+| Do que o fundador vai viver | Sem renda ou bens suficientes, a doação de tudo é nula | Art. 548 |
+| O que acontece se o filho morrer antes | As quotas voltam ao fundador, se isso estiver no contrato | Art. 547 |
+
+A primeira linha é a mais usada. Usufruto é o direito de receber os frutos de um bem que já pertence a outra pessoa. Em São Paulo, quem doa com essa reserva recolhe o imposto sobre dois terços do valor (São Paulo, 2000, art. 9º, § 2º). No exemplo, a segunda hipótese cairia de R$ 200 mil para R$ 133.333 na assinatura. A Fazenda cobra o terço restante quando o usufruto acaba, e o Tribunal de Justiça do estado tem decisões que afastam essa cobrança (Rodrigues, 2025). As demais linhas tratam da igualdade entre os filhos, do sustento do fundador e da volta das quotas à família.
+
+Há ainda o imposto de renda. A doação pode ser declarada pelo valor que consta na declaração do fundador. Se ele escolher o valor de mercado, paga 15% sobre a diferença (Brasil, 1997, art. 23, § 1º). Avaliar as quotas a mercado para o ITCMD não obriga, a nosso ver, a fazer o mesmo no imposto de renda, porque são tributos com regras próprias.
+
+## O que a Alemanha ensina sobre a pressa
+A Alemanha já soma as doações da mesma pessoa em um período de dez anos para aplicar as faixas (Alemanha, 1974, § 14). A lei brasileira adotou lógica parecida e deixou o prazo para cada estado (Brasil, 2026, art. 155). Dividir a doação em várias parcelas, portanto, tende a não reduzir a alíquota.
+
+Winter e Zental (2025) examinaram 76.943 doações de empresas e bens produtivos na Alemanha, de 2009 a 2017. Quando o Parlamento discutiu, em outubro de 2012, fechar a brecha que permitia doar dinheiro com a isenção das empresas, mais de 40 bilhões de euros foram transferidos em menos de um mês, e a reação foi maior entre os mais ricos. Os autores lembram que a sucessão apressada pode prejudicar a empresa, mas não mediram esse efeito. Outra diferença limita a comparação: lá, a empresa familiar pode ter isenção de 85%, desde que seja mantida por cinco anos e preserve a folha de salários (Alemanha, 1974, § 13a). A lei complementar brasileira não prevê desconto semelhante, de modo que há menos a ganhar com a corrida.
+
+## Doar agora ou esperar
+Se cada filho receberá menos de R$ 3,8 milhões em quotas, o projeto paulista não dá motivo para pressa, e a família pode decidir pelo momento da empresa. Acima desse valor, antecipar a doação tende a reduzir o imposto, desde que a divisão e as cláusulas estejam resolvidas. Os números valem para o PL 7/2024 e mudam se o texto aprovado for outro. No PL 409/2025, cujo teto é de 4%, ninguém pagaria alíquota maior do que a de hoje.
+
+O primeiro passo é pedir ao contador o balanço atualizado e avaliar o imóvel e a clientela. Depois, refaça a Tabela 1 com o valor por filho e acompanhe a assembleia do seu estado: se uma lei for publicada ao longo de 2027, a doação precisa estar registrada até 31 de dezembro. Para comparar a doação com outros caminhos, veja [o que é a holding familiar e quando ela compensa](/artigos/holding-familiar-o-que-e-como-funciona/).
+""",
+ # UFESP 2027 = 40,07: 10.000 = 400.700; 85.000 = 3.405.950; 280.000 = 11.219.600
+ # cruzamento: 2% x 400.700 = 2% x (v - 3.405.950) => v = 3.806.650
+ graficos=[{
+  "titulo": "Imposto por filho: alíquota atual e faixas do projeto paulista", "sub": "Em milhares de R$, conforme o valor das quotas que cada filho recebe",
+  "x": "Valor recebido por filho, em milhões de R$", "eixo_x": [0, 2, 4, 6, 8, 10], "eixo_y": [0, 100, 200, 300, 400, 500, 600],
+  "rot": ("R$ {} milhões", "R$ {} mil"), "fonte": "elaboração própria, com base em São Paulo (2000, art. 16; 2024) e na UFESP de 2027.",
+  "linhas": [
+   ("Faixas de 2% a 8% (PL 7/2024)", "l", [(0, 0), (0.4007, 8.014), (3.40595, 128.224), (10, 523.867)], [(6, 284, (-8, -12, "end")), (10, 524, (0, -12, "end"))]),
+   ("4%, como hoje", "r", [(0, 0), (10, 400)], [(2, 80, (-4, -12, "end")), (6, 240, (8, 20, "start")), (10, 400, (0, 22, "end"))]),
+  ]}],
+ refs=[
+  "ALEMANHA. **Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG)**, de 17 de abril de 1974. §§ 13a e 14. Texto atualizado. Disponível em: <https://www.gesetze-im-internet.de/erbstg_1974/__14.html>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.532, de 10 de dezembro de 1997**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9532.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 227, de 13 de janeiro de 2026**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm>. Acesso em: 28 dez. 2026.",
+  "LIMA, M. **Mudança no ITCMD em 2027 vai deixar o imposto sobre herança mais caro? Depende do estado**. Seu Dinheiro, 8 set. 2026. Disponível em: <https://www.seudinheiro.com/2026/financas-pessoais/mudanca-no-itcmd-em-2027-vai-deixar-o-imposto-sobre-heranca-mais-caro-veja-por-estado-mlim/>. Acesso em: 28 dez. 2026.",
+  "NATAL, E. G. O. de. **ITCMD sobre quotas sociais sem mercado ativo**: entre o balanço e o valor de mercado. Associação dos Advogados de São Paulo, 11 nov. 2026. Disponível em: <https://www.aasp.org.br/espaco-aberto/itcmd-sobre-quotas-sociais-sem-mercado-ativo-entre-o-balanco-e-o-valor-de-mercado/>. Acesso em: 28 dez. 2026.",
+  "PARANÁ. **Lei nº 18.573, de 30 de setembro de 2015**. Texto atualizado. Disponível em: <https://www.legisweb.com.br/legislacao/?id=304107>. Acesso em: 28 dez. 2026.",
+  "RENZI, R. **Imposto sobre herança (ITCMD) em 2027: vai aumentar?** O que muda em São Paulo. Organização Renzi, 16 jul. 2026, atualizado em 19 dez. 2026. Disponível em: <https://www.renzi.com.br/blog/itcmd-inventario-o-que-muda-2027>. Acesso em: 28 dez. 2026.",
+  "RODRIGUES, S. S. Incidência do ITCMD quando da extinção de usufruto sobre quotas. **Migalhas**, 20 fev. 2025. Disponível em: <https://www.migalhas.com.br/depeso/424929/incidencia-do-itcmd-quando-da-extincao-de-usufruto-sobre-quotas>. Acesso em: 28 dez. 2026.",
+  "ROTA DA JURISPRUDÊNCIA. **Sefaz-SP define critérios para base de cálculo de ITCMD sobre doação de quotas sociais**: Resposta à Consulta Tributária nº 33.625/2026. 13 ago. 2026. Disponível em: <https://rotadajurisprudencia.com.br/2026/08/sefaz-sp-define-criterios-para-base-de-calculo-de-itcmd-sobre-doacao-de-quotas-sociais/>. Acesso em: 28 dez. 2026.",
+  "SÃO PAULO (Estado). **Lei nº 10.705, de 28 de dezembro de 2000**. Texto atualizado. Disponível em: <https://www.al.sp.gov.br/repositorio/legislacao/lei/2000/lei-10705-28.12.2000.html>. Acesso em: 28 dez. 2026.",
+  "SÃO PAULO (Estado). Assembleia Legislativa. **Projeto de Lei nº 7, de 2024**. Disponível em: <https://www.al.sp.gov.br/spl/2024/02/Propositura/1000541335_1000681296_Propositura.pdf>. Acesso em: 28 dez. 2026.",
+  "SCHWINGEL, C. R. V. **ITCMD progressivo no Paraná**. SL Advogados, 2026. Disponível em: <https://www.sl.adv.br/artigos/379/itcmd-progressivo-no-parana-o-que-a-lc-2272026-exige-o-que-a-lei-estadual-ainda-nao-fez-e-quando-uma-eventual-majoracao-podera-produzir-efeitos>. Acesso em: 28 dez. 2026.",
+  "SIJUR. **UFESP 2027**: valor, conversor e tabela. 2026. Disponível em: <https://www.sijur.com.br/ferramentas/ufesp/>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 2.225.942/SP**. Relatora: Min. Regina Helena Costa. Decisão de 10 dez. 2026. Disponível em: <https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/202501270460.pdf>. Acesso em: 28 dez. 2026.",
+  "WINTER, R.; ZENTAL, J. **Better early than never**: the effects of anticipated gift tax changes on business transfers. Munique: CESifo, 2025. (Working Paper, 11687). Disponível em: <https://ifo.de/DocDL/cesifo1_wp11687.pdf>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Calculamos o imposto da sua família pelo balanço e pelo valor de mercado, com a lei atual e com o projeto do seu estado, e comparamos a doação com a holding e o testamento. Depois, redigimos a doação, as cláusulas e a alteração do contrato social, junto com o contador da empresa.",
+ msg="Olá! Li o artigo sobre ITCMD em 2027 e quero avaliar a doação das quotas da minha empresa aos filhos.",
+ chamada="Informe o estado onde mora, o valor aproximado da empresa, se ela tem imóveis, quantos são os filhos e se algum já trabalha no negócio.",
+ faq=[("Até quando dá para doar pagando 4% em São Paulo?", "Enquanto não houver lei nova em vigor na data da doação. Até 19 de dezembro de 2026, nenhum dos dois projetos tinha sido votado (Renzi, 2026). Se a lei sair até o último dia de 2026, a alíquota maior poderá ser cobrada noventa dias depois da publicação. Se sair em 2027, só poderá ser cobrada em 2028, porque a Constituição impede o aumento no mesmo ano (Brasil, 1988, art. 150, III). Para quotas, conte com o prazo da junta comercial, já que a norma geral considera a data do registro. Quem deixar para o fim do ano deve protocolar o ato com antecedência."),
+      ("Colocar os bens em uma holding evita o ITCMD?", "Não. A holding é uma empresa que reúne os bens da família, e a passagem das quotas dela aos filhos também paga o imposto. O que muda é o que se avalia: em vez de cada imóvel, as quotas. A lei complementar reduz a diferença que existia nessa troca, porque o piso das quotas passa a ser o patrimônio com os bens a preço de mercado (Brasil, 2026, art. 154, II), quando a lei do estado adotar a regra. A holding continua útil para administrar imóveis, definir quem decide e evitar a divisão dos bens. Ela deve ser avaliada por essas razões, com o custo anual na conta."),
+      ("Posso doar um pouco por ano para pagar uma alíquota menor?", "Essa saída tende a perder efeito. A norma geral manda somar as doações feitas pela mesma pessoa ao mesmo filho, recalcular o imposto a cada nova doação e descontar o que já foi pago (Brasil, 2026, art. 155). O período da soma será definido pela lei de cada estado. Com alíquota única de 4%, dividir não muda o percentual. Com faixas, a soma leva a última doação para as faixas mais altas. A divisão pode fazer sentido por outro motivo, como testar a gestão dos filhos antes de transferir o controle."),
+      ("Para qual estado se paga e quem recolhe o imposto?", "Na doação de quotas, o imposto é do estado onde mora quem doa, e não de onde fica a empresa (Brasil, 2026, art. 159, II, a). O contribuinte é o filho que recebe (art. 157, II). Em São Paulo, o recolhimento é feito antes da assinatura (São Paulo, 2000, art. 18). No Paraná, a doação por instrumento particular tem prazo de trinta dias (Paraná, 2015, art. 24, II). Se os pais pagarem no lugar dos filhos, o valor deve ser documentado, porque pode ser visto como outra doação. Reserve esse dinheiro antes de marcar a data do contrato."),
+      ("A doação de quotas gera imposto de renda?", "Só se o fundador transferir as quotas por valor maior do que o da sua declaração. Nesse caso, ele paga 15% sobre a diferença, até o fim do mês seguinte ao da doação (Brasil, 1997, art. 23, §§ 1º e 2º). Se usar o valor declarado, não paga nada na doação, e os filhos registram as quotas pelo mesmo número. O efeito aparece depois: se venderem a empresa, o ganho será calculado a partir desse valor mais baixo. Quando há venda em vista, vale comparar o imposto da doação com o da venda antes de escolher o valor.")],
+ fontes=[],
+ leia=["acordo-de-socios-o-que-incluir", "holding-familiar-o-que-e-como-funciona", "tributacao-de-dividendos-acima-de-50-mil"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

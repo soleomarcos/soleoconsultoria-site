@@ -2591,11 +2591,11 @@ Há uma exclusão que interage com o sistema monofásico. A lei nega o crédito 
 Uma loja do regime regular fecha o ano com R$ 800 mil em estoque, a custo. Ela classifica as peças pelo fornecedor: R$ 480 mil vieram direto de fabricantes, R$ 200 mil, de distribuidores, e R$ 120 mil são ferramentas e outros itens fora do monofásico, sobre os quais já descontou PIS e Cofins.
 
 TAB|Crédito sobre o estoque de 31 de dezembro de 2026 (em R$)|elaboração própria, com valores hipotéticos e percentual de Brasil (2025, art. 381).
-| Origem da mercadoria | Custo | Crédito de 9,25% | Situação |
-| Comprada do fabricante | 480.000 | 44.400 | Direito claro |
-| Comprada de distribuidor | 200.000 | 18.500 | Discutível |
-| Fora do monofásico, com crédito já usado | 120.000 | 0 | Sem direito |
-=| Total | 800.000 | 44.400 a 62.900 | |
+| Origem da mercadoria | Custo | Crédito de 9,25% |
+| Do fabricante, com direito claro | 480.000 | 44.400 |
+| De distribuidor, com direito discutível | 200.000 | 18.500 |
+| Fora do monofásico, com crédito já usado | 120.000 | 0 |
+=| Total | 800.000 | 44.400 a 62.900 |
 
 A última linha dá o intervalo com que a loja deve trabalhar. O valor menor pode entrar no planejamento de caixa. O maior depende de uma interpretação ainda não confirmada.
 

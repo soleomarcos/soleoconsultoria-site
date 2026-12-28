@@ -57,7 +57,7 @@ TEMAS = [
   desc="Capital de giro, custo efetivo total, renegociação com banco, transação tributária, bloqueio de conta e recuperação: o que ler antes de decidir.",
   intro=["Antes de pedir empréstimo, descubra por que falta dinheiro. Pode ser prazo mal negociado, margem baixa, retirada alta ou dívida cara. O empréstimo só ajuda no primeiro caso, e por pouco tempo.",
          "Veja como comparar crédito pelo custo total, o que fazer antes de atrasar uma parcela e quando vale usar os editais de negociação de tributos ou uma recuperação."],
-  trilha=[A+"transacao-pgfn-divida-ativa-desconto/", A+"divida-de-fgts-como-negociar/", A+"financiamento-ou-capital-de-giro-custo-total/", A+"cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/", A+"recuperacao-judicial-o-que-e-como-funciona/", A+"split-payment-reforma-tributaria-quando-comeca/", B+"2026-12-23-transacao-tributaria-prazo-30-dezembro/", R+"reestruturacao-e-credito/"],
+  trilha=[A+"transacao-pgfn-divida-ativa-desconto/", A+"conta-da-empresa-bloqueada-judicialmente/", A+"divida-de-fgts-como-negociar/", A+"financiamento-ou-capital-de-giro-custo-total/", A+"cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/", A+"recuperacao-judicial-o-que-e-como-funciona/", A+"split-payment-reforma-tributaria-quando-comeca/", B+"2026-12-23-transacao-tributaria-prazo-30-dezembro/", R+"reestruturacao-e-credito/"],
   mais=[A+"como-dar-baixa-no-cnpj-encerrar-empresa/", R+"contabilidade-consultiva-e-financas/", DIA, A+"reforma-tributaria-postos-de-combustiveis/"],
   problemas=["divida-com-banco", "tributos-atrasados", "conta-bloqueada", "recuperacao-judicial", "recuperacao-extrajudicial", "fechar-com-dividas"]),
  dict(slug="socios-e-sucessao", nome="Sócios, holding e sucessão", curto="Sócios e sucessão",
@@ -158,6 +158,7 @@ PRINCIPAL = {
  A+"contratar-pj-sem-vinculo-de-emprego/": "equipe-e-trabalho",
  A+"recuperacao-de-creditos-tributarios-empresas/": "credito-e-nota-fiscal",
  A+"itcmd-2027-doacao-de-quotas/": "socios-e-sucessao",
+ A+"conta-da-empresa-bloqueada-judicialmente/": "caixa-credito-e-dividas",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

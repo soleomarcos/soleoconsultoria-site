@@ -1367,6 +1367,126 @@ O primeiro passo é pedir ao contador o balanço atualizado e avaliar o imóvel 
       ("A doação de quotas gera imposto de renda?", "Só se o fundador transferir as quotas por valor maior do que o da sua declaração. Nesse caso, ele paga 15% sobre a diferença, até o fim do mês seguinte ao da doação (Brasil, 1997, art. 23, §§ 1º e 2º). Se usar o valor declarado, não paga nada na doação, e os filhos registram as quotas pelo mesmo número. O efeito aparece depois: se venderem a empresa, o ganho será calculado a partir desse valor mais baixo. Quando há venda em vista, vale comparar o imposto da doação com o da venda antes de escolher o valor.")],
  fontes=[],
  leia=["acordo-de-socios-o-que-incluir", "holding-familiar-o-que-e-como-funciona", "tributacao-de-dividendos-acima-de-50-mil"]),
+dict(slug="conta-da-empresa-bloqueada-judicialmente", data="2026-12-28", chip=("credito", "Dívidas"), crumb="Conta da empresa bloqueada",
+ title="Conta bloqueada judicialmente: o que a empresa pode fazer",
+ h1="Conta da empresa bloqueada judicialmente: o que fazer nos primeiros cinco dias e como proteger o caixa",
+ desc="A empresa tem cinco dias úteis para mostrar excesso ou dinheiro protegido. Veja a conta de um bloqueio em três bancos e três saídas para o restante.",
+ alt="Três contas bancárias ligadas a um cadeado, com um calendário de cinco dias",
+ llms="ordem do Sisbajud, prazo de cinco dias úteis do art. 854 do CPC, excesso de bloqueio em vários bancos, efeito no caixa de uma distribuidora, acordo, seguro garantia, repetição automática (teimosinha), penhora de faturamento, conta única, dívida fiscal parcelada e comparação com os Estados Unidos.",
+ curta="descubra o processo e o valor da ordem e, em cinco dias úteis contados da intimação, mostre ao juiz o que foi bloqueado a mais ou o que a lei protege. No nosso exemplo, uma dívida de R$ 120 mil bloqueou R$ 160 mil em três bancos. Liberar os R$ 40 mil de excesso reduz a falta de caixa no dia da folha de R$ 55 mil para R$ 15 mil. Para o restante, há acordo ou seguro garantia, e a escolha depende de a dívida estar correta.",
+ corpo="""
+## Quando o saldo existe, mas não pode ser usado
+Uma empresa costuma descobrir o bloqueio quando um pagamento é recusado. O dinheiro aparece no extrato, mas não sai da conta, e os compromissos da semana continuam vencendo. Em 2025, o sistema usado pelos juízes recebeu 23,8 milhões de ordens, e R$ 58,34 bilhões chegaram aos credores (Fenassojaf, 2026).
+
+O que a empresa pode fazer nos primeiros dias para recuperar o que foi retido a mais e continuar funcionando? A pergunta interessa a quem já teve a conta bloqueada e a quem responde a uma cobrança na Justiça e ainda pode se preparar. As respostas mudam conforme a origem da dívida, e por isso o primeiro dado a obter é o número do processo.
+
+## Bloqueio, penhora e Sisbajud
+O Sisbajud é o sistema eletrônico que leva as ordens dos juízes aos bancos. O juiz informa o CPF ou o CNPJ e o valor da cobrança, e cada instituição procura saldo e aplicações em nome do devedor.
+
+O bloqueio, que a lei chama de indisponibilidade, é provisório: o dinheiro continua no banco da empresa, sem poder ser movimentado. A penhora vem depois e destina o valor ao processo, em uma conta judicial. Entre os dois há um intervalo para a defesa, e é nele que a empresa consegue corrigir erros com mais rapidez.
+
+O exequente é quem cobra, e o executado é quem deve. A dívida pode vir de um título, como duplicata ou contrato, de uma sentença ou de tributos. Nesse último caso, a cobrança se chama execução fiscal e segue também uma lei própria.
+
+## Os cinco dias que definem o destino do dinheiro
+O bloqueio é feito sem aviso. A lei prevê isso para impedir que o devedor esvazie a conta antes da ordem (Brasil, 2015, art. 854). Em troca, limita a retenção ao valor cobrado e abre um prazo de cinco dias, a partir da intimação, para o executado provar uma de duas coisas: que a quantia é protegida por lei ou que há retenção além da dívida (art. 854, § 3º).
+
+O prazo é contado em dias úteis (art. 219) e fica suspenso de 20 de dezembro a 20 de janeiro (art. 220), embora o dinheiro continue retido nesse período. Se nada for apresentado, ou se o juiz rejeitar o pedido, o bloqueio se converte em penhora, e o banco transfere o valor em 24 horas (art. 854, § 5º). Se o pedido for aceito, a liberação também deve ocorrer em 24 horas.
+
+A regra do prazo interage com a da prova. O Superior Tribunal de Justiça (STJ) decidiu que o juiz não pode reconhecer por conta própria a proteção de valores até 40 salários mínimos: o executado precisa alegá-la na primeira oportunidade (STJ, 2024a). Quem perde o prazo pode, portanto, perder um argumento que teria sido aceito.
+
+O dinheiro vem em primeiro lugar entre os bens que respondem pela dívida (art. 835). A eficácia da cobrança interessa também a quem toma crédito. Ponticelli e Alencar (2016) compararam municípios brasileiros e observaram que, depois da reforma da lei de falências, o crédito com garantia e o investimento cresceram mais onde os tribunais eram menos congestionados.
+
+## A conta de uma distribuidora de embalagens
+No exemplo, uma distribuidora é cobrada em R$ 120 mil por um fornecedor. A mesma ordem chega aos três bancos em que ela tem conta, e cada um procura até R$ 120 mil, sem saber o que os outros encontraram.
+
+TAB|Valores encontrados pela ordem de R$ 120 mil (em R$)|elaboração própria, com valores hipotéticos.
+| Banco | Bloqueado | Bastaria para a dívida |
+| Banco A | 80.000 | 80.000 |
+| Banco B | 50.000 | 40.000 |
+| Banco C | 30.000 | 0 |
+=| Total | 160.000 | 120.000 |
+
+Nenhum banco reteve mais do que o valor da ordem, mas a soma dos três passou da dívida em R$ 40 mil. O saldo do Banco A e parte do saldo do Banco B já cobririam a cobrança, e o do Banco C estaria livre. O juiz deve cancelar esse excesso em 24 horas depois das respostas (art. 854, § 1º). Como a verificação pode demorar, convém apresentar logo os três extratos, que provam o excesso sem discussão sobre a dívida.
+
+O passo seguinte é medir o efeito no caixa. A distribuidora recebe R$ 18 mil e paga R$ 10 mil por dia útil. No quinto dia vence a folha, de R$ 95 mil, e no décimo quinto, os tributos, de R$ 45 mil. O Gráfico 1 compara o saldo livre em duas hipóteses: os R$ 160 mil continuam retidos ou o excesso é devolvido antes da folha, e ficam retidos só os R$ 120 mil da dívida.
+
+{grafico}
+
+AD
+
+No dia da folha, a empresa com tudo retido teria recebido R$ 40 mil líquidos e ficaria com R$ 55 mil a menos do que precisa. Com o excesso liberado, faltariam R$ 15 mil, que a antecipação de uma venda a prazo pode cobrir. O saldo voltaria a ser positivo no sétimo dia, e não no décimo segundo, e os tributos do décimo quinto dia caberiam no caixa, enquanto na retenção total faltariam mais R$ 20 mil. Dos R$ 55 mil de falta, R$ 40 mil vinham do excesso e só R$ 15 mil da cobrança.
+
+## O que fazer com os R$ 120 mil restantes
+Resolvido o excesso, resta decidir sobre o valor da dívida. A Tabela 2 compara três caminhos. No acordo, supusemos entrada de 30% e seis parcelas com juros de 1% ao mês, os termos que o Código oferece a quem reconhece a dívida de um título dentro do prazo de defesa (art. 916). O seguro garantia é uma apólice que assegura o pagamento ao credor e precisa cobrir a dívida com mais 30% (art. 835, § 2º), ou seja, R$ 156 mil.
+
+TAB|Três caminhos para a dívida de R$ 120 mil (em R$)|elaboração própria, com base em Brasil (2015) e Allianz Trade (s.d.).
+| Caminho | Caixa que volta | Custo |
+| Usar o bloqueio para pagar | 0 | 0 |
+| Acordo com entrada de 30% e seis parcelas | 84.000 | 2.940 |
+| Seguro garantia, com prêmio de 3% ao ano | 120.000 | 4.680 por ano |
+
+O primeiro caminho encerra a cobrança e serve a quem reconhece a dívida e tem caixa. O acordo devolve R$ 84 mil e custa R$ 2.940 em juros, além da correção monetária, mas depende da concordância do credor quando o dinheiro já está bloqueado. Ele também implica renunciar à defesa contra a dívida, e a regra das seis parcelas não vale para sentença (art. 916, §§ 6º e 7º).
+
+O seguro devolve tudo, e o prêmio anual costuma ficar entre 0,2% e 3% do valor segurado, conforme o risco da empresa (Allianz Trade, s.d.). Usamos o teto. A dívida, porém, continua crescendo. Com juros de 1% ao mês, seriam mais R$ 14.400 por ano, e o custo total chegaria a R$ 19.080, ou 15,9% da dívida. Comparado ao pagamento imediato, o seguro só compensa se a defesa tiver chance real de reduzir o débito em mais do que isso para cada ano de processo, sem contar o ganho de usar o dinheiro.
+
+## Quando a ordem se repete
+O raciocínio muda se a dívida for maior do que o saldo. O juiz pode determinar que a busca se repita por vários dias, procedimento conhecido como teimosinha. Em maio de 2026, o STJ considerou legítima essa repetição na execução fiscal e definiu que cabe ao executado provar o que impede o bloqueio ou indicar um meio igualmente eficaz e menos pesado (STJ, 2026).
+
+Suponha que a cobrança fosse de R$ 400 mil. Retidos os R$ 160 mil, faltariam R$ 240 mil, e os R$ 18 mil recebidos por dia seriam absorvidos por mais de treze dias úteis. A folha venceria antes disso. Nesse caso, liberar um valor isolado não resolve, e o pedido passa a ser outro: trocar a repetição por um percentual do faturamento. Com 5% sobre R$ 360 mil mensais, a empresa entregaria ao processo, por mês, os mesmos R$ 18 mil que a repetição retira em um dia.
+
+O juiz fixa um percentual que não inviabilize a atividade (Brasil, 2015, art. 866), com base em provas concretas, e não em alegações genéricas (STJ, 2024b). Balancetes, folha e fluxo de caixa cumprem essa função. O credor pode responder que a quitação levaria mais de treze meses, e por isso a proposta precisa mostrar que a empresa, parada, pagaria ainda menos.
+
+## O que a lei protege e o que ainda está em discussão
+Salários são protegidos na conta de quem os recebe. O dinheiro da empresa separado para pagá-los não tem a mesma proteção automática, e o pedido depende de prova do vínculo com a folha. A proteção de até 40 salários mínimos também não alcança, em regra, as empresas. Há decisões que a admitem para negócios de pequeno porte, quando o valor é indispensável à atividade, e o STJ julgará a questão no Tema 1.484, ainda sem data (Medeiros Neto, 2026).
+
+Nas dívidas de tributos, a ordem dos fatos decide. Se o parcelamento foi concedido antes do bloqueio, o valor é liberado. Se veio depois, o bloqueio permanece, e a troca por fiança ou seguro é excepcional (STJ, 2022). Quem pretende parcelar ganha ao fazê-lo antes da ordem. As condições atuais estão em [transação com a PGFN](/artigos/transacao-pgfn-divida-ativa-desconto/).
+
+## O que muda com o novo sistema e como outros países fazem
+Um projeto-piloto com cinco bancos envia ordens às 13h e às 20h, e a ordem permanente pode alcançar depósitos por até um ano. A extensão às demais instituições está prevista para ocorrer em 18 meses (ASF Advocacia, 2026). O intervalo entre a decisão e o bloqueio tende a diminuir, o que aumenta o valor da preparação.
+
+Nos Estados Unidos, quando a Receita Federal bloqueia uma conta por dívida tributária, o banco espera 21 dias antes de entregar o dinheiro, para que o devedor negocie ou aponte erros, e os depósitos posteriores normalmente ficam livres (IRS, 2026). A diferença limita a comparação: lá a ordem parte da administração, e aqui, de um juiz. Ainda assim, ela mostra o que a repetição altera para a empresa brasileira, que pode ter retido também o que recebe depois.
+
+Um estudo com 597 mil pequenas empresas americanas encontrou reserva mediana para 27 dias sem entradas, e de 16 dias nos restaurantes (JPMorgan Chase Institute, 2016). A distribuidora do exemplo, com R$ 160 mil e pagamentos de R$ 340 mil em vinte dias úteis, tem menos de dez. Uma retenção de poucas semanas basta para atingir empresas saudáveis.
+
+## O roteiro dos cinco dias
+A empresa com a conta bloqueada recupera primeiro o que passou da dívida, porque a prova é simples, e depois escolhe entre pagar, negociar ou garantir. No exemplo, os três extratos valeriam R$ 40 mil no dia da folha. O seguro se justifica quando a dívida é discutível, e o acordo, quando ela está correta e falta caixa.
+
+No primeiro dia, peça ao banco o número do processo e o valor da ordem. Até o terceiro, reúna extratos de todas as contas, folha, tributos a vencer e fluxo de caixa. Antes do quinto dia útil, apresente o pedido. Quem ainda não sofreu bloqueio pode pedir o cadastro de uma conta única, que recebe as ordens primeiro e evita a retenção simultânea em vários bancos, desde que mantenha saldo (Lucchesi Dolabela, 2023).
+""",
+ # 80 + 50 + 30 = 160; dia 5: 8 x 5 - 95 = -55; com 40 de volta, -15; acordo: 1% x (84+70+56+42+28+14) = 2,94; seguro: 156 x 3% = 4,68; (4,68 + 14,4) / 120 = 15,9%; 240 / 18 = 13,3; 160 / (340/20) = 9,4 dias
+ graficos=[{
+  "titulo": "Saldo livre da distribuidora nos vinte dias úteis seguintes", "sub": "Em milhares de R$; abaixo de zero, falta dinheiro para pagar",
+  "x": "Dias úteis depois do bloqueio", "eixo_x": [0, 5, 10, 15, 20], "eixo_y": [-60, -40, -20, 0, 20, 40, 60, 80],
+  "rot": ("dia {}", "R$ {} mil"), "fonte": "elaboração própria, com entradas de R$ 18 mil e pagamentos de R$ 10 mil por dia útil, folha de R$ 95 mil e tributos de R$ 45 mil.",
+  "linhas": [
+   ("Retidos só os R$ 120 mil da dívida", "l", [(0, 40), (4, 72), (5, -15), (14, 57), (15, 20), (20, 60)], [(0, 40, (8, -8, "end")), (5, -15, (9, 16, "start")), (15, 20, (0, 20, "middle")), (20, 60, (0, -10, "end"))]),
+   ("Retidos os R$ 160 mil", "r", [(0, 0), (4, 32), (5, -55), (14, 17), (15, -20), (20, 20)], [(5, -55, (10, 4, "start")), (15, -20, (0, 18, "middle"))]),
+  ]}],
+ refs=[
+  "ALLIANZ TRADE. **Seguro garantia judicial**. s.d. Disponível em: <https://www.allianz-trade.com/pt_BR/publicacoes-economicas/insights/seguro-garantia-judicial.html>. Acesso em: 28 dez. 2026.",
+  "ASF ADVOCACIA. **Novo Sisbajud**: bloqueio permanente de até um ano, o que o novo manual prevê. 8 out. 2026. Disponível em: <https://asfadv.com.br/artigos/novo-sisbajud-bloqueio-permanente/>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 13.105, de 16 de março de 2015**. Código de Processo Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm>. Acesso em: 28 dez. 2026.",
+  "FENASSOJAF. **Sistema de penhora on-line bate recorde e recupera R$ 58,34 bi**. Com dados publicados pelo Valor Econômico. 21 jan. 2026. Disponível em: <https://www.fenassojaf.org.br/noticias/sistema-de-penhora-on-line-bate-recorde-e-recupera-r-58-34-bi>. Acesso em: 28 dez. 2026.",
+  "IRS. **Information about bank levies**. Washington: Internal Revenue Service, 17 nov. 2026. Disponível em: <https://irs.gov/businesses/small-businesses-self-employed/information-about-bank-levies>. Acesso em: 28 dez. 2026.",
+  "JPMORGAN CHASE INSTITUTE. **New data on the financial health of US small businesses**. 21 set. 2016. Disponível em: <https://www.jpmorganchase.com/institute/news-events/financial-health-of-usa-small-businesses-new-data>. Acesso em: 28 dez. 2026.",
+  "LUCCHESI DOLABELA. **CNJ permite o cadastramento de conta única no Sisbajud**. 2023. Sobre a Resolução CNJ nº 527, de 13 de outubro de 2023. Disponível em: <https://lucchesidolabela.com.br/site/blog/direito-societario/cnj-permite-o-cadastramento-de-conta-unica-no-sisbajud/>. Acesso em: 28 dez. 2026.",
+  "MEDEIROS NETO, E. M. de. O tema de relevância 1.484 e a impenhorabilidade prevista no art. 833. **Migalhas**, 10 dez. 2026. Disponível em: <https://www.migalhas.com.br/coluna/cpc-na-pratica/470150/o-tema-de-relevancia-1-484-e-a-impenhorabilidade-prevista-no-art-833>. Acesso em: 28 dez. 2026.",
+  "PONTICELLI, J.; ALENCAR, L. S. Court enforcement, bank loans, and firm investment: evidence from a bankruptcy reform in Brazil. **The Quarterly Journal of Economics**, v. 131, n. 3, p. 1365-1413, 2016. Disponível em: <https://ideas.repec.org/p/bcb/wpaper/425.html>. Acesso em: 28 dez. 2026.",
+  "STJ. **Tema 1.012**. REsp 1.696.270. 2022. Notícia em: <https://www.migalhas.com.br/quentes/368802/stj-fixa-tese-sobre-bloqueio-de-ativo-em-parcelamento-de-debito-fiscal>. Acesso em: 28 dez. 2026.",
+  "STJ. **Tema 1.235**. REsp 2.061.973 e 2.066.882. Relatora: Min. Nancy Andrighi. 2024a. Notícia em: <https://www.migalhas.com.br/quentes/416477/stj-veta-fixar-impenhorabilidade-de-ate-40-salarios-minimos-de-oficio>. Acesso em: 28 dez. 2026.",
+  "STJ. **Tema 769**. 2024b. Disponível em: <https://tesesesumulas.com.br/tese/stj/769>. Acesso em: 28 dez. 2026.",
+  "STJ. **Informativo de Jurisprudência nº 889**. Tema 1.325. REsp 2.147.428, 2.147.843 e 2.193.695. Relator: Min. Sérgio Kukina. 19 maio 2026. Disponível em: <https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022333>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Localizamos o processo, conferimos o valor da ordem com os extratos e preparamos o pedido com a folha, os tributos e o fluxo de caixa. Em seguida, comparamos acordo, garantia e defesa com os números da empresa e conduzimos a negociação com o credor.",
+ msg="Olá! A conta da minha empresa foi bloqueada pela Justiça e preciso de ajuda.",
+ chamada="Informe a data do bloqueio, o valor retido em cada banco, o número do processo, se souber, e a data da próxima folha.",
+ faq=[("Conta bloqueada judicialmente pode receber depósito ou Pix?", "Pode. A ordem retém o saldo encontrado até o valor da dívida, e a conta continua aberta para receber. O risco está na repetição: se o juiz determinou novas buscas, o que entrar durante o período também pode ser retido, até completar o débito. Por isso, antes de orientar clientes a pagar na mesma conta, verifique no processo se a ordem é única ou repetida e por quantos dias. Se a dívida já estiver coberta, qualquer nova retenção é excesso, e o cancelamento pode ser pedido com os extratos."),
+      ("Posso abrir outra conta para continuar trabalhando?", "A lei não proíbe abrir conta, mas ela estará no mesmo CNPJ e pode ser alcançada por uma nova ordem. Transferir recursos para o nome de sócios ou de outra empresa a fim de escapar da cobrança é diferente: pode ser tratado como fraude à execução e atingir quem recebeu (Brasil, 2015, art. 792). O caminho mais seguro é pedir a liberação do que for excesso, propor garantia ou acordo e documentar os pagamentos essenciais. Assim, a empresa trabalha com autorização do juiz, e não na dependência de a conta nova não ser encontrada."),
+      ("Quanto tempo leva para desbloquear a conta?", "A lei fixa 24 horas para o banco cumprir a ordem de liberação (Brasil, 2015, art. 854, §§ 4º e 6º), mas não fixa um dia certo para a decisão do juiz. O tempo total depende da vara, da clareza do pedido e de o credor ser ouvido antes. Pedidos de excesso, com extratos e valor da ordem lado a lado, tendem a ser mais simples de decidir do que os que discutem a dívida. Se houver data de folha ou de tributo próxima, ela deve constar no início do pedido, com o comprovante."),
+      ("O dinheiro da folha de pagamento pode ser bloqueado?", "Pode, porque antes de ser pago ele ainda pertence à empresa. A proteção legal cobre o salário na conta do empregado (Brasil, 2015, art. 833, IV). A empresa pode pedir a liberação com base na menor onerosidade, princípio que manda escolher o meio menos pesado entre os que funcionam, desde que indique outro caminho eficaz para o credor (art. 805). O pedido fica mais forte com a folha do mês, as datas de vencimento, o extrato e uma proposta, como seguro garantia ou percentual do faturamento."),
+      ("O bloqueio pode alcançar a conta dos sócios?", "Não de forma automática, porque a empresa e os sócios são pessoas diferentes. Alcança quando o sócio também é devedor, por ter assinado aval ou fiança, ou quando o juiz autoriza a cobrança contra ele, em situações como abuso da pessoa jurídica ou infração à lei tributária. Nesses casos, o sócio tem defesa própria. Se a conta pessoal foi bloqueada sem que o nome constasse do processo, esse é o primeiro ponto a apresentar ao juiz, com o contrato social e a cópia da cobrança.")],
+ fontes=[],
+ leia=["transacao-pgfn-divida-ativa-desconto", "cliente-nao-pagou-como-cobrar-notificacao-extrajudicial", "financiamento-ou-capital-de-giro-custo-total"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

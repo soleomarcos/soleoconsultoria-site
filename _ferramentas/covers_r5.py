@@ -274,6 +274,9 @@ S["contratar-pj-sem-vinculo-de-emprego"] = ("consult", "", f"""
 S["recuperacao-de-creditos-tributarios-empresas"] = ("credito", "", f"""
 {doc(240, 130, 310, 400, 8)}<path d="M610 250 h210 a70 70 0 0 1 0 150 h-150" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M690 360 l-62 40 l62 40 z" fill="{GOLD}"/>{coin(990, 325, 104, "R$", fs=74)}""")
 
+S["itcmd-2027-doacao-de-quotas"] = ("consult", "", f"""
+{store(200, 190, 1.4)}<path d="M610 330 h170" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M772 292 l66 38 l-66 38 z" fill="{GOLD}"/>{coin(960, 230, 78, "50%", fs=46)}{coin(960, 430, 78, "50%", fs=46)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

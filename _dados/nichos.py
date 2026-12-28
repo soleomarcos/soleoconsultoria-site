@@ -1197,7 +1197,7 @@ N = [
         8,
         "reforma tributária autopeças",
         "Autopeças pagam a alíquota padrão e deixam a substituição tributária do ICMS ao longo da transição. Oficinas e frotistas clientes passam a exigir crédito na nota.",
-        "Sem substituição tributária, como fica meu preço de balcão?",
+        "Sem PIS e Cofins na fábrica, como fica meu preço de balcão?",
     ),
     (
         "concessionarias-de-veiculos",

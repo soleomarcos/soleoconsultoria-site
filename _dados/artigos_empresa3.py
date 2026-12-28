@@ -1243,6 +1243,130 @@ Para começar, separe as declarações mensais, os extratos do Simples e os arqu
       ("Como avaliar uma proposta de recuperação de créditos?", "Peça quatro informações por escrito: a regra em que o crédito se apoia, a lista de meses e notas, o cálculo de cada mês e quem responde se o pedido for negado. A empresa que declara é a responsável perante o fisco, mesmo que outra pessoa tenha preparado os arquivos, e a compensação sem direito é cobrada com juros e multa (Brasil, 2006, art. 21, § 7º). Um percentual de retorno calculado antes de ver as notas é apenas uma estimativa. No Simples, desconfie também de crédito comprado de outra empresa, porque a lei proíbe a cessão para pagar débitos do regime (art. 21, § 13).")],
  fontes=[],
  leia=["credito-de-cbs-e-ibs-como-funciona", "sair-do-simples-nacional-2027-prazo", "transacao-pgfn-divida-ativa-desconto"]),
+dict(slug="itcmd-2027-doacao-de-quotas", data="2026-12-28", chip=("holding", "Sucessão"), crumb="ITCMD e doação de quotas",
+ title="ITCMD 2027: doar as quotas aos filhos agora ou esperar?",
+ h1="ITCMD em 2027: vale a pena doar as quotas da empresa aos filhos agora ou esperar a lei do seu estado?",
+ desc="O imposto sobre doação terá faixas, mas nem toda família vai pagar mais. Veja a conta de uma distribuidora, o ponto de virada e o que definir antes.",
+ alt="Quotas de uma empresa passando de uma geração para outra, com um calendário ao lado",
+ llms="quando a lei estadual nova pode valer, conta da doação de uma distribuidora paulista a dois filhos pelo balanço e pelo valor de mercado, comparação entre 4% e as faixas do PL 7/2024, ponto de virada de R$ 3,8 milhões por filho, usufruto, imposto de renda e comparação com a Alemanha.",
+ curta="depende mais do valor que cabe a cada filho do que do calendário. Em São Paulo, pelo projeto de faixas de 2% a 8%, quem recebe até R$ 3,8 milhões em quotas pagaria o mesmo que hoje ou um pouco menos, e só acima disso o imposto sobe. Se a lei do estado não for publicada até 31 de dezembro de 2026, o aumento só pode ser cobrado a partir de 2028. Há tempo, portanto, para avaliar a empresa, dividir as quotas e escolher as cláusulas antes de assinar.",
+ corpo="""
+## Quando os filhos já trabalham na empresa
+Em muitas empresas familiares, os filhos já compram, vendem e contratam, mas as quotas continuam no nome de quem fundou o negócio. Passá-las em vida organiza a sucessão e evita que a empresa espere o fim do inventário, o procedimento que divide a herança. A mudança no imposto sobre doações acrescenta a essa decisão uma questão de prazo.
+
+Convém doar as quotas antes da lei nova do estado ou esperar por ela? A pergunta interessa sobretudo a quem mora em São Paulo, Minas Gerais ou Paraná, onde a alíquota ainda era única em setembro de 2026 (Lima, 2026). A resposta exige uma conta, porque a mudança aumenta o imposto de algumas famílias e reduz o de outras.
+
+## Os termos que aparecem na conta
+O ITCMD é o imposto estadual sobre herança e doação. Quem paga, na doação, é quem recebe (Brasil, 2026, art. 157, II). A quota é a parte de cada sócio em uma sociedade limitada. Quem doa quotas transfere, portanto, um pedaço da empresa, e não os bens que estão dentro dela.
+
+O imposto resulta de dois números. A base de cálculo é o valor atribuído às quotas, e a alíquota é o percentual aplicado sobre ele. A alíquota é progressiva quando sobe por faixas: cada parte do valor paga o percentual da sua faixa, como no imposto de renda do salário.
+
+Para a base, há dois candidatos. O valor patrimonial é o que está no balanço: bens menos dívidas, pelos registros da contabilidade. O valor de mercado é o que um comprador pagaria, o que inclui o imóvel a preço atual e a clientela formada ao longo dos anos. Uma empresa antiga costuma valer mais no mercado do que no balanço, e é essa distância que mais pesa no resultado.
+
+## O que muda e a partir de quando
+A reforma tributária determinou que o ITCMD seja progressivo em razão do valor recebido (Brasil, 1988, art. 155, § 1º, VI). A Lei Complementar 227, de janeiro de 2026, detalhou a regra: as faixas são obrigatórias, o teto continua a ser o fixado pelo Senado, e a base é o valor de mercado (Brasil, 2026, arts. 152 e 156). Esse teto é de 8% (São Paulo, 2024). O percentual de cada faixa, porém, depende de lei de cada estado.
+
+A lei estadual que aumenta o imposto só vale no ano seguinte ao da publicação e depois de noventa dias (Brasil, 1988, art. 150, III, b e c). A regra existe, em nossa leitura, para que o contribuinte conheça o custo antes de decidir. Ela também alcança a mudança de base que torna o tributo mais pesado (Brasil, 1966, art. 97, § 1º). Assim, uma lei publicada nos últimos dias de 2026 poderia ser cobrada a partir do fim de março de 2027. Publicada em 2027, só em 2028.
+
+Em São Paulo, dois projetos de lei (PL) aguardavam votação em 19 de dezembro: o PL 7/2024, com faixas de 2% a 8%, e o PL 409/2025, de 1% a 4% (Renzi, 2026). No Paraná, a proposta de faixas foi retirada em 2024, e a alíquota de 4% permaneceu (Schwingel, 2026). O que conta é a lei em vigor na data da doação, e, para quotas, a norma geral considera a data do registro na junta comercial (Brasil, 2026, arts. 151, II, g, e 156, § 1º). Um contrato assinado em dezembro e registrado em janeiro pode, por isso, seguir a lei do ano novo.
+
+## A conta de uma distribuidora com dois filhos
+No exemplo, o fundador de uma distribuidora paulista é viúvo e quer doar todas as quotas aos dois filhos, em partes iguais. Ele tem outros bens para viver. O balanço mostra patrimônio de R$ 2 milhões. Uma avaliação, com o galpão a preço atual e a clientela, chega a R$ 5 milhões.
+
+O primeiro passo é dividir por dois, porque o imposto é calculado sobre o que cada filho recebe. São R$ 1 milhão pelo balanço ou R$ 2,5 milhões pelo mercado. O segundo é aplicar a alíquota atual de São Paulo, de 4% (São Paulo, 2000, art. 16). O terceiro é refazer a conta com as faixas do PL 7/2024. Elas são medidas em UFESP, a unidade fiscal do estado, que vale R$ 40,07 em 2027 (Sijur, 2026): 2% até R$ 400.700, 4% até R$ 3.405.950, 6% até R$ 11.219.600 e 8% acima disso.
+
+Com R$ 2,5 milhões, cada filho pagaria 2% sobre os primeiros R$ 400.700, que são R$ 8.014, e 4% sobre os R$ 2.099.300 restantes, que são R$ 83.972. A soma é de R$ 91.986.
+
+TAB|Imposto na doação da distribuidora aos dois filhos (em R$)|elaboração própria, com base em São Paulo (2000, 2024) e na UFESP de 2027.
+| Hipótese | Base por filho | Imposto por filho | Imposto dos dois |
+| Valor do balanço, 4% | 1.000.000 | 40.000 | 80.000 |
+| Valor de mercado, 4% | 2.500.000 | 100.000 | 200.000 |
+| Valor de mercado, faixas do projeto | 2.500.000 | 91.986 | 183.972 |
+
+A passagem da primeira para a segunda linha acrescenta R$ 120 mil sem que a alíquota mude. Já as faixas do projeto, na terceira linha, reduzem o total em R$ 16.028, porque a primeira parte do valor pagaria 2%, e não 4%. Para essa família, a decisão importante é como avaliar a empresa. A lei nova, nos termos do projeto, não seria motivo para antecipar a doação.
+
+AD
+
+## A partir de que valor esperar custa mais
+O resultado se inverte em empresas maiores. O Gráfico 1 mostra o imposto de cada filho conforme o valor das quotas que recebe, com a alíquota atual e com as faixas do projeto.
+
+{grafico}
+
+As linhas se cruzam em R$ 3.806.650 por filho. Até esse ponto, a economia de R$ 8.014 na primeira faixa cobre o que se paga a mais acima de R$ 3.405.950. Dali em diante, a diferença cresce: é de R$ 43.867 para quem recebe R$ 6 milhões e de R$ 123.867 para quem recebe R$ 10 milhões. Com dois filhos, a empresa precisaria valer mais de R$ 7,6 milhões para que doar antes da lei compensasse pelo imposto.
+
+O número de filhos e o tempo também mudam a conta. A distribuidora dividida entre quatro filhos ficaria ainda mais longe do ponto de virada. Se ela dobrar de valor antes da transmissão, cada um dos dois filhos receberá R$ 5 milhões e pagará R$ 223.867 pelas faixas. Doar cedo deixa esse crescimento fora da base, mas tira o dinheiro do imposto do caixa anos antes. Por isso, a comparação deve usar o valor que a família espera para a empresa, e não só o de hoje.
+
+## Balanço ou mercado: a questão ainda em aberto
+Em São Paulo, a lei admite o valor patrimonial para quotas que não são negociadas em bolsa (São Paulo, 2000, art. 14, § 3º). A Secretaria da Fazenda entende que essa permissão não é absoluta e que a base deve refletir o mercado, com apoio na lei complementar (Rota da Jurisprudência, 2026). Esta fixa um piso: o patrimônio a preços atuais, somado ao valor da clientela e do ponto (Brasil, 2026, art. 154, II).
+
+A posição contrária é que o estado precisa antes mudar a própria lei. Ela tem apoio no Código Tributário Nacional, que trata a base mais pesada como aumento. Em dezembro de 2026, uma decisão individual do Superior Tribunal de Justiça (STJ) manteve o cálculo pelo balanço, mas porque o recurso dependia de lei local e não atacou todos os fundamentos (Superior Tribunal de Justiça, 2026). Outra, de outubro, rejeitou a ideia de que o balanço baste sempre (Natal, 2026).
+
+Consideramos mais consistente a tese de que falta lei estadual, mas nenhuma decisão obrigatória a confirmou para quotas. Quem doa pelo balanço deve ter um laudo que explique a diferença e uma reserva para o caso de cobrança, que no exemplo seria de R$ 120 mil, sem multa e juros. No Paraná, a lei também parte do patrimônio líquido (Paraná, 2015, art. 18, II).
+
+## O que combinar com os filhos antes de assinar
+A doação de quotas é difícil de desfazer. O fundador que transfere tudo sem condições perde o voto e os lucros, mesmo que continue à frente do negócio. A Tabela 2 mostra as decisões que evitam esse efeito.
+
+TAB|Decisões da família antes da doação das quotas|elaboração própria, com base em Brasil (2002).
+| O que definir | Efeito da escolha | Código Civil |
+| Quem fica com os lucros e o voto | O usufruto mantém os lucros com o fundador; o voto deve estar escrito | Art. 1.394 |
+| Quanto cabe a cada filho | A doação conta como parte da herança e entra no acerto entre irmãos | Arts. 544 e 2.002 |
+| Do que o fundador vai viver | Sem renda ou bens suficientes, a doação de tudo é nula | Art. 548 |
+| O que acontece se o filho morrer antes | As quotas voltam ao fundador, se isso estiver no contrato | Art. 547 |
+
+A primeira linha é a mais usada. Usufruto é o direito de receber os frutos de um bem que já pertence a outra pessoa. Em São Paulo, quem doa com essa reserva recolhe o imposto sobre dois terços do valor (São Paulo, 2000, art. 9º, § 2º). No exemplo, a segunda hipótese cairia de R$ 200 mil para R$ 133.333 na assinatura. A Fazenda cobra o terço restante quando o usufruto acaba, e o Tribunal de Justiça do estado tem decisões que afastam essa cobrança (Rodrigues, 2025). As demais linhas tratam da igualdade entre os filhos, do sustento do fundador e da volta das quotas à família.
+
+Há ainda o imposto de renda. A doação pode ser declarada pelo valor que consta na declaração do fundador. Se ele escolher o valor de mercado, paga 15% sobre a diferença (Brasil, 1997, art. 23, § 1º). Avaliar as quotas a mercado para o ITCMD não obriga, a nosso ver, a fazer o mesmo no imposto de renda, porque são tributos com regras próprias.
+
+## O que a Alemanha ensina sobre a pressa
+A Alemanha já soma as doações da mesma pessoa em um período de dez anos para aplicar as faixas (Alemanha, 1974, § 14). A lei brasileira adotou lógica parecida e deixou o prazo para cada estado (Brasil, 2026, art. 155). Dividir a doação em várias parcelas, portanto, tende a não reduzir a alíquota.
+
+Winter e Zental (2025) examinaram 76.943 doações de empresas e bens produtivos na Alemanha, de 2009 a 2017. Quando o Parlamento discutiu, em outubro de 2012, fechar a brecha que permitia doar dinheiro com a isenção das empresas, mais de 40 bilhões de euros foram transferidos em menos de um mês, e a reação foi maior entre os mais ricos. Os autores lembram que a sucessão apressada pode prejudicar a empresa, mas não mediram esse efeito. Outra diferença limita a comparação: lá, a empresa familiar pode ter isenção de 85%, desde que seja mantida por cinco anos e preserve a folha de salários (Alemanha, 1974, § 13a). A lei complementar brasileira não prevê desconto semelhante, de modo que há menos a ganhar com a corrida.
+
+## Doar agora ou esperar
+Se cada filho receberá menos de R$ 3,8 milhões em quotas, o projeto paulista não dá motivo para pressa, e a família pode decidir pelo momento da empresa. Acima desse valor, antecipar a doação tende a reduzir o imposto, desde que a divisão e as cláusulas estejam resolvidas. Os números valem para o PL 7/2024 e mudam se o texto aprovado for outro. No PL 409/2025, cujo teto é de 4%, ninguém pagaria alíquota maior do que a de hoje.
+
+O primeiro passo é pedir ao contador o balanço atualizado e avaliar o imóvel e a clientela. Depois, refaça a Tabela 1 com o valor por filho e acompanhe a assembleia do seu estado: se uma lei for publicada ao longo de 2027, a doação precisa estar registrada até 31 de dezembro. Para comparar a doação com outros caminhos, veja [o que é a holding familiar e quando ela compensa](/artigos/holding-familiar-o-que-e-como-funciona/).
+""",
+ # UFESP 2027 = 40,07: 10.000 = 400.700; 85.000 = 3.405.950; 280.000 = 11.219.600
+ # cruzamento: 2% x 400.700 = 2% x (v - 3.405.950) => v = 3.806.650
+ graficos=[{
+  "titulo": "Imposto por filho: alíquota atual e faixas do projeto paulista", "sub": "Em milhares de R$, conforme o valor das quotas que cada filho recebe",
+  "x": "Valor recebido por filho, em milhões de R$", "eixo_x": [0, 2, 4, 6, 8, 10], "eixo_y": [0, 100, 200, 300, 400, 500, 600],
+  "rot": ("R$ {} milhões", "R$ {} mil"), "fonte": "elaboração própria, com base em São Paulo (2000, art. 16; 2024) e na UFESP de 2027.",
+  "linhas": [
+   ("Faixas de 2% a 8% (PL 7/2024)", "l", [(0, 0), (0.4007, 8.014), (3.40595, 128.224), (10, 523.867)], [(6, 284, (-8, -12, "end")), (10, 524, (0, -12, "end"))]),
+   ("4%, como hoje", "r", [(0, 0), (10, 400)], [(2, 80, (-4, -12, "end")), (6, 240, (8, 20, "start")), (10, 400, (0, 22, "end"))]),
+  ]}],
+ refs=[
+  "ALEMANHA. **Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG)**, de 17 de abril de 1974. §§ 13a e 14. Texto atualizado. Disponível em: <https://www.gesetze-im-internet.de/erbstg_1974/__14.html>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.532, de 10 de dezembro de 1997**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9532.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 227, de 13 de janeiro de 2026**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm>. Acesso em: 28 dez. 2026.",
+  "LIMA, M. **Mudança no ITCMD em 2027 vai deixar o imposto sobre herança mais caro? Depende do estado**. Seu Dinheiro, 8 set. 2026. Disponível em: <https://www.seudinheiro.com/2026/financas-pessoais/mudanca-no-itcmd-em-2027-vai-deixar-o-imposto-sobre-heranca-mais-caro-veja-por-estado-mlim/>. Acesso em: 28 dez. 2026.",
+  "NATAL, E. G. O. de. **ITCMD sobre quotas sociais sem mercado ativo**: entre o balanço e o valor de mercado. Associação dos Advogados de São Paulo, 11 nov. 2026. Disponível em: <https://www.aasp.org.br/espaco-aberto/itcmd-sobre-quotas-sociais-sem-mercado-ativo-entre-o-balanco-e-o-valor-de-mercado/>. Acesso em: 28 dez. 2026.",
+  "PARANÁ. **Lei nº 18.573, de 30 de setembro de 2015**. Texto atualizado. Disponível em: <https://www.legisweb.com.br/legislacao/?id=304107>. Acesso em: 28 dez. 2026.",
+  "RENZI, R. **Imposto sobre herança (ITCMD) em 2027: vai aumentar?** O que muda em São Paulo. Organização Renzi, 16 jul. 2026, atualizado em 19 dez. 2026. Disponível em: <https://www.renzi.com.br/blog/itcmd-inventario-o-que-muda-2027>. Acesso em: 28 dez. 2026.",
+  "RODRIGUES, S. S. Incidência do ITCMD quando da extinção de usufruto sobre quotas. **Migalhas**, 20 fev. 2025. Disponível em: <https://www.migalhas.com.br/depeso/424929/incidencia-do-itcmd-quando-da-extincao-de-usufruto-sobre-quotas>. Acesso em: 28 dez. 2026.",
+  "ROTA DA JURISPRUDÊNCIA. **Sefaz-SP define critérios para base de cálculo de ITCMD sobre doação de quotas sociais**: Resposta à Consulta Tributária nº 33.625/2026. 13 ago. 2026. Disponível em: <https://rotadajurisprudencia.com.br/2026/08/sefaz-sp-define-criterios-para-base-de-calculo-de-itcmd-sobre-doacao-de-quotas-sociais/>. Acesso em: 28 dez. 2026.",
+  "SÃO PAULO (Estado). **Lei nº 10.705, de 28 de dezembro de 2000**. Texto atualizado. Disponível em: <https://www.al.sp.gov.br/repositorio/legislacao/lei/2000/lei-10705-28.12.2000.html>. Acesso em: 28 dez. 2026.",
+  "SÃO PAULO (Estado). Assembleia Legislativa. **Projeto de Lei nº 7, de 2024**. Disponível em: <https://www.al.sp.gov.br/spl/2024/02/Propositura/1000541335_1000681296_Propositura.pdf>. Acesso em: 28 dez. 2026.",
+  "SCHWINGEL, C. R. V. **ITCMD progressivo no Paraná**. SL Advogados, 2026. Disponível em: <https://www.sl.adv.br/artigos/379/itcmd-progressivo-no-parana-o-que-a-lc-2272026-exige-o-que-a-lei-estadual-ainda-nao-fez-e-quando-uma-eventual-majoracao-podera-produzir-efeitos>. Acesso em: 28 dez. 2026.",
+  "SIJUR. **UFESP 2027**: valor, conversor e tabela. 2026. Disponível em: <https://www.sijur.com.br/ferramentas/ufesp/>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 2.225.942/SP**. Relatora: Min. Regina Helena Costa. Decisão de 10 dez. 2026. Disponível em: <https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/202501270460.pdf>. Acesso em: 28 dez. 2026.",
+  "WINTER, R.; ZENTAL, J. **Better early than never**: the effects of anticipated gift tax changes on business transfers. Munique: CESifo, 2025. (Working Paper, 11687). Disponível em: <https://ifo.de/DocDL/cesifo1_wp11687.pdf>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Calculamos o imposto da sua família pelo balanço e pelo valor de mercado, com a lei atual e com o projeto do seu estado, e comparamos a doação com a holding e o testamento. Depois, redigimos a doação, as cláusulas e a alteração do contrato social, junto com o contador da empresa.",
+ msg="Olá! Li o artigo sobre ITCMD em 2027 e quero avaliar a doação das quotas da minha empresa aos filhos.",
+ chamada="Informe o estado onde mora, o valor aproximado da empresa, se ela tem imóveis, quantos são os filhos e se algum já trabalha no negócio.",
+ faq=[("Até quando dá para doar pagando 4% em São Paulo?", "Enquanto não houver lei nova em vigor na data da doação. Até 19 de dezembro de 2026, nenhum dos dois projetos tinha sido votado (Renzi, 2026). Se a lei sair até o último dia de 2026, a alíquota maior poderá ser cobrada noventa dias depois da publicação. Se sair em 2027, só poderá ser cobrada em 2028, porque a Constituição impede o aumento no mesmo ano (Brasil, 1988, art. 150, III). Para quotas, conte com o prazo da junta comercial, já que a norma geral considera a data do registro. Quem deixar para o fim do ano deve protocolar o ato com antecedência."),
+      ("Colocar os bens em uma holding evita o ITCMD?", "Não. A holding é uma empresa que reúne os bens da família, e a passagem das quotas dela aos filhos também paga o imposto. O que muda é o que se avalia: em vez de cada imóvel, as quotas. A lei complementar reduz a diferença que existia nessa troca, porque o piso das quotas passa a ser o patrimônio com os bens a preço de mercado (Brasil, 2026, art. 154, II), quando a lei do estado adotar a regra. A holding continua útil para administrar imóveis, definir quem decide e evitar a divisão dos bens. Ela deve ser avaliada por essas razões, com o custo anual na conta."),
+      ("Posso doar um pouco por ano para pagar uma alíquota menor?", "Essa saída tende a perder efeito. A norma geral manda somar as doações feitas pela mesma pessoa ao mesmo filho, recalcular o imposto a cada nova doação e descontar o que já foi pago (Brasil, 2026, art. 155). O período da soma será definido pela lei de cada estado. Com alíquota única de 4%, dividir não muda o percentual. Com faixas, a soma leva a última doação para as faixas mais altas. A divisão pode fazer sentido por outro motivo, como testar a gestão dos filhos antes de transferir o controle."),
+      ("Para qual estado se paga e quem recolhe o imposto?", "Na doação de quotas, o imposto é do estado onde mora quem doa, e não de onde fica a empresa (Brasil, 2026, art. 159, II, a). O contribuinte é o filho que recebe (art. 157, II). Em São Paulo, o recolhimento é feito antes da assinatura (São Paulo, 2000, art. 18). No Paraná, a doação por instrumento particular tem prazo de trinta dias (Paraná, 2015, art. 24, II). Se os pais pagarem no lugar dos filhos, o valor deve ser documentado, porque pode ser visto como outra doação. Reserve esse dinheiro antes de marcar a data do contrato."),
+      ("A doação de quotas gera imposto de renda?", "Só se o fundador transferir as quotas por valor maior do que o da sua declaração. Nesse caso, ele paga 15% sobre a diferença, até o fim do mês seguinte ao da doação (Brasil, 1997, art. 23, §§ 1º e 2º). Se usar o valor declarado, não paga nada na doação, e os filhos registram as quotas pelo mesmo número. O efeito aparece depois: se venderem a empresa, o ganho será calculado a partir desse valor mais baixo. Quando há venda em vista, vale comparar o imposto da doação com o da venda antes de escolher o valor.")],
+ fontes=[],
+ leia=["acordo-de-socios-o-que-incluir", "holding-familiar-o-que-e-como-funciona", "tributacao-de-dividendos-acima-de-50-mil"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

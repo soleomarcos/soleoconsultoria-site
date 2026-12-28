@@ -1488,6 +1488,142 @@ Comece separando as contas pessoais das contas da empresa e reúna os balanços 
       ("O que o comprador vai pedir para ver?", "Ele costuma pedir os balanços e as declarações dos últimos anos, a lista de clientes por participação na receita, os contratos em vigor, a relação de empregados, os processos e as certidões. O objetivo é confirmar o lucro ajustado e encontrar obrigações que não aparecem na contabilidade. Dados que identificam clientes devem ser entregues por etapas, depois da assinatura de um acordo de confidencialidade. Organizar esses documentos com um ano de antecedência ajuda também a corrigir o que reduz o preço, como contratos verbais ou despesas pessoais misturadas.")],
  fontes=[],
  leia=["saida-de-socio-como-calcular-haveres", "acordo-de-socios-o-que-incluir", "itcmd-2027-doacao-de-quotas"]),
+dict(slug="lucro-presumido-ou-lucro-real-2027", data="2026-12-28", chip=("credito", "Tributário"), crumb="Lucro presumido ou real",
+ title="Lucro presumido ou lucro real em 2027: como comparar",
+ h1="Lucro presumido ou lucro real em 2027: a margem que decide e a conta para a sua empresa",
+ desc="O acréscimo do presumido passa a 20% acima de R$ 5 milhões e a CBS iguala os regimes no consumo. Veja a conta de uma distribuidora e a margem de equilíbrio.",
+ alt="Duas pilhas de moedas de alturas diferentes e um calendário de 2027 com o símbolo de porcentagem",
+ llms="comparação entre lucro presumido e lucro real em 2027, acréscimo de 20% da LC 239/2026 sobre a receita acima de R$ 5 milhões, PIS e Cofins até fevereiro e CBS a partir de março, conta de uma distribuidora de R$ 12 milhões, margem de equilíbrio por faturamento em comércio e serviços, prejuízo acumulado, prazo da opção e comparação com a Itália.",
+ curta="o presumido compensa quando a margem de lucro é maior do que a que a lei presume, e o real, quando é menor. Em 2027, no comércio com receita de R$ 12 milhões, o ponto de equilíbrio fica em 10,1% de margem. A distribuidora do nosso exemplo lucra 6% e pagaria R$ 388,7 mil de IRPJ e CSLL no presumido e R$ 220,8 mil no real. A escolha vale para o ano inteiro e, na prática, é feita em fevereiro.",
+ corpo="""
+## O regime de 2026 pode não servir para 2027
+A escolha entre lucro presumido e lucro real costuma ser renovada por hábito, porque a conta mudava pouco de um ano para o outro. Em 2027 ela muda em dois pontos. Uma lei de novembro dobrou o acréscimo cobrado do presumido na parte da receita que passa de R$ 5 milhões. E a contribuição que substitui PIS e Cofins terá as mesmas regras nos dois regimes.
+
+Com que margem de lucro cada regime passa a compensar? A pergunta interessa a empresas de comércio, indústria e serviços que faturam até R$ 78 milhões, limite do presumido, e que estão fora do Simples Nacional. A resposta depende de dois dados que a empresa já tem: a receita do ano e o lucro apurado pela contabilidade.
+
+## O que cada regime tributa
+Os dois regimes definem a base de dois tributos federais sobre o lucro: o IRPJ, imposto de renda da pessoa jurídica, e a CSLL, contribuição social sobre o lucro líquido.
+
+No lucro real, a base é o lucro da contabilidade, com ajustes previstos em lei. Se a empresa lucra pouco, paga pouco. Se tem prejuízo, não paga.
+
+No lucro presumido, a lei supõe um lucro a partir da receita. Esse percentual, chamado de presunção, é de 8% para o IRPJ e 12% para a CSLL no comércio e na indústria, e de 32% para ambos na maior parte dos serviços (Brasil, 1995a, arts. 15 e 20). O lucro efetivo não entra na conta.
+
+A relação entre os dois está na margem, isto é, no lucro dividido pela receita. Quem lucra mais do que a lei supõe deixa de pagar sobre a diferença no presumido. Quem lucra menos paga sobre um lucro que não teve. A margem em que os dois custam o mesmo é o ponto de equilíbrio.
+
+## O que mudou para 2027
+As alíquotas são iguais nos dois regimes: IRPJ de 15%, adicional de 10% sobre o lucro que passa de R$ 20 mil por mês e CSLL de 9%. A diferença vem toda da base.
+
+Em 2026, a lei passou a aumentar em 10% os percentuais de presunção, só na parcela da receita acima de R$ 5 milhões por ano (Brasil, 2025a, art. 4º, § 5º). A Lei Complementar nº 239, de 24 de novembro de 2026, elevou o acréscimo para 20%, a partir de janeiro para o IRPJ e de março para a CSLL (Brasil, 2026, arts. 4º e 15). No comércio, os 8% viram 9,6%, e os 12%, 14,4%. Nos serviços, os 32% viram 38,4%. O limite é aplicado por período, o que dá R$ 1,25 milhão por trimestre (Receita Federal, 2026).
+
+A segunda mudança está no consumo. Até fevereiro, o presumido paga 3,65% de PIS e Cofins sobre a receita, sem créditos, e o real paga 9,25%, com desconto de créditos sobre as compras, salvo em atividades que a lei mantém na regra antiga (Castro; Viana, 2026; Sitecontabil, 2026). A partir de março entra a CBS, contribuição sobre bens e serviços, que dá crédito a todo contribuinte do regime regular (Brasil, 2025b, art. 47), seja ele do presumido ou do real.
+
+As duas regras se combinam. Antes, o regime do lucro definia também o do PIS e da Cofins, e uma vantagem podia anular a outra. Sem essa ligação, a comparação passa a depender quase só da margem. O acréscimo existe porque a lei incluiu o presumido em um corte geral de benefícios fiscais, classificação que é contestada no Supremo Tribunal Federal, como veremos adiante.
+
+## A conta de uma distribuidora
+Uma distribuidora de material elétrico vende R$ 12 milhões por ano, compra R$ 9,6 milhões em mercadorias e lucra R$ 720 mil antes de IRPJ e CSLL, uma margem de 6%.
+
+No presumido, os primeiros R$ 5 milhões recebem a presunção normal, e os R$ 7 milhões restantes, a aumentada. Para o IRPJ, 8% de 5 milhões são R$ 400 mil, e 9,6% de 7 milhões, R$ 672 mil. Para a CSLL, as parcelas são de R$ 600 mil e R$ 1,008 milhão. No real, a base dos dois tributos é o lucro de R$ 720 mil.
+
+TAB|IRPJ e CSLL da distribuidora em 2027 (em milhares de R$)|elaboração própria, com base em Brasil (1995a; 2025a; 2026).
+| Etapa | Presumido | Real |
+| Base do IRPJ | 1.072,0 | 720,0 |
+| Base da CSLL | 1.608,0 | 720,0 |
+| IRPJ de 15% | 160,8 | 108,0 |
+| Adicional de 10% | 83,2 | 48,0 |
+| CSLL de 9% | 144,7 | 64,8 |
+=| IRPJ e CSLL | 388,7 | 220,8 |
+
+As duas primeiras linhas explicam o resultado: a lei supõe um lucro de R$ 1,072 milhão para o IRPJ e de R$ 1,608 milhão para a CSLL, quando o lucro foi de R$ 720 mil. O adicional incide sobre o que passa de R$ 240 mil no ano. Quase metade da diferença de R$ 167,9 mil vem da CSLL, porque a presunção dela é maior.
+
+Aplicamos os 20% à CSLL no ano todo. Como em janeiro e fevereiro o acréscimo ainda é de 10%, o valor exato seria cerca de R$ 1,3 mil menor. Pelas regras de 2025, sem acréscimo, o presumido custaria R$ 345,6 mil, ou seja, R$ 43,1 mil a menos do que em 2027.
+
+O Gráfico 1 repete a conta para outras margens, com a mesma receita.
+
+{grafico}
+
+AD
+
+A linha do presumido é reta porque o lucro não altera o imposto. A do real sobe com a margem, e as duas se cruzam em 10,1%. Se a distribuidora lucrasse 12%, pagaria R$ 465,6 mil no real, e o presumido passaria a economizar R$ 76,9 mil.
+
+## Qual é a margem de equilíbrio da sua empresa
+O ponto de equilíbrio sobe com a receita, porque uma parcela maior recebe o acréscimo. A Tabela 2 mostra essa margem em quatro faturamentos.
+
+TAB|Margem em que os dois regimes custam o mesmo em 2027 (em % da receita)|elaboração própria, com base em Brasil (1995a; 2025a; 2026).
+| Receita anual | Comércio e indústria | Serviços |
+| R$ 5 milhões | 9,1 | 32,0 |
+| R$ 12 milhões | 10,1 | 35,7 |
+| R$ 30 milhões | 10,6 | 37,3 |
+| R$ 78 milhões | 10,8 | 38,0 |
+
+A leitura é direta: margem acima do número indica o presumido, e abaixo, o real. Até R$ 5 milhões, a lei nova não altera nada. Nos serviços, o equilíbrio é mais alto porque a presunção é de 32%, e poucos negócios com equipe numerosa e aluguel alcançam essa margem.
+
+Dois estudos de caso anteriores à mudança mostram a mesma lógica. Em uma empresa comercial do Recife com margem projetada de 31,5%, o presumido foi o mais barato (Correia et al., 2018). Em uma papelaria mineira que saía de um ano de prejuízo, foi o real (Pinto, 2025). São casos isolados e não representam o setor, e as contas incluem outros tributos, mas a conclusão oposta é compatível com a diferença de margem.
+
+## Quem ganha com o fim do PIS e da Cofins
+Muitas prestadoras de serviços escolhiam o presumido por causa do consumo. Uma consultoria de engenharia com receita de R$ 9 milhões e R$ 1 milhão em compras com crédito pagava R$ 328,5 mil de PIS e Cofins no presumido e pagaria R$ 740 mil no real. A diferença de R$ 411,5 mil mantinha a empresa no presumido mesmo com lucro baixo. Para simplificar, não descontamos o efeito dessas contribuições sobre o lucro.
+
+A partir de março, essa diferença deixa de existir. Resta a do lucro, com equilíbrio em 34,8% para essa receita. Com margem de 20%, a consultoria pagaria R$ 588 mil de IRPJ e CSLL no real e R$ 1,042 milhão no presumido.
+
+Para a distribuidora, o efeito é contrário. Com muitas compras, ela pagaria em 2026 R$ 438 mil de PIS e Cofins no presumido e R$ 222 mil no real. Em 2027, essa vantagem do real só existe em janeiro e fevereiro, cerca de R$ 36 mil. Mesmo sem ela, a margem de 6% basta para indicar o real.
+
+## O que pode alterar o resultado
+O primeiro fator é o prejuízo acumulado. No real, os resultados negativos de anos anteriores reduzem até 30% do lucro do período (Brasil, 1995b, arts. 15 e 16). Se a distribuidora tivesse R$ 1 milhão a compensar, a base cairia para R$ 504 mil, e o total, para R$ 147,4 mil. No presumido, esse saldo não é usado.
+
+A distribuição do lucro no ano também pesa. O real pode ser trimestral ou anual, com pagamentos mensais por estimativa. Quem lucra em um semestre e perde no outro tende a preferir o anual, que soma os resultados antes de aplicar o imposto.
+
+A contabilidade precisa acompanhar a escolha, porque o real exige comprovar cada despesa. Gasto sem documento ou alheio à atividade volta para a base e reduz a vantagem calculada.
+
+Há ainda a discussão no Supremo. Três ações contestam o acréscimo criado em 2025, sem decisão até 5 de dezembro de 2026, e há decisões da Justiça Federal nos dois sentidos (Barbieri, 2026). Um argumento frequente é que o presumido seria uma forma de apurar o imposto, sem natureza de favor. Se for aceito, o equilíbrio volta a 9% no comércio e 32% nos serviços. Por prudência, a escolha deve ser feita com a lei em vigor.
+
+## O que a Itália ensina sobre lucro presumido
+A Itália também tributa pequenos negócios por um lucro suposto. O percentual é de 40% da receita no comércio e de 78% nas profissões técnicas, com alíquota única de 15%, e as despesas não contam (Migliorini, 2026). A semelhança está no mecanismo: ganha quem gasta menos do que a lei supõe.
+
+A diferença está no alcance. O regime italiano só aceita receita de até 85 mil euros por ano e pessoas físicas com atividade própria, enquanto o brasileiro vai a R$ 78 milhões. Aqui, a escolha envolve empresas médias, com contabilidade completa, para as quais simular os dois regimes custa pouco em relação ao que pode economizar.
+
+## Como decidir até fevereiro
+Em 2027, o presumido compensa para quem lucra acima da margem de equilíbrio da sua receita, e o real, para quem lucra abaixo ou tem prejuízo a compensar. Na distribuidora, a troca economizaria R$ 167,9 mil no ano.
+
+O presumido é confirmado com o pagamento da primeira quota do trimestre, em abril, e o real anual, com o imposto de janeiro, pago até o fim de fevereiro (Brasil, 1996, arts. 3º, 6º e 26). Como o PIS e a Cofins de janeiro já seguem o regime escolhido, convém decidir antes desse primeiro pagamento.
+
+Reúna o balancete de 2026, a projeção de receita e de margem para 2027, o saldo de prejuízos fiscais e as compras com crédito. Se a margem estiver a menos de dois pontos do equilíbrio, simule também um ano melhor e um pior. A opção vale para o ano inteiro.
+""",
+ # milhares de R$: presumido = 0,15 x 1.072 + 0,10 x (1.072 - 240) + 0,09 x 1.608 = 388,72; real = 0,34 x L - 24 (L > 240); equilibrio = (388,72 + 24) / 0,34 = 1.213,9 = 10,1%; servicos 9 mi: (1.600 + 1.536) / 9.000 = 34,8%
+ graficos=[{
+  "titulo": "IRPJ e CSLL em 2027 conforme a margem, com receita de R$ 12 milhões", "sub": "Em milhares de R$, no comércio",
+  "x": "Lucro antes de IRPJ e CSLL, em % da receita", "eixo_x": [0, 2, 4, 6, 8, 10, 12, 14], "eixo_y": [0, 100, 200, 300, 400, 500, 600],
+  "rot": ("margem de {}%", "R$ {} mil"), "fonte": "elaboração própria, com as regras da Tabela 1.",
+  "linhas": [
+   ("Lucro real", "l", [(0, 0), (2, 57.6), (6, 220.8), (14, 547.2)], [(2, 57.6, (10, 5, "start")), (6, 220.8, (10, 6, "start")), (10.1, 388.7, (8, 18, "start")), (14, 547.2, (-10, -4, "end"))]),
+   ("Lucro presumido", "r", [(0, 388.7), (14, 388.7)], [(0, 388.7, (6, -9, "start"))]),
+  ]}],
+ refs=[
+  "BARBIERI, M. L. **LC 239/2026 e o lucro presumido**. Barbieri Advogados, 25 nov. 2026, atualizado em 5 dez. 2026. Disponível em: <https://www.barbieriadvogados.com/lc-239-2026-lucro-presumido/>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-lei nº 1.598, de 26 de dezembro de 1977**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/Del1598.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.249, de 26 de dezembro de 1995**. 1995a. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9249.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.065, de 20 de junho de 1995**. 1995b. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9065.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.430, de 27 de dezembro de 1996**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9430.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.718, de 27 de novembro de 1998**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 224, de 26 de dezembro de 2025**. 2025a. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. 2025b. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 239, de 24 de novembro de 2026**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm>. Acesso em: 28 dez. 2026.",
+  "CASTRO, V. T. de; VIANA, G. A. Lucro presumido em xeque: o que muda em 2027. **Migalhas**, 6 maio 2026. Disponível em: <https://www.migalhas.com.br/depeso/455334/lucro-presumido-em-xeque-o-que-muda-em-2027>. Acesso em: 28 dez. 2026.",
+  "CORREIA, J. J. A. et al. Utilização de artefatos da gestão empresarial para análise da economia tributária de empresas comerciais. **REFAS: Revista FATEC Zona Sul**, v. 4, n. 2, 2018. Disponível em: <https://dialnet.unirioja.es/descarga/articulo/6325949.pdf>. Acesso em: 28 dez. 2026.",
+  "MARINS, R.; CORRALO, C. IBS e CBS não compõem a base do IRPJ e da CSLL no lucro presumido. **Consultor Jurídico**, 18 jul. 2026. Disponível em: <https://www.conjur.com.br/2026-jul-18/ibs-e-cbs-nao-compoem-a-base-do-irpj-e-da-csll-no-lucro-presumido/>. Acesso em: 28 dez. 2026.",
+  "MIGLIORINI, F. **Partita IVA forfettaria**: guida. Fiscomania, 21 set. 2026. Disponível em: <https://fiscomania.com/partita-iva-forfettaria-guida>. Acesso em: 28 dez. 2026.",
+  "PINTO, R. C. S. **Decifrando os regimes tributários**: o caso de uma papelaria. 2025. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal de Uberlândia. Disponível em: <https://repositorio.ufu.br/bitstream/123456789/46905/1/DecifrandoRegimesTribut%c3%a1rios.pdf>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL. **Perguntas e respostas**: redução dos incentivos e benefícios tributários. Versão 5. 30 jul. 2026. Disponível em: <https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/beneficios-fiscais/perguntas-e-respostas-reducao-dos-incentivos-e-beneficios-tributarios-v5-final.pdf>. Acesso em: 28 dez. 2026.",
+  "SITECONTABIL. **Decisão de Dias Toffoli mantém regras de PIS e Cofins até 28 de fevereiro de 2027**. 22 dez. 2026. Disponível em: <https://sitecontabil.com.br/noticias_empresariais/ler/decisao-de-dias-toffoli-mantem-regras-de-pis-e-cofins-ate-28-de-fevereiro-de-2027>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Refazemos a conta com o balancete da empresa nos dois regimes, mês a mês, incluindo o PIS e a Cofins de janeiro e fevereiro, a CBS a partir de março e os prejuízos a compensar. Você recebe a comparação por escrito, em conjunto com o seu contador, antes do primeiro pagamento do ano.",
+ msg="Olá! Quero comparar lucro presumido e lucro real para 2027 com os números da minha empresa.",
+ chamada="Informe a atividade, o faturamento de 2026, o lucro aproximado e se há prejuízo acumulado.",
+ faq=[("Até quando posso escolher o regime de 2027?", "O presumido é confirmado com o pagamento da primeira ou única quota do primeiro trimestre, que vence em 30 de abril de 2027 (Brasil, 1996, arts. 5º e 26). O real anual é confirmado com o imposto de janeiro, pago até o último dia útil de fevereiro (arts. 3º e 6º). Na prática, a decisão vem antes, porque o cálculo do PIS e da Cofins de janeiro é diferente em cada regime. Se a empresa recolher essas contribuições como presumido e depois mudar, precisará corrigir os dois meses, com os acréscimos sobre o que tiver faltado."),
+      ("Posso trocar de regime no meio do ano?", "Como regra, não. A opção pelo presumido é definitiva para todo o ano (Brasil, 1998, art. 13, § 1º), e a pelo real também (Brasil, 1996, art. 3º). A razão, em nossa leitura, é impedir que a empresa escolha, a cada trimestre, o cálculo mais favorável. Por isso, a comparação deve usar a margem esperada para os doze meses. Se o ano for incerto, simule um cenário bom e um ruim. Quando os dois apontam para o mesmo regime, a decisão é segura. Quando divergem, pese qual deles é mais provável e quanto custaria errar."),
+      ("Empresa com prejuízo paga imposto no lucro presumido?", "Paga. A base é um percentual da receita, e por isso o IRPJ e a CSLL são devidos mesmo que as despesas superem as vendas (Brasil, 1995a, arts. 15 e 20). No lucro real, o prejuízo zera os dois tributos no período e ainda forma um saldo que reduz até 30% dos lucros seguintes (Brasil, 1995b, arts. 15 e 16). Empresas em expansão, com investimento alto e resultado baixo nos primeiros anos, costumam se beneficiar dessa regra. É preciso manter a contabilidade em ordem, porque o saldo só vale se puder ser comprovado."),
+      ("A partir de que faturamento o lucro real é obrigatório?", "Quando a receita total do ano anterior passa de R$ 78 milhões, ou de R$ 6,5 milhões por mês de atividade, se a empresa funcionou por menos de doze meses (Brasil, 1998, arts. 13 e 14). Algumas empresas são obrigadas em qualquer faturamento, entre elas bancos, seguradoras, factorings e as que têm lucros ou rendimentos vindos do exterior. O limite olha para o ano anterior. Quem passou de R$ 78 milhões em 2026 começa 2027 no real, ainda que espere vender menos."),
+      ("CBS e IBS entram na receita usada no presumido?", "A resposta provável é não, mas falta uma posição oficial. A lei exclui da receita bruta os tributos não cumulativos cobrados à parte do comprador (Brasil, 1977, art. 12, § 4º), e a CBS e o IBS são destacados na nota dessa forma. Marins e Corralo (2026) defendem essa leitura com base na lei atual e sugerem que a Receita Federal a confirme. O efeito é relevante: em uma venda de R$ 100 mil com R$ 10,5 mil de tributos, a presunção incidiria sobre R$ 100 mil. Convém registrar os valores separados desde o primeiro mês.")],
+ fontes=[],
+ leia=["recuperacao-de-creditos-tributarios-empresas", "sair-do-simples-nacional-2027-prazo", "tributacao-de-dividendos-acima-de-50-mil"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

@@ -49,7 +49,7 @@ TEMAS = [
   desc="Como escolher o regime tributário para 2027, o que muda no Simples com CBS e IBS, limite do MEI, exclusão do Simples e planejamento tributário.",
   intro=["O regime que você escolhe decide quanto a empresa paga, quanto crédito o cliente toma e quanta obrigação tem para entregar por mês. Em 2027 tem uma data nova no calendário. De 1º a 31 de março, a empresa do Simples decide se recolhe CBS e IBS fora do DAS no segundo semestre.",
          "Leia primeiro o que muda no Simples. Depois veja as oito decisões do planejamento de 2027 e, se a sua empresa presta serviço, a comparação por tipo de atividade."],
-  trilha=[A+"sair-do-simples-nacional-2027-prazo/", A+"termo-de-exclusao-do-simples-nacional/", A+"impostos-revenda-de-veiculos-usados/", A+"reforma-tributaria-simples-nacional-o-que-muda/", A+"planejamento-tributario-2027-empresas/", A+"reforma-tributaria-prestadores-de-servicos/", A+"reforma-tributaria-2027-o-que-muda/"],
+  trilha=[A+"sair-do-simples-nacional-2027-prazo/", A+"lucro-presumido-ou-lucro-real-2027/", A+"termo-de-exclusao-do-simples-nacional/", A+"impostos-revenda-de-veiculos-usados/", A+"reforma-tributaria-simples-nacional-o-que-muda/", A+"planejamento-tributario-2027-empresas/", A+"reforma-tributaria-prestadores-de-servicos/", A+"reforma-tributaria-2027-o-que-muda/"],
   mais=[R+"consultoria-tributaria/", R+"contabilidade-consultiva-e-financas/", SIM, A+"credito-de-cbs-e-ibs-como-funciona/"],
   problemas=["simples-ou-lucro-presumido", "simples-por-dentro-ou-por-fora", "passei-do-limite-do-mei", "exclusao-do-simples"]),
  dict(slug="caixa-credito-e-dividas", nome="Caixa, crédito e dívidas", curto="Caixa e dívidas",
@@ -159,6 +159,7 @@ PRINCIPAL = {
  A+"recuperacao-de-creditos-tributarios-empresas/": "credito-e-nota-fiscal",
  A+"itcmd-2027-doacao-de-quotas/": "socios-e-sucessao",
  A+"como-calcular-o-valor-de-uma-empresa-para-venda/": "socios-e-sucessao",
+ A+"lucro-presumido-ou-lucro-real-2027/": "simples-nacional-e-regimes",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

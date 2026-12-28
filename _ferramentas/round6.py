@@ -488,7 +488,7 @@ def md7(p):
 def grafico_linhas(g, num=1):
     """Linhas prontas de texto_setor.py ou de artigo, com valor nos pontos rotulados.
     rot = como ler x e y no texto alternativo; um ponto pode trazer (dx, dy, âncora) do rótulo."""
-    W, H, L, T, B = 440, 300, 50, 22, 250
+    W, H, L, T, B = 440, 300, g.get("esq", 50), 22, 250  # esq: margem do eixo y, maior para número longo
     bx = str if g.get("anos") else br  # ano no eixo x sai sem ponto de milhar
     ex, ey = g["eixo_x"], g["eixo_y"]
     X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731

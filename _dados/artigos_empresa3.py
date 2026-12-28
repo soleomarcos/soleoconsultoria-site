@@ -1367,6 +1367,127 @@ O primeiro passo é pedir ao contador o balanço atualizado e avaliar o imóvel 
       ("A doação de quotas gera imposto de renda?", "Só se o fundador transferir as quotas por valor maior do que o da sua declaração. Nesse caso, ele paga 15% sobre a diferença, até o fim do mês seguinte ao da doação (Brasil, 1997, art. 23, §§ 1º e 2º). Se usar o valor declarado, não paga nada na doação, e os filhos registram as quotas pelo mesmo número. O efeito aparece depois: se venderem a empresa, o ganho será calculado a partir desse valor mais baixo. Quando há venda em vista, vale comparar o imposto da doação com o da venda antes de escolher o valor.")],
  fontes=[],
  leia=["acordo-de-socios-o-que-incluir", "holding-familiar-o-que-e-como-funciona", "tributacao-de-dividendos-acima-de-50-mil"]),
+dict(slug="como-calcular-o-valor-de-uma-empresa-para-venda", data="2026-12-28", chip=("contratos", "Societário"), crumb="Valor da empresa para venda",
+ title="Quanto vale a minha empresa? Como calcular o preço de venda",
+ h1="Como calcular o valor de uma empresa para venda: do lucro do ano ao dinheiro que o dono recebe",
+ desc="O preço parte do lucro que fica para o comprador, e não do faturamento. Veja a conta de uma loja, o efeito do risco e quanto sobra depois do imposto.",
+ alt="Loja ao lado de uma etiqueta de preço e de moedas empilhadas",
+ llms="ajuste do lucro para retirar o que é do dono, múltiplo como inverso do retorno exigido, conta de uma loja de materiais elétricos, piso dos bens, dívidas, imposto de renda na venda, parcela condicionada a metas, venda de quotas ou do estabelecimento e comparação com os Estados Unidos.",
+ curta="o preço vem do lucro que a empresa dará ao comprador, dividido pelo retorno que ele exige para correr o risco. No nosso exemplo, uma loja que declara R$ 300 mil de lucro por ano gera R$ 196 mil depois de pagar um gerente e o aluguel que o dono não cobrava. Com retorno de 25% ao ano, vale R$ 784 mil. Descontados o empréstimo e o imposto, o dono recebe R$ 587.900. Se o comprador exigir mais de 37,7%, vender os bens separados rende mais.",
+ corpo="""
+## O número que o dono tem na cabeça
+Quem construiu uma empresa costuma chegar ao preço por um destes caminhos: um percentual do faturamento, o que investiu ao longo dos anos ou o valor pedido por um concorrente. O comprador faz outra conta. Ele quer saber quanto dinheiro o negócio dará depois que o dono atual sair, e quanto pode perder se algo não ocorrer como previsto.
+
+Como se passa do lucro do ano a um preço que os dois lados consigam defender? A pergunta interessa a quem quer vender agora, a quem pensa em se aposentar nos próximos anos e a sócios que receberam uma proposta. Conhecer a conta antes da negociação permite corrigir, com tempo, os pontos que mais reduzem o valor.
+
+## Lucro ajustado, retorno e múltiplo
+O lucro ajustado é o que a empresa renderia se fosse administrada por um profissional contratado, sem as despesas particulares do dono e sem os gastos que não se repetem. Ele difere do lucro da contabilidade porque, em empresas pequenas, o dono muitas vezes trabalha por uma retirada baixa ou cede o próprio imóvel sem cobrar aluguel.
+
+O retorno exigido é o ganho anual que o comprador quer sobre o dinheiro investido. Uma aplicação ligada à Selic, a taxa básica de juros, rende perto de 13,75% ao ano em dezembro de 2026, com pouco risco. Uma empresa pode perder clientes, por isso precisa prometer mais.
+
+O múltiplo é o número de vezes que o preço contém o lucro anual. Ele parece uma regra de mercado, mas resulta do retorno: quem exige 25% ao ano paga quatro vezes o lucro, porque 1 dividido por 0,25 é 4. Quem exige 20% paga cinco vezes. Discutir o múltiplo é, no fundo, discutir o risco do negócio.
+
+## Por que o faturamento engana
+A lei não impõe um método para vender a empresa. Comprador e vendedor combinam o preço, e o critério de balanço especial do Código Civil serve para outra situação, a do sócio que sai e recebe da própria sociedade (Brasil, 2002, art. 1.031). Sem regra legal, o método precisa se justificar pelo raciocínio econômico.
+
+O raciocínio é que o preço de um bem que gera renda depende dessa renda futura. Se o lucro se mantém igual por muitos anos, o valor é o lucro dividido pelo retorno exigido. Duas lojas que vendem R$ 2,4 milhões por ano, uma com lucro de R$ 300 mil e outra com R$ 50 mil, têm o mesmo faturamento e valores muito diferentes.
+
+A regra do lucro interage com a do trabalho do dono. Damodaran (s.d.), professor da Universidade de Nova York, recomenda descontar o salário de mercado de um administrador e retirar as despesas pessoais lançadas na empresa antes de avaliar um negócio fechado. Sem esses ajustes, o comprador pagaria por um lucro que desaparece quando o dono vai embora.
+
+## A conta de uma loja de materiais elétricos
+No exemplo, uma loja vende R$ 2,4 milhões por ano e teve lucro de R$ 300 mil, depois dos tributos e da reposição de equipamentos, e antes dos juros de um empréstimo. O dono retira R$ 24 mil por ano de pró-labore, trabalha todos os dias no balcão e é o proprietário do imóvel, pelo qual não cobra aluguel.
+
+O primeiro passo soma ao lucro o que não continuará como despesa: a reforma do telhado, os gastos pessoais do dono e a retirada dele. O segundo desconta o que o comprador terá de pagar: um gerente, por R$ 12 mil mensais com encargos, e o aluguel de R$ 5 mil por mês.
+
+TAB|Do lucro da contabilidade ao lucro que fica para o comprador (em R$ por ano)|elaboração própria, com valores hipotéticos.
+| Etapa | Valor |
+| Lucro da contabilidade | 300.000 |
+| Reforma do telhado, que não se repete | 40.000 |
+| Gastos pessoais do dono | 36.000 |
+| Pró-labore atual do dono | 24.000 |
+| Gerente contratado | −144.000 |
+| Aluguel do imóvel | −60.000 |
+=| Lucro ajustado | 196.000 |
+
+As três linhas de acréscimo somam R$ 100 mil, e as duas de desconto, R$ 204 mil. O gerente é o item de maior peso, porque o trabalho do dono valia seis vezes o que ele retirava. O imóvel fica fora da venda, e o dono passará a receber os R$ 60 mil de aluguel. O terceiro passo divide o lucro ajustado pelo retorno. Com 25% ao ano, que são os 13,75% da Selic mais 11,25 pontos pelo risco, o valor é de R$ 784 mil. Aplicado ao lucro sem ajuste, o mesmo múltiplo daria R$ 1,2 milhão, e o comprador encontraria a diferença de R$ 416 mil ao conferir as despesas do dono.
+
+AD
+
+## Quanto o risco tira do preço
+O retorno de 25% é uma hipótese, e é ela que mais altera o resultado. O Gráfico 1 mantém o lucro de R$ 196 mil e muda só essa premissa. A linha tracejada é o que a loja obteria se vendesse o estoque, os veículos e os equipamentos em separado, já descontado o custo de encerrar a atividade: R$ 520 mil.
+
+{grafico}
+
+Entre 20% e 30% de retorno, o preço vai de R$ 980 mil a R$ 653 mil. As duas linhas se encontram em 37,7%. Um comprador que exija mais do que isso oferecerá menos do que valem os bens, e a conclusão se inverte: passa a ser melhor encerrar a atividade e vender o que ela possui. Até esse ponto, o que excede R$ 520 mil é o valor da clientela, do ponto e da organização.
+
+O dono pode agir sobre o risco antes da venda. Se um quarto do lucro depender de clientes que só compram por causa dele, o comprador contará com R$ 147 mil, e o preço cairá para R$ 588 mil. São R$ 196 mil a menos, que podem ser evitados com um gerente treinado e contratos em nome da empresa. O crescimento atua no sentido oposto. Com lucro que sobe 5% ao ano, a divisão passa a ser por 20%, e o valor chega a R$ 980 mil, desde que haja histórico que sustente a previsão.
+
+## Do valor da loja ao que o dono recebe
+O valor do negócio ainda não é o preço das quotas. Quem compra as quotas assume a empresa com o empréstimo e com o caixa que ela tiver. Por isso, a dívida é descontada e o dinheiro em conta é somado. Depois vem o imposto de renda do vendedor: 15% sobre o ganho, até R$ 5 milhões (Brasil, 1995, art. 21). O ganho é a diferença entre o preço e o custo das quotas, aqui de R$ 100 mil.
+
+TAB|Do valor do negócio ao valor recebido (em R$)|elaboração própria, com base em Brasil (1995, art. 21).
+| Etapa | Valor |
+| Valor do negócio | 784.000 |
+| Empréstimo bancário | −150.000 |
+| Dinheiro em caixa | 40.000 |
+| Preço das quotas (soma das três linhas) | 674.000 |
+| Imposto de renda de 15% sobre R$ 574 mil | −86.100 |
+=| Valor recebido pelo dono | 587.900 |
+
+O empréstimo reduz o preço em R$ 150 mil, mas livra o dono de uma dívida que ele teria de pagar. O imposto leva quase 13% do preço, e um custo de aquisição mal documentado o aumenta. O total recebido, de R$ 587.900, é o número a comparar com três anos de lucro ajustado, que somam o mesmo que R$ 588 mil. A venda antecipa cerca de três anos de resultado e transfere o risco dos seguintes.
+
+Parte do preço pode ficar para depois. Em estudo da Ártica Clairfield, do escritório BZCP e do Insper com 30 empreendedores que venderam empresas entre 2020 e 2026, 21% do valor, em média, dependia de metas futuras, e menos da metade recebeu tudo o que foi combinado nessa parcela (Brigatto, 2026). A amostra é pequena e reúne negócios muito maiores do que a loja, mas mostra que o valor condicionado não deve entrar na conta como certo. Para a Receita Federal, essa parcela integra o preço e é tributada como ganho de capital quando a condição se cumpre (Receita Federal do Brasil, 2026).
+
+## Vender as quotas ou só o negócio
+Há dois objetos possíveis de venda, e cada um distribui as dívidas de um modo. Na venda das quotas, a empresa continua a mesma, com todas as obrigações, e o antigo sócio ainda responde por dois anos pelas que tinha nessa condição (Brasil, 2002, art. 1.003). O comprador, então, pede descontos ou retém parte do preço para o que pode surgir.
+
+Na venda do estabelecimento, transferem-se o ponto, o estoque, os equipamentos e a clientela. O comprador responde pelas dívidas que estavam na contabilidade, e o vendedor continua obrigado com ele por um ano (art. 1.146). As obrigações trabalhistas passam ao comprador, e os tributos do negócio também, por inteiro se o vendedor encerrar a atividade (Brasil, 1943, art. 448-A; Brasil, 1966, art. 133). Nessa forma, a lei impede o vendedor de concorrer por cinco anos, salvo autorização (Brasil, 2002, art. 1.147). Na venda de quotas, convém escrever essa regra no contrato.
+
+## O que as vendas nos Estados Unidos mostram
+Nos Estados Unidos, um portal de compra e venda publica os preços de negócios pequenos. No terceiro trimestre de 2026, empresas vendidas por menos de US$ 1 milhão saíram, em média, por 2,3 vezes o resultado anual, e as maiores, por 3,7 vezes (BizBuySell, 2026a). Uma explicação provável é que o porte reduz o risco: a empresa maior depende menos do dono e de poucos clientes, e por isso o múltiplo sobe.
+
+A comparação exige cuidado, porque o resultado usado lá inclui a remuneração do dono (BizBuySell, 2026b). Na mesma base, a loja do exemplo teria R$ 340 mil, e os R$ 784 mil corresponderiam a 2,3 vezes, embora na nossa conta o múltiplo seja 4. Quem aplicasse o múltiplo 4 sobre os R$ 340 mil chegaria a R$ 1,36 milhão, R$ 576 mil acima do valor calculado, porque contaria como lucro o salário do gerente que terá de pagar.
+
+Também não há consenso sobre o desconto de empresas fechadas. Officer (2007) encontrou preços de 15% a 30% menores do que os de companhias abertas semelhantes. Jaffe et al. (2019), com outro método, não acharam evidência desse desconto. No Brasil, Lima, Lopes e Dutra (2009) avaliaram três empresas pequenas e concluíram que o resultado deve ser uma faixa de valores, e não um número exato. Adotamos essa posição: uma faixa explicada resiste melhor à negociação do que um preço único.
+
+## Antes de anunciar a venda
+O preço defensável é o lucro ajustado dividido por um retorno compatível com o risco, com os bens como piso. No exemplo, a faixa razoável vai de R$ 653 mil a R$ 980 mil antes da dívida. Pedir R$ 1,2 milhão afastaria compradores informados, e aceitar R$ 520 mil entregaria a clientela sem cobrar por ela.
+
+Comece separando as contas pessoais das contas da empresa e reúna os balanços dos últimos três anos, os contratos e as certidões. Refaça a Tabela 1 com esses números e com os tributos que valerão a partir de 1º de março de 2027. Antes de abrir os dados a um interessado, assine um acordo de confidencialidade. Se o que está em jogo é a saída de um sócio, e não a venda a terceiros, o cálculo é outro e está em [saída de sócio](/artigos/saida-de-socio-como-calcular-haveres/).
+""",
+ # lucro ajustado: 300 + 40 + 36 + 24 - 144 - 60 = 196; 196/0,25 = 784; 196/520 = 37,7%; na base americana: 300 + 40 + 36 + 24 - 60 = 340; 784/340 = 2,31
+ graficos=[{
+  "titulo": "Preço da loja conforme o retorno que o comprador exige", "sub": "Em milhares de R$, com lucro ajustado de R$ 196 mil por ano",
+  "x": "Retorno exigido, em % ao ano", "eixo_x": [15, 20, 25, 30, 35, 40], "eixo_y": [200, 400, 600, 800, 1000, 1200, 1400],
+  "rot": ("{}% ao ano", "R$ {} mil"), "fonte": "elaboração própria, com os valores da Tabela 1.",
+  "linhas": [
+   ("Preço pelo lucro", "l", [(x / 2, 196 / (x / 200)) for x in range(30, 81)], [(20, 980, (10, -8, "start")), (25, 784, (10, -8, "start")), (30, 653, (8, -10, "start")), (40, 490, (0, 22, "end"))]),
+   ("Venda dos bens em separado", "r", [(15, 520), (40, 520)], [(15, 520, (4, 20, "start"))]),
+  ]}],
+ refs=[
+  "BIZBUYSELL. **Insight report**: third quarter 2026. 2026a. Disponível em: <https://www.bizbuysell.com/insight-report/>. Acesso em: 28 dez. 2026.",
+  "BIZBUYSELL. **Seller's discretionary earnings**. 2026b. Disponível em: <https://www.bizbuysell.com/learning-center/article/sellers-discretionary-earnings/>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-Lei nº 5.452, de 1º de maio de 1943**. Consolidação das Leis do Trabalho. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.981, de 20 de janeiro de 1995**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8981.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "BRIGATTO, G. No M&A, fundadores nem sempre recebem tudo que foi negociado. **Startups**, 10 nov. 2026. Disponível em: <https://startups.com.br/negocios/ma/no-ma-fundadores-nem-sempre-recebem-tudo-que-foi-negociado/>. Acesso em: 28 dez. 2026.",
+  "DAMODARAN, A. **Valuing private firms**: chapter 24. Nova York: New York University, s.d. Disponível em: <https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch24.pdf>. Acesso em: 28 dez. 2026.",
+  "JAFFE, J. F. et al. Do unlisted targets sell at discounts? **Journal of Financial and Quantitative Analysis**, v. 54, n. 3, p. 1371-1401, 2019. Disponível em: <https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/do-unlisted-targets-sell-at-discounts/5DB2DDB0154D458A8AD9D7900F1B4D4E>. Acesso em: 28 dez. 2026.",
+  "LIMA, M. V. A. de; LOPES, A. L. M.; DUTRA, A. Contribuição da metodologia multicritério de apoio à decisão no método do fluxo de caixa descontado usado para avaliar empresas de pequeno porte. **Revista Gestão Industrial**, v. 5, n. 3, p. 136-154, 2009. Disponível em: <https://periodicos.utfpr.edu.br/revistagi/article/download/443/320>. Acesso em: 28 dez. 2026.",
+  "OFFICER, M. S. The price of corporate liquidity: acquisition discounts for unlisted targets. **Journal of Financial Economics**, v. 83, n. 3, p. 571-598, 2007. Resumo disponível em: <https://academicnewsletter.sufe.edu.cn/info/357430>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL. **Solução de Consulta Cosit nº 96, de 24 de junho de 2026**. Disponível em: <https://rotadajurisprudencia.com.br/wp-content/uploads/2026/07/SC-Cosit-ny-96-2026.pdf>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Refazemos o lucro da sua empresa como o comprador fará, calculamos uma faixa de preço com as premissas escritas e apontamos o que pode ser corrigido antes da venda. Depois, preparamos a confidencialidade, a proposta e o contrato, com a divisão das dívidas e a forma de pagamento.",
+ msg="Olá! Li o artigo sobre o valor da empresa para venda e quero avaliar a minha.",
+ chamada="Informe a atividade, o faturamento e o lucro do último ano, quanto você retira por mês, se há dívidas e se já existe um interessado.",
+ faq=[("Dá para calcular o valor da empresa pelo faturamento?", "Só como conferência inicial. O faturamento não mostra quanto sobra, e o comprador paga pelo que sobra. No exemplo do artigo, o preço de R$ 784 mil equivale a 33% das vendas do ano, mas uma loja com a mesma receita e metade do lucro valeria metade disso. O percentual serve quando se comparam empresas do mesmo ramo, porte e margem, porque nesse caso o lucro por real vendido é parecido. Se alguém propuser um preço pelo faturamento, transforme-o em múltiplo do lucro ajustado e veja qual retorno ele supõe."),
+      ("Qual é o múltiplo usado no Brasil para pequenas empresas?", "Não encontramos estatística pública e representativa das vendas de pequenas empresas no país. Os múltiplos que circulam vêm de intermediários ou de negócios maiores, com critérios de lucro diferentes. O caminho mais seguro é partir do retorno: dividir 1 pela taxa exigida. Com a Selic em 13,75% ao ano, um retorno de 25% leva a 4 vezes o lucro ajustado, e um de 35%, a 2,9 vezes. Quando os juros caem, o mesmo lucro sustenta um preço maior, desde que o risco do negócio não mude."),
+      ("Posso vender uma empresa que tem dívidas?", "Pode, desde que elas sejam informadas e entrem no preço. Na venda de quotas, a dívida continua na empresa, e por isso é descontada do valor. Na venda do estabelecimento, se os bens que sobram ao vendedor não bastarem para pagar o que ele deve, a operação depende do pagamento ou da concordância dos credores, que têm trinta dias para se manifestar depois de notificados (Brasil, 2002, art. 1.145). Débitos tributários e trabalhistas merecem lista própria, porque podem alcançar o comprador. Omiti-los costuma gerar pedido de indenização depois da assinatura."),
+      ("Quanto se paga de imposto na venda da empresa?", "A pessoa física que vende quotas paga 15% sobre o ganho de até R$ 5 milhões, com alíquotas de 17,5% a 22,5% nas parcelas acima desse valor (Brasil, 1995, art. 21). O ganho é o preço menos o custo que consta na declaração. Se as quotas forem vendidas em partes até o fim do ano seguinte, os ganhos se somam para definir a alíquota (art. 21, § 3º). Quando a própria empresa vende o estabelecimento, o ganho é dela, e o cálculo segue o seu regime tributário. Vale comparar as duas formas antes de fechar o preço."),
+      ("O que o comprador vai pedir para ver?", "Ele costuma pedir os balanços e as declarações dos últimos anos, a lista de clientes por participação na receita, os contratos em vigor, a relação de empregados, os processos e as certidões. O objetivo é confirmar o lucro ajustado e encontrar obrigações que não aparecem na contabilidade. Dados que identificam clientes devem ser entregues por etapas, depois da assinatura de um acordo de confidencialidade. Organizar esses documentos com um ano de antecedência ajuda também a corrigir o que reduz o preço, como contratos verbais ou despesas pessoais misturadas.")],
+ fontes=[],
+ leia=["saida-de-socio-como-calcular-haveres", "acordo-de-socios-o-que-incluir", "itcmd-2027-doacao-de-quotas"]),
 dict(slug="lucro-presumido-ou-lucro-real-2027", data="2026-12-28", chip=("credito", "Tributário"), crumb="Lucro presumido ou real",
  title="Lucro presumido ou lucro real em 2027: como comparar",
  h1="Lucro presumido ou lucro real em 2027: a margem que decide e a conta para a sua empresa",

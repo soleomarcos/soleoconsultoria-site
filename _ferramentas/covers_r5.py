@@ -279,6 +279,12 @@ S["itcmd-2027-doacao-de-quotas"] = ("consult", "", f"""
 
 S["execucao-fiscal-quando-o-socio-responde"] = ("credito", "", f"""
 {store(120, 250, 1.25)}{doc(500, 210, 210, 280)}<path d="M730 290 L850 200 M730 350 H850 M730 410 L850 520" fill="none" stroke="{GOLD}" stroke-width="10" stroke-linecap="round"/>{coin(930, 180, 66, "A", fs=54)}{coin(930, 350, 66, "B", fs=54)}{coin(930, 520, 66, "C", fs=54)}""")
+S["conta-da-empresa-bloqueada-judicialmente"] = ("credito", "", f"""
+{coin(230, 200, 74, "A", fs=60)}{coin(230, 370, 74, "B", fs=60)}{coin(230, 540, 74, "C", fs=60)}<path d="M330 200 L470 330 M330 370 H470 M330 540 L470 410" fill="none" stroke="{GOLD}" stroke-width="10" stroke-linecap="round"/><g filter="url(#sh)"><path d="M570 330 v-60 a70 70 0 0 1 140 0 v60" fill="none" stroke="{GOLD}" stroke-width="24"/><rect x="520" y="320" width="240" height="190" rx="22" fill="url(#cream)"/><circle cx="640" cy="400" r="22" fill="#0B1D40"/><rect x="630" y="405" width="20" height="54" rx="8" fill="#0B1D40"/></g>{_cal(890, 240, "DIAS", "5")}""")
+S["como-calcular-o-valor-de-uma-empresa-para-venda"] = ("contratos", "", f"""
+{store(200, 190, 1.4)}<path d="M610 330 h150" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M752 292 l66 38 l-66 38 z" fill="{GOLD}"/>{coin(960, 330, 118, "4x", fs=80)}""")
+S["lucro-presumido-ou-lucro-real-2027"] = ("credito", "", f"""
+{_pilha(270, 500, 9, GOLD)}{_pilha(570, 500, 5, GOLD)}<path d="M150 560 H690" stroke="#F3E9D6" stroke-width="8" stroke-linecap="round"/>{_cal(800, 170, "2027", "%")}""")
 
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):

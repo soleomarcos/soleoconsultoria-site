@@ -33,6 +33,11 @@ RELEASE = "dezembro de 2026"
 # data da última revisão de conteúdo dos setores: mudar só quando o texto for revisado de verdade
 REV, PUB = "2026-12-25", "2026-12-22"
 REV_BR = "25/12/2026"
+
+
+def rev(n):
+    """Data da última revisão do setor: campo rev de texto_setor.py ou a data geral."""
+    return TEXTO.get(n["slug"], {}).get("rev", REV)
 ALIQ = 0.105  # CBS 10,4% + IBS 0,1% em 2027
 UF_NOME = {
     "AC": "Acre",
@@ -364,7 +369,7 @@ def head6(title, desc, url, ld):
 
 
 def trib_hoje(n):
-    return HOJE_TRIB[n["grupo"]]
+    return TEXTO.get(n["slug"], {}).get("hoje") or HOJE_TRIB[n["grupo"]]
 
 
 def depois(n):
@@ -539,7 +544,7 @@ main p.ft7{font:14px/1.5 "Source Sans 3",system-ui,sans-serif!important;color:va
 .gf7 svg{display:block;width:100%;max-width:620px;height:auto;margin:10px 0 4px}.gf7 text{font:13px "Source Sans 3",system-ui,sans-serif;fill:var(--t2)}.gf7 .v{font-weight:700;fill:var(--tf)}
 .gf7 path{fill:none}.gf7 .g{stroke:var(--lin);stroke-width:1}.gf7 .r{stroke:var(--to);stroke-width:2;stroke-dasharray:6 4}.gf7 .l{stroke:var(--tf);stroke-width:2.5}.gf7 circle{fill:var(--tf);stroke:var(--sup);stroke-width:2}
 .kg7{display:flex!important;flex-wrap:wrap;gap:4px 18px}.k7{display:inline-flex!important;align-items:center;gap:7px}.k7::before{content:"";width:24px;border-top:3px solid var(--tf)}.k7.r::before{border-top:2px dashed var(--to)}
-@media(max-width:620px){main table.tp7{min-width:0!important;font-size:15px}main .tp7 th,main .tp7 td{padding:9px 8px;min-width:0}main .tp7 thead th{white-space:normal!important}}
+@media(max-width:620px){main table.tp7{min-width:0!important;font-size:15px}main .tp7 th,main .tp7 td{padding:9px 8px;min-width:0}}main .tp7 thead th{white-space:normal!important}
 .rf7{padding-left:20px;font-size:15px}.rf7 li{margin:8px 0;text-align:left;overflow-wrap:anywhere}</style>"""
 
 
@@ -735,7 +740,7 @@ def page_nicho(n):
                 "description": desc,
                 "inLanguage": "pt-BR",
                 "datePublished": PUB,
-                "dateModified": REV,
+                "dateModified": rev(n),
                 "mainEntityOfPage": url,
                 "image": OG,
                 "author": [{"@id": a["@id"]} for a in AUTHORS_LD],
@@ -781,7 +786,7 @@ def page_nicho(n):
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › <a href="{HUB_URL}">Reforma Tributária por setor</a> › {esc(nm)}</nav>'
         f'<article><p><span class="reg">{esc(reg["rotulo"])}</span></p>'
         f"<h1>Reforma Tributária para {esc(H1.get(n["slug"]) or (low(nm) if nm[0].isupper() and not nm.isupper() else nm)).replace("e-commerce", '<span style="white-space:nowrap">e-commerce</span>')}: o que muda em 2027</h1>"
-        f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {REV_BR}</p>'
+        f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {"/".join(reversed(rev(n).split("-")))}</p>'
         f'<p class="lead">{md7(tx["resumo"]) if tx else esc(n["muda"])}</p>'
         + kpis(n)
         + (texto_html(n) if tx else "<h2>As regras que decidem o seu imposto</h2>"
@@ -791,7 +796,7 @@ def page_nicho(n):
         f'<p class="note"><b>Base legal:</b> {esc(reg["artigos"])}, com as mudanças da LC 227/2026 e da LC 242/2026.</p>'
         + ((f"<p>{hoje_txt(ex['ex']).strip()}</p>" if hoje_txt(ex["ex"]) else "") if tx else exemplo_html(n) + passo_html(n))
         + simples
-        + f'<p><b>Datas.</b> PIS e Cofins valem até o fim de fevereiro. A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
+        + f'<p><b>Datas.</b> {"" if (tx or {}).get("hoje") else "PIS e Cofins valem até o fim de fevereiro. "}A CBS começa em 1º de março de 2027, por acordo homologado no STF que ainda vai ao plenário. ICMS e ISS caem de 2029 a 2032 e acabam em 2033. <a href="{SITE}/artigos/cronograma-reforma-tributaria-2026-2033/">Cronograma completo</a>.</p>'
         + r5.ad("2386684593")
         + f"<h2>{esc((tx or {}).get('alem_h', 'Além do imposto: o que mais tira dinheiro do setor'))}</h2>"
         + "".join(
@@ -1107,8 +1112,8 @@ def patch_sitemap():
     )
     img_ns = "image:image" in s
     blocos = []
-    for loc, pr in [(HUB_URL, "0.9")] + [(n["url"], "0.7") for n in RANK]:
-        b = f"<url><loc>{loc}</loc><lastmod>{REV}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority>"
+    for loc, pr, dt in [(HUB_URL, "0.9", REV)] + [(n["url"], "0.7", rev(n)) for n in RANK]:
+        b = f"<url><loc>{loc}</loc><lastmod>{dt}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority>"
         if img_ns:
             b += f"<image:image><image:loc>{OG}</image:loc></image:image>"
         blocos.append(b + "</url>\n")

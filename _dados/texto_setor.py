@@ -11,6 +11,7 @@ cada uma com nome, classe (l = cheia, r = tracejada), pontos da reta e pontos ro
 
 TEXTO = {
     "bares": {
+        "rev": "2026-12-28",
         "resumo": "Em 2027, o bar que está fora do Simples paga 10,5% de CBS e IBS no chope e 6,3% na porção feita na casa. No nosso exemplo, quem vende R$ 100.000 por mês recolhe R$ 4.557, porque desconta o imposto que veio nas compras. Entre os fatores testados, o que mais altera esse valor é a distância entre o custo e o preço da bebida alcoólica. A conta supõe compra com nota e imposto somado ao preço, e você pode refazê-la com os seus números.",
         "partes": [
             ("Quanto o seu bar vai pagar em 2027", [
@@ -136,6 +137,7 @@ TEXTO = {
         ],
     },
     "produtores-rurais-pj": {
+        "rev": "2026-12-28",
         "resumo": "Em 2027, o produtor rural com receita abaixo de R$ 3,6 milhões por ano fica fora da CBS e do IBS, mas pode optar por entrar. No nosso exemplo, com R$ 250.000 de soja por mês, as duas escolhas quase empatam: ficar fora rende R$ 238 a mais. O resultado depende de quanto você gasta além de adubo, semente e defensivo e de como o comprador trata o imposto na formação do preço.",
         "partes": [
             ("Entrar ou ficar de fora: o que muda na sua receita", [
@@ -211,6 +213,84 @@ TEXTO = {
             "O'DONNELL, Charles. Budget 2027: farmer VAT flat rate to increase to 4.8%. **Agriland**, 6 out. 2026. Disponível em: <https://www.agriland.ie/farming-news/budget-2027-farmer-vat-flat-rate-to-increase-to-4-8/>. Acesso em: 28 dez. 2026.",
             "O'SULLIVAN, Kathleen. How is the VAT flat rate for farmers calculated? **Agriland**, 16 jul. 2026. Disponível em: <https://www.agriland.ie/farming-news/how-is-the-vat-flat-rate-for-farmers-calculated>. Acesso em: 28 dez. 2026.",
             "VALENTE, Fernanda. Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos. **Consultor Jurídico**, São Paulo, 18 dez. 2026. Disponível em: <https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/>. Acesso em: 28 dez. 2026.",
+        ],
+    },
+    "cartorios": {
+        "rev": "2026-12-28",
+        "resumo": "Em 2027, a CBS e o IBS somam 10,5% sobre os serviços do cartório. No nosso exemplo, com R$ 210.000 cobrados dos usuários por mês, o titular recolhe R$ 20.160 e mantém a sua sobra se puder acrescentar o imposto à tabela. Se não puder, a sobra cai R$ 19.955. O resultado depende, portanto, de duas definições: a autorização para cobrar o imposto à parte e o tratamento dos valores repassados ao Estado e aos fundos.",
+        "partes": [
+            ("O que muda no caixa da serventia", [
+                "Você não escolhe o preço do ato. A tabela vem da lei estadual, e uma parte do que o usuário paga nem fica no cartório, porque segue para o tribunal e para fundos. Em 2027 entra nessa conta um imposto calculado sobre o serviço, e a tabela não foi feita pensando nele.",
+                "Quem vai pagar esse imposto, o usuário ou o titular, e sobre qual valor? A resposta interessa a tabeliães, registradores e interinos. Fora do cartório, a empresa que sofre aumento de imposto pode rever o preço; na serventia, essa decisão depende do poder público.",
+            ]),
+            ("CBS, IBS e emolumentos, sem complicação", [
+                "Emolumento é o valor que remunera o ato do cartório, fixado em tabela estadual. Repasse é a parcela cobrada junto com ele e destinada ao Estado, ao Judiciário ou a fundos. O recibo costuma mostrar os dois, mas o usuário paga um total só.",
+                "A CBS é a contribuição federal que substitui o PIS e a Cofins. O IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Em 2027 somam 10,5%: 10,4% de CBS e 0,1% de IBS. Para o titular, que trabalha como pessoa física e hoje não paga PIS nem Cofins sobre os emolumentos (Freitas, 2025), a CBS é um custo novo, e não uma troca.",
+                "Débito é o imposto sobre o serviço prestado. Crédito é o imposto que veio nas compras e pode ser descontado. O titular recolhe a diferença. Salário não gera crédito, e por isso uma serventia com muita equipe e poucas compras desconta pouco.",
+            ]),
+            ("De onde vem a dúvida sobre o repasse", [
+                "O imposto é calculado sobre o valor integral cobrado, incluídas taxas e outras importâncias recebidas como parte da operação (Brasil, 2025, art. 12, § 1º, V e VI). A CBS e o IBS ficam fora da própria base, assim como o ISS até 2032 (Brasil, 2025, art. 12, § 2º, I e V). A lei não traz exclusão específica para os repasses dos cartórios.",
+                "A Anoreg/BR entende que os repasses deveriam ficar fora, porque não são receita do titular. Enquanto não houver regra nesse sentido, porém, recomenda calcular sobre o total cobrado e transferir o custo ao usuário (Anoreg/BR, 2026c). A recomendação é provisória e não obriga, mas indica o cálculo mais prudente.",
+                "A transferência encontra outra regra. A lei dos emolumentos proíbe cobrar quantia não prevista na tabela (Brasil, 2000, art. 3º, III) e, ao mesmo tempo, exige que o valor corresponda ao custo efetivo e à remuneração adequada do serviço (Brasil, 2000, art. 1º). Na nossa leitura, a segunda norma sustenta o pedido de acréscimo, e a primeira recomenda que ele venha por ato do Estado ou da corregedoria. Foi o que ocorreu com o ISS no Rio de Janeiro, onde lei de 2015 e provimento de 2016 permitiram somá-lo aos emolumentos (Filippo, 2026).",
+            ]),
+            ("A conta de um mês, em três situações", [
+                "O exemplo é de um cartório que recebe R$ 210.000 por mês: R$ 150.000 de emolumentos do titular e R$ 60.000 de repasses. Ele gasta R$ 15.000 com sistemas e serviços e R$ 10.000 de aluguel, mais R$ 1.890 de imposto destacado nessas notas. A Tabela 1 altera a base do imposto e quem o suporta.",
+                "{tabela}",
+                "Na primeira situação, só os emolumentos são tributados. Na segunda, o repasse também entra, e o recolhimento sobe R$ 6.300, que são 10,5% de R$ 60.000. A sobra é igual nas duas, porque o usuário paga o acréscimo. A inclusão do repasse encarece o ato, mas não reduz, sozinha, a renda do titular.",
+                "Na terceira, o usuário paga só a tabela, e o imposto precisa caber nos R$ 210.000. A base é esse valor dividido por 1,105, ou R$ 190.045, e o débito é de R$ 19.955. O repasse continua devido por inteiro, de modo que toda a diferença sai do titular: a sobra cai 16%, de R$ 125.000 para R$ 105.045, antes da folha.",
+            ]),
+            ("E se o Estado autorizar só uma parte?", [
+                "O Gráfico 1 mostra as situações intermediárias. Cada R$ 1.000 que o cartório puder cobrar além da tabela reduz a perda em cerca de R$ 905, já que o próprio acréscimo é tributado. A perda só desaparece com R$ 22.050 de acréscimo, se o repasse for tributado, ou com R$ 15.750, se for excluído da base.",
+                "{grafico}",
+                "As compras são a segunda variável. No exemplo, o crédito cobre menos de 10% do débito. Santos e Formigoni ([2025]) chegam a resultado semelhante em simulações com a alíquota estimada para o fim da transição: a carga tende a subir, com variação conforme a equipe e a tecnologia. Freitas (2026) receia que o crédito fique restrito ao gasto indispensável, como no imposto de renda. Lemos a lei de forma mais ampla, porque ela exclui o uso pessoal e as hipóteses que enumera, sem exigir essa prova (Brasil, 2025, art. 47).",
+                "Dois países resolveram a questão na própria conta. Na Alemanha, os honorários do notário são fixados em lei e o imposto sobre valor agregado é somado a eles (Bundesnotarkammer, [2026]). Na França, a taxa de 20% incide sobre os emolumentos, e os tributos arrecadados para o Estado aparecem em separado (Service-Public, 2026). São sistemas com alíquotas e carreiras diferentes, mas mostram que preço tabelado e imposto à parte são compatíveis.",
+                "O ISS continua até 2032, e há dúvida sobre a inclusão da CBS na sua base; a Anoreg/BR (2026c) recomenda consulta formal ao município. O início da cobrança em 1º de março de 2027 ainda depende do plenário do STF (Advocacia-Geral da União, 2026).",
+            ]),
+            ("O que decidir antes de 1º de março", [
+                "No exemplo, o imposto recai sobre o usuário quando o acréscimo é autorizado e sobre o titular quando não é. O tratamento do repasse define quanto será recolhido; a autorização define quem paga.",
+                "Três providências cabem agora: verificar se a lei ou a corregedoria do seu Estado já disciplinou o acréscimo, separar no sistema emolumentos, repasses e imposto, e reunir as notas de compra dos últimos doze meses para estimar o crédito. Se não houver ato estadual, convém pedir orientação por escrito à corregedoria antes da primeira cobrança, porque a resposta documentada orienta a tabela e a prestação de contas.",
+            ]),
+        ],
+        "alem_h": "Dois cuidados de gestão que protegem o titular",
+        "hoje": "ISS, conforme a lei do município",
+        "tabela": {
+            "titulo": "CBS e IBS de um cartório em um mês de 2027 (em R$)",
+            "cab": ["Etapa", "Repasse fora da base", "Repasse na base", "Sem acréscimo à tabela"],
+            "linhas": [
+                ["O usuário paga", "225.750", "232.050", "210.000"],
+                ["Base do imposto", "150.000", "210.000", "190.045"],
+                ["Débito: 10,5% da base", "15.750", "22.050", "19.955"],
+                ["Crédito das compras", "1.890", "1.890", "1.890"],
+                ["Imposto a recolher", "13.860", "20.160", "18.065"],
+            ],
+            "total": ["Sobra do titular", "125.000", "125.000", "105.045"],
+            "fonte": "elaboração própria, com valores hipotéticos e alíquotas de Brasil (2025). O crédito soma 10,5% de 15.000 e 3,15% de 10.000 (aluguel, se o locador for contribuinte). A sobra é o que o usuário paga menos os repasses (60.000), as compras com imposto (26.890) e o valor recolhido; dela ainda saem folha, ISS e imposto de renda.",
+        },
+        # acréscimo e: perda = (B + e) × 10,5/110,5 − e, com B = 210.000 (repasse na base) ou 150.000 (fora)
+        "grafico": {
+            "titulo": "Perda mensal do titular, conforme o acréscimo autorizado",
+            "sub": "Em R$ por mês",
+            "x": "Valor cobrado do usuário além da tabela (R$)", "eixo_x": [0, 6000, 12000, 18000, 24000], "eixo_y": [0, 5000, 10000, 15000, 20000],
+            "alt": ("acréscimo", "perda"),
+            "linhas": [
+                ("Repasse na base do imposto", "l", [(0, 19955), (22050, 0)], [(a, b, (9, -9, "start")) for a, b in ((6000, 14525), (12000, 9095), (18000, 3665))]),
+                ("Repasse fora da base", "r", [(0, 14253), (15750, 0)], [(6000, 8824)]),
+            ],
+        },
+        "refs": [
+            "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 25 dez. 2026.",
+            "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES DO BRASIL (ANOREG/BR). **Recomendação nº 2/2026**: orientações práticas sobre a implementação do IBS e da CBS na atividade notarial e registral. Brasília, DF, 7 out. 2026a. Disponível em: <https://www.anoreg.org.br/site/wp-content/uploads/2026/10/Recomendacao_ANOREG_BR_002_2026_.pdf>. Acesso em: 28 dez. 2026.",
+            "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES DO BRASIL (ANOREG/BR). **Recomendação nº 3/2026**: novo CNPJ para titulares e interinos de cartórios. Brasília, DF, 1 dez. 2026b. Disponível em: <https://cnbmg.org.br/wp-content/uploads/2026/12/Recomendacao_ANOREG_BR_003_2026_.pdf>. Acesso em: 28 dez. 2026.",
+            "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES DO BRASIL (ANOREG/BR). **Recomendação nº 4/2026**: reforma tributária do consumo, IBS e CBS na atividade notarial e registral. Brasília, DF, 14 dez. 2026c. Disponível em: <https://www.irib.org.br/wp-content/uploads/2026/12/Recomendacao_004_2026_ANOREG_Brasil.pdf>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 8.935, de 18 de novembro de 1994**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1994/lei-8935-18-novembro-1994-349616-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 10.169, de 29 de dezembro de 2000**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2000/lei-10169-29-dezembro-2000-357020-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
+            "BUNDESNOTARKAMMER. **Which are the fees for conducting a notarial online procedure?** Berlim, [2026]. Disponível em: <https://online.notar.de/en/help-faq/general-information/fees>. Acesso em: 28 dez. 2026.",
+            "FILIPPO, Luciano Gomes. **Como a reforma tributária ameaça a concorrência e a precificação nos cartórios**. São Paulo: Colégio Notarial do Brasil, 9 abr. 2026. Disponível em: <https://cnbsp.org.br/2026/04/09/13-artigo-como-a-reforma-tributaria-ameaca-a-concorrencia-e-a-precificacao-nos-cartorios-por-luciano-gomes-filippo/>. Acesso em: 28 dez. 2026.",
+            "FREITAS, Rosa Maria. RT 55-A: mais uma vez, sobre serviços extrajudiciais (cartórios). **Migalhas**, 19 dez. 2025. Disponível em: <https://www.migalhas.com.br/depeso/443583/rt-55-a-mais-uma-vez-sobre-servicos-extrajudiciais-cartorios>. Acesso em: 28 dez. 2026.",
+            "FREITAS, Rosa Maria. RT 55-A: não cumulatividade nas serventias extrajudiciais. **Migalhas**, 30 jan. 2026. Disponível em: <https://www.migalhas.com.br/depeso/444583/rt-55--a--nao-cumulatividade-nas-serventias-extrajudiciais>. Acesso em: 28 dez. 2026.",
+            "SANTOS, Wagner Argibe Pio dos; FORMIGONI, Henrique. **Contabilidade tributária dos serviços extrajudiciais**: impactos financeiros e desafios da reforma tributária. São Paulo: Universidade Presbiteriana Mackenzie, [2025]. Disponível em: <https://static.even3.com/anais/1318326.pdf>. Acesso em: 28 dez. 2026.",
+            "SERVICE-PUBLIC. **Notary fees: what is it?** Paris, 5 ago. 2026. Disponível em: <https://www.service-public.gouv.fr/particuliers/vosdroits/F17701?lang=en>. Acesso em: 28 dez. 2026.",
         ],
     },
 }

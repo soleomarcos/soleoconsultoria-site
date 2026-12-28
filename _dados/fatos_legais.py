@@ -21,6 +21,7 @@ FATOS = [
     ("Transação de dívida de FGTS", "adesão até 29/1/2027, 19h; inscrição até 17/7/2026; rescisório em até 12 parcelas", "Edital PGDAU 12/2026", "2026-12-25", "2027-01-25"),
     ("Termo de exclusão do Simples por débitos", "90 dias da ciência para regularizar; termos de março de 2026 excluem em 1º/1/2027", "LC 123/2006, art. 31, § 2º, com a LC 216/2025; Receita Federal, março de 2026", "2026-12-25", "2027-03-15"),
     ("Retenção de 10% sobre dividendos", "acima de R$ 50 mil por mês, por empresa e por sócio, sobre o total", "Lei 15.270/2025, art. 6º-A da Lei 9.250/1995; instrução normativa em consulta até 9/12/2026", "2026-12-25", "2027-01-15"),
+    ("Acréscimo do lucro presumido acima de R$ 5 milhões por ano", "20% sobre os percentuais de presunção: IRPJ desde 1º/1/2027, CSLL desde 1º/3/2027 (em 2026, 10%)", "LC 224/2025, art. 4º, com a LC 239/2026, arts. 4º e 15; ADIs 7.936, 7.944 e 7.982 pendentes", "2026-12-28", "2027-03-01"),
     ("Jornada semanal", "42 horas desde 16/12/2026; 40 horas a partir de 16/12/2027", "Emenda Constitucional 141/2026", "2026-12-25", "2027-12-01"),
     ("Divisor da hora de trabalho", "210 desde 16/12/2026; 200 a partir de 16/12/2027", "Emenda Constitucional 141/2026 e Portaria MTE 2.041", "2026-12-25", "2027-12-01"),
     ("Salário mínimo de 2027", "R$ 1.743", "Decreto 13.219/2026", "2026-12-25", "2027-12-20"),
@@ -28,6 +29,7 @@ FATOS = [
 ]
 
 VENCIDAS = [
+    (r"em 10% a presun[çc]", r"2026", "em 2027 o acréscimo do presumido é de 20% (LC 239/2026)"),
     (r"11,3%|11,2%", r"TCU|Tribunal de Cu?entas|estimad|estimat|10,5%", "a CBS de referência de 2027 é 10,5%, cobrada a 10,4%"),
     (r"(?:cobran[çc]a|cobrad[ao]s?|começam?|entram? em vigor|passam? a valer)[^.<]{0,50}\b(?:CBS|IBS)\b[^.<]{0,40}1º(?:/1/| de janeiro de )2027", r"adia|era |antes|previst|mar[çc]o", "a cobrança começa em 1º/3/2027"),
     (r"programa de conformidade[^.<]{0,90}(?:31/12/2026|31 de dezembro de 2026)", r"prorrog", "o programa será prorrogado até 28/2/2027"),

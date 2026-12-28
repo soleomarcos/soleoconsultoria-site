@@ -441,7 +441,7 @@ RT27["leia"] = [
 # ---------------------------------------------------------------- 4. planejamento tributário
 PLAN = dict(
     slug="planejamento-tributario-2027-empresas",
-    atual="23/12/2026",
+    atual="28/12/2026",
     chip=("consult", "Tributário"),
     min=8,
     crumb="Planejamento tributário 2027",
@@ -461,7 +461,7 @@ PLAN = dict(
         ),
         (
             "Lucro presumido ainda compensa em 2027?",
-            "Depende da margem, da folha e das compras. Para empresas com receita acima de R$ 5 milhões por ano, a LC 224/2025 aumentou em 10% a presunção do IRPJ e da CSLL sobre a parte da receita que passa desse valor. Com a CBS, o crédito nas compras deixa de pesar nessa escolha, porque é o mesmo no presumido e no real.",
+            "Depende da margem, da folha e das compras. Para empresas com receita acima de R$ 5 milhões por ano, os percentuais de presunção sobem 20% na parte da receita que passa desse valor, a partir de janeiro para o IRPJ e de março para a CSLL (LC 224/2025, alterada pela LC 239/2026). Em 2026, o aumento foi de 10%. Com a CBS, o crédito nas compras deixa de pesar nessa escolha, porque é o mesmo no presumido e no real.",
         ),
         (
             "Vale mais a pena pró-labore ou dividendos em 2027?",
@@ -470,6 +470,7 @@ PLAN = dict(
     ],
     fontes=[
         ("https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade", "Simples Nacional 2027: novos prazos (Receita Federal)"),
+        ("https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm", "Lei Complementar 239/2026, acréscimo do lucro presumido em 2027 (Planalto)"),
         (
             "https://www.contabeis.com.br/noticias/75261/lucro-presumido-tera-aumento-de-10-na-base-do-irpj-e-csll-em-2026/",
             "Lucro presumido terá aumento de 10% na base do IRPJ e da CSLL (Contábeis)",
@@ -495,7 +496,7 @@ PLAN["body"] = (
     "<h2>Por que 2027 é diferente</h2><ul>"
     f"<li><b>CBS no lugar de PIS e Cofins</b> a partir de 1º de março, com crédito amplo nas compras ({ADIAMENTO}entenda a data</a>).</li>"
     "<li><b>Dividendos tributados</b> acima de R$ 50 mil por mês para a mesma pessoa, pela Lei 15.270/2025, desde janeiro de 2026.</li>"
-    "<li><b>Lucro presumido mais caro</b> para quem fatura acima de R$ 5 milhões por ano: a LC 224/2025 aumentou em 10% a presunção do IRPJ e da CSLL sobre a parte da receita que passa desse valor.</li>"
+    "<li><b>Lucro presumido mais caro</b> para quem fatura acima de R$ 5 milhões por ano: os percentuais de presunção do IRPJ e da CSLL sobem 20% na parte da receita que passa desse valor, o dobro do aumento de 2026 (LC 224/2025, alterada pela LC 239/2026). <a href=\"/artigos/lucro-presumido-ou-lucro-real-2027/\">Veja a conta e a margem que decide</a>.</li>"
     "<li><b>Simples com nova escolha:</b> recolher CBS e IBS dentro ou fora do DAS.</li></ul>"
     + r5.ad("2386684593")
     + '<h2>8 decisões para revisar</h2><ol class="passos">'

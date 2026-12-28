@@ -277,6 +277,9 @@ S["recuperacao-de-creditos-tributarios-empresas"] = ("credito", "", f"""
 S["itcmd-2027-doacao-de-quotas"] = ("consult", "", f"""
 {store(200, 190, 1.4)}<path d="M610 330 h170" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M772 292 l66 38 l-66 38 z" fill="{GOLD}"/>{coin(960, 230, 78, "50%", fs=46)}{coin(960, 430, 78, "50%", fs=46)}""")
 
+S["como-calcular-o-valor-de-uma-empresa-para-venda"] = ("contratos", "", f"""
+{store(200, 190, 1.4)}<path d="M610 330 h150" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/><path d="M752 292 l66 38 l-66 38 z" fill="{GOLD}"/>{coin(960, 330, 118, "4x", fs=80)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

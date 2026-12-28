@@ -65,7 +65,7 @@ TEMAS = [
   desc="Contrato social, saída de sócio, distribuição de lucros, holding familiar, ITBI, doação de quotas e o que acontece com a empresa na sucessão.",
   intro=["Quando a sociedade começa, ninguém quer falar de saída. Mas um dia alguém vai perguntar quanto vale a parte de quem sai, quem decide no empate, o que acontece se um sócio morrer e como a empresa passa para os filhos sem parar.",
          "Comece pela holding familiar, que reúne quase todas elas. Depois veja as regras de entrada e saída de sócios e o que mudou no imposto sobre dividendos, doação e ITBI em 2026."],
-  trilha=[A+"pro-labore-o-que-e-como-calcular/", A+"tributacao-de-dividendos-acima-de-50-mil/", A+"acordo-de-socios-o-que-incluir/", A+"saida-de-socio-como-calcular-haveres/", A+"holding-familiar-o-que-e-como-funciona/", A+"itcmd-2027-doacao-de-quotas/", R+"holding-e-sucessao/", R+"societario-e-governanca/", A+"planejamento-tributario-2027-empresas/"],
+  trilha=[A+"pro-labore-o-que-e-como-calcular/", A+"tributacao-de-dividendos-acima-de-50-mil/", A+"acordo-de-socios-o-que-incluir/", A+"saida-de-socio-como-calcular-haveres/", A+"holding-familiar-o-que-e-como-funciona/", A+"itcmd-2027-doacao-de-quotas/", A+"como-calcular-o-valor-de-uma-empresa-para-venda/", R+"holding-e-sucessao/", R+"societario-e-governanca/", A+"planejamento-tributario-2027-empresas/"],
   mais=[S+"holdings/", A+"reforma-tributaria-aluguel-venda-imoveis/", DIA],
   problemas=["socio-quer-sair", "briga-entre-socios", "pro-labore-ou-lucro", "bens-pessoais-do-socio", "itbi-na-holding", "doar-quotas-aos-filhos"]),
  dict(slug="equipe-e-trabalho", nome="Equipe e relações de trabalho", curto="Equipe",
@@ -158,6 +158,7 @@ PRINCIPAL = {
  A+"contratar-pj-sem-vinculo-de-emprego/": "equipe-e-trabalho",
  A+"recuperacao-de-creditos-tributarios-empresas/": "credito-e-nota-fiscal",
  A+"itcmd-2027-doacao-de-quotas/": "socios-e-sucessao",
+ A+"como-calcular-o-valor-de-uma-empresa-para-venda/": "socios-e-sucessao",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

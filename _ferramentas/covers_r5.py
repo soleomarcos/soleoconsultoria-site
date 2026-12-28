@@ -303,6 +303,28 @@ S["locadora-de-veiculos-credito-frota-e-seminovos"] = ("preco", "", f"""
 S["autopecas-estoque-monofasico-credito-2027"] = ("credito", "", f"""
 <g filter="url(#sh)"><path d="M180 180 h400 v350 h-400 z" fill="none" stroke="url(#cream)" stroke-width="18"/><path d="M180 295 h400 M180 412 h400" stroke="url(#cream)" stroke-width="14"/><path d="M215 210 h80 v78 h-80 z M320 235 h100 v53 h-100 z M450 215 h90 v73 h-90 z M220 330 h110 v75 h-110 z M470 325 h70 v80 h-70 z M215 445 h90 v75 h-90 z M430 455 h110 v65 h-110 z" fill="url(#gold)"/><circle cx="400" cy="365" r="34" fill="none" stroke="{GOLD}" stroke-width="16"/><circle cx="365" cy="484" r="30" fill="none" stroke="{GOLD}" stroke-width="16"/></g>{_cal(720, 185, "DEZ 2026", "31")}{coin(1030, 450, 84, "9,25", fs=50)}""")
 
+S["nota-fiscal-produtor-rural-2027"] = (
+    "credito",
+    "Nota fiscal com ramo de soja e selo de 2027",
+    f"""
+{doc(300, 120, 320, 400, 7, fill="#fff")}
+<g filter="url(#sh)" transform="translate(700 180)"><path d="M70 330 C70 220 80 130 130 20" fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round"/>
+{''.join(f'<ellipse cx="{x}" cy="{y}" rx="62" ry="27" transform="rotate({r} {x} {y})" fill="url(#gold)"/>' for x, y, r in [(18, 250, 28), (136, 215, -32), (28, 150, 28), (156, 118, -32), (130, 16, -62)])}</g>
+{coin(985, 400, 100, "2027", fill="url(#cream)")}""",
+)
+
+S["cnpj-produtor-rural-2027"] = (
+    "credito",
+    "Celeiro e silo ao lado de um cartão de CNPJ",
+    f"""
+<g filter="url(#sh)"><polygon points="210,290 270,200 370,155 470,200 530,290" fill="url(#gold)"/><rect x="230" y="288" width="280" height="222" fill="url(#cream)"/>
+<rect x="315" y="350" width="110" height="160" fill="{INK}" opacity=".85"/><path d="M315 350 L425 510 M425 350 L315 510" stroke="{CREAM}" stroke-width="7"/>
+<path d="M550 250 a60 60 0 0 1 120 0 z" fill="{GOLD}"/><rect x="550" y="250" width="120" height="260" fill="url(#cream)"/>{''.join(f'<rect x="550" y="{y}" width="120" height="5" fill="{INK}" opacity=".2"/>' for y in (300, 350, 400, 450))}</g>
+<g filter="url(#sh)"><rect x="725" y="215" width="330" height="205" rx="16" fill="#fff"/><rect x="725" y="215" width="330" height="62" rx="16" fill="{GOLD}"/><rect x="725" y="255" width="330" height="22" fill="{GOLD}"/>
+<text x="890" y="260" text-anchor="middle" font-size="36" font-weight="800" fill="{INK}">CNPJ</text>
+<rect x="755" y="306" width="270" height="18" rx="9" fill="{INK}" opacity=".75"/><rect x="755" y="342" width="200" height="14" rx="7" fill="{INK}" opacity=".25"/><rect x="755" y="374" width="235" height="14" rx="7" fill="{INK}" opacity=".25"/></g>""",
+)
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

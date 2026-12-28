@@ -1845,7 +1845,7 @@ Quem sai deve registrar a alteração na Junta no mesmo mês e guardar a certid�
  refs=[
   "BANCO CENTRAL DO BRASIL. **Taxa de juros Selic acumulada no mês**. Série 4390 do Sistema Gerenciador de Séries Temporais. 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01/11/2018&dataFinal=31/12/2026>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
-  "BRASIL. **Decreto-lei nº 1.025, de 21 de outubro de 1969**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1025.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-lei nº 1.025, de 21 de outubro de 1969**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del1025.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Decreto-lei nº 1.645, de 11 de dezembro de 1978**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1645.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 6.830, de 22 de setembro de 1980**. Cobrança judicial da dívida ativa. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6830.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 8.137, de 27 de dezembro de 1990**. 1990a. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/L8137.htm>. Acesso em: 28 dez. 2026.",
@@ -1875,6 +1875,786 @@ Quem sai deve registrar a alteração na Junta no mesmo mês e guardar a certid�
       ("Posso vender um bem depois que a cobrança começou?", "A venda feita por quem já tem dívida tributária inscrita é presumida fraudulenta, salvo se restarem bens suficientes para pagar o total (Brasil, 1966, art. 185). Para o sócio que ainda não foi citado, a Primeira Turma do STJ admitiu, em agosto de 2026, reconhecer a fraude quando ele já sabia da decisão de incluí-lo (Farias, 2026). O efeito é a venda não valer contra a Fazenda, o que atinge também o comprador. Antes de vender ou doar, compare o valor da dívida com os bens que permanecem e guarde essa conta.")],
  fontes=[],
  leia=["como-dar-baixa-no-cnpj-encerrar-empresa", "transacao-pgfn-divida-ativa-desconto", "recuperacao-judicial-o-que-e-como-funciona"]),
+dict(slug="cbs-e-ibs-fora-do-das-simples-nacional", data="2026-12-28", chip=("credito", "Tributário"), crumb="CBS e IBS fora do DAS",
+ title="CBS e IBS fora do DAS: a decisão de março de 2027",
+ h1="CBS e IBS fora do DAS: para qual empresa do Simples a opção de março compensa",
+ desc="Em março de 2027 a empresa do Simples pode escolher pagar CBS e IBS por fora do DAS. Veja a conta de um atacado e de uma prestadora e o ponto de equilíbrio.",
+ alt="Calendário de março de 2027 ao lado de dois documentos e uma moeda com o símbolo de porcentagem",
+ llms="opção da empresa do Simples Nacional por recolher CBS e IBS fora do DAS (regime regular), janela de 1º a 31 de março de 2027 com efeito em 1º de julho, crédito das compras e crédito do cliente, conta de um atacadista e de uma prestadora com R$ 2,4 milhões por ano, ponto de equilíbrio de vendas para empresas, renúncia e comparação com Portugal.",
+ curta="compensa para quem vende principalmente a empresas e compra muito de fornecedores fora do Simples. No nosso exemplo, um atacadista que compra 70% do que vende ganha com a mudança a partir de 15% de vendas para empresas. Uma prestadora de serviços, com 10% de compras, só ganha acima de 87%. A escolha é feita de 1º a 31 de março de 2027 e vale a partir de 1º de julho.",
+ corpo="""
+## O que a sua empresa pode decidir em março
+Quem está no Simples Nacional paga oito tributos em uma guia só, o DAS. Em 2027, dois tributos novos entram nessa guia, a CBS e o IBS, e a lei permite retirá-los dela. A empresa continua no Simples para o restante e passa a pagar esses dois como pagam as empresas maiores. A primeira janela para essa escolha fechou em 30 de outubro de 2026 (Legisweb, 2026). A próxima abre em 1º de março.
+
+Para qual empresa do Simples compensa pagar CBS e IBS por fora? A pergunta interessa a quem vende para outras empresas, porque o cliente compara o crédito que recebe de cada fornecedor, e também a quem compra muito, porque pode passar a descontar o imposto das compras. A resposta sai de dois dados que o seu contador já tem: quanto da venda vai para empresas e quanto se compra de fornecedores que estão fora do Simples.
+
+## Débito, crédito e as duas formas de pagar
+A CBS é a contribuição federal que substitui PIS e Cofins. O IBS é o imposto de estados e municípios que substituirá, aos poucos, o ICMS e o ISS. Fora do Simples, os dois somam 10,5% em 2027 e são cobrados à parte do preço.
+
+Débito é o imposto sobre o que a empresa vende. Crédito é o imposto que veio nas compras e pode ser descontado. No regime regular, nome que a lei dá ao sistema de débito e crédito, a empresa recolhe a diferença entre os dois.
+
+Dentro do DAS a lógica é outra. A empresa paga um percentual da receita, menor do que 10,5%, e não desconta nada das compras. O cliente que está no regime regular recebe crédito só do valor que a empresa pagou no DAS a título de CBS e IBS (Brasil, 2025, art. 47, § 9º). Ficar na guia significa, portanto, imposto menor, com pouco crédito para o cliente e nenhum para a própria empresa. Sair significa imposto cheio, com crédito cheio dos dois lados.
+
+## Prazos e regras da opção
+A escolha é feita por semestre civil, em setembro para o período de janeiro a junho e em março para o de julho a dezembro, e não pode ser desfeita durante o semestre (Brasil, 2006, art. 13, § 10). Quem optar entre 1º e 31 de março de 2027 muda em 1º de julho e pode cancelar o pedido de 1º a 31 de maio (Barbieri, 2026). A opção é feita no Portal do Simples Nacional.
+
+Feita uma vez, a opção continua valendo até a empresa renunciar, nas mesmas janelas (Receita Federal, 2026). Há uma trava: quem recebeu devolução de créditos em dinheiro no ano corrente ou no anterior não pode voltar ao DAS (Brasil, 2025, art. 41, § 5º). Na nossa interpretação, as duas regras existem para impedir que a empresa use cada sistema só no mês em que ele é mais favorável.
+
+O adiamento da reforma interage com esse calendário. A cobrança de CBS e IBS começa em 1º de março de 2027, conforme acordo homologado no Supremo Tribunal Federal que ainda depende do plenário (Advocacia-Geral da União, 2026). Assim, quem decidir em março terá visto poucos dias de funcionamento do sistema novo, e a simulação precisa ser feita antes, com os dados de 2026.
+
+## A conta de um atacadista e de uma prestadora
+Duas empresas faturam R$ 2,4 milhões por ano, ou R$ 1,2 milhão no segundo semestre. Metade das vendas é para empresas do regime regular e metade para consumidores. O atacadista compra o equivalente a 70% do que vende, e a prestadora, 10%, sempre de fornecedores do regime regular.
+
+O primeiro passo é saber quanto de CBS e IBS há no DAS. No comércio, a alíquota nominal dessa faixa é de 14,3%, com dedução de R$ 87.300, o que dá 10,66% da receita, e 15,5% desse valor correspondem a CBS e IBS (Brasil, 2025, Anexo XVIII). São 1,65% da receita. Na prestadora, tributada pelo Anexo III, a mesma conta resulta em 2,46%.
+
+O segundo passo é separar os clientes. Na venda a empresas, supomos que o cliente aceite pagar o mesmo custo depois de descontar o crédito. A mudança fica neutra: a empresa destaca os 10,5%, e o cliente os recupera. Na venda ao consumidor, o preço final não muda, e o imposto de 10,5% sai da receita da empresa.
+
+TAB|Efeito de sair do DAS no segundo semestre de 2027 (em R$)|elaboração própria, com alíquotas de Brasil (2025) e valores hipotéticos.
+| Etapa | Atacadista | Prestadora |
+| Receita do semestre | 1.200.000 | 1.200.000 |
+| Crédito das compras | 79.819 | 11.403 |
+| Perda na venda ao consumidor | 47.097 | 42.258 |
+=| Resultado | +32.722 | −30.855 |
+
+O crédito é o imposto contido nas compras: R$ 840 mil divididos por 1,105 e multiplicados por 10,5%, no atacadista. A perda é a diferença entre o que sobra de cada venda ao consumidor nos dois sistemas. O atacadista fica com 98,35% do preço dentro do DAS e com 90,50% fora, e essa diferença de 7,85% incide sobre R$ 600 mil. As perdas são parecidas nas duas empresas. O que as separa é o crédito, sete vezes maior em quem compra mercadoria para revender.
+
+## A partir de quantas vendas para empresas compensa
+O Gráfico 1 repete a conta para outras carteiras de clientes, com as mesmas compras.
+
+{grafico}
+
+AD
+
+O atacadista chega ao ponto de equilíbrio com 15% das vendas para empresas, e a prestadora, com 87%. O resultado confere com o de simulações feitas na Universidade Federal de Pernambuco: no comércio, sair pode ser viável quando há créditos suficientes, e nos serviços do Anexo III a guia única costuma ser melhor, porque há pouco crédito (Lima, 2026).
+
+A origem das compras é a premissa mais sensível. Se metade dos fornecedores do atacadista também estiver no Simples, o crédito cai de R$ 79.819 para cerca de R$ 46.850, e o ganho de R$ 32.722 desaparece. Antes de decidir, vale separar as notas de entrada por regime do fornecedor.
+
+## O que a conta não mostra
+O cliente empresarial pode não aceitar a troca. A neutralidade supõe que ele compare o custo depois do crédito. Se olhar só o total da nota, pedirá desconto, e o ganho diminui. Por outro lado, um cliente que exige crédito cheio pode trocar de fornecedor, e nesse caso o que está em jogo é a venda inteira.
+
+Há também o custo de controle. Fora do DAS, a empresa apura débitos e créditos todos os meses e precisa que cada compra tenha nota correta. Albuquerque (2026), ao simular cinco prestadoras de serviços, conclui que a opção tende a elevar o imposto pago pela empresa, com compensação parcial nos créditos, e que a decisão depende da carteira de clientes de cada uma.
+
+A alíquota ainda vai subir, porque o IBS só ganha peso a partir de 2029. Uma escolha boa em 2027 precisa ser refeita até lá.
+
+Portugal tem uma decisão parecida. O pequeno negócio isento de IVA pode renunciar à isenção para cobrar o imposto e descontar o das compras, mas fica no regime escolhido por pelo menos cinco anos (Portugal, 2025, art. 55.º). A diferença é o prazo: o empresário brasileiro pode rever a escolha a cada semestre, o que torna o erro mais barato e pede acompanhamento mais frequente.
+
+## O que preparar até 31 de março
+Pagar por fora compensa para quem compra muito com crédito e vende boa parte a empresas. Para quem vende ao consumidor ou tem poucas compras, a guia única continua melhor. Nos exemplos, a mesma mudança renderia R$ 32,7 mil ao atacadista e custaria R$ 30,9 mil à prestadora em seis meses.
+
+Reúna três listas até fevereiro: vendas de 2026 separadas entre empresas e consumidores, compras separadas entre fornecedores do Simples e de fora dele, e os cinco maiores clientes, com a pergunta sobre o crédito que esperam receber. Com esses dados, a simulação cabe em uma planilha, e o pedido é feito no portal até 31 de março. Quem perder a data só volta a escolher em setembro, com efeito em janeiro de 2028.
+""",
+ # DAS com.: (2,4 mi x 14,3% - 87.300) / 2,4 mi = 10,6625% x 15,5% = 1,6527%; serv.: (2,4 mi x 21% - 125.640) / 2,4 mi = 15,765% x 15,6% = 2,4593%; ganho = compras x 10,5/110,5 - consumidor x (1 - DAS - 1/1,105)
+ graficos=[{
+  "titulo": "Ganho ou perda no semestre ao sair do DAS, conforme a carteira de clientes", "sub": "Em milhares de R$, com receita de R$ 1,2 milhão no semestre",
+  "x": "Vendas para empresas, em % da receita", "eixo_x": [0, 25, 50, 75, 100], "eixo_y": [-80, -40, 0, 40, 80],
+  "rot": ("{}% para empresas", "R$ {} mil"), "fonte": "elaboração própria, com as premissas da Tabela 1.",
+  "linhas": [
+   ("Atacadista, compras de 70%", "l", [(0, -14.4), (100, 79.8)], [(15.3, 0, (6, 18, "start")), (50, 32.7, (-8, -10, "end")), (100, 79.8, (-8, -8, "end"))]),
+   ("Prestadora, compras de 10%", "r", [(0, -73.1), (100, 11.4)], [(50, -30.9, (10, 14, "start")), (86.5, 0, (-4, -10, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 28 dez. 2026.",
+  "ALBUQUERQUE, V. N. M. **Simples Nacional e IBS/CBS**: análise da opção de recolhimento “por fora” e seus impactos na competitividade das MPEs prestadoras de serviços no mercado B2B. 2026. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal da Paraíba. Disponível em: <https://repositorio.ufpb.br/jspui/handle/123456789/40126>. Acesso em: 28 dez. 2026.",
+  "BARBIERI, M. L. **Regime regular do IBS e da CBS no Simples**: prazos e efeitos. Barbieri Advogados, 25 nov. 2026, atualizado em 14 dez. 2026. Disponível em: <https://www.barbieriadvogados.com/regime-regular-ibs-cbs-simples-nacional/>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "LEGISWEB. **Simples Nacional**: CGSN altera prazos para opção pelo regime e pelo recolhimento regular de IBS e CBS em 2027. 2026. Disponível em: <https://www.legisweb.com.br/noticia/?id=34449>. Acesso em: 28 dez. 2026.",
+  "LIMA, P. R. Q. **Viabilidade do Simples Nacional híbrido para micro e pequenas empresas**. 2026. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal de Pernambuco. Disponível em: <https://repositorio.ufpe.br/handle/123456789/68482>. Acesso em: 28 dez. 2026.",
+  "PORTUGAL. **Código do IVA**: artigo 55.º, opção pelo regime de tributação. Redação do Decreto-Lei n.º 35/2025. Lisboa: Autoridade Tributária e Aduaneira, 2025. Disponível em: <https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva55.aspx>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL. **CGSN atualiza regras do Simples Nacional para adequação à reforma tributária do consumo**. Brasília, DF, ago. 2026. Disponível em: <https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo>. Acesso em: 28 dez. 2026."],
+ pitch="Fazemos a simulação com as suas notas de 2026, separando clientes e fornecedores por regime, e entregamos por escrito o resultado dentro e fora do DAS, com o ponto de equilíbrio da sua empresa. O trabalho é feito em conjunto com o seu contador e termina antes da janela de março.",
+ msg="Olá! Minha empresa é do Simples e quero saber se compensa pagar CBS e IBS fora do DAS.",
+ chamada="Informe a atividade, o faturamento de 2026, a parte vendida a empresas e o valor das compras.",
+ faq=[("Pagar CBS e IBS por fora tira a empresa do Simples?", "Não. A empresa segue no Simples Nacional para os demais tributos, como o IRPJ, a CSLL, a contribuição previdenciária e, até 2032, o ICMS ou o ISS. Só a CBS e o IBS saem da guia e passam a ser apurados com débito e crédito (Brasil, 2025, art. 41, § 3º). O DAS fica menor, porque a parcela desses dois tributos é retirada. A consequência prática é cuidar de duas rotinas: a guia do Simples, que continua, e a apuração mensal dos tributos novos, que exige notas de compra corretas e conferência dos créditos."),
+      ("Posso voltar para o DAS se a escolha não for boa?", "Pode, no semestre seguinte. A renúncia é feita em março ou setembro e vale a partir de julho ou de janeiro, conforme o caso (Receita Federal, 2026). Durante o semestre, a escolha não muda (Brasil, 2006, art. 13, § 10). Existe uma exceção: a empresa que recebeu créditos em dinheiro no ano corrente ou no anterior fica impedida de sair do regime regular (Brasil, 2025, art. 41, § 5º). Por isso, quem pretende apenas testar o sistema deve usar os créditos para abater o próprio imposto e pensar antes de pedir a devolução."),
+      ("Quem optou em outubro de 2026 precisa optar de novo em março?", "Não. A opção continua nos semestres seguintes enquanto a empresa não renunciar (Receita Federal, 2026). Quem optou entre setembro e outubro de 2026 e não cancelou até 20 de dezembro está no regime regular desde janeiro de 2027. Como a cobrança da CBS e do IBS foi adiada, o efeito em dinheiro começa em 1º de março. A janela de março serve, para essa empresa, como oportunidade de rever a decisão: se a simulação mostrar perda, ela pode renunciar e voltar à guia única em 1º de julho."),
+      ("Meu cliente perde crédito se eu continuar no DAS?", "Ele recebe menos. O crédito do cliente corresponde ao que a sua empresa paga de CBS e IBS dentro da guia (Brasil, 2025, art. 47, § 9º, II). No atacadista do exemplo, são R$ 1,65 a cada R$ 100, enquanto um fornecedor de fora do Simples transfere R$ 9,50 em um total de R$ 100. Isso não significa que ele cobre menos: o que importa ao cliente é o preço depois do crédito. Se a sua proposta for R$ 100 e a do concorrente, R$ 108, os custos ficam em R$ 98,35 e R$ 97,74, quase iguais."),
+      ("O MEI também pode pagar CBS e IBS por fora?", "A opção de março tratada neste artigo é a da microempresa e da empresa de pequeno porte que estão no Simples. O MEI recolhe valores fixos em uma guia própria e segue as regras desse regime (Brasil, 2025, art. 41, § 2º), e as resoluções sobre a opção deixam o recolhimento do MEI de fora. O microempreendedor que vende para empresas e perde contratos por falta de crédito precisa, antes, avaliar a passagem para microempresa, que muda o valor do imposto, as obrigações e o limite de faturamento. A comparação deve incluir o custo da contabilidade mensal.")],
+ fontes=[],
+ leia=["reforma-tributaria-simples-nacional-o-que-muda", "sair-do-simples-nacional-2027-prazo", "credito-de-cbs-e-ibs-como-funciona"]),
+dict(slug="representacao-comercial-comissao-e-rescisao", data="2026-12-28", chip=("contratos", "Contratos"), crumb="Representação comercial",
+ title="Representação comercial: comissão, aviso e indenização de 1/12",
+ h1="Representação comercial: quanto custa encerrar o contrato e como pagar a comissão",
+ desc="Quando a comissão é devida, quanto custa encerrar o contrato com o representante e por que o prazo escolhido muda a indenização. Com conta de 1/12 e tabela.",
+ alt="Contrato assinado, pasta de vendas e pilha de moedas com a fração 1/12",
+ llms="contrato de representação comercial (Lei 4.886/1965), momento e base da comissão, aviso prévio de 30 dias ou um terço, indenização mínima de 1/12 e fórmula do prazo certo, conta de uma representada com comissão de R$ 10 mil por mês, decisões do STJ sobre pagamento antecipado, justa causa e comparação com a Diretiva 86/653 da União Europeia.",
+ curta="encerrar sem justo motivo um contrato por prazo indeterminado custa, no mínimo, 1/12 de todas as comissões pagas desde o início, mais aviso de 30 dias ou um terço das comissões dos últimos três meses. Com comissão média de R$ 10 mil por mês e cinco anos de relação, são R$ 60 mil. A comissão vence no dia 15 do mês seguinte ao pagamento do cliente.",
+ corpo="""
+## O custo que nasce no primeiro pedido
+Muitas empresas vendem por representantes porque o custo acompanha a venda: sem pedido, não há comissão. Esse raciocínio está certo durante o contrato. No encerramento, a lei soma todas as comissões pagas desde o primeiro mês e calcula sobre elas uma indenização. O valor cresce sem aparecer em nenhum relatório.
+
+Quanto custa encerrar um contrato de representação e o que, na redação, altera esse valor? A pergunta interessa à indústria e à distribuidora que vendem por representantes e ao próprio representante, que precisa saber o que pode cobrar. Nos dois casos, a conta depende do prazo do contrato, do motivo da saída e do registro das comissões.
+
+## Representada, representante e comissão
+Representante comercial é quem, sem vínculo de emprego, intermedeia vendas para outra empresa de forma habitual. A empresa que ele representa é chamada de representada. A comissão é a retribuição dele, em geral um percentual da venda.
+
+O contrato pode ter prazo certo, com data para acabar, ou prazo indeterminado. A diferença importa porque cada um tem uma fórmula de indenização. Rescisão é o encerramento antes da hora ou por decisão de uma das partes. Justo motivo é a falta grave prevista na lei, que dispensa a indenização.
+
+Essas noções se ligam assim: a comissão paga ao longo do tempo forma a base, o tipo de prazo define a fórmula e o motivo da saída diz se a indenização é devida.
+
+## Quando a comissão é devida
+O representante adquire o direito à comissão quando o cliente paga, e a representada deve pagá-la até o dia 15 do mês seguinte (Brasil, 1965, art. 32, § 1º). A base é o valor total das mercadorias (art. 32, § 4º), que o Superior Tribunal de Justiça lê como o valor da nota, com os impostos incluídos (Migalhas, 2013). A decisão é anterior à CBS e ao IBS, e falta saber se ela valerá para tributos cobrados à parte. Em um pedido de R$ 50 mil com comissão de 4%, pago pelo cliente em 20 de junho, os R$ 2 mil vencem em 15 de julho.
+
+Três proibições costumam passar despercebidas. O contrato não pode responsabilizar o representante pelo cliente que não paga, a chamada cláusula del credere (art. 43). A representada não pode reduzir, de forma direta ou indireta, a média das comissões dos últimos seis meses (art. 32, § 7º), o que atinge mudanças de percentual, de zona ou de carteira. E o pedido que ela não recusar por escrito no prazo gera comissão, mesmo sem entrega (art. 33).
+
+A lei protege o representante porque a clientela que ele forma fica com a representada quando o contrato termina. Essa é a leitura do Superior Tribunal de Justiça, que vê na indenização uma compensação e, por isso, anulou cláusula que a pagava em parcelas mensais junto com a comissão (Superior Tribunal de Justiça, 2020). Parcelar 1/12 a cada mês, prática ainda comum, não quita a obrigação.
+
+## A conta do encerramento
+Uma indústria paga, em média, R$ 10 mil por mês de comissão a um representante há cinco anos. Decide encerrar o contrato sem falta dele.
+
+No prazo indeterminado, a indenização mínima é de 1/12 do total da retribuição de todo o período (Brasil, 1965, art. 27, “j”). São 60 meses de R$ 10 mil, ou R$ 600 mil, divididos por 12. O aviso é de pelo menos 30 dias, para contratos com mais de seis meses, ou é trocado por um terço das comissões dos três meses anteriores (art. 34).
+
+No prazo certo, a fórmula é outra: a média mensal multiplicada pela metade dos meses do prazo contratado (art. 27, § 1º). Um contrato de 24 meses, rompido no décimo mês, gera 12 vezes R$ 10 mil. A Tabela 1 compara as situações.
+
+TAB|Custo mínimo do encerramento sem justo motivo, com comissão média de R$ 10 mil (em R$)|elaboração própria, com base em Brasil (1965, arts. 27 e 34), sem correção monetária.
+| Situação | Indenização | Aviso | Total |
+| Indeterminado, 1 ano | 10.000 | 10.000 | 20.000 |
+| Indeterminado, 5 anos | 50.000 | 10.000 | 60.000 |
+| Indeterminado, 10 anos | 100.000 | 10.000 | 110.000 |
+| Prazo de 24 meses, rompido no 10º | 120.000 | – | 120.000 |
+
+O contrato rompido no décimo mês custa mais do que o de dez anos, porque a fórmula parte do prazo prometido, seja qual for o tempo cumprido. Os valores devem ser corrigidos pela inflação (art. 46), o que pesa nas relações longas. Comissões de pedidos em andamento vencem na data da rescisão (art. 32, § 5º) e entram à parte.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra o ponto em que as duas fórmulas se igualam. Só depois de 12 anos o contrato por prazo indeterminado alcança a indenização de um contrato de 24 meses interrompido.
+
+## O prazo que muda de natureza
+O contrato com data certa parece mais seguro para a representada, já que o término na data combinada, em nossa leitura, não é rescisão. A vantagem se perde com facilidade. Se o prazo for prorrogado, mesmo sem documento, o contrato passa a ser por tempo indeterminado (art. 27, § 2º). O mesmo acontece quando um novo contrato começa em até seis meses após o anterior (art. 27, § 3º). Contratos anuais renovados em sequência são tratados como um só, e a base de 1/12 volta ao primeiro mês.
+
+O tempo antigo também conta. O STJ decidiu que a prescrição de cinco anos limita o prazo para entrar com a ação e não reduz a base de cálculo, que alcança toda a vigência (Superior Tribunal de Justiça, 2017). Sem os relatórios antigos, a representada discute a conta com os números do outro lado.
+
+## Quando a indenização não é devida
+A lei enumera os justos motivos da representada, entre eles a desídia, o descrédito comercial e o descumprimento do contrato (Brasil, 1965, art. 35). Provado o motivo, o STJ dispensa também o aviso (Superior Tribunal de Justiça, 2014). A prova é o ponto difícil: queda de vendas sem meta escrita, visita não registrada e reclamação verbal raramente bastam.
+
+Se é o representante quem decide sair, sem falta da representada, não há 1/12, conforme decisão do STJ comentada por Moreira (2025), e ele também deve o aviso. Já se a comissão atrasa ou a exclusividade é quebrada, ele tem justo motivo para sair (art. 36), e a indenização volta a ser cobrável.
+
+O prazo do aviso é controvertido. O Código Civil prevê 90 dias para o contrato de agência, que é muito parecido (Brasil, 2002, art. 720), e há quem defenda que essa regra substituiu a de 30 dias (Ribeiro, 2010). Dietrich e Silva (2024) mostram que a dúvida continua aberta. Escrever o prazo no contrato reduz a discussão, e prever 90 dias é a opção mais prudente para relações longas.
+
+## O que a Europa faz de diferente
+A diretiva europeia sobre agentes comerciais também prevê pagamento no fim do contrato. Em uma das modalidades, ele depende de o agente ter trazido clientes que continuem rendendo negócios à empresa, e o teto é de um ano de remuneração média (União Europeia, 1986, art. 17). No nosso exemplo, o teto seria de R$ 120 mil.
+
+A lei brasileira inverte a técnica: fixa um mínimo, não exige prova de clientela e não impõe limite. Quem negocia com fornecedores europeus precisa explicar essa diferença, porque uma cláusula copiada do contrato de origem pode ficar abaixo do mínimo daqui.
+
+## O que rever antes de encerrar ou assinar
+O encerramento sem justo motivo custa ao menos 1/12 de tudo o que foi pago, mais o aviso, e o prazo certo rompido cedo costuma custar mais. No exemplo, a mesma comissão mensal gerou contas de R$ 20 mil a R$ 120 mil, conforme o tempo e o tipo de contrato.
+
+Antes de enviar a notificação, reúna o contrato e seus aditivos, o relatório de comissões desde o primeiro mês e os registros de falhas, se houver. Para contratos novos, defina por escrito o prazo, a zona, a exclusividade, se a CBS e o IBS entram na base da comissão e a forma de registrar metas. Schmitt (2022) lembra que o contrato de representação tem lei própria, e por isso modelos genéricos de prestação de serviços deixam essas cláusulas de fora. A revisão anual do saldo de 1/12, junto com o balanço, evita que o valor só apareça no dia da rescisão.
+""",
+ # 1/12: 10 mil x meses / 12; prazo certo: 10 mil x 24 / 2 = 120 mil; igualdade em 144 meses
+ graficos=[{
+  "titulo": "Indenização mínima conforme o tempo de contrato", "sub": "Em milhares de R$, com comissão média de R$ 10 mil por mês",
+  "x": "Tempo de contrato até a rescisão, em anos", "eixo_x": [0, 2, 4, 6, 8, 10, 12], "eixo_y": [0, 20, 40, 60, 80, 100, 120, 140],
+  "rot": ("{} anos", "R$ {} mil"), "fonte": "elaboração própria, com as fórmulas da Tabela 1. O valor do prazo certo vale para rescisão dentro dos 24 meses.",
+  "linhas": [
+   ("Prazo indeterminado (1/12 do total)", "l", [(0, 0), (12, 120)], [(1, 10, (10, 6, "start")), (5, 50, (10, 6, "start")), (10, 100, (8, 14, "start"))]),
+   ("Prazo certo de 24 meses", "r", [(0, 120), (2, 120)], [(2, 120, (10, 4, "start"))]),
+  ]}],
+ refs=[
+  "BRASIL. **Lei nº 4.886, de 9 de dezembro de 1965**. Regula as atividades dos representantes comerciais autônomos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l4886.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "CUNHA, A. STJ admite presunção de exclusividade em representação comercial. **Migalhas**, 23 maio 2017. Disponível em: <https://www.migalhas.com.br/depeso/259133/stj-admite-presuncao-de-exclusividade-em-representacao-comercial>. Acesso em: 28 dez. 2026.",
+  "DIETRICH, W. G.; SILVA, A. L. D. Diferenças entre o representante comercial e o agente: parte 1. **Consultor Jurídico**, 1 jan. 2024. Disponível em: <https://www.conjur.com.br/2024-jan-01/diferencas-entre-o-representante-comercial-e-o-agente-parte-1/>. Acesso em: 28 dez. 2026.",
+  "MIGALHAS. **Impostos entram na base de cálculo da comissão de representante comercial**. 19 set. 2013. Disponível em: <https://www.migalhas.com.br/quentes/186821/impostos-entram-na-base-de-calculo-da-comissao-de-representante-comercial>. Acesso em: 28 dez. 2026.",
+  "MOREIRA, R. B. L. STJ, 1/12 avos e aviso prévio: segurança para empresas. **Migalhas**, 21 mar. 2025. Disponível em: <https://www.migalhas.com.br/depeso/426712/stj-1-12-avos-e-aviso-previo-seguranca-para-empresas>. Acesso em: 28 dez. 2026.",
+  "RIBEIRO, F. P. Antinomia existente entre o art. 34 da Lei de Representação Comercial e o art. 720 do Código Civil. **Revista Jus Navigandi**, Teresina, ano 15, n. 2403, 29 jan. 2010. Disponível em: <https://jus.com.br/artigos/14266/antinomia-existente-entre-o-art-34-da-lei-de-representacao-comercial-e-o-art-720-do-codigo-civil>. Acesso em: 28 dez. 2026.",
+  "SCHMITT, M. M. Aspectos legais e contratuais da representação comercial. **Revista de Direito Mercantil, Industrial, Econômico e Financeiro**, São Paulo, n. 184/185, p. 245-290, 2022. Disponível em: <https://revistas.usp.br/rdm/article/view/212742>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Justa causa dispensa aviso prévio em rescisão de contrato de representação comercial**. REsp 1.190.425. Brasília, DF, 16 set. 2014. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2014/2014-09-16_15-38_Justa-causa-dispensa-aviso-previo-em-rescisao-de-contrato-de-representacao-comercial.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Cálculo da indenização de representante comercial não pode ser limitado por prescrição quinquenal**. REsp 1.469.119. Brasília, DF, 22 jun. 2017. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-06-22_10-48_Calculo-da-indenizacao-de-representante-comercial-nao-pode-ser-limitado-por-prescricao-quinquenal.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Terceira Turma considera ilegal indenização antecipada por rescisão unilateral de representação comercial**. REsp 1.831.947. Brasília, DF, 19 maio 2020. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/Terceira-Turma-considera-ilegal-indenizacao-antecipada-por-rescisao-unilateral-de-representacao-comercial.aspx>. Acesso em: 28 dez. 2026.",
+  "UNIÃO EUROPEIA. **Diretiva 86/653/CEE do Conselho, de 18 de dezembro de 1986**, relativa aos agentes comerciais. Artigo 17. Disponível em: <https://www.legislation.gov.uk/eudr/1986/653/article/17>. Acesso em: 28 dez. 2026."],
+ pitch="Calculamos o custo de encerramento de cada contrato de representação, revisamos as cláusulas de comissão, zona, prazo e metas e conduzimos a notificação e o acordo de saída. Para contratos novos, redigimos o instrumento de acordo com a lei própria da representação e com a sua política de vendas.",
+ msg="Olá! Preciso de ajuda com um contrato de representação comercial.",
+ chamada="Informe há quanto tempo existe o contrato, a comissão média mensal e se ele tem prazo definido.",
+ faq=[("Posso pagar o 1/12 todo mês, junto com a comissão?", "Não para quitar a indenização. A Terceira Turma do STJ considerou nula a cláusula que antecipava o valor em parcelas mensais, porque a obrigação só surge com a rescisão sem justo motivo e o pagamento antecipado contorna a proteção da lei (Superior Tribunal de Justiça, 2020). Quem paga assim corre o risco de pagar duas vezes: a parcela mensal pode ser entendida como parte da comissão, e o 1/12 seria calculado de novo sobre o total. O caminho mais seguro é registrar o valor como provisão na contabilidade e pagá-lo apenas se houver rescisão."),
+      ("O representante sem registro no conselho tem direito à comissão?", "A lei exige registro no conselho regional para exercer a profissão. A falta do registro é discutida nos tribunais, e os efeitos sobre a indenização da lei especial não são tratados de forma uniforme; Schmitt (2022) analisa essas consequências. A comissão por negócio efetivamente intermediado, em nossa interpretação, continua exigível, porque houve serviço prestado e aproveitado pela empresa. Para a representada, o cuidado prático é pedir a certidão de registro na assinatura e renová-la todo ano, já que a dúvida só costuma aparecer quando o contrato termina."),
+      ("A venda feita direto pela empresa gera comissão?", "Gera quando o representante tem exclusividade sobre a zona. Nesse caso, ele recebe pelos negócios realizados ali, ainda que fechados pela própria empresa ou por terceiros (Brasil, 1965, art. 31). Se o contrato nada diz sobre a zona, a mesma regra se aplica, embora a lei também afirme que a exclusividade de representação não se presume. O STJ já examinou esse conflito e admitiu a presunção quanto à zona, com discussão sobre a prova (Cunha, 2017). Com vendas pela internet, o tema ficou mais frequente. O contrato deve dizer se há exclusividade de zona, quais clientes ficam reservados à empresa e se a venda pelo site conta para a comissão."),
+      ("O cliente não pagou. Devo a comissão?", "Em regra, não, porque o direito nasce com o pagamento do pedido (Brasil, 1965, art. 32). A lei acrescenta que nada é devido se a falta de pagamento vier da insolvência do comprador, ou se o negócio for desfeito por ele (art. 33, § 1º). O que a representada não pode fazer é descontar do representante o prejuízo da venda, pois a cláusula del credere é proibida (art. 43). Se a comissão foi adiantada na data do pedido, o contrato precisa prever como o estorno será feito, com prazo e demonstrativo."),
+      ("A mudança de percentual ou de zona pode gerar indenização?", "Pode. São proibidas alterações que reduzam, de forma direta ou indireta, a média dos resultados do representante nos últimos seis meses (Brasil, 1965, art. 32, § 7º). A redução da área em desacordo com o contrato é, além disso, justo motivo para ele sair (art. 36, “a”), o que abre espaço para cobrar a indenização. Se a empresa precisa reorganizar o território, convém calcular a média de seis meses, propor compensação que a mantenha e formalizar a mudança em aditivo assinado, antes de aplicá-la.")],
+ fontes=[],
+ leia=["contrato-de-prestacao-de-servicos-modelo-e-clausulas", "contratar-pj-sem-vinculo-de-emprego", "cliente-nao-pagou-como-cobrar-notificacao-extrajudicial"]),
+dict(slug="alteracao-do-contrato-social-prazo-e-registro", data="2026-12-28", chip=("contratos", "Societário"), crumb="Alteração do contrato social",
+ title="Alteração do contrato social: quem aprova, prazo e registro",
+ h1="Alteração do contrato social: quem precisa aprovar, quanto demora e desde quando vale",
+ desc="Trocar sócio, administrador, endereço ou capital exige aprovação, documento e registro. Veja o prazo de 30 dias, os casos que levam 90 e a ordem dos passos.",
+ alt="Contrato social com assinaturas, seta e calendário marcando trinta dias",
+ llms="alteração do contrato social de sociedade limitada: quem aprova cada mudança, prazo de 30 dias para levar à Junta Comercial, 2 dias úteis de análise, 30 dias de preferência no aumento e 90 dias na redução de capital, exemplo de venda de quotas entre três sócios, responsabilidade por dois anos de quem sai, pesquisa com escritórios gaúchos e comparação com o Reino Unido.",
+ curta="a maior parte das mudanças é aprovada por sócios com mais da metade do capital e decidida pela Junta Comercial em dois dias úteis, depois de entregue o pedido. O prazo que mais importa é outro: levado à Junta em até 30 dias da assinatura, o documento vale desde a assinatura; depois disso, só a partir do registro. Redução de capital por excesso exige 90 dias a mais.",
+ corpo="""
+## Uma assinatura que ainda não vale para todos
+A empresa muda de endereço, um sócio vende a participação, um administrador deixa o cargo. Em geral, todos assinam o documento e passam a agir como se a mudança estivesse feita. Para o banco, o fornecedor e o Fisco, porém, continua valendo o que está registrado. Entre a assinatura e o registro, a empresa tem duas versões de si mesma.
+
+Quem precisa aprovar cada mudança, quanto tempo ela leva e a partir de quando produz efeito? A pergunta interessa a quem tem uma sociedade limitada com mais de um sócio e, em especial, a quem está entrando ou saindo, porque a data do registro define até quando cada um responde pelas dívidas.
+
+## O contrato social e o registro
+O contrato social é o documento que cria a sociedade limitada. Ele diz quem são os sócios, quanto do capital pertence a cada um, o que a empresa faz, onde fica e quem a administra. O capital é dividido em quotas, e o peso do voto acompanha a quantidade de quotas.
+
+A alteração contratual é o documento que modifica esse texto. Ela é levada à Junta Comercial, órgão do Estado que guarda os atos das empresas. O ato de anotar a mudança no registro é chamado de averbação ou arquivamento.
+
+Os dois momentos têm funções diferentes. A aprovação resolve a questão entre os sócios. O registro torna a mudança oponível a terceiros, isto é, faz com que credores e clientes não possam alegar que a desconheciam.
+
+## Quem aprova e qual é o prazo
+A modificação do contrato depende de votos que representem mais da metade do capital social (Brasil, 2002, art. 1.076, II). O contrato pode exigir mais. Desde 2022, a lei deixou de pedir três quartos, mas contratos antigos podem repetir esse número, e nesse caso convém verificar se a cláusula continua obrigando os sócios.
+
+Aprovada e assinada a mudança, começam dois relógios. O primeiro é da empresa: ela tem 30 dias, contados da assinatura, para apresentar o documento. Dentro desse prazo, os efeitos voltam à data da assinatura; fora dele, valem só a partir da decisão da Junta (Brasil, 1994, art. 36). O segundo é da Junta: dois dias úteis para decidir os casos comuns e cinco para transformação, incorporação, fusão e cisão (arts. 41 e 42). Se houver defeito sanável, abre-se uma exigência, com 30 dias para corrigir (art. 40).
+
+A regra dos 30 dias equilibra dois interesses, em nossa leitura: permite que a empresa funcione enquanto o papel tramita e protege quem consulta o registro e confia nele. Ela também se liga à responsabilidade dos sócios. Quem se atrasa e causa prejuízo responde por perdas e danos (Brasil, 2002, art. 1.151, § 3º).
+
+TAB|Mudanças mais comuns em uma limitada|elaboração própria, com base em Brasil (1994; 2002).
+| Mudança | Quem aprova, se o contrato não disser outra coisa | Prazo próprio |
+| Endereço, atividade ou nome | Mais da metade do capital | Nenhum |
+| Venda de quotas a estranho | Vale se não houver oposição de mais de um quarto do capital | Nenhum |
+| Saída de administrador | Mais da metade do capital | 10 dias para pedir a averbação |
+| Aumento de capital | Mais da metade do capital | 30 dias de preferência aos sócios |
+| Redução de capital por excesso | Mais da metade do capital | 90 dias para oposição de credor |
+
+As duas últimas linhas explicam por que algumas alterações demoram meses. No aumento, os sócios têm preferência para manter a proporção (Brasil, 2002, art. 1.081, § 1º). Na redução, o dinheiro sai da empresa, e o credor pode se opor durante 90 dias da publicação da ata; só depois o ato é registrado (art. 1.084).
+
+## Um exemplo com três sócios
+Uma distribuidora tem três sócios, com 50%, 30% e 20% do capital. O sócio de 20% quer vender sua parte a uma pessoa de fora, por R$ 200 mil. O contrato nada diz sobre a venda de quotas.
+
+O primeiro passo é saber quem pode impedir. A venda a estranho é válida se não houver oposição de mais de 25% do capital (art. 1.057). O sócio de 30% passa desse limite e pode barrar o negócio sozinho. Se os percentuais fossem 60%, 20% e 20%, o outro minoritário não conseguiria.
+
+O segundo é a aprovação da alteração. O sócio de 50% não a aprova sozinho, porque a lei pede mais da metade, e 50% é exatamente a metade. Ele precisa de um dos outros dois.
+
+O terceiro é a data. A alteração é assinada em 1º de fevereiro de 2027. Apresentada até 3 de março, vale desde 1º de fevereiro. Apresentada em 20 de março e registrada no dia 24, vale a partir de 24 de março, e nesse intervalo o vendedor ainda aparece como sócio.
+
+O quarto é a responsabilidade. Quem vende responde, junto com o comprador, pelas obrigações que tinha como sócio, até dois anos depois da averbação (art. 1.003, parágrafo único). Registrada em 24 de março de 2027, a responsabilidade vai até março de 2029. Se o papel ficar um ano na gaveta, o prazo começa um ano mais tarde.
+
+## Quanto demora na prática
+A decisão da Junta é a parte curta. Antes dela, a mudança de endereço, nome ou atividade passa por consulta de viabilidade na prefeitura, e quase toda alteração exige um pedido eletrônico à Receita Federal (Infora, 2026). Depois, vêm inscrições e licenças. O Gráfico 1 mostra o tempo total informado por 167 escritórios de contabilidade do Rio Grande do Sul, em pesquisa de 2020 e 2021.
+
+GRAF|Gráfico 1 – Tempo para concluir processos de registro, segundo escritórios gaúchos|Em % das respostas|Bertollo et al. (2022), Tabela 5
+: Até 5 dias = 21.0 | 21,0%
+: De 6 a 10 dias = 32.9 | 32,9% | *
+: De 11 a 20 dias = 31.1 | 31,1%
+: De 21 a 30 dias = 9.0 | 9,0%
+: Mais de 30 dias = 6.0 | 6,0%
+
+AD
+
+Quase metade das respostas ficou acima de dez dias. A pesquisa é regional, trata de registros em geral e antecede melhorias recentes, por isso serve como referência de ordem de grandeza. Um levantamento de 2026 aponta média de 21 horas para as duas primeiras etapas da abertura de empresas no país, e de 30 a 45 dias até o alvará (Felicio, 2026). Os dois estudos indicam o mesmo: o tempo se concentra fora da Junta.
+
+## O que faz o processo voltar
+A exigência é o que mais atrasa, porque interrompe a análise e devolve o trabalho à empresa. As causas estão quase sempre no documento: atividade descrita de um modo no contrato e de outro no pedido, falta de assinatura, soma de quotas que não fecha com o capital. Se a correção não for entregue em 30 dias, o pedido é tratado como novo, com nova taxa (Brasil, 1994, art. 40, § 3º).
+
+Há um caminho mais rápido. Quando a empresa usa o texto padronizado pelo órgão nacional de registro e a consulta prévia está aprovada, o deferimento é automático, e a conferência vem depois (art. 42, §§ 3º e 5º). Ele serve a mudanças simples. Para entrada de sócio com condições de pagamento, preferência ou regra de saída, o texto padrão costuma ser insuficiente, e essas condições podem ficar em [acordo de sócios](/artigos/acordo-de-socios-o-que-incluir/).
+
+Um ponto ainda gera dúvida: o contrato antigo que copiou os três quartos da lei anterior. Pode-se entender que os sócios quiseram esse percentual ou que apenas reproduziram a regra da época. Resolver a questão em uma alteração, enquanto há acordo, custa menos do que discuti-la durante um conflito.
+
+## O modelo britânico
+No Reino Unido, a empresa também precisa avisar o registro público, e o prazo varia com o assunto: 14 dias para mudança de administradores e de quem controla a empresa, e um mês para emissão de novas quotas (Reino Unido, [2026]). A mudança de endereço só vale depois de registrada.
+
+A semelhança está em separar a decisão interna do aviso ao público. A diferença é que lá o aviso é uma comunicação eletrônica por assunto, enquanto aqui a maioria das mudanças exige alterar e consolidar o contrato inteiro. Por isso, no Brasil, compensa reunir várias mudanças em um só documento.
+
+## Como organizar a próxima alteração
+A mudança comum é aprovada por mais da metade do capital, decidida pela Junta em dois dias úteis e vale desde a assinatura se for apresentada em 30 dias. O que alonga o processo são as etapas fora da Junta, as exigências e os prazos próprios de aumento e de redução de capital.
+
+Antes de assinar, leia o contrato atual em busca de quórum e regra de venda de quotas, faça a consulta de viabilidade e só então date o documento. Marque o 25º dia como limite interno para protocolar. Depois do registro, envie a certidão ao banco, aos principais clientes e ao contador, e guarde a data da averbação: é dela que se contam os dois anos de quem saiu.
+""",
+ # 1º/2/2027 + 30 dias = 3/3/2027 (fevereiro com 28 dias)
+ refs=[
+  "BERTOLLO, D. L. et al. Percepção dos contadores e profissionais que atuam na área societária acerca da implantação e atual situação do Sistema REDESIM/RS. **Revista Gestão Empresarial**, Três Lagoas, v. 9, n. 1, p. 1-26, 2022. Disponível em: <https://periodicos.ufms.br/index.php/disclo/article/download/15288/10520>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.934, de 18 de novembro de 1994**. Dispõe sobre o registro público de empresas mercantis. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8934.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.",
+  "FELICIO, M. Tempo de abertura de empresas no Brasil. **Forbes Brasil**, 23 jul. 2026. Disponível em: <https://forbes.com.br/forbes-money/2026/07/tempo-abertura-empresas-brasil/>. Acesso em: 28 dez. 2026.",
+  "INFORA. **Alteração contratual na Jucesp em 2026**: taxa, passo a passo e prazo. São Paulo, 2026. Disponível em: <https://infora.com.br/alteracao-contratual-jucesp>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. **Running a limited company**: company changes you must report. Londres: GOV.UK, [2026]. Disponível em: <https://www.gov.uk/running-a-limited-company/company-changes-you-must-report>. Acesso em: 28 dez. 2026."],
+ pitch="Lemos o contrato atual, indicamos quem precisa aprovar cada mudança, redigimos a alteração com as condições de entrada ou saída e acompanhamos o registro até a certidão. Quando há mais de uma mudança pendente, reunimos tudo em um só documento, em conjunto com o seu contador.",
+ msg="Olá! Preciso alterar o contrato social da minha empresa.",
+ chamada="Informe o que vai mudar, quantos sócios há e quanto cada um tem do capital.",
+ faq=[("O que acontece se eu registrar depois de 30 dias?", "O registro continua possível, mas os efeitos deixam de voltar à data da assinatura e passam a contar da decisão da Junta (Brasil, 1994, art. 36). A regra protege quem consultou o registro nesse intervalo e viu a situação antiga. Na venda de quotas, o vendedor aparece como sócio por mais tempo, e os dois anos de responsabilidade começam mais tarde. Se o atraso causar prejuízo, quem tinha o dever de registrar responde por perdas e danos (Brasil, 2002, art. 1.151, § 3º). Ao perceber o atraso, vale protocolar logo e avisar os envolvidos da nova data."),
+      ("Sócio minoritário pode impedir uma alteração?", "Depende do assunto e do percentual. A modificação do contrato exige mais da metade do capital (Brasil, 2002, art. 1.076, II), de modo que uma minoria não a impede quando há um majoritário com mais de 50%. Na venda de quotas a pessoa de fora, sem regra no contrato, basta que sócios com mais de um quarto do capital se oponham (art. 1.057). E a transformação em outro tipo de sociedade pede a concordância de todos, salvo previsão no contrato (art. 1.114). O contrato pode aumentar essas exigências, e por isso a leitura dele vem antes da votação."),
+      ("O sócio que saiu ainda responde pelas dívidas?", "Por um tempo. Quem cede as quotas responde com o comprador, perante a sociedade e terceiros, pelas obrigações que tinha como sócio, até dois anos após a averbação (Brasil, 2002, art. 1.003). Quem se retira ou é excluído também responde pelas obrigações anteriores por dois anos (art. 1.032). Isso não o torna devedor de tudo: na limitada, a responsabilidade do sócio segue os limites da lei. O que ele deve fazer é acompanhar o registro da alteração e guardar a certidão, porque a contagem só começa com a averbação."),
+      ("Trocar o administrador exige alterar o contrato?", "Depende de como ele foi nomeado. Se o nome consta do contrato, a troca modifica o texto. Se a nomeação foi feita em ato separado, basta novo ato, também registrado. A destituição do sócio nomeado no contrato pede mais da metade do capital, salvo regra diferente (Brasil, 2002, art. 1.063, § 1º). A saída deve ser levada a registro em dez dias (§ 2º), e a renúncia só vale para terceiros depois da averbação e da publicação (§ 3º). Enquanto isso não ocorre, o banco pode continuar aceitando a assinatura de quem saiu."),
+      ("Posso reunir várias mudanças em uma só alteração?", "Pode, e costuma ser mais econômico, porque há uma taxa e uma análise. Endereço, atividade, administrador e venda de quotas podem constar do mesmo documento, com o contrato consolidado ao final. O cuidado é com as mudanças que têm prazo próprio. A redução de capital por excesso só é registrada depois de 90 dias (Brasil, 2002, art. 1.084) e, se estiver no mesmo documento, atrasa as demais. Nesse caso, convém separar: registrar primeiro o que é simples e tratar a redução em ato próprio. O mesmo vale quando uma das mudanças ainda está em negociação.")],
+ fontes=[],
+ leia=["acordo-de-socios-o-que-incluir", "saida-de-socio-como-calcular-haveres", "como-calcular-o-valor-de-uma-empresa-para-venda"]),
+dict(slug="quanto-custa-demitir-um-funcionario", data="2026-12-28", chip=("consult", "Trabalhista"), crumb="Quanto custa demitir",
+ title="Quanto custa demitir um funcionário: a conta passo a passo",
+ h1="Quanto custa demitir um funcionário: o que já era devido e o que a decisão acrescenta",
+ desc="Aviso, FGTS, férias e décimo terceiro na demissão sem justa causa e no acordo. Veja a conta de um salário de R$ 3 mil com três anos de casa e o que muda.",
+ alt="Crachá de funcionário, calculadora e pilhas de moedas",
+ llms="custo de demitir sem justa causa: aviso prévio proporcional, décimo terceiro, férias, FGTS e indenização de 40%, exemplo de salário de R$ 3 mil com três anos de casa (R$ 14.251), separação entre o que já era devido e o que a dispensa acrescenta, acordo do art. 484-A da CLT, gráfico por tempo de casa, estabilidade, prazo de dez dias e comparação com Portugal.",
+ curta="com salário de R$ 3 mil e três anos de casa, a dispensa sem justa causa custa cerca de R$ 14,3 mil, além do salário do mês. Desse valor, R$ 5,6 mil seriam pagos mesmo se o empregado pedisse para sair. A decisão de demitir acrescenta R$ 8,6 mil, quase três salários, e essa parcela cresce a cada ano de casa. No acordo entre as partes, ela cai para R$ 4,6 mil.",
+ corpo="""
+## O número que falta na hora de decidir
+A decisão de demitir costuma ser tomada com uma conta incompleta. Compara-se o salário que deixará de ser pago com o total da rescisão, e o total assusta. Parte dele, porém, já era dívida da empresa: férias e décimo terceiro que o empregado acumulou enquanto trabalhava.
+
+Quanto custa, de fato, a decisão de demitir um funcionário sem justa causa? A pergunta interessa ao empregador que precisa ajustar a equipe e quer saber se tem caixa para isso, quanto espera economizar e em quanto tempo. A resposta depende do salário, do tempo de casa e da forma de encerramento.
+
+## As parcelas de uma rescisão
+Rescisão é o encerramento do contrato de trabalho. Sem justa causa é a dispensa decidida pela empresa sem falta grave do empregado.
+
+Aviso prévio é a comunicação com antecedência. A empresa pode mantê-lo trabalhando nesse período ou pagar o valor e dispensá-lo na hora, o que se chama aviso indenizado. FGTS é o fundo em que o empregador deposita 8% do salário por mês, em conta do trabalhador. Na dispensa sem justa causa, a empresa paga ainda 40% sobre tudo o que depositou.
+
+Essas parcelas têm origens diferentes. Férias e décimo terceiro se formam mês a mês e são devidos em quase toda saída. O aviso e os 40% só existem porque a empresa decidiu encerrar. Separar os dois grupos é o que permite medir o custo da decisão.
+
+## O que a lei manda pagar
+O aviso é de 30 dias para quem tem até um ano de casa, com mais três dias por ano completo, até o limite de 90 (Brasil, 2011, art. 1º). Se for indenizado, esse período conta como tempo de serviço (Brasil, 1943, art. 487, § 1º), e por isso acrescenta frações de férias e de décimo terceiro.
+
+A indenização é de 40% sobre todos os depósitos do FGTS feitos durante o contrato, corrigidos (Brasil, 1990, art. 18, § 1º). O pagamento deve sair em até dez dias do término, e o atraso custa um salário em favor do empregado (Brasil, 1943, art. 477, §§ 6º e 8º).
+
+As duas regras se somam de um modo que poucos percebem. O aviso usa o salário atual, enquanto os 40% usam o histórico inteiro de depósitos. Na nossa leitura, a primeira parcela compensa a perda repentina do emprego, e a segunda cresce com o vínculo, o que explica por que demitir quem está há muito tempo na empresa custa mais, mesmo com salário igual.
+
+## A conta de três anos de casa
+O empregado recebe R$ 3 mil e trabalhou de 1º de julho de 2024 a 30 de junho de 2027. Tirou as férias dos dois primeiros anos e não tirou as do terceiro. O aviso será indenizado: 30 dias mais três por ano, ou 39 dias, que projetam o contrato até 8 de agosto.
+
+A projeção acrescenta um mês ao cálculo, porque julho está completo e os oito dias de agosto não alcançam a fração mínima de 15 dias. O décimo terceiro passa de seis para sete meses, e as férias ganham um doze avos. Para os 40%, somamos os depósitos dos três anos sobre salários, décimos terceiros e terços de férias, sem correção: R$ 9.540.
+
+TAB|Custo da rescisão, com salário de R$ 3 mil e três anos de casa (em R$)|elaboração própria, com base em Brasil (1943; 1962; 1990; 2011), sem a correção do FGTS e sem o salário do mês trabalhado.
+| Parcela | Sem justa causa | Por acordo |
+| Aviso indenizado | 3.900 | 1.950 |
+| Décimo terceiro, 7/12 | 1.750 | 1.750 |
+| Férias, com um terço | 4.333 | 4.333 |
+| FGTS sobre aviso e décimo terceiro | 452 | 296 |
+| Indenização sobre o FGTS | 3.816 | 1.908 |
+=| Total | 14.251 | 10.237 |
+
+Se o empregado pedisse demissão na mesma data e cumprisse o aviso, receberia R$ 5.620: férias do terceiro ano, seis meses de décimo terceiro e o FGTS correspondente. Esse valor já era devido. A diferença de R$ 8.631 é o custo da decisão, e nove décimos dela vêm do aviso e dos 40%.
+
+A economia aparece depois. Um salário de R$ 3 mil custa à empresa, com férias, décimo terceiro e FGTS, cerca de R$ 3,6 mil por mês no Simples, em boa parte das atividades. A decisão se paga em dois meses e meio, se a vaga não for reposta. Se houver substituto pelo mesmo salário, não há economia, e a análise passa a ser de desempenho.
+
+## O tempo de casa muda a conta
+O Gráfico 1 mostra só as duas parcelas que nascem da decisão, o aviso e a indenização sobre o FGTS, para o mesmo salário ao longo de todo o contrato.
+
+{grafico}
+
+AD
+
+Cada ano de casa acrescenta cerca de R$ 1.580 na dispensa sem justa causa: R$ 300 de aviso e R$ 1.280 de indenização. Aos dez anos, são R$ 18,8 mil, mais de seis salários. O gráfico supõe salário constante. Se ele tiver subido com o tempo, a parcela de 40% será menor do que a mostrada, porque os depósitos antigos foram calculados sobre valores mais baixos.
+
+## Quando o acordo compensa
+Desde 2017, empregado e empregador podem encerrar o contrato de comum acordo. O aviso indenizado e a indenização do FGTS são pagos pela metade, e as demais verbas, por inteiro (Brasil, 1943, art. 484-A). No exemplo, a empresa economiza R$ 4.014. O empregado saca até 80% do fundo e não recebe seguro-desemprego.
+
+O acordo só funciona quando o empregado também quer sair. Gonzaga e Pinto (2014) descrevem um problema antigo do sistema brasileiro: como o saque do FGTS depende da dispensa, trabalhador e empresa simulavam a demissão e combinavam a devolução da indenização. O acordo legal oferece uma saída para esse interesse comum sem a simulação. Já o pedido de acordo imposto pela empresa pode ser anulado, e a diferença volta a ser devida.
+
+A justa causa é a outra alternativa, e exige prova da falta grave. Sem ela, a dispensa pode ser revertida na Justiça, com o pagamento de tudo o que consta da primeira coluna da Tabela 1.
+
+## Situações que mudam o resultado
+Algumas pessoas não podem ser dispensadas sem justa causa: a gestante, desde a confirmação da gravidez até cinco meses após o parto, e o eleito para a comissão interna de prevenção de acidentes, até um ano após o mandato (Brasil, 1988, art. 10, II). Quem sofreu acidente de trabalho tem doze meses de garantia depois da alta do benefício (Brasil, 1991b, art. 118). Nesses casos, o custo pode incluir os salários de todo o período.
+
+A convenção coletiva pode prever aviso maior ou indenização adicional, e precisa ser lida antes. Fora do Simples, há contribuição previdenciária sobre o décimo terceiro, com cota básica de 20% (Brasil, 1991a, art. 22). E existe uma divergência de cálculo: o Tribunal Superior do Trabalho entende que o aviso indenizado não entra na base dos 40% (Tribunal Superior do Trabalho, 2005), mas convém conferir a guia, porque o sistema pode incluí-lo.
+
+Em Portugal, a dispensa sem motivo não é permitida. A empresa precisa de razão disciplinar ou objetiva e de um procedimento prévio; na dispensa objetiva, paga em geral 14 dias de salário-base por ano, com aviso de 15 a 75 dias (CMS, 2025). A diferença está no lugar do custo. Lá, o maior peso é justificar e cumprir o procedimento. Aqui, a empresa não precisa explicar a decisão, e a lei cobra por ela em dinheiro.
+
+## Antes de comunicar a dispensa
+A decisão de demitir custa o aviso e os 40% do FGTS, com seus reflexos. No exemplo, são R$ 8,6 mil, ou quase três salários, e o restante da rescisão já era devido. Quanto mais tempo de casa, maior essa parcela.
+
+Peça ao contador o extrato do FGTS, a posição das férias e a média de horas extras, que também entram no aviso. Verifique gravidez, acidente, comissão interna e convenção coletiva. Reserve o caixa total, porque o pagamento vence em dez dias corridos. Se a saída for de interesse dos dois, registre a proposta de acordo por escrito, com tempo para o empregado avaliar. A [calculadora de custo de funcionário](/calculadora-custo-funcionario/) ajuda a comparar o valor da rescisão com o custo mensal da vaga.
+""",
+ # sjc: aviso 3.000/30x39=3.900; 13o 7/12=1.750; férias 4.000+333,33; FGTS 8%x(3.900+1.750)=452; saldo: 36x240+2,5x240+2x1.000x8%=9.400 + 8%x1.750=9.540; 40%=3.816; total 14.251,33. pedido: 1.500+4.000+120=5.620. acordo: 1.950+1.750+4.333,33+296+1.908=10.237,33 (acréscimo 4.617). grafico: 3.000/30x(30+3n) + 40% x 3.200n
+ graficos=[{
+  "titulo": "Aviso e indenização do FGTS conforme o tempo de casa", "sub": "Em milhares de R$, com salário constante de R$ 3 mil",
+  "x": "Anos completos de casa", "eixo_x": [0, 5, 10, 15, 20], "eixo_y": [0, 5, 10, 15, 20, 25, 30, 35],
+  "rot": ("{} anos", "R$ {} mil"), "fonte": "elaboração própria, com depósitos de FGTS de R$ 3.200 por ano, sem correção.",
+  "linhas": [
+   ("Sem justa causa", "l", [(1, 4.6), (20, 34.6)], [(5, 10.9, (-8, -10, "end")), (10, 18.8, (-8, -10, "end")), (20, 34.6, (-8, -4, "end"))]),
+   ("Por acordo", "r", [(1, 2.3), (20, 17.3)], [(5, 5.5, (8, 16, "start")), (10, 9.4, (8, 16, "start")), (20, 17.3, (-4, 20, "end"))]),
+  ]}],
+ refs=[
+  "BRASIL. **Decreto-lei nº 5.452, de 1º de maio de 1943**. Aprova a Consolidação das Leis do Trabalho. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 4.090, de 13 de julho de 1962**. Institui a gratificação de Natal. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l4090.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Ato das Disposições Constitucionais Transitórias. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.036, de 11 de maio de 1990**. Dispõe sobre o Fundo de Garantia do Tempo de Serviço. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.212, de 24 de julho de 1991**. 1991a. Dispõe sobre a organização da seguridade social. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 8.213, de 24 de julho de 1991**. 1991b. Dispõe sobre os planos de benefícios da previdência social. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 12.506, de 11 de outubro de 2011**. Dispõe sobre o aviso prévio. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm>. Acesso em: 28 dez. 2026.",
+  "CMS. **CMS expert guide to dismissals**: Portugal. 13 fev. 2025. Disponível em: <https://cms.law/en/int/expert-guides/cms-expert-guide-to-dismissals/portugal>. Acesso em: 28 dez. 2026.",
+  "GONZAGA, G.; PINTO, R. C. **Rotatividade do trabalho e incentivos da legislação trabalhista**. Rio de Janeiro: PUC-Rio, 2014. (Texto para Discussão, 625). Disponível em: <https://www.econ.puc-rio.br/uploads/adm/trabalhos/files/td625.pdf>. Acesso em: 28 dez. 2026.",
+  "TRIBUNAL SUPERIOR DO TRABALHO. **Orientação Jurisprudencial nº 42 da SBDI-1**: FGTS, multa de 40%. Redação de 2005. Disponível em: <https://www.legjur.com/sumula/tst-oj-sdi-1/42>. Acesso em: 28 dez. 2026."],
+ pitch="Calculamos a rescisão antes da comunicação, conferimos estabilidade, convenção coletiva e documentos e indicamos a forma de encerramento adequada ao caso. Em desligamentos de mais de uma pessoa, montamos o calendário de pagamentos para que a decisão caiba no caixa da empresa.",
+ msg="Olá! Preciso calcular o custo de uma demissão e saber como conduzi-la.",
+ chamada="Informe o salário, a data de admissão, as férias pendentes e o motivo do desligamento.",
+ faq=[("Quanto a empresa paga de multa do FGTS?", "São 40% sobre todos os depósitos feitos durante o contrato, com correção e juros (Brasil, 1990, art. 18, § 1º). Se o empregado já sacou parte para comprar um imóvel, os depósitos sacados continuam na base (Tribunal Superior do Trabalho, 2005). No acordo entre as partes, a indenização cai pela metade, para 20%. Como referência, cada ano de trabalho com salário constante gera depósitos de pouco mais de um salário, e os 40% equivalem a cerca de 43% de um salário por ano de casa."),
+      ("É melhor o aviso trabalhado ou o indenizado?", "O aviso trabalhado custa menos em dinheiro sem contrapartida, porque a empresa paga o salário e recebe o serviço. Durante o período, o empregado dispensado sai duas horas mais cedo por dia ou falta sete dias corridos, sem desconto (Brasil, 1943, art. 488). O indenizado encerra a prestação na hora, e o valor equivale aos dias de aviso, com reflexo em férias, décimo terceiro e FGTS (Brasil, 1943, art. 487, § 1º). A escolha depende da função: quando há transição de clientes ou de tarefas, o trabalhado ajuda; quando há acesso a dados, caixa ou conflito com a equipe, muitas empresas preferem indenizar."),
+      ("Em quanto tempo preciso pagar a rescisão?", "Em até dez dias, contados do término do contrato, tanto o pagamento quanto a entrega dos documentos (Brasil, 1943, art. 477, § 6º). No aviso indenizado, o mais prudente é contar da data da dispensa, e por isso o caixa precisa estar pronto antes da comunicação. O atraso gera pagamento de um salário ao empregado, salvo se ele próprio tiver causado a demora (§ 8º). No exemplo do artigo, atrasar elevaria o custo de R$ 14.251 para R$ 17.251. Se houver dúvida sobre uma verba, pague o que é certo no prazo e discuta só a diferença."),
+      ("Posso parcelar a rescisão?", "A lei não prevê parcelamento por decisão da empresa. As verbas devem ser pagas em até dez dias (Brasil, 1943, art. 477, § 6º), e o parcelamento sem respaldo mantém o risco da multa de um salário e de uma ação. Quando a empresa não tem caixa, existem dois caminhos a avaliar: escalonar os desligamentos, começando pelos de menor tempo de casa, ou levar um acordo à homologação da Justiça do Trabalho, com advogados distintos para cada parte (art. 855-B). Os dois exigem planejamento anterior à comunicação, porque o prazo começa a correr com o fim do contrato."),
+      ("Demitir no período de experiência custa menos?", "Em geral, sim. O contrato de experiência tem data para terminar. Encerrado na data prevista, não há aviso nem indenização de 40%, e a empresa paga o salário, o décimo terceiro e as férias proporcionais com um terço. Se a dispensa ocorrer antes do prazo, a lei prevê indenização de metade da remuneração devida até o fim (Brasil, 1943, art. 479). Com 30 dias restantes e salário de R$ 3 mil, seriam R$ 1.500. Por isso, a avaliação deve ser marcada para alguns dias antes do vencimento: depois dele, o contrato passa a ser por prazo indeterminado.")],
+ fontes=[],
+ leia=["contratar-pj-sem-vinculo-de-emprego", "escala-5x2-o-que-muda-na-empresa", "divida-de-fgts-como-negociar"]),
+dict(slug="carro-comprado-de-pessoa-fisica-credito-cbs-ibs", data="2026-12-28", chip=("credito", "Tributário"), crumb="Carro comprado de pessoa física",
+ title="Carro comprado de pessoa física gera crédito de CBS e IBS?",
+ h1="Carro comprado de pessoa física gera crédito de CBS e IBS? Só para quem revende",
+ desc="A loja que revende tem crédito sobre o que pagou ao dono do carro; a empresa que compra para usar, não. Veja a conta em quatro situações e o documento exigido.",
+ alt="Automóvel, recibo de compra e moeda com o símbolo de porcentagem",
+ llms="crédito presumido de CBS e IBS na compra de veículo usado de pessoa física (LC 214, art. 171), direito restrito ao revendedor do regime regular, conta de um carro de R$ 51 mil revendido por R$ 60 mil, comparação de compra para uso da empresa de pessoa física, de loja e de empresa do Simples, documento fiscal de entrada, perda do crédito em revenda com prejuízo e comparação com a Holanda.",
+ curta="gera para a loja que compra para revender e está no regime regular: o crédito é de 10,5% sobre o valor pago ao dono do carro e só abate o imposto da revenda daquele mesmo veículo. Para a empresa que compra o carro para usar, não gera crédito. Nesse caso, um usado de R$ 60 mil comprado de uma loja pode custar menos do que o mesmo carro por R$ 56 mil de um particular.",
+ corpo="""
+## O mesmo carro, dois compradores
+Um particular anuncia um carro por R$ 51 mil. Dois compradores se interessam: uma loja, que pretende revendê-lo, e uma empresa de manutenção, que precisa dele para atender clientes. O preço é igual, o documento é igual, e o imposto que cada um poderá descontar em 2027 é diferente.
+
+O carro comprado de pessoa física gera crédito de CBS e IBS? A pergunta interessa a lojas de usados, que compram de particulares, e a qualquer empresa que renova a frota no mercado de usados. A resposta depende da finalidade da compra e do regime tributário do comprador, e muda o preço que vale a pena pagar.
+
+## Por que um particular não transfere crédito
+CBS e IBS são os tributos que substituem, aos poucos, PIS, Cofins, ICMS e ISS. Em 2027 somam 10,5%, com cobrança a partir de 1º de março (Advocacia-Geral da União, 2026). A empresa do regime regular, isto é, a que apura débito e crédito, calcula o imposto sobre o que vende e desconta o que veio destacado nas compras. Esse desconto é o crédito.
+
+A pessoa física que vende o próprio carro não cobra CBS nem IBS. Sem imposto na venda, não há o que descontar na compra. O carro, porém, foi tributado quando saiu novo da concessionária, e esse custo continua no preço do usado. Se a loja pagasse imposto sobre o valor cheio da revenda, o mesmo bem seria tributado outra vez.
+
+O crédito presumido corrige essa repetição. Presumido quer dizer que a lei supõe um imposto que não apareceu em nota e autoriza a loja a descontá-lo.
+
+## As quatro condições da lei
+A regra está no artigo 171 da lei da reforma (Brasil, 2025). Primeiro, o comprador deve estar no regime regular. Segundo, a compra deve ser feita para revenda. Terceiro, o vendedor deve ser pessoa física que não seja contribuinte ou MEI. Quarto, o bem deve ser usado, no sentido de já ter sido vendido a uma pessoa física para consumo e ter voltado ao comércio.
+
+O crédito é calculado sobre o valor registrado em documento aceito pelo Fisco. O regulamento diz qual é esse documento: a própria loja emite uma nota de entrada com os dados do vendedor, o valor pago, a descrição do bem, a data e a declaração de que ele não é contribuinte (Brasil, 2026, art. 258, § 2º).
+
+Há uma limitação que afeta o preço. O crédito só pode ser usado para deduzir o imposto da revenda daquele mesmo veículo (Brasil, 2025, art. 171, § 2º). Ele não abate o imposto de outro carro nem é devolvido em dinheiro. Koch (2025) observa que essa regra não é um favor ao setor: ela preserva a não cumulatividade, princípio segundo o qual cada etapa paga apenas sobre o que acrescentou.
+
+A empresa que compra para usar está fora do artigo 171, porque não revende. Ela só tem o crédito comum, que depende de imposto cobrado pelo fornecedor (Brasil, 2025, art. 47).
+
+## A conta em quatro compras
+Na loja, o carro de R$ 51 mil é revendido por R$ 60 mil a um consumidor. O preço final já contém o imposto, e por isso ele é dividido por 1,105: a base é de R$ 54.299 e o débito, de R$ 5.701. O crédito é de 10,5% de R$ 51 mil, ou R$ 5.355. A loja recolhe R$ 346.
+
+Para a empresa de manutenção, que vai usar o carro, comparamos três fornecedores que cobram os mesmos R$ 60 mil.
+
+TAB|Crédito e custo de um carro usado, conforme quem compra e quem vende (em R$)|elaboração própria, com alíquotas de 2027 (Brasil, 2025). No Simples, supusemos 1,65% de CBS e IBS dentro da guia.
+| Situação | Preço pago | Crédito | Custo após o crédito |
+| Loja compra de particular, para revender | 51.000 | 5.355 | 45.645 |
+| Empresa compra de particular, para usar | 60.000 | 0 | 60.000 |
+| Empresa compra de loja do regime regular | 60.000 | 5.701 | 54.299 |
+| Empresa compra de loja do Simples | 60.000 | 990 | 59.010 |
+
+A coluna do custo mostra o que o preço anunciado esconde. Para quem vai usar o carro, a loja do regime regular equivale a um particular que cobrasse R$ 54.299. Se o particular pedir R$ 56 mil, parecerá R$ 4 mil mais barato e custará R$ 1,7 mil a mais. A diferença só vale para comprador do regime regular; quem está no Simples e paga tudo na guia única não desconta crédito e deve comparar os preços diretamente.
+
+## O documento e o preço de venda decidem o ganho da loja
+O Gráfico 1 mostra o imposto que a loja recolhe na revenda do carro comprado por R$ 51 mil, conforme o preço que conseguir.
+
+{grafico}
+
+AD
+
+A distância entre as linhas é o valor do documento: R$ 5.355. Sem a nota de entrada, a loja recolheria R$ 5.701 em vez de R$ 346 na venda por R$ 60 mil.
+
+A linha com documento encosta no zero em R$ 56.355, que são os R$ 51 mil com 10,5% por cima. Abaixo desse preço, o crédito é maior do que o débito, e a sobra se perde, porque não pode ser usada em outro veículo. Se o carro for vendido por R$ 53 mil, o débito será de R$ 5.036, e R$ 319 do crédito ficam sem uso. A tributação, portanto, funciona como um imposto sobre a margem quando há margem e não devolve nada quando a venda dá prejuízo.
+
+## Situações que pedem atenção
+O carro comprado até 31 de dezembro de 2026 e vendido depois também dá direito ao crédito, com a alíquota da CBS da data da revenda. Para compras a partir de janeiro de 2027, vale a alíquota da data da compra (Brasil, 2025, art. 171, § 1º, II). Aqui há uma dúvida: em janeiro e fevereiro a CBS aparece na nota, mas ainda não é cobrada, e a lei não diz como tratar a compra feita nesse intervalo. Até haver orientação, guarde a nota de entrada com a data e o valor.
+
+O carro usado pelo sócio ou por sua família tem outro obstáculo. Veículo fornecido sem cobrança a sócios, empregados ou parentes é considerado de consumo pessoal e não gera crédito, mesmo comprado de loja, salvo quando usado de forma preponderante na atividade da empresa (Brasil, 2025, art. 57).
+
+A loja do Simples que paga CBS e IBS na guia única também não usa o crédito do artigo 171. Para ela, a comparação entre os regimes está no artigo sobre [impostos na revenda de veículos usados](/artigos/impostos-revenda-de-veiculos-usados/), e os efeitos no setor, na página do [comércio de veículos usados](/reforma-tributaria-por-setor/comercio-de-veiculos-usados/).
+
+## Como a Holanda trata o mesmo problema
+Na Holanda, a loja que compra de particular pode aplicar o regime de margem: o imposto incide só sobre a diferença entre venda e compra. Um carro comprado por 20 mil euros e vendido com 10 mil de margem gera 2.100 euros de imposto, à alíquota de 21%, e a venda com prejuízo não gera nada (Países Baixos, [2026]). A loja precisa de uma declaração de compra a partir de 500 euros.
+
+O resultado é próximo ao brasileiro, por outro caminho. Lá, a base diminui; aqui, a base é cheia e o crédito reduz o valor a pagar. A diferença interessa ao comprador empresarial: no regime de margem, a nota não destaca imposto, e ele não desconta nada. No Brasil, a loja destaca o tributo sobre o preço inteiro, e a empresa que compra o carro para a frota aproveita o crédito.
+
+## O que fazer antes da próxima compra
+O carro de pessoa física gera crédito para quem revende e não gera para quem usa. No exemplo, isso vale R$ 5.355 para a loja, e, para a empresa que vai usar o carro, a compra em loja do regime regular vale até R$ 5.701 a mais no preço.
+
+A loja deve emitir a nota de entrada no dia da compra, com contrato, comprovante de pagamento e consulta do veículo, e registrar o custo por placa, para ligar cada crédito à sua revenda. A empresa que renova a frota deve pedir a cada vendedor o regime tributário e o valor de CBS e IBS que sairá na nota, e então comparar o custo após o crédito. As duas providências cabem no cadastro de compras antes de 1º de março de 2027.
+""",
+ # 60.000 x 10,5/110,5 = 5.701,36; 51.000 x 10,5% = 5.355; zero em 51.000 x 1,105 = 56.355; 53.000 -> 5.036; Simples: 60.000 x 1,65% = 990
+ graficos=[{
+  "titulo": "Imposto da loja na revenda de um carro comprado por R$ 51 mil", "sub": "Em R$, conforme o preço de venda ao consumidor",
+  "x": "Preço de venda, em milhares de R$", "eixo_x": [50, 55, 60, 65, 70], "eixo_y": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000],
+  "rot": ("venda por R$ {} mil", "R$ {}"), "fonte": "elaboração própria, com alíquota de 10,5% e as regras de Brasil (2025, art. 171).",
+  "linhas": [
+   ("Com documento de compra", "l", [(50, 0), (56.355, 0), (70, 1297)], [(56.355, 0, (-6, -10, "end")), (60, 346, (4, -12, "start")), (70, 1297, (-4, -12, "end"))]),
+   ("Sem documento", "r", [(50, 4751), (70, 6652)], [(60, 5701, (0, -12, "middle"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. Regulamenta a CBS. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html>. Acesso em: 28 dez. 2026.",
+  "KOCH, D. **Tratamento para o setor de revenda de veículos usados na reforma tributária**. Colégio Notarial do Brasil, Seção São Paulo, 3 fev. 2025. Disponível em: <https://cnbsp.org.br/2025/02/03/artigo-tratamento-para-o-setor-de-revenda-de-veiculos-usados-na-reforma-tributaria-por-deonisio-koch/>. Acesso em: 28 dez. 2026.",
+  "PAÍSES BAIXOS. **Margin scheme for VAT on second-hand goods**. Haia: Business.gov.nl, [2026]. Disponível em: <https://business.gov.nl/finance-and-taxes/vat/margin-scheme-for-vat-on-second-hand-goods/>. Acesso em: 28 dez. 2026."],
+ pitch="Montamos com a sua loja a rotina da nota de entrada, o controle por veículo e a simulação de preço com e sem crédito. Para empresas com frota, comparamos fornecedores pelo custo após o crédito e revisamos o contrato de compra. O trabalho é feito com o seu contador.",
+ msg="Olá! Quero entender o crédito de CBS e IBS na compra de carros usados.",
+ chamada="Informe se você revende ou usa os veículos, o regime tributário e quantos carros compra por mês.",
+ faq=[("Preciso de nota fiscal para comprar de um particular?", "O particular não emite nota, mas a loja precisa emitir a dela. O regulamento manda o comprador gerar um documento fiscal de entrada com a identificação do vendedor, o valor pago, a descrição do bem, a data e a declaração de que ele não é contribuinte ou é MEI (Brasil, 2026, art. 258, § 2º). Sem esse documento, o crédito não pode ser calculado. Guarde junto o contrato, o comprovante de transferência bancária e a consulta do veículo, porque é o conjunto que demonstra que o valor declarado é o valor pago."),
+      ("Quem compra carro usado para locação tem crédito?", "Se comprar de particular, não. O crédito presumido vale para compra destinada à revenda (Brasil, 2025, art. 171), e a locadora compra para alugar, ainda que pretenda vender o carro depois. Se comprar de concessionária ou de outra empresa do regime regular, tem o crédito comum do imposto destacado na nota (art. 47). Por isso, para a locadora, o carro de particular precisa ser mais barato na proporção do crédito perdido, cerca de 9,5% do preço. Em um carro de R$ 80 mil, são R$ 7,6 mil de diferença."),
+      ("E a concessionária que recebe um usado na troca?", "Ela compra o usado do cliente e, se estiver no regime regular e destinar o carro à revenda, tem direito ao crédito presumido sobre o valor atribuído a ele, desde que o cliente seja pessoa física não contribuinte ou MEI (Brasil, 2025, art. 171). O cuidado está no valor. A avaliação do usado aparece na nota de entrada e define o crédito, enquanto o preço do novo define o débito. Os dois devem corresponder ao que foi negociado. Avaliar o usado acima do mercado para esconder um desconto no novo altera as duas contas e enfraquece a prova."),
+      ("O crédito vale para carro comprado de uma empresa?", "Vale outra regra. Se a empresa vendedora for do regime regular, ela destaca CBS e IBS, e o comprador do mesmo regime desconta o valor da nota (Brasil, 2025, art. 47). Se for do Simples, o crédito é menor, igual ao que ela paga dentro da guia. Há ainda o carro que pertencia ao patrimônio de uma empresa e foi comprado por ela até 2026: parte da venda pode ter alíquota zero de CBS (art. 406), e, sem imposto cobrado, não há crédito sobre essa parte. Antes de fechar o preço, peça a simulação da nota."),
+      ("Posso usar a sobra do crédito em outro carro?", "Não. O crédito só reduz o imposto devido na revenda do próprio veículo (Brasil, 2025, art. 171, § 2º). Se o carro for vendido por menos de 1,105 vez o valor de compra, sobra crédito, e essa sobra não passa para o próximo. A consequência aparece na gestão do estoque: a loja não compensa o prejuízo de um carro com o ganho de outro no imposto. Vale acompanhar os veículos parados e decidir a redução de preço sabendo que, abaixo desse limite, o tributo já chegou a zero e não cai mais.")],
+ fontes=[],
+ leia=["impostos-revenda-de-veiculos-usados", "credito-de-cbs-e-ibs-como-funciona", "locadora-de-veiculos-credito-frota-e-seminovos"]),
+dict(slug="emolumento-de-cartorio-quem-paga-cbs-e-ibs", data="2026-12-28", chip=("credito", "Tributário"), crumb="Emolumento de cartório",
+ title="Emolumento de cartório: quem paga CBS e IBS em 2027?",
+ h1="Emolumento de cartório: quem paga CBS e IBS a partir de março de 2027",
+ desc="A lei cobra do titular do cartório, mas o custo pode ir para o usuário, conforme o Estado. Veja a situação em Minas, Rio e Goiás e a conta de um registro.",
+ alt="Fachada de cartório, documento com selo e moeda com o símbolo de porcentagem",
+ llms="quem paga CBS e IBS sobre emolumentos de cartório em 2027: contribuinte é o titular, repasse ao usuário depende de lei estadual, situação em Minas Gerais, Rio de Janeiro e Goiás em 28 de dezembro de 2026, conta de um ato de R$ 3 mil com e sem repasse, efeito sobre fundos e taxa judiciária, cláusula de despesas em contrato de compra e venda, comparação com Alemanha e França.",
+ curta="perante o Fisco, quem deve é o titular do cartório. Quem suporta o custo depende do Estado: onde a lei permite somar o tributo à tabela, o usuário paga 10,5% a mais; onde não permite, o valor sai da receita do titular. Em um ato de R$ 3 mil, são R$ 315 para o usuário ou R$ 285 para o cartório. Minas já tem lei que admite a soma; Rio e Goiás aguardavam sanção em 28 de dezembro.",
+ corpo="""
+## A conta que não aparece no orçamento da escritura
+Quem compra um imóvel, abre uma garantia ou registra um contrato social paga ao cartório um valor tabelado. A partir de 1º de março de 2027, essa cobrança passa a ter CBS e IBS, e o orçamento pedido em dezembro pode não ser o mesmo da assinatura.
+
+Quem paga esses tributos: o cartório ou quem usa o serviço? A pergunta interessa a dois leitores. O primeiro é a empresa que vai comprar, vender, financiar ou reorganizar bens em 2027 e precisa fechar a planilha de custos. O segundo é o titular do cartório, que não escolhe o preço do ato. A resposta muda de um Estado para outro.
+
+## Contribuinte, usuário e emolumento
+Emolumento é o preço do ato de cartório, fixado em tabela por lei estadual. Junto com ele, o usuário paga parcelas que não ficam com o titular, como a taxa do tribunal e as contribuições a fundos. Chamamos essas parcelas de repasses.
+
+Contribuinte é quem a lei obriga a recolher o tributo. Usuário é quem pede o ato. São posições diferentes, e é comum que o contribuinte transfira o custo ao preço, como faz o comércio. No cartório isso não é automático, porque o preço é tabelado.
+
+A CBS é a contribuição federal e o IBS, o imposto de estados e municípios. Em 2027 somam 10,5% e são calculados por fora, isto é, sobre o valor do serviço, sem entrar na própria base.
+
+## O que a lei federal resolve e o que ela deixa aberto
+A lei da reforma diz que é contribuinte o fornecedor que exerce a atividade de forma habitual ou profissional (Brasil, 2025, art. 21). No cartório, esse fornecedor é o titular. A base é o valor integral cobrado, incluídas taxas e outras importâncias recebidas como parte da operação (art. 12, § 1º). Não há exclusão expressa para os repasses.
+
+A lei dos emolumentos traz duas regras que apontam para lados diferentes. Ela determina que o valor corresponda ao custo efetivo do serviço e à remuneração adequada (Brasil, 2000, art. 1º) e proíbe cobrar do usuário quantia que não esteja na tabela (art. 3º, III). A primeira favorece incluir o tributo no preço. A segunda impede que o titular faça isso por conta própria. Em nossa leitura, a combinação leva a decisão para o Estado, que tem competência para fixar a tabela.
+
+A experiência com o ISS confirma esse caminho. Freitas (2025) registra que, em alguns lugares, o imposto municipal é somado à cobrança e, em outros, fica com o titular, conforme a lei local e as decisões dos tribunais de justiça. É provável que a CBS e o IBS repitam essa diferença, e por isso a pergunta não tem uma resposta nacional.
+
+## Onde o usuário já pode ser cobrado
+A Tabela 1 resume a situação em três Estados na data deste texto. Ela deve ser conferida antes de cada operação, porque dois deles dependem de sanção.
+
+TAB|Situação do repasse em 28 de dezembro de 2026|elaboração própria, com base em CNB/MG et al. (2026), Brasil em Folhas (2026) e Bomba Bomba (2026).
+| Estado | O que existe | Quem suporta |
+| Minas Gerais | Lei de 2017 manda somar o tributo à tabela; entidades orientam a cobrar sobre o total | Usuário |
+| Rio de Janeiro | Projeto 3.469/2024 aprovado; sanção ou veto até 18 de janeiro de 2027 | Usuário, se sancionado |
+| Goiás | Projeto 26397/26 aprovado em 16 de dezembro; à espera de sanção | Usuário, se sancionado |
+
+Em Minas, a lei tratava do ISS e do tributo que viesse a substituí-lo. As entidades do setor entendem que ela alcança a CBS e o IBS e recomendam aplicar os 10,5% sobre o valor integral da tabela, por cautela, até que o Comitê Gestor do IBS se manifeste (CNB/MG et al., 2026). O argumento é mais firme para o IBS, que de fato substitui o ISS, do que para a CBS, contribuição federal, e essa diferença pode ser discutida.
+
+No Rio, uma emenda que limitava a cobrança ao custo efetivo e comprovado foi rejeitada (Brasil em Folhas, 2026). Em Goiás, o autor do projeto afirma que os tributos aparecerão separados no recibo e não entrarão no cálculo dos fundos (Bomba Bomba, 2026).
+
+## A conta de um ato de R$ 3 mil
+Suponha um registro cuja tabela soma R$ 3 mil, dos quais R$ 2.100 são do titular e R$ 900 são repasses.
+
+Se o Estado permite a soma, o usuário paga R$ 3 mil mais 10,5%, ou R$ 3.315. O titular recolhe os R$ 315, menos os créditos das suas compras, e fica com os mesmos R$ 2.100.
+
+Se não permite, o usuário paga R$ 3 mil, e o imposto precisa caber nesse valor. Dividindo por 1,105, a base é de R$ 2.715, e o tributo, de R$ 285. Os repasses continuam devidos por inteiro, de modo que toda a diferença sai da parte do titular, que cai para R$ 1.815. A perda é de 13,6% da receita dele, maior do que a alíquota, porque ele paga também o tributo sobre o dinheiro que apenas repassa.
+
+Resta a terceira hipótese, em que os repasses ficam fora da base. O acréscimo ao usuário seria de 10,5% de R$ 2.100, ou R$ 220,50. O Gráfico 1 mostra como essa definição pesa conforme o valor do ato.
+
+{grafico}
+
+AD
+
+A distância entre as linhas é o tributo sobre os repasses. Em um ato de R$ 5 mil, ela é de R$ 157,50. Para quem registra um imóvel, é uma diferença pequena. Para um banco ou uma incorporadora com centenas de atos por ano, justifica acompanhar a decisão do Comitê Gestor.
+
+## O que ainda pode alterar a cobrança
+A data de início depende da confirmação, pelo plenário do Supremo, do acordo que adiou a cobrança para março (Advocacia-Geral da União, 2026). Os atos de janeiro e fevereiro, em princípio, não têm o acréscimo.
+
+O ISS também muda a conta. A cidade do Rio incluiu os novos tributos na base do imposto municipal, o que acrescenta cerca de R$ 46 na compra de um imóvel de R$ 300 mil (Brasil em Folhas, 2026). Outros municípios podem decidir de modo diferente até 2032, quando o ISS acaba.
+
+Alemanha e França mostram soluções que não deixam essa dúvida. Na Alemanha, os honorários do notário são fixados em lei, e o imposto sobre valor agregado é somado a eles (Bundesnotarkammer, [2026]). Na França, a alíquota de 20% incide sobre a remuneração do notário, e os tributos arrecadados para o Estado aparecem em separado (Service-Public, 2026). A diferença para o Brasil é que lá a regra é nacional, enquanto aqui cada Estado tem sua tabela, e o mesmo ato pode custar 10,5% a mais de um lado da divisa.
+
+## O que fazer se você tem um ato marcado para 2027
+O titular do cartório deve o tributo, e o usuário o suporta onde a lei estadual manda somá-lo à tabela. Em um ato de R$ 3 mil, a decisão do Estado desloca cerca de R$ 300 de um lado para o outro.
+
+A empresa que vai comprar ou registrar bens pode pedir ao cartório um orçamento com emolumentos, repasses e tributos separados e prever no contrato quem paga cada parcela. Sem cláusula, as despesas de escritura e registro ficam com o comprador (Brasil, 2002, art. 490). Se o ato puder ser concluído até 28 de fevereiro, compare os prazos.
+
+O titular deve verificar a lei e os atos da corregedoria do seu Estado e, se não houver regra, pedir orientação por escrito antes da primeira cobrança. Os efeitos no caixa da serventia estão na página sobre [cartórios na reforma tributária](/reforma-tributaria-por-setor/cartorios/).
+""",
+ # 3.000 x 10,5% = 315; 3.000 x 10,5/110,5 = 285,07; 2.100 - 285,07 = 1.814,93 (-13,57%); fora: 2.100 x 10,5% = 220,50
+ graficos=[{
+  "titulo": "Acréscimo pago pelo usuário, conforme a base do tributo", "sub": "Em R$, onde a lei permite somar o tributo à tabela",
+  "x": "Valor da tabela para o ato, em R$", "eixo_x": [0, 1000, 2000, 3000, 4000, 5000], "eixo_y": [0, 100, 200, 300, 400, 500, 600],
+  "rot": ("ato de R$ {}", "R$ {}"), "fonte": "elaboração própria, com repasses de 30% do valor da tabela.",
+  "linhas": [
+   ("Sobre o total da tabela", "l", [(0, 0), (5000, 525)], [(1000, 105, (-6, -10, "end")), (3000, 315, (-6, -10, "end")), (5000, 525, (-4, -10, "end"))]),
+   ("Só sobre a parte do titular", "r", [(0, 0), (5000, 367.5)], [(3000, 220.5, (6, 18, "start")), (5000, 367.5, (-4, 20, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 28 dez. 2026.",
+  "BOMBA BOMBA. **Casa chancela atualização de leis sobre cartórios e proteção animal**. Goiânia, 16 dez. 2026. Disponível em: <https://bombabomba.com.br/casa-chancela-atualizacao-de-leis-sobre-cartorios-e-protecao-animal/>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.169, de 29 de dezembro de 2000**. Estabelece normas gerais para a fixação de emolumentos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l10169.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL EM FOLHAS. **Alerj aprova repasse de novos impostos de cartórios ao consumidor**. Dez. 2026. Disponível em: <https://brasilemfolhas.com.br/2026/12/alerj-aprova-repasse-de-novos-impostos-de-cartorios-ao-consumidor/>. Acesso em: 28 dez. 2026.",
+  "BUNDESNOTARKAMMER. **Which are the fees for conducting a notarial online procedure?** Berlim, [2026]. Disponível em: <https://online.notar.de/en/help-faq/general-information/fees>. Acesso em: 28 dez. 2026.",
+  "COLÉGIO NOTARIAL DO BRASIL, SEÇÃO MINAS GERAIS (CNB/MG) et al. **Comunicado conjunto**: IBS e CBS nos serviços notariais e de registro. Belo Horizonte, 18 dez. 2026. Disponível em: <https://cnbmg.org.br/comunicado-conjunto/>. Acesso em: 28 dez. 2026.",
+  "FREITAS, R. M. RT 55-A: mais uma vez, sobre serviços extrajudiciais (cartórios). **Migalhas**, 19 dez. 2025. Disponível em: <https://www.migalhas.com.br/depeso/443583/rt-55-a-mais-uma-vez-sobre-servicos-extrajudiciais-cartorios>. Acesso em: 28 dez. 2026.",
+  "SERVICE-PUBLIC. **Notary fees**: what is it? Paris, 5 ago. 2026. Disponível em: <https://www.service-public.gouv.fr/particuliers/vosdroits/F17701?lang=en>. Acesso em: 28 dez. 2026."],
+ pitch="Para empresas, conferimos o custo de cartório de cada operação, a regra do Estado e a cláusula que define quem paga. Para titulares, analisamos a lei local, preparamos a consulta à corregedoria e simulamos o efeito na receita. O resultado é entregue por escrito.",
+ msg="Olá! Quero entender a cobrança de CBS e IBS nos emolumentos de cartório.",
+ chamada="Informe o Estado, o tipo de ato e se você é usuário do serviço ou titular do cartório.",
+ faq=[("O cartório pode cobrar os 10,5% sem lei do Estado?", "É arriscado. A lei nacional dos emolumentos proíbe cobrar do usuário quantia que não esteja na tabela (Brasil, 2000, art. 3º, III). Sem lei estadual ou ato da corregedoria que autorize o acréscimo, a cobrança pode ser questionada, e o valor, devolvido. Por outro lado, a mesma lei diz que a tabela deve cobrir o custo do serviço (art. 1º), o que sustenta um pedido de ajuste. Para o usuário, a orientação é pedir o fundamento da cobrança no recibo. Para o titular, é ter a resposta escrita antes de cobrar."),
+      ("Atos feitos em janeiro e fevereiro de 2027 têm o acréscimo?", "Em princípio, não. O acordo homologado no Supremo adiou o início da cobrança de CBS e IBS para 1º de março de 2027 e ainda será submetido ao plenário (Advocacia-Geral da União, 2026). As entidades mineiras recomendam que a transferência ao usuário ocorra a partir da efetiva exigibilidade dos tributos (CNB/MG et al., 2026). Se o orçamento de um ato desses meses trouxer os 10,5%, peça a explicação. Já o reajuste anual da tabela, que costuma ocorrer no início do ano, é outra questão e vale normalmente."),
+      ("Em uma compra de imóvel, quem paga o tributo do cartório?", "Se o contrato não disser nada, o comprador, porque as despesas de escritura e de registro são dele (Brasil, 2002, art. 490). A lei permite combinar de outro modo. Em negócios assinados em 2026 com escritura prevista para depois de março de 2027, vale verificar se o contrato fala em valor fixo de despesas ou em despesas efetivas. No primeiro caso, a diferença de 10,5% pode gerar discussão entre as partes. Uma linha no contrato, dizendo quem suporta tributos criados ou cobrados depois da assinatura, resolve a dúvida."),
+      ("O valor da taxa do tribunal também é tributado?", "Pela leitura mais cautelosa, sim. A base é o valor integral cobrado, inclusive taxas (Brasil, 2025, art. 12, § 1º), e as entidades de Minas recomendam calcular sobre a tabela toda até haver norma do Comitê Gestor do IBS (CNB/MG et al., 2026). O argumento contrário é que essas parcelas não pertencem ao titular, que só as recebe e repassa. Se ele prevalecer, o acréscimo cai na mesma proporção. Em um ato de R$ 3 mil com 30% de repasses, o tributo seria de R$ 220,50 em vez de R$ 315."),
+      ("Quem paga pode pedir o valor de volta se a regra mudar?", "Depende do que mudar. Se uma norma excluir os repasses da base, os valores recolhidos a mais podem ser objeto de restituição, mas a devolução de tributo que foi transferido no preço costuma exigir a participação de quem suportou o custo. É por isso que o documento importa: o recibo deve separar emolumentos, repasses e tributos, com o nome de quem pagou. Empresas com muitos atos devem guardar uma planilha por cartório e por data. Sem essa separação, fica difícil demonstrar depois quanto do total correspondia ao imposto.")],
+ fontes=[],
+ leia=["reforma-tributaria-aluguel-venda-imoveis", "aliquota-cbs-ibs-2026-2027", "credito-de-cbs-e-ibs-como-funciona"]),
+dict(slug="locadora-de-veiculos-credito-frota-e-seminovos", data="2026-12-28", chip=("credito", "Tributário"), crumb="Locadora: frota e seminovo",
+ title="Locadora de veículos: crédito na frota e imposto no seminovo",
+ h1="Locadora: crédito na compra da frota e imposto na venda do seminovo, do primeiro ao último mês do carro",
+ desc="O carro comprado em 2027 dá crédito na entrada e paga imposto na saída. O de 2026 segue regra própria, com prazo de 12 meses. Veja a conta de um carro inteiro.",
+ alt="Automóvel, chave e calendário marcando doze meses",
+ llms="conta de um carro de locadora da compra à venda em 2027: crédito imediato de CBS e IBS na compra, imposto sobre o aluguel, imposto na venda do seminovo, regra do art. 406 da LC 214 para carros comprados até 31/12/2026 e mantidos por mais de 12 meses, quanto vale esperar o 12º mês, dúvida sobre compra em concessionária e compras de janeiro e fevereiro de 2027, comparação com o Reino Unido.",
+ curta="o carro comprado com CBS e IBS dá crédito integral no mês da compra e paga imposto cheio na venda. O carro comprado até 31 de dezembro de 2026 não dá esse crédito, mas pode ser vendido com CBS zero até o valor de compra, se tiver ficado mais de 12 meses na frota. No nosso exemplo, vender no 11º mês em vez de no 13º custa cerca de R$ 8 mil por carro.",
+ corpo="""
+## Um carro, três contas
+As locadoras compraram 570 mil veículos entre janeiro e setembro de 2026, 35,7% a mais do que um ano antes (Werneck, 2026). Boa parte dessa frota será vendida em 2027 e 2028, já com a CBS e o IBS em vigor. O imposto da venda dependerá da data em que cada carro entrou e do mês em que sair.
+
+Qual é o efeito dos tributos novos sobre um carro da locadora, da compra à venda, e quando convém vendê-lo? A pergunta interessa à locadora que está no regime regular, isto é, que apura débito e crédito fora da guia única do Simples. A visão do mês inteiro da empresa está na página sobre [locadoras de veículos](/reforma-tributaria-por-setor/locadoras-de-veiculos/); aqui acompanhamos um único carro.
+
+## Crédito, débito e valor líquido de aquisição
+CBS e IBS substituem, aos poucos, PIS, Cofins, ICMS e ISS. Em 2027 somam 10,5%, com início de cobrança em 1º de março, data que ainda depende do plenário do Supremo (Advocacia-Geral da União, 2026).
+
+Débito é o imposto sobre o que a locadora cobra, no aluguel ou na venda. Crédito é o imposto destacado na nota de compra, que ela desconta. Ativo imobilizado é o conjunto de bens usados para trabalhar, no qual a locadora registra os carros alugados. Seminovo é o carro que sai desse conjunto para ser vendido.
+
+Valor líquido de aquisição é o preço da nota de compra menos os tributos que geraram crédito na época. Ele só importa para os carros comprados até o fim de 2026, porque define quanto da venda deles fica sem CBS. Os conceitos se ligam no tempo: quem teve crédito na entrada paga na saída, e quem não teve recebe um abatimento na saída.
+
+## Duas regras conforme a data da compra
+O carro comprado com CBS e IBS destacados dá crédito integral e imediato (Brasil, 2025, art. 108). Não há espera pela depreciação, como ocorre hoje no PIS e na Cofins. Na venda, o preço é tributado por inteiro, sem limite de tempo.
+
+O carro comprado até 31 de dezembro de 2026 segue uma regra de transição. A CBS é zero até o valor líquido de aquisição e só incide sobre o que passar dele (art. 406, § 2º). As condições são três: nota fiscal idônea, mais de 12 meses no imobilizado e compra tributada por PIS e Cofins com alíquota maior que zero. A regra equivalente do IBS começa em 2029, e até lá a venda paga 0,1%.
+
+A lógica, em nossa leitura, é não cobrar duas vezes. O carro antigo já trouxe no preço os tributos extintos. Se a venda fosse tributada por inteiro, haveria imposto novo sobre imposto velho.
+
+A transição conversa com outra regra. A locadora do lucro real que ainda desconta PIS e Cofins pela depreciação dos carros antigos continua a fazê-lo, agora contra a CBS, mas perde as parcelas restantes na data da venda (art. 380, § 3º). Vender cedo pode, assim, custar duas vezes: a alíquota zero e o crédito que faltava.
+
+## A vida de um carro, em reais
+Comparamos dois carros iguais, com o mesmo preço final de R$ 100 mil, alugados por R$ 2,8 mil mensais durante 24 meses e vendidos por R$ 72 mil a um consumidor. O primeiro foi comprado depois do início da cobrança. O segundo, da montadora, em dezembro de 2026, por uma locadora do lucro presumido, que não desconta PIS e Cofins. Para simplificar, os 24 meses de aluguel são tributados nos dois casos.
+
+TAB|CBS e IBS de um carro em 24 meses (em R$)|elaboração própria, com alíquotas de 2027 (Brasil, 2025) e preços com o imposto incluído.
+| Etapa | Comprado em 2027 | Comprado em 2026 |
+| Crédito na compra | −9.502 | 0 |
+| Débito sobre 24 aluguéis | 6.385 | 6.385 |
+| Débito na venda | 6.842 | 72 |
+=| Total | 3.725 | 6.457 |
+
+No carro de 2027, o total de R$ 3.725 é 10,5% sobre o que a locadora acrescentou: ela recebeu R$ 139,2 mil em aluguéis e venda e gastou R$ 100 mil na compra. A diferença de R$ 39,2 mil, sem o imposto, é a base. O tributo deixa de pesar sobre o valor do carro.
+
+No carro de 2026, a venda quase não paga, porque R$ 72 mil é menos do que o valor de compra, mas os aluguéis são tributados sem crédito para compensar. O total fica R$ 2.732 maior. O preço igual nos dois anos é uma simplificação: o de 2026 embute PIS e Cofins, e o de 2027 pode mudar com o fim deles e com o Imposto Seletivo.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra o que a tabela não mostra, o momento do desembolso. O crédito de R$ 9.502 equivale ao imposto de quase 36 meses de aluguel daquele carro. Enquanto a frota cresce, a locadora paga menos. Quando para de comprar e vende, o imposto aparece. O planejamento de caixa precisa considerar o ano da renovação e o da desmobilização.
+
+## Quanto vale esperar o 12º mês
+Para o carro de 2026, o prazo de 12 meses é o ponto que inverte a conta. Suponha que ele valha R$ 85 mil no 11º mês. Vendido nessa data, a alíquota zero não se aplica, e o imposto contido no preço é de R$ 8.077. Sobram R$ 76.923.
+
+Vendido depois de completar 12 meses, paga apenas R$ 85 de IBS. Mesmo que o preço caísse para R$ 77 mil na espera, a locadora receberia o mesmo valor líquido, sem contar os aluguéis do período. Vender antes só compensa se o carro estiver parado e com perda de valor acima de 9% em poucas semanas.
+
+O ICMS reforça a espera. Aguiar, Santos e Costa (2024) lembram que o Supremo admitiu a cobrança desse imposto na venda feita menos de 12 meses após a compra, e que as grandes locadoras passaram a provisioná-la. Os autores mostram também a dimensão do tema: na Localiza, a venda de seminovos rendeu R$ 7,8 bilhões em 2022.
+
+## Duas dúvidas sem resposta oficial
+A primeira envolve a concessionária. A lei exige que a compra tenha sido tributada por PIS e Cofins com alíquota maior que zero. A montadora vende com esses tributos, mas a concessionária revende com alíquota zero, porque o tributo foi concentrado na fábrica (Brasil, 2002, art. 3º, § 2º). Pela leitura literal, o carro comprado na concessionária ficaria fora da regra. Pela finalidade, deveria entrar, já que o tributo foi pago antes e está no preço. Não localizamos manifestação da Receita Federal. Em um carro de R$ 72 mil, a diferença é de cerca de R$ 6,8 mil.
+
+A segunda envolve janeiro e fevereiro de 2027. A cobrança foi adiada, mas o artigo 406 continua a citar 31 de dezembro de 2026. O carro comprado nesses dois meses pode ficar sem crédito, porque a CBS não é cobrada, e sem a alíquota zero, porque passou da data. Enquanto não houver norma, convém antecipar a compra para dezembro ou deixá-la para março.
+
+## O que o Reino Unido já pratica
+No Reino Unido, a regra geral impede a empresa de recuperar o imposto na compra de carros, mas abre exceção para a locadora que os compra para aluguel sem motorista. Em troca, a venda paga imposto sobre o preço inteiro, sem o regime que tributa só a margem (Reino Unido, [2026], itens 3.4 e 7.1). É a mesma ideia aplicada aqui aos carros de 2027: crédito na entrada, débito na saída.
+
+A diferença está na transição. O sistema britânico é antigo, e todos os carros seguem uma regra só. No Brasil, a mesma loja de seminovos terá, por alguns anos, carros lado a lado com impostos muito diferentes, e o vendedor precisa saber qual é qual antes de dar desconto.
+
+## Como montar o calendário de venda da frota
+O carro comprado em 2027 paga menos ao longo da vida, porque o crédito chega primeiro, e o de 2026 paga pouco na venda, desde que cumpra os 12 meses e as outras condições. No exemplo, a espera vale cerca de R$ 8 mil por carro.
+
+Inclua cinco colunas no controle da frota: data da nota, vendedor (montadora ou concessionária), valor líquido de aquisição, dia em que completa 12 meses e regra aplicável na venda. Com isso, defina a tabela de preços do seminovo por grupo de carros. As compras pendentes de 2026 precisam de nota emitida até 31 de dezembro, e o calendário das vendas deve estar pronto antes de 1º de março de 2027.
+""",
+ # compra 100.000 x 10,5/110,5 = 9.502; aluguel 2.800 x 24 = 67.200 -> 6.385; venda 72.000 -> 6.842; 2026: 72.000 x 0,1/100,1 = 72; 39.200 x 10,5/110,5 = 3.725; 85.000 -> 8.077; 76.923 / (1 - 0,000999) = 77.000
+ graficos=[{
+  "titulo": "Imposto acumulado de um carro, do mês da compra ao da venda", "esq": 62, "sub": "Em R$; valor negativo é crédito ainda não consumido",
+  "x": "Meses desde a compra", "eixo_x": [0, 6, 12, 18, 24], "eixo_y": [-10000, -5000, 0, 5000, 10000],
+  "rot": ("mês {}", "R$ {}"), "fonte": "elaboração própria, com os valores da Tabela 1. A venda ocorre no mês 24.",
+  "linhas": [
+   ("Comprado em 2027", "l", [(0, -9502), (24, -3117), (24, 3725)], [(0, -9502, (8, -14, "start")), (12, -6310, (6, 18, "start")), (24, 3725, (-10, 4, "end"))]),
+   ("Comprado em 2026", "r", [(0, 0), (24, 6385), (24, 6457)], [(12, 3193, (-6, -10, "end")), (24, 6457, (-6, -12, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 28 dez. 2026.",
+  "AGUIAR, R. F.; SANTOS, O. M.; COSTA, T. A. Reflexões sobre a aplicação da “true and fair view”: um estudo em locadoras de veículos. **Revista de Contabilidade do Mestrado em Ciências Contábeis da UERJ**, Rio de Janeiro, v. 29, n. 2, p. 106-122, 2024. Disponível em: <https://www.e-publicacoes.uerj.br/rcmccuerj/article/download/87202/52870/334044>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.485, de 3 de julho de 2002**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10485.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. HM Revenue & Customs. **VAT on motoring expenses**: VAT Notice 700/64. Londres: GOV.UK, [2026]. Disponível em: <https://www.gov.uk/guidance/vat-on-motoring-expenses-notice-70064>. Acesso em: 28 dez. 2026.",
+  "WERNECK, N. Locadoras elevam compras em 35% e frota de veículos avança 5%. **AutoData**, 28 out. 2026. Disponível em: <https://www.autodata.com.br/noticias/2026/10/28/locadoras-elevam-compras-em-35-e-frota-de-veiculos-avanca-5/138764/>. Acesso em: 28 dez. 2026."],
+ pitch="Organizamos a sua frota por data e origem da compra, calculamos o valor líquido de aquisição de cada carro e montamos o calendário de venda com o imposto de cada mês. Também preparamos a consulta sobre os carros comprados em concessionária. O trabalho é feito com o seu contador.",
+ msg="Olá! Tenho uma locadora e quero planejar a compra e a venda da frota em 2027.",
+ chamada="Informe o tamanho da frota, o regime tributário e quantos carros pretende vender em 2027.",
+ faq=[("O crédito do carro novo pode ser devolvido em dinheiro?", "Pode ser pedido, se sobrar depois de abater o imposto da locadora no período. A lei prevê ressarcimento do saldo de créditos, com prazos de análise (Brasil, 2025, art. 39). Na prática, uma locadora que renova poucos carros por mês consome o crédito no próprio aluguel. No exemplo, cada carro gera R$ 266 de imposto por mês, e os R$ 9.502 seriam consumidos por 36 carros alugados em um único mês. O pedido faz mais sentido em anos de expansão, quando as compras superam muito as receitas de locação."),
+      ("Vender a locadora inteira ou a frota de uma vez muda o imposto?", "Muda, porque são negócios diferentes. A venda de cada carro é uma operação tributada, com a regra da data de compra. A venda das quotas da empresa transfere a sociedade com a frota dentro, sem que os carros mudem de dono, e segue outras regras, como a do ganho de capital do sócio. Em nossa leitura, a escolha não deve ser feita só pelo tributo: na venda de quotas, o comprador assume também as dívidas e os contratos. Convém comparar os dois caminhos com um levantamento da frota e do passivo antes de negociar o preço."),
+      ("Locadora do Simples usa a regra do art. 406?", "A regra foi escrita para quem apura CBS e IBS pelo regime regular, no qual a venda do imobilizado passa a ser tributada. No Simples, a locadora recolhe um percentual sobre a receita da atividade e não toma crédito nas compras (Brasil, 2025, art. 47, § 9º). Se ela escolher recolher os dois tributos por fora da guia, passa a seguir o regime regular, com crédito na compra e débito na venda. Como a compra de carros é o maior gasto do negócio, essa simulação costuma mudar o resultado. A próxima janela para a escolha é março de 2027, com efeito em julho."),
+      ("Quem compra o seminovo da locadora tem crédito?", "Tem se for do regime regular e houver imposto destacado na nota (Brasil, 2025, art. 47). O seminovo comprado pela locadora em 2027 sai com imposto cheio, e a empresa compradora desconta cerca de R$ 9,50 a cada R$ 100. O carro de 2026, vendido com CBS zero, quase não transfere crédito. Para a loja de usados que o revende, há uma regra própria: a parte que teve alíquota zero na compra continua com alíquota zero na revenda (art. 407, § 4º). A nota deve identificar essa parcela, porque ela altera o preço que o comprador aceita pagar."),
+      ("O prazo de 12 meses conta da nota ou do emplacamento?", "A lei fala em permanência no ativo imobilizado por mais de 12 meses (Brasil, 2025, art. 406, II). O que importa, portanto, é a data em que o carro foi registrado como bem da empresa, que deve acompanhar a nota e a entrada em uso. O emplacamento ajuda como prova, mas não substitui o registro contábil. Como a expressão é “mais de” 12 meses, a venda no dia exato do aniversário é arriscada. Uma folga de alguns dias evita a discussão. Se o carro foi comprado e ficou no pátio, documente a data em que passou a compor a frota.")],
+ fontes=[],
+ leia=["carro-comprado-de-pessoa-fisica-credito-cbs-ibs", "credito-de-cbs-e-ibs-como-funciona", "impostos-revenda-de-veiculos-usados"]),
+dict(slug="autopecas-estoque-monofasico-credito-2027", data="2026-12-28", chip=("credito", "Tributário"), crumb="Autopeças: estoque monofásico",
+ title="Autopeças: o que fazer com o estoque monofásico na virada",
+ h1="Autopeças: o que fazer com o estoque monofásico em 31 de dezembro de 2026",
+ desc="O estoque de autopeças pode gerar crédito de 9,25% para abater a CBS, mas depende do inventário de 31 de dezembro e de quem vendeu a peça. Veja a conta.",
+ alt="Prateleira de autopeças, prancheta de inventário e calendário de 31 de dezembro",
+ llms="crédito presumido de CBS sobre estoque monofásico de autopeças (LC 214, art. 381; Decreto 12.955, arts. 605 a 613): inventário exclusivo em 31/12/2026, 9,25% do custo, apropriação até 30/06/2027, uso em 12 parcelas, peças compradas de distribuidor com alíquota zero, empresas do Simples no regime regular (ADI RFB 10/2026), conta de uma loja com R$ 800 mil de estoque e comparação com a transição da Índia.",
+ curta="conte e registre o estoque em 31 de dezembro de 2026, separando cada peça pelo fornecedor. O estoque dessa data pode gerar um crédito de 9,25% do custo, usado em doze parcelas para abater a CBS. A peça comprada direto da fábrica tem direito mais claro; a comprada de distribuidor é discutível. Em uma loja com R$ 800 mil em peças, a diferença entre as duas leituras é de R$ 18,5 mil.",
+ corpo="""
+## A peça que já pagou imposto vai pagar de novo
+A loja de autopeças está acostumada a vender sem PIS e Cofins. O tributo foi cobrado da fábrica, por uma alíquota maior, e veio embutido no preço de compra. A partir de 1º de março de 2027, a mesma loja passa a cobrar CBS sobre a venda (Advocacia-Geral da União, 2026). A peça que está hoje na prateleira terá pago o tributo antigo na entrada e pagará o novo na saída.
+
+O que fazer com esse estoque para não perder o que já foi pago? A pergunta interessa a lojas, distribuidoras e oficinas que vendem peças e que apuram a CBS pelo regime regular, com débito e crédito. A lei criou um crédito para a virada, e ele depende de um inventário com data certa: 31 de dezembro de 2026.
+
+## Monofásico, estoque de abertura e crédito presumido
+Monofásico é o sistema em que PIS e Cofins são cobrados uma vez só, no começo da cadeia. A fábrica ou o importador paga 13,1% ao vender para o comércio, e quem revende tem alíquota zero (Brasil, 2002, art. 3º). A loja não paga, mas também não desconta nada.
+
+A CBS é a contribuição que substitui PIS e Cofins. Ela é cobrada em todas as etapas, com desconto do que foi pago na etapa anterior. Esse desconto é o crédito. A peça comprada antes da mudança não traz CBS na nota e, por isso, não teria crédito.
+
+Para corrigir a passagem de um sistema ao outro, a lei concede um crédito presumido, isto é, um valor calculado por estimativa. Ele incide sobre o estoque de abertura, que são as mercadorias existentes na virada do ano. Os três conceitos se ligam nessa ordem: a cobrança concentrada explica o custo embutido, o inventário mede quanto desse custo está na prateleira, e o crédito devolve uma parte.
+
+## As regras do crédito
+O direito está na lei da reforma e no regulamento da CBS (Brasil, 2025, art. 381; Brasil, 2026, arts. 605 a 613). Vale para empresa do regime regular, com peças novas compradas de pessoa jurídica no país ou importadas, destinadas à venda ou ao serviço.
+
+O valor é de 9,25% do custo de aquisição das peças nacionais. O inventário deve ser feito exclusivamente em 31 de dezembro de 2026 e registrado no Livro de Inventário, com quantidade, valor unitário, classificação fiscal e descrição de cada item (Brasil, 2026, arts. 608 e 610). Desde dezembro, exige-se ainda memória de cálculo por item, guardada por cinco anos (art. 606, §§ 3º e 4º).
+
+O crédito precisa ser apropriado até 30 de junho de 2027 e é usado em doze parcelas mensais iguais, só para abater CBS. Não é devolvido em dinheiro nem compensa outro tributo.
+
+Há uma exclusão que interage com o sistema monofásico. A lei nega o crédito aos produtos cuja aquisição teve alíquota zero (Brasil, 2025, art. 381, § 1º, II). Quando a loja compra da fábrica, a compra foi tributada. Quando compra de um distribuidor, a venda dele teve alíquota zero, embora o tributo tenha sido pago antes, pela fábrica. É desse ponto que nasce a dúvida mais cara do setor.
+
+## A conta de uma loja com R$ 800 mil em peças
+Uma loja do regime regular fecha o ano com R$ 800 mil em estoque, a custo. Ela classifica as peças pelo fornecedor: R$ 480 mil vieram direto de fabricantes, R$ 200 mil, de distribuidores, e R$ 120 mil são ferramentas e outros itens fora do monofásico, sobre os quais já descontou PIS e Cofins.
+
+TAB|Crédito sobre o estoque de 31 de dezembro de 2026 (em R$)|elaboração própria, com valores hipotéticos e percentual de Brasil (2025, art. 381).
+| Origem da mercadoria | Custo | Crédito de 9,25% |
+| Do fabricante, com direito claro | 480.000 | 44.400 |
+| De distribuidor, com direito discutível | 200.000 | 18.500 |
+| Fora do monofásico, com crédito já usado | 120.000 | 0 |
+=| Total | 800.000 | 44.400 a 62.900 |
+
+A última linha dá o intervalo com que a loja deve trabalhar. O valor menor pode entrar no planejamento de caixa. O maior depende de uma interpretação ainda não confirmada.
+
+Se o crédito de R$ 44.400 for apropriado em março, as parcelas de R$ 3.700 começam em abril de 2027 e terminam em março de 2028. Com vendas de R$ 300 mil por mês, a CBS contida no preço seria de cerca de R$ 28,2 mil, antes de descontar as compras novas. A parcela cobre 13% desse valor. Ela ajuda na passagem, mas a tabela de preços continua precisando de revisão.
+
+O percentual também merece leitura. A fábrica pagou 13,1% sobre o preço dela, e o crédito é de 9,25% sobre o custo da loja. As bases são diferentes, e por isso o crédito pode devolver mais ou menos do que foi embutido. Ruga (2026) aponta problema parecido nas concessionárias, com um agravante: a lei não prevê correção das parcelas.
+
+## Fabricante ou distribuidor: a dúvida que muda o valor
+O Gráfico 1 mostra quanto cada leitura vale, conforme a parte do estoque monofásico comprada direto da fábrica.
+
+{grafico}
+
+AD
+
+Para a loja que compra tudo de fabricantes, as duas leituras dão o mesmo resultado. Para a pequena loja, abastecida só por distribuidores, a leitura restritiva reduz o crédito a zero. É o ponto em que a conclusão se inverte, e ele atinge justamente quem não tem volume para comprar direto.
+
+Toma (2026) descreve os dois lados. A favor da restrição está o texto da lei, que exclui a aquisição com alíquota zero. A favor do contribuinte está a finalidade: a alíquota zero do distribuidor faz parte do próprio sistema monofásico, e o tributo foi pago na fábrica. O autor considera que a passagem pelo distribuidor não deveria, sozinha, eliminar o crédito. Um projeto na Câmara trata do problema, mas só para medicamentos. Não localizamos posição oficial da Receita Federal sobre autopeças.
+
+Diante da incerteza, há duas condutas possíveis. A cautelosa registra as peças de distribuidor em separado, sem usar o crédito, e formula consulta. A outra usa o crédito e assume o risco de devolvê-lo com acréscimos. A primeira preserva o direito, porque o prazo para apropriar vai até junho, desde que o inventário esteja completo.
+
+## O adiamento e as empresas do Simples
+A cobrança da CBS passou para março, e o PIS e a Cofins continuam em janeiro e fevereiro. As datas do inventário e do crédito, porém, seguem na lei e no regulamento como estavam. As peças compradas nesses dois meses ficam em uma lacuna: não estão no estoque de dezembro e não trazem CBS na nota. Uma segunda contagem em 28 de fevereiro, embora não exigida, servirá de prova se uma norma corrigir o ponto.
+
+A empresa do Simples que paga CBS dentro da guia não tem o crédito. A que escolheu recolher por fora tem, desde que cumpra as mesmas regras, conforme ato da Receita Federal de 15 de dezembro (Fenacon, 2026). Os efeitos permanentes da reforma no setor estão na página sobre [autopeças](/reforma-tributaria-por-setor/autopecas/).
+
+## Como a Índia tratou o mesmo estoque
+A Índia trocou vários tributos por um só em 2017 e enfrentou a mesma questão com comerciantes que não tinham nota do imposto pago na fábrica. A solução foi um crédito estimado, de 60% ou 40% do tributo novo, conforme a alíquota do produto, por seis meses e só depois da venda da mercadoria (Índia, 2017). O comerciante precisava identificar o estoque e repassar o benefício ao preço.
+
+Há uma semelhança e uma diferença úteis. Nos dois países, sem estoque identificado não há crédito. Mas a Índia aceitou o comerciante que não comprou da fábrica, criando a regra para ele, enquanto o texto brasileiro deixou essa situação sem resposta expressa. Isso reforça o argumento da finalidade, sem resolvê-lo.
+
+## O que fazer até o último dia do ano
+O estoque monofásico pode render 9,25% do custo, e a prova se forma em um único dia. No exemplo, são R$ 44,4 mil com direito claro e R$ 18,5 mil em discussão.
+
+Até 31 de dezembro, pare a movimentação, conte as peças e separe em três listas: compradas de fabricante ou importador, compradas de distribuidor e fora do monofásico. Junte a cada item a nota de compra e o código fiscal. Peças de terceiros, em consignação ou garantia, ficam fora. Em janeiro, monte a memória de cálculo com o contador. Até 30 de junho de 2027, decida sobre a parte discutível e aproprie o crédito. Quem não fizer a contagem na data terá dificuldade para provar o estoque depois.
+""",
+ # 480.000 x 9,25% = 44.400 (/12 = 3.700); 200.000 x 9,25% = 18.500; 680.000 -> 62.900; CBS: 300.000 x 10,4/110,5 = 28.235; 3.700/28.235 = 13,1%
+ graficos=[{
+  "titulo": "Crédito da loja conforme a origem das peças", "sub": "Em milhares de R$, com R$ 680 mil de estoque monofásico",
+  "x": "Compradas do fabricante, em % das peças", "eixo_x": [0, 25, 50, 75, 100], "eixo_y": [0, 20, 40, 60, 80],
+  "rot": ("{}% do fabricante", "R$ {} mil"), "fonte": "elaboração própria, com o percentual de 9,25%.",
+  "linhas": [
+   ("Leitura favorável", "l", [(0, 62.9), (100, 62.9)], [(25, 62.9, (0, -12, "middle"))]),
+   ("Leitura restritiva", "r", [(0, 0), (100, 62.9)], [(25, 15.7, (8, 14, "start")), (50, 31.5, (8, 14, "start")), (70.6, 44.4, (8, 14, "start"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei nº 10.485, de 3 de julho de 2002**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10485.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.", "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. Regulamenta a CBS. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html>. Acesso em: 28 dez. 2026.",
+  "FENACON. **Optantes do Simples Nacional poderão aproveitar crédito presumido de CBS sobre estoques**. Brasília, DF, dez. 2026. Disponível em: <https://fenacon.org.br/reforma-tributaria/optantes-do-simples-nacional-poderao-aproveitar-credito-presumido-de-cbs-sobre-estoques/>. Acesso em: 28 dez. 2026.",
+  "ÍNDIA. Central Board of Excise and Customs. **Transition provisions under GST**. Nova Délhi, 2017. Disponível em: <https://cbic-gst.gov.in/hindi/pdf/e-version-gst-fliers/eflier-transition-provisions14062017.pdf>. Acesso em: 28 dez. 2026.",
+  "RUGA, M. B. **Crédito presumido de CBS sobre o estoque de veículos**: o parcelamento em 12 meses recompõe o custo tributário das concessionárias? P&R Advogados Associados, 5 nov. 2026. Disponível em: <https://pradvogados.com.br/2026/11/05/credito-presumido-de-cbs-sobre-o-estoque-de-veiculos-o-parcelamento-em-12-meses-recompoe-o-custo-tributario-das-concessionarias/>. Acesso em: 28 dez. 2026.",
+  "TOMA, E. S. Crédito de CBS sobre estoques monofásicos: o canal de compra importa. **Consultor Jurídico**, 1 dez. 2026. Disponível em: <https://conjur.com.br/2026-dez-01/credito-de-cbs-sobre-estoques-monofasicos-o-canal-de-compra-importa/>. Acesso em: 28 dez. 2026."],
+ pitch="Orientamos o inventário de 31 de dezembro, classificamos as peças por origem e direito ao crédito, preparamos a memória de cálculo com o seu contador e avaliamos, por escrito, a parte comprada de distribuidores, inclusive com consulta à Receita Federal.",
+ msg="Olá! Tenho loja de autopeças e preciso de ajuda com o estoque da virada do ano.",
+ chamada="Informe o valor aproximado do estoque, o regime tributário e se compra de fabricantes ou distribuidores.",
+ faq=[("Posso fazer o inventário em janeiro?", "O regulamento diz que ele deve ser realizado exclusivamente em 31 de dezembro de 2026 e exclui 1º de janeiro da contagem (Brasil, 2026, art. 608). Se a loja não conseguir contar tudo no dia, pode fazer a contagem física nos dias próximos e ajustar as entradas e saídas até a data, com as notas correspondentes. A norma não prevê essa reconstrução, que é sugestão nossa, e por isso ela vale menos como prova do que a contagem no dia. Registre quem contou, quando e quais notas foram usadas no ajuste."),
+      ("Loja do lucro presumido também tem direito?", "Sim, se apurar a CBS pelo regime regular, o que inclui as empresas do presumido. Para elas há uma hipótese adicional: o crédito alcança também os bens que não deram desconto de PIS e Cofins porque a empresa estava no sistema cumulativo (Brasil, 2025, art. 381, I). Isso traz para a conta itens fora do monofásico, como ferramentas, desde que novos e comprados de pessoa jurídica com tributo. A exclusão das compras com alíquota zero continua valendo. A loja do presumido deve, portanto, inventariar o estoque inteiro."),
+      ("O crédito vale para pneus, baterias e óleo?", "Depende da classificação fiscal de cada produto. A lei cita os dispositivos do sistema concentrado que geram o crédito, entre eles os das autopeças e o dos pneus e câmaras de ar (Brasil, 2025, art. 381, II, “b”). O que decide é o código fiscal que consta da nota. Um item vendido na loja pode estar fora da lista e seguir a regra comum. Para óleo lubrificante, que tem tratamento próprio, é preciso conferir a tributação da compra antes de incluir. Peça ao sistema um relatório por código e confronte com a lista da lei."),
+      ("E se o cliente devolver uma peça do estoque antigo?", "Depende de quem devolve. O regulamento determina o estorno do crédito quando houver devolução de bens que constavam do estoque de abertura, a partir de janeiro de 2027 (Brasil, 2026, art. 611). A leitura mais direta alcança a peça que a loja devolve ao fornecedor, porque ela deixa de ter o custo que gerou o crédito. Já a peça vendida antes da virada e devolvida pelo cliente em 2027 tem regra própria (Brasil, 2025, art. 379). O controle por item, exigido na memória de cálculo, é o que permite tratar cada caso."),
+      ("Devo aumentar o estoque antes da virada?", "O crédito sozinho não justifica. Ele devolve 9,25% do custo em doze parcelas sem correção, e o dinheiro da compra sai agora. Pela lei, a mercadoria comprada depois do início da cobrança traz crédito cheio de CBS e IBS no mês, sem parcelamento. A comparação correta é entre o preço de compra de hoje, já com o tributo embutido, e o preço do fornecedor em março, com o imposto à parte. Se o fornecedor reduzir a tabela com o fim da cobrança concentrada, esperar pode ser melhor. Antes de decidir, peça a ele a previsão de preço sem tributos.")],
+ fontes=[],
+ leia=["recuperacao-de-creditos-tributarios-empresas", "cbs-e-ibs-fora-do-das-simples-nacional", "como-precificar-com-cbs-e-ibs"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

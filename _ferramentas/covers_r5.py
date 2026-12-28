@@ -286,6 +286,23 @@ S["como-calcular-o-valor-de-uma-empresa-para-venda"] = ("contratos", "", f"""
 S["lucro-presumido-ou-lucro-real-2027"] = ("credito", "", f"""
 {_pilha(270, 500, 9, GOLD)}{_pilha(570, 500, 5, GOLD)}<path d="M150 560 H690" stroke="#F3E9D6" stroke-width="8" stroke-linecap="round"/>{_cal(800, 170, "2027", "%")}""")
 
+S["cbs-e-ibs-fora-do-das-simples-nacional"] = ("consult", "", f"""
+{doc(170, 150, 230, 340, 7)}{doc(440, 210, 170, 260, 5)}{_cal(690, 185, "MAR 2027", "31")}{coin(1020, 440, 88, "%", fs=90)}""")
+S["representacao-comercial-comissao-e-rescisao"] = ("contratos", "", f"""
+{doc(230, 140, 300, 390, 9)}{_pilha(660, 500, 9, GOLD)}{coin(950, 330, 112, "1/12", fs=66)}""")
+S["alteracao-do-contrato-social-prazo-e-registro"] = ("contratos", "", f"""
+{doc(210, 140, 300, 390, 8)}<path d="M245 480 q26 -46 50 0 t50 0" fill="none" stroke="{INK}" stroke-width="7"/><path d="M380 480 q26 -46 50 0 t40 0" fill="none" stroke="{INK}" stroke-width="7"/>{arrow(560, 330, 690, 330)}{_cal(760, 185, "DIAS", "30")}""")
+S["quanto-custa-demitir-um-funcionario"] = ("preco", "", f"""
+{doc(200, 140, 290, 390, 8)}{_pilha(610, 500, 9, GOLD)}{_pilha(800, 500, 5, GOLD)}{coin(1010, 300, 88, "40%", fs=58)}""")
+S["carro-comprado-de-pessoa-fisica-credito-cbs-ibs"] = ("credito", "", f"""
+<g filter="url(#sh)"><path d="M190 430 v-70 q0 -30 34 -36 l86 -16 l72 -84 q14 -16 38 -16 h170 q24 0 42 18 l74 82 l72 14 q32 8 32 40 v68 z" fill="url(#cream)"/><path d="M352 308 l54 -64 h84 v64 z M510 308 v-64 h72 l62 64 z" fill="{INK}" opacity=".8"/><circle cx="320" cy="432" r="54" fill="{INK}"/><circle cx="320" cy="432" r="24" fill="{GOLD}"/><circle cx="672" cy="432" r="54" fill="{INK}"/><circle cx="672" cy="432" r="24" fill="{GOLD}"/></g>{coin(870, 240, 74, "R$", fs=54)}{doc(910, 300, 190, 250, 5)}""")
+S["emolumento-de-cartorio-quem-paga-cbs-e-ibs"] = ("credito", "", f"""
+{store(170, 190, 1.4)}{doc(630, 150, 260, 350, 7)}{coin(1000, 420, 96, "%", fs=96)}""")
+S["locadora-de-veiculos-credito-frota-e-seminovos"] = ("preco", "", f"""
+<g filter="url(#sh)"><path d="M190 430 v-70 q0 -30 34 -36 l86 -16 l72 -84 q14 -16 38 -16 h170 q24 0 42 18 l74 82 l72 14 q32 8 32 40 v68 z" fill="url(#cream)"/><path d="M352 308 l54 -64 h84 v64 z M510 308 v-64 h72 l62 64 z" fill="{INK}" opacity=".8"/><circle cx="320" cy="432" r="54" fill="{INK}"/><circle cx="320" cy="432" r="24" fill="{GOLD}"/><circle cx="672" cy="432" r="54" fill="{INK}"/><circle cx="672" cy="432" r="24" fill="{GOLD}"/></g>{_cal(840, 185, "MESES", "12")}""")
+S["autopecas-estoque-monofasico-credito-2027"] = ("credito", "", f"""
+<g filter="url(#sh)"><path d="M180 180 h400 v350 h-400 z" fill="none" stroke="url(#cream)" stroke-width="18"/><path d="M180 295 h400 M180 412 h400" stroke="url(#cream)" stroke-width="14"/><path d="M215 210 h80 v78 h-80 z M320 235 h100 v53 h-100 z M450 215 h90 v73 h-90 z M220 330 h110 v75 h-110 z M470 325 h70 v80 h-70 z M215 445 h90 v75 h-90 z M430 455 h110 v65 h-110 z" fill="url(#gold)"/><circle cx="400" cy="365" r="34" fill="none" stroke="{GOLD}" stroke-width="16"/><circle cx="365" cy="484" r="30" fill="none" stroke="{GOLD}" stroke-width="16"/></g>{_cal(720, 185, "DEZ 2026", "31")}{coin(1030, 450, 84, "9,25", fs=50)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

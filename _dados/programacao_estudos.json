@@ -68,7 +68,7 @@
   "area": "societario-e-governanca",
   "tema": "Vender a empresa: como se chega ao preço",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "em revisão",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -76,7 +76,7 @@
   "area": "reestruturacao-e-credito",
   "tema": "Conta bloqueada pela Justiça: o que fazer em cinco dias",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -84,7 +84,7 @@
   "area": "reestruturacao-e-credito",
   "tema": "Execução fiscal: quando o sócio responde",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -92,7 +92,7 @@
   "area": "consultoria-tributaria",
   "tema": "Lucro presumido ou real em 2027",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -100,7 +100,7 @@
   "area": "consultoria-tributaria",
   "tema": "CBS e IBS fora do DAS: a decisão de março",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -108,7 +108,7 @@
   "area": "contratos-empresariais",
   "tema": "Representação comercial: comissão e rescisão",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -116,7 +116,7 @@
   "area": "societario-e-governanca",
   "tema": "Alteração do contrato social: o que muda e quanto demora",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
  },
  {
@@ -124,8 +124,44 @@
   "area": "trabalhista-preventivo",
   "tema": "Quanto custa demitir um funcionário",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "no ar",
   "tipo": "lote comercial"
+ },
+ {
+  "data": "2026-12-29",
+  "area": "consultoria-tributaria",
+  "tema": "Carro comprado de pessoa física gera crédito de CBS e IBS?",
+  "base": "LC 214, crédito presumido na compra de usado; complementa impostos-revenda-de-veiculos-usados",
+  "situacao": "no ar",
+  "tipo": "artigo de setor",
+  "setor": "comercio-de-veiculos-usados"
+ },
+ {
+  "data": "2026-12-29",
+  "area": "consultoria-tributaria",
+  "tema": "Emolumento de cartório: quem paga CBS e IBS?",
+  "base": "LC 214; Lei 10.169; regras do CNJ sobre repasses",
+  "situacao": "no ar",
+  "tipo": "artigo de setor",
+  "setor": "cartorios"
+ },
+ {
+  "data": "2026-12-29",
+  "area": "consultoria-tributaria",
+  "tema": "Locadora: crédito na compra da frota e imposto na venda do seminovo",
+  "base": "LC 214; dados do setor",
+  "situacao": "no ar",
+  "tipo": "artigo de setor",
+  "setor": "locadoras-de-veiculos"
+ },
+ {
+  "data": "2026-12-29",
+  "area": "consultoria-tributaria",
+  "tema": "Autopeças: o que fazer com o estoque monofásico na virada",
+  "base": "LC 214, transição de PIS e Cofins; Lei 10.485",
+  "situacao": "no ar",
+  "tipo": "artigo de setor",
+  "setor": "autopecas"
  },
  {
   "data": "2026-12-30",
@@ -296,30 +332,12 @@
   "tipo": "artigo"
  },
  {
-  "data": "2027-01-05",
-  "area": "consultoria-tributaria",
-  "tema": "Carro comprado de pessoa física gera crédito de CBS e IBS?",
-  "base": "LC 214, crédito presumido na compra de usado; complementa impostos-revenda-de-veiculos-usados",
-  "situacao": "pautado",
-  "tipo": "artigo de setor",
-  "setor": "comercio-de-veiculos-usados"
- },
- {
   "data": "2027-01-06",
   "area": "consultoria-tributaria",
   "tema": "Nota Fiscal Paulista: o que aconteceu com a receita declarada",
   "base": "estudo de Joana Naritomi",
   "situacao": "reserva para fevereiro",
   "tipo": "artigo"
- },
- {
-  "data": "2027-01-06",
-  "area": "consultoria-tributaria",
-  "tema": "Emolumento de cartório: quem paga CBS e IBS?",
-  "base": "LC 214; Lei 10.169; regras do CNJ sobre repasses",
-  "situacao": "pautado",
-  "tipo": "artigo de setor",
-  "setor": "cartorios"
  },
  {
   "data": "2027-01-07",
@@ -338,15 +356,6 @@
   "tipo": "artigo"
  },
  {
-  "data": "2027-01-08",
-  "area": "consultoria-tributaria",
-  "tema": "Locadora: crédito na compra da frota e imposto na venda do seminovo",
-  "base": "LC 214; dados do setor",
-  "situacao": "pautado",
-  "tipo": "artigo de setor",
-  "setor": "locadoras-de-veiculos"
- },
- {
   "data": "2027-01-11",
   "area": "responsabilidade-civil",
   "tema": "Quanto uma estrela na avaliação vale em faturamento",
@@ -361,15 +370,6 @@
   "base": "estudo do projeto de 22/12, com dados conferidos de novo",
   "situacao": "pautado",
   "tipo": "economia dos estados"
- },
- {
-  "data": "2027-01-11",
-  "area": "consultoria-tributaria",
-  "tema": "Autopeças: o que fazer com o estoque monofásico na virada",
-  "base": "LC 214, transição de PIS e Cofins; Lei 10.485",
-  "situacao": "pautado",
-  "tipo": "artigo de setor",
-  "setor": "autopecas"
  },
  {
   "data": "2027-01-12",

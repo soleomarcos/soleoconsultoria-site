@@ -1,0 +1,500 @@
+{
+ "tipo": "noticiario",
+ "data": "2026-12-28",
+ "slug": "2026-12-28-diesel-subsidio-icms-frete-2027",
+ "tema": "Energia e frete",
+ "title_seo": "Diesel em 2027: subsídio, ICMS e o efeito no frete",
+ "titulo": "Diesel: o subsídio vai até 25 de janeiro e o ICMS sobe em fevereiro. O que prever no frete",
+ "descricao": "Subsídio de R$ 2,12 por litro prorrogado por 30 dias e ICMS maior em 1º/2: veja a conta do frete, mais PIB, chips, soja, imóveis e TST.",
+ "assunto": "Diesel: subsídio até 25/1 e ICMS maior em fevereiro",
+ "preheader": "A conta do frete em 2027. E mais: PIB perto de zero, calor na soja, crédito imobiliário e uma decisão do TST sobre imóveis.",
+ "numeros": [
+  {
+   "nome": "Dólar",
+   "valor": "R$ 5,68",
+   "variacao": "+0,37% no dia",
+   "data": "24/12/2026",
+   "fonte_nome": "Banco Central"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "166.987 pontos",
+   "variacao": "+0,63% no dia",
+   "data": "23/12/2026",
+   "fonte_nome": "BP Money"
+  },
+  {
+   "nome": "Selic",
+   "valor": "13,75% ao ano",
+   "variacao": "-0,25 p.p. na última mudança",
+   "data": "28/12/2026",
+   "fonte_nome": "Banco Central"
+  },
+  {
+   "nome": "IPCA em 12 meses",
+   "valor": "4,82%",
+   "variacao": "+0,19 p.p. sobre o mês anterior",
+   "data": "11/2026",
+   "fonte_nome": "IBGE"
+  },
+  {
+   "nome": "IGP-M em 12 meses",
+   "valor": "6,26%",
+   "variacao": "+1,01 p.p. sobre o mês anterior",
+   "data": "11/2026",
+   "fonte_nome": "FGV IBRE"
+  },
+  {
+   "nome": "Petróleo Brent",
+   "valor": "US$ 93,05",
+   "variacao": "+1,13% no dia",
+   "data": "22/12/2026",
+   "fonte_nome": "EIA, agência de energia dos EUA"
+  },
+  {
+   "nome": "Gasolina",
+   "valor": "R$ 6,45 o litro",
+   "variacao": "-0,15% na semana",
+   "data": "19/12/2026",
+   "fonte_nome": "ANP"
+  },
+  {
+   "nome": "Diesel S10",
+   "valor": "R$ 7,05 o litro",
+   "variacao": "-0,8% na semana",
+   "data": "19/12/2026",
+   "fonte_nome": "ANP"
+  },
+  {
+   "nome": "Soja",
+   "valor": "R$ 138,60 a saca",
+   "variacao": "-1,28% na semana",
+   "data": "18/12/2026",
+   "fonte_nome": "Conab"
+  },
+  {
+   "nome": "Boi gordo",
+   "valor": "R$ 391,05 a arroba",
+   "variacao": "0,00% na semana",
+   "data": "18/12/2026",
+   "fonte_nome": "Conab"
+  }
+ ],
+ "o_que_muda": [
+  "Quem contrata frete deve prever cerca de 0,8% a mais em fevereiro, se o aumento do ICMS chegar inteiro à bomba.",
+  "Se o subsídio também acabar, a alta do frete pode chegar perto de 12%. A próxima decisão do governo é esperada até 25 de janeiro.",
+  "Registre no contrato o preço do diesel usado como base e a parte do frete que varia com ele, antes de fechar a tabela de 2027."
+ ],
+ "artigo": {
+  "titulo": "Quanto o diesel pode acrescentar ao frete da sua empresa em 2027",
+  "lead": "O governo prorrogou por 30 dias o subsídio de R$ 2,12 por litro de diesel, e o ICMS do combustível sobe em 1º de fevereiro. Grandes bancos esperam que a economia cresça no máximo 0,5% em 2027. Nos Estados Unidos, a lei que restringe a venda de chips de inteligência artificial à China avança sem a assinatura de Trump.",
+  "secoes": [
+   {
+    "h2": "Duas datas que afetam o frete do primeiro trimestre",
+    "html": "<p>Toda mercadoria que chega de caminhão traz o diesel embutido no preço. A nota do frete costuma mostrar só o valor final, e por isso a empresa percebe a alta do combustível quando a transportadora pede reajuste.</p><p>Em 2027, duas mudanças já têm data. O subsídio federal vale até 25 de janeiro, pela nossa contagem dos 30 dias, e o ICMS aumenta em 1º de fevereiro. Quanto elas podem acrescentar ao gasto mensal com frete, e a partir de que preço do diesel a tabela oficial é reajustada? A resposta interessa à indústria, ao comércio e ao produtor rural que contratam caminhão, e também a quem tem frota própria, porque o orçamento do ano está sendo fechado agora.</p>"
+   },
+   {
+    "h2": "O que há dentro do litro de diesel",
+    "html": "<p>O posto vende uma mistura: 85% de <b>diesel A</b>, que sai da refinaria ou do navio, e 15% de biodiesel (JusRural, 2026). O <b>subsídio</b>, chamado em lei de subvenção, é o valor que a União paga a quem produz ou importa o diesel A para que ele seja vendido mais barato. Como só alcança essa parte, os R$ 2,12 equivalem a R$ 1,80 em cada litro da bomba (2,12 × 85%).</p><p>O <b>ICMS</b> é o imposto estadual sobre mercadorias. No diesel ele tem valor fixo por litro, igual em todo o país, e incide também sobre o biodiesel (Azevedo, 2026). Já o <b>piso mínimo de frete</b> é o menor valor que se pode pagar por uma viagem de caminhão, calculado pela Agência Nacional de Transportes Terrestres (ANTT) a partir da distância, do veículo e do combustível.</p><p>Os quatro se ligam em sequência: o subsídio e o ICMS alteram o preço da bomba, a bomba altera o custo da viagem, e o custo da viagem, a partir de certo ponto, altera o piso.</p>"
+   },
+   {
+    "h2": "A partir de que preço o piso do frete sobe",
+    "html": "<p>A Medida Provisória 1.391 autoriza o subsídio por períodos de até 30 dias, renovados por ato do ministro da Fazenda. O vendedor precisa descontar o valor do preço e mostrar o desconto na nota fiscal, e o governo pode alterá-lo ao fim de cada período, com aviso de dez dias (Brasil, 2026, arts. 1º e 2º). Há um segundo prazo: a própria medida perde a validade em 18 de fevereiro se o Congresso não a votar (Congresso Nacional, 2026).</p><p>O piso tem regra própria. Quando o preço do combustível varia 5% ou mais, para cima ou para baixo, a ANTT deve publicar novos valores em até três dias úteis. Além disso, a tabela inteira é atualizada até 20 de janeiro e 20 de julho (Brasil, 2018, art. 5º, §§ 3º e 3º-A). Em nossa leitura, o limite de 5% evita trocar a tabela a cada oscilação pequena sem deixar o caminhoneiro muito tempo com o custo defasado.</p><p>A tabela em vigor usa o diesel S10 a R$ 7,33 (SETCOMMG, 2026). Somados os 5%, o reajuste é acionado perto de R$ 7,70. Na semana encerrada em 19 de dezembro, o litro custava em média R$ 7,05 (Agência Sertão, 2026).</p>"
+   },
+   {
+    "h2": "A conta para quem gasta R$ 50 mil por mês com frete",
+    "html": "<p>O exemplo supõe que todo aumento chegue à bomba e que a transportadora repasse apenas a parte do combustível. Segundo a NTC&amp;Logística, associação das transportadoras, o diesel respondeu por 44,7% do custo do transporte no primeiro semestre (Feltrin, 2026).</p><p>Primeiro se calcula a alta do diesel. O ICMS passa de R$ 1,17 para R$ 1,30 (Braga, 2026), e os R$ 0,13 levam o litro a R$ 7,18, alta de 1,84%. Depois se aplica o peso do combustível, porque pneu, salário e caminhão não mudam: 1,84% × 44,7% dá 0,82%, ou R$ 412 por mês. Se o subsídio também acabar, entram mais R$ 1,80 por litro, e o mesmo cálculo leva a R$ 6.125.</p>[[tabela 1]]<p>A Tabela 1 mostra que o subsídio pesa quase 14 vezes mais do que o imposto (R$ 1,80 contra R$ 0,13). A empresa que acompanhar só o ICMS estará atenta à menor das duas mudanças.</p>[[grafico 1]]<p>O Gráfico 1 compara os preços com o ponto de reajuste do piso. O ICMS sozinho fica abaixo dele, portanto não obriga a ANTT a publicar nova tabela. Depois de fevereiro, bastaria a retirada de cerca de R$ 0,61 dos R$ 2,12 para o litro chegar a R$ 7,70.</p>"
+   },
+   {
+    "h2": "O que pode mudar essa conta",
+    "html": "<p>A premissa mais forte é o repasse integral. Um estudo com dados mensais de 22 estados americanos, de 1983 a 2003, estimou que cada centavo de imposto estadual elevou o diesel em 1,09 centavo, ou seja, repasse praticamente completo. Com as refinarias acima de 95% da capacidade, porém, só cerca de 41% chegavam à bomba (Marion; Muehlegger, 2011). No Brasil, a Petrobras vendia o diesel R$ 2,28 abaixo do preço de importação e ampliou até junho o prazo para corrigir a diferença (Frederighi, 2026), o que torna o repasse menos previsível.</p><p>O peso do diesel também varia. Com 35%, percentual citado em abril (Lucio, 2026), a perda total do subsídio somada ao ICMS custaria R$ 4.796, e não R$ 6.125. Na frota própria não há essa diluição: um caminhão que consome 4.000 litros por mês gastaria R$ 520 a mais com o ICMS e R$ 7.728 com as duas mudanças.</p><p>Duas decisões estão em aberto. Os estados estudam reduzir o aumento do ICMS (Comsefaz, 2026), e a tabela de janeiro pode adotar outro preço de referência. Se ele for R$ 7,05, o reajuste passará a ocorrer perto de R$ 7,40.</p><p>A França segue outro caminho. A lei manda ajustar o preço do próprio contrato conforme o combustível, cuja parcela aparece na fatura, e prevê multa de € 15 mil (França, 2025). Aqui a regra corrige o valor mínimo. Quem paga acima do piso depende do que escreveu no contrato.</p>"
+   },
+   {
+    "h2": "O que combinar com a transportadora em janeiro",
+    "html": "<p>Com R$ 50 mil mensais de frete, o ICMS de fevereiro acrescenta cerca de R$ 412, e o fim do subsídio elevaria a diferença a R$ 6.125. A tabela oficial só reage quando o diesel se aproxima de R$ 7,70, salvo mudança na revisão de 20 de janeiro.</p><p>Para chegar ao seu número, reúna as faturas de frete de novembro e dezembro e o contrato com a transportadora. Peça por escrito o preço do diesel usado como base e o percentual que ele representa. Até 25 de janeiro, combine uma fórmula que valha para alta e para queda, e reserve no orçamento os dois valores. A área de <a href=\"/areas-de-atuacao/contratos-empresariais/\">contratos empresariais</a> trata dessas cláusulas.</p>"
+   }
+  ],
+  "tabelas": [
+   {
+    "titulo": "Efeito do diesel em um gasto mensal de R$ 50 mil com frete",
+    "cabecalho": [
+     "Situação",
+     "Diesel na bomba (R$/litro)",
+     "Alta do diesel (%)",
+     "Frete mensal (R$)",
+     "Diferença (R$)"
+    ],
+    "linhas": [
+     [
+      "Dezembro de 2026",
+      "7,05",
+      "0,0",
+      "50.000",
+      "0"
+     ],
+     [
+      "ICMS de fevereiro",
+      "7,18",
+      "1,8",
+      "50.412",
+      "412"
+     ],
+     [
+      "ICMS e metade do subsídio",
+      "8,08",
+      "14,6",
+      "53.268",
+      "3.268"
+     ],
+     [
+      "ICMS e fim do subsídio",
+      "8,98",
+      "27,4",
+      "56.125",
+      "6.125"
+     ]
+    ],
+    "fonte": "elaboração própria, com base em Agência Sertão, Braga, Feltrin e JusRural (2026). Repasse integral e diesel com peso de 44,7%"
+   }
+  ],
+  "graficos": [
+   {
+    "titulo": "Preço do diesel em cada situação e ponto de reajuste do piso do frete",
+    "unidade": "Em R$ por litro na bomba",
+    "fonte": "elaboração própria, com base na Tabela 1, em Brasil (2018) e em SETCOMMG (2026)",
+    "barras": [
+     [
+      "Dezembro de 2026",
+      7.05,
+      "R$ 7,05"
+     ],
+     [
+      "ICMS de fevereiro",
+      7.18,
+      "R$ 7,18"
+     ],
+     [
+      "Reajuste do piso",
+      7.7,
+      "R$ 7,70",
+      true
+     ],
+     [
+      "ICMS e metade do subsídio",
+      8.08,
+      "R$ 8,08"
+     ],
+     [
+      "ICMS e fim do subsídio",
+      8.98,
+      "R$ 8,98"
+     ]
+    ]
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "editoria": "energia",
+   "data": "2026-12-26",
+   "titulo": "Subsídio de R$ 2,12 por litro de diesel é prorrogado por mais 30 dias",
+   "resumo": "O Ministério da Fazenda prorrogou por 30 dias, a partir de domingo, 27 de dezembro, o subsídio de R$ 2,12 por litro de diesel, em portaria publicada na quinta-feira, 24, no Diário Oficial da União.",
+   "texto": "<p>O valor é o mesmo desde setembro e já havia sido renovado em outubro e novembro. A medida interessa a transportadoras, produtores rurais e empresas que compram ou vendem mercadoria por caminhão, porque sem ela o preço do combustível tenderia a subir.</p><p>O dinheiro não vai para quem abastece. A União paga ao produtor ou ao importador, que precisa abater o valor do preço de venda e registrar o desconto na nota fiscal (Brasil, 2026, art. 2º). O desconto recai sobre o diesel puro, antes da mistura com biodiesel, e por isso equivale a cerca de R$ 1,80 no litro da bomba.</p><p>O alívio será menor em fevereiro. No dia 1º, o ICMS do diesel, imposto estadual cobrado em valor fixo por litro, passa de R$ 1,17 para R$ 1,30 (Braga, 2026). Em um abastecimento de 500 litros, os R$ 0,13 somam R$ 65, se o repasse for integral.</p><p>Falta saber o que ocorre depois de 25 de janeiro, quando terminam os 30 dias. O ministro pode renovar, reduzir ou encerrar o subsídio, e a medida provisória que o autoriza só vale até 18 de fevereiro sem votação no Congresso (Congresso Nacional, 2026).</p>",
+   "impacto": "Refaça o orçamento de frete com dois valores, com e sem o subsídio, e combine com a transportadora o preço do diesel que servirá de base. A análise desta edição mostra a conta.",
+   "fonte": "https://gazetamercantil.com/subvencao-diesel-prorrogada-icms-fevereiro-2027",
+   "fonte_nome": "Gazeta Mercantil"
+  },
+  {
+   "editoria": "brasil",
+   "data": "2026-12-27",
+   "titulo": "Bancos esperam economia quase parada em 2027",
+   "resumo": "Santander, Itaú e BTG Pactual projetam crescimento de 0,3% a 0,5% para a economia brasileira em 2027, segundo levantamento publicado no domingo, 27 de dezembro, pelo site Seu Dinheiro.",
+   "texto": "<p>Para 2026, a expectativa é de alta entre 1,6% e 1,7%. O Banco Central também ficou mais cauteloso e reduziu a projeção de 2027 de 1,4% para 0,7% (Seu Dinheiro, 2026b). Os números tratam do PIB, a soma do que o país produz em bens e serviços, e interessam a quem está definindo meta de venda, estoque e contratação.</p><p>A causa apontada é a combinação de inflação alta com crédito caro. O Banco Central prevê IPCA, o índice oficial de preços, de 5,1% em 2027, acima do limite de 4,5%, e esse resultado dificulta a queda da Selic, a taxa básica de juros, hoje em 13,75% ao ano (Economic News Brasil, 2026).</p><p>O dado ajuda a testar a meta da empresa. Um negócio que fatura R$ 2,4 milhões por ano e apenas acompanhar uma inflação de 5% e um crescimento de 0,5% chegará a R$ 2.532.600, alta de 5,5%. Meta maior do que essa supõe conquistar clientes de concorrentes ou vender algo novo.</p><p>Projeção é estimativa e muda ao longo do ano. O próprio Banco Central calculou em 33% a chance de queda do PIB em 2027, a partir de respostas de analistas, e ressalvou que não se trata de previsão oficial.</p>",
+   "impacto": "Separe na meta de 2027 o que vem de reajuste de preço e o que depende de vender mais, e reveja o plano quando saírem os dados do primeiro trimestre.",
+   "fonte": "https://www.seudinheiro.com/2026/economia/lula-4-comeca-com-risco-de-estagnacao-inflacao-alta-e-divida-crescente-veja-os-5-desafios-do-governo-para-2027-rmjk/",
+   "fonte_nome": "Seu Dinheiro"
+  },
+  {
+   "editoria": "mundo",
+   "data": "2026-12-27",
+   "titulo": "Trump deixa virar lei a restrição à venda de chips de IA para a China",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, disse no domingo, 27 de dezembro, que não assinará o projeto que restringe a venda de chips de inteligência artificial à China, mas permitirá que ele vire lei.",
+   "texto": "<p>Trump sustenta que as leis atuais já lhe dão poder para controlar essas vendas. O projeto, aprovado na Câmara por 331 votos a zero e no Senado por unanimidade, aumenta o controle do Congresso (Najib; Ibssa, 2026; Reuters, 2026). Chips são os componentes que fazem o processamento de dados, e os modelos em discussão equipam os computadores usados em inteligência artificial.</p><p>O texto separa os produtos em dois grupos. Os mais avançados, como a linha Blackwell, da Nvidia, não poderão ser vendidos a empresas na China. Outros, como o H200, exigirão aviso ao Congresso com 15 dias de antecedência (Najib; Ibssa, 2026).</p><p>O Brasil já está sujeito a uma regra parecida. Desde novembro, a exportação de chips avançados e dos servidores que os contêm para o país depende de licença do Departamento de Comércio americano, salvo quando o destinatário tem sede ou controle final nos Estados Unidos (Mattos Filho, 2026). A norma é provisória e pode ser revista depois da consulta pública.</p><p>A China prometeu “contramedidas resolutas” (Reuters, 2026, tradução nossa), e ainda não se sabe quais. Trump alegou que a lei prejudica a relação entre os dois países e pode atingir o produtor rural americano.</p>",
+   "impacto": "Para a maioria das empresas brasileiras nada muda agora. Quem vai comprar servidores de inteligência artificial deve exigir do fornecedor, por escrito, prazo e responsabilidade pela licença de exportação.",
+   "fonte": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "fonte_nome": "ABC News"
+  },
+  {
+   "editoria": "mercados",
+   "data": "2026-12-26",
+   "titulo": "Bolsa sobe 1,17% na semana do Natal, mas dezembro ainda é de queda",
+   "resumo": "O Ibovespa, principal índice da Bolsa brasileira, subiu 1,17% nos três pregões da semana do Natal e fechou a quarta-feira, 23 de dezembro, em 166.987 pontos, no último pregão antes da reabertura desta segunda.",
+   "texto": "<p>Foi a primeira semana de alta em dezembro. No mês, o índice ainda recuava 6,37%, e no ano subia 3,64% (Seu Dinheiro, 2026a). O Ibovespa reúne as ações mais negociadas do país e funciona como medida da disposição dos investidores para financiar empresas.</p><p>Na semana, as ações da locadora de caminhões Vamos subiram 10,53%, e as da siderúrgica CSN, 7,22%. O atacadista Assaí caiu 10,28%, e a operadora de saúde Hapvida, 8,35%. Para Rebecca Nossig, estrategista da Nomad, o mercado recebeu bem os nomes escolhidos para a equipe econômica do próximo governo. O dólar terminou a quarta-feira em R$ 5,6476 (Muradi, 2026).</p><p>Para comparar com a renda fixa, considere R$ 100 mil. Aplicados no Ibovespa no início do ano, seriam cerca de R$ 103.640 na quarta-feira, sem custos e impostos. Uma aplicação que rendesse os 13,75% da Selic atual por um ano inteiro chegaria a R$ 113.750. A diferença ajuda a explicar por que investidores exigem retorno maior para comprar participação em empresas.</p><p>A Bolsa funciona até quarta-feira nesta semana. Com menos negócios no fim do ano, uma mesma ordem de compra ou venda pode alterar mais as cotações.</p>",
+   "impacto": "Quem busca sócio ou investidor em 2027 deve apresentar retorno acima da renda fixa. Quem tem compra em dólar a pagar em janeiro pode dividir o fechamento do câmbio em mais de uma data.",
+   "fonte": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo/",
+   "fonte_nome": "Seu Dinheiro"
+  },
+  {
+   "editoria": "campo",
+   "data": "2026-12-28",
+   "titulo": "Alerta de calor segue até terça e coincide com a fase sensível da soja",
+   "resumo": "O Instituto Nacional de Meteorologia (Inmet) mantém até terça-feira, 29 de dezembro, o alerta vermelho de calor em 1.940 cidades de dez estados e do Distrito Federal, durante a formação dos grãos de soja.",
+   "texto": "<p>A previsão é de temperatura 5 °C acima da média por mais de cinco dias. Minas Gerais, São Paulo e Goiás concentram 1.675 das cidades, e a lista inclui dez em Mato Grosso (O Tempo, 2026). O assunto interessa ao produtor e a quem compra grão, vende insumo ou financia a safra.</p><p>A soja prefere temperaturas entre 20 °C e 30 °C e precisa de 7 a 8 milímetros de água por dia quando floresce e enche os grãos. Mesmo assim, a Conab, estatal que acompanha as safras, estimava em 15 de dezembro uma colheita de 181,6 milhões de toneladas. Ainda não há balanço de perdas (Ravagnani, 2026).</p><p>O passado dá uma medida. Em 2023/24, ano de El Niño forte, o aquecimento do Pacífico que altera as chuvas, a produtividade ficou 5,9% abaixo da tendência, segundo a StoneX. Em uma lavoura de 500 hectares com 60 sacas por hectare, número que adotamos como exemplo, isso representa 1.770 sacas a menos. A R$ 138,60 cada, preço no Paraná em 18 de dezembro (Conab, 2026), seriam R$ 245.322.</p><p>Safra passada não é projeção para esta, e a chuva das próximas semanas pode reduzir ou ampliar o efeito.</p>",
+   "impacto": "Quem vendeu a safra antecipadamente deve comparar a quantidade prometida com uma colheita menor. Se houver seguro, registre o dano com fotos e laudo e avise a seguradora no prazo da apólice.",
+   "fonte": "https://www.otempo.com.br/tempo/2026/12/28/onda-de-calor-esquenta-quase-2-mil-cidades-em-11-estados-sob-alerta-vermelho-ate-terca-29",
+   "fonte_nome": "O Tempo"
+  },
+  {
+   "editoria": "imoveis",
+   "data": "2026-12-26",
+   "titulo": "Estoque de imóveis novos é recorde, e o financiamento ficou mais caro",
+   "resumo": "O estoque de imóveis residenciais ainda sem comprador chegou a 382.292 unidades em setembro, recorde e alta de 11,3%, segundo dados da Câmara Brasileira da Indústria da Construção (CBIC) publicados no sábado, 26 de dezembro, pelo InfoMoney.",
+   "texto": "<p>As vendas cresceram 4,9% de janeiro a setembro, e os lançamentos, 2,7%, mas a oferta acumulada continuou alta. Em São Paulo, havia em outubro 102.420 unidades não vendidas entre as lançadas nos últimos 36 meses (Dourado, 2026). O quadro interessa a construtoras, incorporadoras, corretores e empresas que negociam imóvel como parte de pagamento.</p><p>O crédito limita a procura. No Itaú, a taxa anual do financiamento passou de 11,99% para 12,95% em outubro, mais a TR, uma taxa de referência que corrige o saldo. Para cada R$ 100 mil devidos, a diferença de 0,96 ponto percentual representa cerca de R$ 960 de juros a mais em um ano.</p><p>Outra mudança começa na sexta-feira. O rendimento das LCIs, títulos que os bancos vendem para obter dinheiro destinado ao crédito imobiliário, passará a pagar 5% de Imposto de Renda nas emissões feitas a partir de 1º de janeiro. As anteriores continuam isentas (Genial, 2026). A Abrainc, associação das incorporadoras, calcula efeito de 0,7 ponto percentual nos juros do financiamento.</p><p>Essa estimativa é do próprio setor, e o repasse dependerá de cada banco. O estoque nacional é de setembro e será atualizado pela CBIC.</p>",
+   "impacto": "Quem vende deve comparar o custo de manter a unidade parada com o de um desconto. Quem compra tem mais espaço para negociar preço, mas precisa simular a parcela com a taxa atual.",
+   "fonte": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
+   "fonte_nome": "InfoMoney"
+  },
+  {
+   "editoria": "tribunais",
+   "tribunal": "TST",
+   "tema": "Compra de imóvel",
+   "data": "2026-12-26",
+   "titulo": "TST libera imóveis vendidos antes da ação trabalhista",
+   "resumo": "A 8ª Turma do Tribunal Superior do Trabalho (TST) decidiu, por unanimidade, que a Justiça do Trabalho não pode anular a venda de imóveis feita antes da ação dos empregados, segundo notícia de 26 de dezembro da ConJur.",
+   "texto": "<p>O caso envolve imóveis que uma empresa transferiu a outra. Ex-empregados da vendedora, com valores a receber, conseguiram a penhora, que é a reserva do bem para pagar o credor. O Tribunal Regional do Trabalho da 15ª Região, em Campinas, havia aceitado anular a transferência sem uma ação específica (ConJur, 2026).</p><p>Para o TST, essa discussão exige ação própria na Justiça comum. O Código Civil permite anular a venda feita por quem já não consegue pagar o que deve, se a situação era conhecida ou se o comprador tinha motivo para conhecê-la (Brasil, 2002, art. 159). O prazo é de quatro anos, contados do negócio (Brasil, 2002, art. 178, II). Uma venda de 10 de março de 2024, por exemplo, pode ser questionada por esse caminho até 10 de março de 2028.</p><p>A resposta é outra quando já existe ação capaz de deixar o vendedor sem patrimônio suficiente. Nesse caso, a venda pode não valer contra aquele credor, sem necessidade de ação separada (Brasil, 2015, art. 792, IV e § 1º).</p><p>A decisão vale para as partes do caso e orienta outros julgamentos, mas não obriga os demais juízes. A notícia não informa a data do julgamento nem se ainda cabe recurso.</p>",
+   "impacto": "Antes de comprar imóvel de empresa, peça certidões trabalhistas e cíveis do vendedor com data anterior à escritura e guarde o comprovante de pagamento pelo valor de mercado.",
+   "fonte": "https://conjur.com.br/2026-dez-26/fraude-em-venda-antes-de-acao-trabalhista-exige-processo-proprio/",
+   "fonte_nome": "ConJur"
+  }
+ ],
+ "opinioes": [
+  {
+   "nome": "Sérgio Vale",
+   "cargo": "economista-chefe da MB Associados",
+   "texto": "Vê crescimento perto de 0,5% e inflação em torno de 5,5% em 2027. Considera o câmbio o maior risco do ano: sem um ajuste consistente nas contas públicas, o dólar pode ficar entre R$ 6 e R$ 6,50 e pressionar os preços.",
+   "fonte": "https://timesbrasil.com.br/brasil/sem-ajuste-fiscal-dolar-pode-chegar-a-r-650-e-agravar-inflacao-em-2027-avalia-sergio-vale/",
+   "fonte_nome": "Times Brasil"
+  },
+  {
+   "nome": "Diogo Guillen",
+   "cargo": "economista-chefe do Itaú",
+   "texto": "No relatório de dezembro, a equipe que ele lidera projeta alta de 0,5% para o PIB de 2027 e avalia que os riscos para o crescimento estão concentrados do lado negativo, ou seja, é mais provável que o resultado fique abaixo da projeção do que acima.",
+   "fonte": "https://www.seudinheiro.com/2026/economia/lula-4-comeca-com-risco-de-estagnacao-inflacao-alta-e-divida-crescente-veja-os-5-desafios-do-governo-para-2027-rmjk/",
+   "fonte_nome": "Seu Dinheiro"
+  }
+ ],
+ "historia": {
+  "rotulo": "Hoje na história dos negócios",
+  "titulo": "Em 28 de dezembro de 1895, o cinema começou a cobrar ingresso",
+  "html": "<p>Os irmãos Auguste e Louis Lumière já tinham um bom negócio em Lyon, na França. A família fabricava uma chapa fotográfica muito sensível à luz, que Louis havia criado aos 17 anos, e em 1894 empregava 300 pessoas. Em fevereiro de 1895 eles patentearam o cinematógrafo, aparelho que filmava e projetava.</p><p>Em março, eles mostraram o primeiro filme, em Paris, a uma sociedade de incentivo à indústria. Em 28 de dezembro, no Grand Café, cobraram ingresso pela primeira vez, a um franco por pessoa. A sessão tinha dez filmes e durava cerca de 15 minutos. Segundo o Science and Media Museum, do Reino Unido, jornalistas e diretores de teatro estavam entre os convidados da estreia.</p><p>O formato curto permitia vinte sessões por dia, e houve dias em que a receita chegou a 2.500 francos. Pelo preço do ingresso, seriam 2.500 pessoas, ou 125 por sessão. O faturamento vinha de repetir muitas vezes um programa barato, na mesma sala.</p><p>Os Lumière abriram uma agência em Nova York em novembro de 1896 e, em abril do ano seguinte, já liquidavam o estoque, em parte porque o formato de filme de Thomas Edison havia se tornado o padrão. Em 1905, deixaram o cinema. Dois anos depois, lançaram uma chapa para fotografia em cores, de volta ao ramo que conheciam.</p><p>O ingresso veio nove meses depois da primeira demonstração, feita a quem entendia de indústria. Quem prepara um serviço novo para 2027 pode seguir a mesma ordem, com uma apresentação a poucos clientes antes de fixar o preço.</p>",
+  "fontes": [
+   {
+    "nome": "Science and Media Museum",
+    "url": "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography"
+   },
+   {
+    "nome": "History.com",
+    "url": "https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "quando": "28/12, segunda",
+   "o_que": "Boletim Focus, com as projeções de inflação, juros e dólar, às 8h25, e dados de crédito de novembro, às 8h30"
+  },
+  {
+   "quando": "29/12, terça",
+   "o_que": "IGP-M de dezembro, às 8h, e taxa de desemprego, às 9h"
+  },
+  {
+   "quando": "30/12, quarta",
+   "o_que": "Fim da adesão aos Editais 9 e 10 da Receita Federal. Contas públicas, às 8h30, emprego formal (Caged), às 14h30, e ata do banco central dos Estados Unidos, às 16h"
+  },
+  {
+   "quando": "31/12, quinta",
+   "o_que": "Agências sem atendimento ao público e Bolsa sem pregão. Fim do período de tributo federal zerado na gasolina"
+  },
+  {
+   "quando": "1º/1, sexta",
+   "o_que": "Salário mínimo de R$ 1.743. Conta de luz de janeiro com bandeira verde, sem cobrança extra, segundo a Aneel"
+  },
+  {
+   "quando": "20/1, quarta",
+   "o_que": "Prazo da ANTT para atualizar a tabela do piso mínimo de frete"
+  },
+  {
+   "quando": "25/1, segunda",
+   "o_que": "Último dia do período atual do subsídio ao diesel, pela nossa contagem"
+  },
+  {
+   "quando": "1º/2, segunda",
+   "o_que": "ICMS do diesel passa de R$ 1,17 para R$ 1,30 por litro. O da gasolina vai a R$ 1,64"
+  }
+ ],
+ "artigos_do_dia": [
+  {
+   "titulo": "Recuperação de créditos tributários: como saber se a sua empresa pagou a mais e pedir de volta",
+   "url": "/artigos/recuperacao-de-creditos-tributarios-empresas/"
+  },
+  {
+   "titulo": "Contratar PJ ou CLT: o que a rotina define e como fazer a conta antes de assinar",
+   "url": "/artigos/contratar-pj-sem-vinculo-de-emprego/"
+  },
+  {
+   "titulo": "Locação comercial: que prazo assinar, como garantir a renovação e quanto custa sair antes",
+   "url": "/artigos/locacao-comercial-prazo-renovacao-multa/"
+  },
+  {
+   "titulo": "ITCMD em 2027: vale a pena doar as quotas da empresa aos filhos agora ou esperar a lei do seu estado?",
+   "url": "/artigos/itcmd-2027-doacao-de-quotas/"
+  }
+ ],
+ "referencias": [
+  {
+   "texto": "AGÊNCIA SERTÃO. Gasolina fica estável no Brasil; diesel S10 cai para R$ 7,05. 18 dez. 2026.",
+   "url": "https://agenciasertao.com/2026/12/18/preco-gasolina-brasil-19122026/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "AZEVEDO, Sâmara. Convênios ICMS 127 e 128/2026 elevam tributação de combustíveis. Contábeis, 29 out. 2026.",
+   "url": "https://www.contabeis.com.br/noticias/80457/convenios-icms-127-e-128-2026-elevam-tributacao-de-combustiveis/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "BRAGA, Camila. Governo prorroga subvenção de R$ 2,12 por litro de diesel, mas ICMS deve subir em fevereiro. Gazeta Mercantil, 26 dez. 2026.",
+   "url": "https://gazetamercantil.com/subvencao-diesel-prorrogada-icms-fevereiro-2027",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Lei nº 10.406, de 10 de janeiro de 2002. Institui o Código Civil. Brasília, DF, 2002.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Lei nº 13.105, de 16 de março de 2015. Código de Procedimento Civil. Brasília, DF, 2015.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Lei nº 13.703, de 8 de agosto de 2018. Institui a Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas. Brasília, DF, 2018. Redação atualizada pela Lei nº 15.485, de 5 de agosto de 2026.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13703-8-agosto-2018-787042-normaatualizada-pl.html",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Medida Provisória nº 1.391, de 11 de setembro de 2026. Autoriza subvenção econômica ao óleo diesel. Brasília, DF, 2026.",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/Mpv/mpv1391.htm",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "COMSEFAZ. Estados avaliam possibilidade de reduzir montante da atualização do ICMS sobre o diesel. Brasília, DF, 3 nov. 2026.",
+   "url": "https://comsefaz.org.br/novo/estados-avaliam-possibilidade-de-reduzir-montante-da-atualizacao-do-icms-sobre-o-diesel/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "CONAB. Preços agropecuários: série semanal por estado. Brasília, DF, 2026.",
+   "url": "https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "CONGRESSO NACIONAL. Medida Provisória nº 1391, de 2026: tramitação. Brasília, DF, 2026.",
+   "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175784",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "CONJUR. Fraude contra credor em venda anterior à ação trabalhista. São Paulo, 26 dez. 2026.",
+   "url": "https://conjur.com.br/2026-dez-26/fraude-em-venda-antes-de-acao-trabalhista-exige-processo-proprio/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "DOURADO, Maria Luiza. 2027 será o ano para comprar seu imóvel? Veja o que esperar dos preços e juros. InfoMoney, 26 dez. 2026.",
+   "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "ECONOMIC NEWS BRASIL. Relatório de Política Monetária prevê inflação maior, menor consumo e PIB pela metade em 2027. 17 dez. 2026.",
+   "url": "https://economicnewsbrasil.com.br/2026/12/17/relatorio-de-politica-monetaria-dezembro-2026/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "FELTRIN, Aline. Frete rodoviário opera 10,5% abaixo do custo, aponta NTC. Transporte Moderno, 28 ago. 2026.",
+   "url": "https://transportemoderno.com.br/2026/08/28/frete-rodoviario-opera-105-abaixo-do-custo-aponta-ntc/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "FRANÇA. Assemblée nationale. Question écrite nº 746: indexation carburant dans le transport routier de marchandises. Paris, 11 fev. 2025.",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE746.pdf",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "FREDERIGHI, Tiago (ed.). Petrobras ganha 6 meses a mais para ajustar preço do combustível. TV Sim Brasil, 22 dez. 2026.",
+   "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/petrobras-ganha-6-meses-alinhar-preco-mercado-externo",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "GENIAL INVESTIMENTOS. Agora é lei! Fim da isenção de IR, o que muda para os investimentos? São Paulo, dez. 2026.",
+   "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/Agora-e-lei-Fim-da-isencao-de-IR-o-que-muda-para-os-investimentos/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "JUSRURAL. O B16 não saiu: por que a meta da Lei do Combustível do Futuro não vale sozinha. 30 set. 2026.",
+   "url": "https://jusrural.com.br/artigos/b16-biodiesel-atraso-cronograma-lei-14993-cnpe-selo-biocombustivel-social-soja/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "LUCIO, Camila. Combustível, motoristas e produtividade: a conta do transporte rodoviário de cargas. MundoLogística, 30 abr. 2026.",
+   "url": "https://mundologistica.com.br/noticias/conta-do-transporte-rodoviario-de-cargas",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "MARION, Justin; MUEHLEGGER, Erich. Fuel tax incidence and supply conditions. Journal of Public Economics, v. 95, n. 9-10, p. 1202-1212, 2011.",
+   "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-6498-6bd4-e053-0100007fdf3b/content",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "MATTOS FILHO. EUA exigem licença para venda de chips de IA ao Brasil: o que muda para data centers. São Paulo, 2026.",
+   "url": "https://www.mattosfilho.com.br/unico/eua-venda-chips-brasil/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "MURADI, Anna. Ibovespa sobe 0,63% e fecha aos 166 mil pontos; dólar cai. BP Money, 23 dez. 2026.",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-063-fecha-166-mil-pontos-dolar-cai-564/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "NAJIB, Shafiq; IBSSA, Lalee. Trump says he won't sign chip export control bill but will let it become law. ABC News, 27 dez. 2026.",
+   "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "O TEMPO. Onda de calor esquenta quase 2 mil cidades em 11 estados sob alerta vermelho até terça (29). Belo Horizonte, 28 dez. 2026.",
+   "url": "https://www.otempo.com.br/tempo/2026/12/28/onda-de-calor-esquenta-quase-2-mil-cidades-em-11-estados-sob-alerta-vermelho-ate-terca-29",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "RAVAGNANI, Allan. Calor extremo eleva risco para soja, milho e café. Times Brasil, 27 dez. 2026.",
+   "url": "https://timesbrasil.com.br/brasil/calor-afeta-agro-soja-milho-cafe/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "REUTERS. Trump will not sign China AI chip bill but will let it become law. The Spokesman-Review, Spokane, 27 dez. 2026.",
+   "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "SETCOMMG. ANTT reajusta piso mínimo de frete com diesel a R$ 7,33. 29 set. 2026.",
+   "url": "https://setcommg.com/antt-reajusta-piso-minimo-frete-diesel-733-portaria-suroc-22-2026/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "SEU DINHEIRO. Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro. 26 dez. 2026a.",
+   "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo/",
+   "acesso": "28 dez. 2026"
+  },
+  {
+   "texto": "SEU DINHEIRO. Lula 4 começa com risco de estagnação e inflação alta: os 5 desafios do governo para 2027. 27 dez. 2026b.",
+   "url": "https://www.seudinheiro.com/2026/economia/lula-4-comeca-com-risco-de-estagnacao-inflacao-alta-e-divida-crescente-veja-os-5-desafios-do-governo-para-2027-rmjk/",
+   "acesso": "28 dez. 2026"
+  }
+ ]
+}

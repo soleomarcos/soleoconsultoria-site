@@ -302,9 +302,15 @@
 <url><loc>https://www.soleoconsultoria.com.br/artigos/itcmd-2027-doacao-de-quotas/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.soleoconsultoria.com.br/img/capas/itcmd-2027-doacao-de-quotas.jpg</image:loc></image:image></url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-28-diesel-subsidio-icms-frete-2027/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-27-semana-igp-m-bancos-salario-minimo/</loc>

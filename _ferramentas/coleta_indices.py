@@ -66,6 +66,23 @@ def js(url, **k):
         return json.loads(baixa(url, **k))
 
 
+def uma_vez(f):
+    """Baixa o arquivo uma vez só, dê certo ou errado: soja, boi e milho não repetem a espera de uma Conab fora do ar."""
+    @lru_cache(None)
+    def g():
+        try:
+            return f(), None
+        except Exception as e:
+            return None, e
+
+    def h():
+        r, e = g()
+        if e:
+            raise e
+        return r
+    return h
+
+
 # ---------- Banco Central (SGS) ----------
 def sgs(cod, dias):
     ini = (HOJE - dt.timedelta(days=dias)).strftime("%d/%m/%Y")
@@ -129,11 +146,11 @@ def selic():
     return r
 
 
-@lru_cache(None)
+@uma_vez
 def _anp():
     import openpyxl
     u = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-brasil-desde-2013.xlsx"
-    wb = openpyxl.load_workbook(io.BytesIO(baixa(u, espera=120)), read_only=True, data_only=True)
+    wb = openpyxl.load_workbook(io.BytesIO(baixa(u, espera=75, tentativas=2)), read_only=True, data_only=True)
     L = [list(r) for r in wb.worksheets[0].iter_rows(values_only=True)]
     h = next(i for i, r in enumerate(L) if any(str(c).strip().upper() == "PRODUTO" for c in r))
     return [str(c or "").strip().upper() for c in L[h]], L[h + 1:]
@@ -147,9 +164,9 @@ def anp(prod):
     return item(s[-53:], "pct", "na semana")
 
 
-@lru_cache(None)
+@uma_vez
 def _conab():
-    t = baixa("https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt", espera=180).decode("latin-1")
+    t = baixa("https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt", espera=75, tentativas=2).decode("latin-1")
     return [[c.strip() for c in r] for r in csv.reader(io.StringIO(t), delimiter=";")]
 
 

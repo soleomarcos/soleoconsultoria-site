@@ -1845,7 +1845,7 @@ Quem sai deve registrar a alteração na Junta no mesmo mês e guardar a certid�
  refs=[
   "BANCO CENTRAL DO BRASIL. **Taxa de juros Selic acumulada no mês**. Série 4390 do Sistema Gerenciador de Séries Temporais. 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01/11/2018&dataFinal=31/12/2026>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
-  "BRASIL. **Decreto-lei nº 1.025, de 21 de outubro de 1969**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1025.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto-lei nº 1.025, de 21 de outubro de 1969**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del1025.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Decreto-lei nº 1.645, de 11 de dezembro de 1978**. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del1645.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 6.830, de 22 de setembro de 1980**. Cobrança judicial da dívida ativa. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6830.htm>. Acesso em: 28 dez. 2026.",
   "BRASIL. **Lei nº 8.137, de 27 de dezembro de 1990**. 1990a. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/L8137.htm>. Acesso em: 28 dez. 2026.",

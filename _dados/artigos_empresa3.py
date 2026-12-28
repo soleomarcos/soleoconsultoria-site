@@ -2655,6 +2655,240 @@ Até 31 de dezembro, pare a movimentação, conte as peças e separe em três li
       ("Devo aumentar o estoque antes da virada?", "O crédito sozinho não justifica. Ele devolve 9,25% do custo em doze parcelas sem correção, e o dinheiro da compra sai agora. Pela lei, a mercadoria comprada depois do início da cobrança traz crédito cheio de CBS e IBS no mês, sem parcelamento. A comparação correta é entre o preço de compra de hoje, já com o tributo embutido, e o preço do fornecedor em março, com o imposto à parte. Se o fornecedor reduzir a tabela com o fim da cobrança concentrada, esperar pode ser melhor. Antes de decidir, peça a ele a previsão de preço sem tributos.")],
  fontes=[],
  leia=["recuperacao-de-creditos-tributarios-empresas", "cbs-e-ibs-fora-do-das-simples-nacional", "como-precificar-com-cbs-e-ibs"]),
+dict(slug="nota-fiscal-produtor-rural-2027", data="2026-12-28", chip=("credito", "Setor rural"), crumb="Nota fiscal do produtor rural",
+ title="Nota fiscal do produtor rural em 2027: quem emite",
+ h1="Nota fiscal do produtor rural em 2027: quem emite e quem está dispensado",
+ desc="A regra do seu Estado em 31/10/2026 define quem emite a nota da safra até 2028. Veja a nota mensal, o prazo do dia 5 e o crédito que o comprador perde sem ela.",
+ alt="Nota fiscal com ramo de soja e selo de 2027",
+ llms="nota fiscal do produtor rural em 2027, dispensa até 31/12/2028 conforme a lei do Estado em 31/10/2026, nota consolidada mensal até 31/12/2027, prazo do quinto dia, crédito presumido do comprador condicionado ao documento, conta de um produtor de leite e comparação com a Alemanha.",
+ curta="a partir de 1º de janeiro de 2027, toda venda da fazenda precisa de documento fiscal, mesmo a do produtor que não paga CBS nem IBS. Quem o emite, você ou o comprador, depende da regra que o seu Estado tinha em 31 de outubro de 2026. Essa divisão vale até o fim de 2028, só nas vendas dentro do Estado. Sem o documento, o comprador perde o crédito: R$ 1.373 por mês no nosso exemplo de leite.",
+ corpo="""
+## A nota da fazenda passa a valer dinheiro para o comprador
+Você entrega o leite, o gado ou a soja e muitas vezes nem vê a nota, porque quem cuida dela é o laticínio, o frigorífico ou a cerealista. Em outros Estados é o contrário: o caminhão só sai com o documento emitido pela fazenda. Os dois arranjos nasceram das leis do ICMS, o imposto estadual sobre mercadorias, e a reforma tributária precisou acomodá-los.
+
+Em 2027, quem emite a nota da venda rural, e o que acontece se ninguém emitir? A pergunta interessa ao produtor, pessoa física ou empresa, com receita abaixo de R$ 3,6 milhões por ano, e também a quem compra dele. Acima desse valor, o produtor paga os tributos novos e emite a própria nota.
+
+## O que você precisa saber sobre os tributos novos
+A CBS é a contribuição federal que substitui o PIS e a Cofins. O IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Contribuinte é quem cobra esses tributos na venda e os recolhe. O produtor com receita anual inferior a R$ 3,6 milhões fica fora, salvo se pedir para entrar (Brasil, 2025, arts. 164 e 165).
+
+Quem está fora não destaca imposto na nota, mas gastou com energia, peças e frete tributados. Para compensar esse custo, a lei criou o crédito presumido, um desconto que o comprador contribuinte abate do imposto dele. O percentual é fixado por produto a cada ano.
+
+A nota liga as duas pontas. Ela prova que a compra existiu, de quem veio e por quanto. Nota eletrônica, ou NF-e, é a versão digital desse documento, autorizada pela Secretaria da Fazenda. Nota de entrada é a que o comprador emite ao receber a mercadoria.
+
+## Quem emite em 2027 e 2028
+A regra geral é que o produtor emita. O regulamento manda documentar a saída do produto mesmo quando não há imposto a pagar, com efeito para a pessoa física a partir de 1º de janeiro de 2027 (Brasil, 2026a, arts. 115 e 244; Brasil, 2026b). O acordo que levou a cobrança da CBS para março trata do tributo, e não localizamos ato que adie o documento.
+
+A exceção está em um ato de dezembro da Receita Federal e do Comitê Gestor do IBS. Ele congelou a divisão de tarefas que cada Estado tinha em 31 de outubro de 2026 (Receita Federal; Comitê Gestor do IBS, 2026b, arts. 13 a 16).
+
+TAB|Quem emite a nota do produtor não contribuinte em vendas no próprio Estado|elaboração própria, com base em Receita Federal e Comitê Gestor do IBS (2026b).
+| Regra do Estado em 31/10/2026 | Quem emite | Até |
+| Dispensava o produtor e exigia a nota de entrada | O comprador | 31/12/2028 |
+| Exigia do produtor e dispensava a nota de entrada | O produtor | 31/12/2028 |
+| Autorizava juntar as vendas do mês em uma nota | Quem já podia juntar | 31/12/2027 |
+
+A Tabela 1 mostra que nenhuma linha dispensa a nota em si. Alguém sempre emite. Na primeira situação, o comprador registra na nota de entrada o pedido do crédito presumido, e a venda fica documentada sem trabalho para a fazenda.
+
+O ato não dá o motivo. Em nossa leitura, a transição evita que produtores habituados a não emitir tenham de aprender o sistema em poucas semanas. A data de corte impede que uma mudança posterior na lei estadual altere a divisão no meio do caminho.
+
+## Quanto vale a nota na venda de leite
+Uma fazenda vende R$ 60.000 de leite por mês a um laticínio do mesmo Estado. O crédito presumido do leite cru em 2027 é de 2,32% de CBS e 0,022% de IBS, ou 2,342% (Valente, 2026). A lei aplica o percentual sobre o valor já sem o crédito (Brasil, 2025, art. 168, §§ 1º e 3º). Por isso a conta multiplica o preço por 2,342% e divide o resultado por 1,02342. O laticínio desconta R$ 1.373 no mês, ou R$ 16.476 em doze meses.
+
+O regulamento só admite o crédito em compra acobertada por documento fiscal (Brasil, 2026a, art. 245, parágrafo único, I). A venda sem nota custa ao laticínio, portanto, R$ 1.373 a mais do que a mesma venda com nota. Ele pode absorver a perda, reduzir o preço ou trocar de fornecedor.
+
+O valor muda com o produto, como mostra a Tabela 2.
+
+TAB|Crédito do comprador em uma compra de R$ 100.000 do produtor não contribuinte, em 2027|elaboração própria, com percentuais de Valente (2026).
+| Produto | CBS e IBS (%) | Crédito (R$) |
+| Leite cru | 2,342 | 2.288 |
+| Soja | 2,615 | 2.548 |
+| Demais produtos, regra geral | 3,149 | 3.053 |
+| Milho e arroz | 4,118 | 3.955 |
+| Feijão, trigo e cana | 4,400 | 4.215 |
+
+A diferença entre o leite e o feijão, de R$ 1.927 na mesma compra, vem do custo tributado que o governo estimou para cada grupo. Quanto maior o percentual, maior o interesse do comprador em receber a nota correta. O Gráfico 1 traduz isso em um ano de vendas.
+
+{grafico}
+
+AD
+
+Cada R$ 20.000 mensais de milho sem documento retiram R$ 9.500 por ano do comprador. No leite, são R$ 5.500. A perda cresce na proporção das vendas e aparece primeiro na negociação do preço.
+
+## Uma nota por mês ou uma por entrega
+O leite sai da fazenda todos os dias ou em dias alternados. Onde o Estado já permitia, a nota pode reunir as entregas do mês até o fim de 2027. O ato impõe três condições: pelo menos uma nota por mês, emissão até o quinto dia do mês seguinte e nenhuma mistura de municípios de origem ou de destino (Receita Federal; Comitê Gestor do IBS, 2026b, art. 15). Se o leite de julho foi para laticínios em duas cidades, serão ao menos duas notas até 5 de agosto.
+
+A nota mensal economiza trabalho e concentra o risco. Um atraso deixa sem documento as entregas do mês inteiro, e não a de um dia. Convém anotar volume, data e destino em cada carregamento. Em 2028 essa autorização acaba, e a rotina por entrega precisa estar pronta antes, salvo norma nova.
+
+## Quando a dispensa não protege a fazenda
+A primeira situação é a venda para outro Estado. A dispensa do ato só alcança operações dentro do território estadual. O pecuarista que não emite nota ao vender para o frigorífico da região precisa verificar a emissão própria quando o comprador fica do outro lado da divisa.
+
+A segunda é a venda direta ao consumidor, na feira ou na porteira. O consumidor não emite nota de entrada, e por isso entendemos que a primeira linha da Tabela 1 não resolve o caso. Vale a orientação da Fazenda estadual para esse tipo de venda.
+
+A terceira é a do produtor que optou por pagar CBS e IBS. Ele deixa de ser não contribuinte e sai da transição, ainda que fature pouco.
+
+Há também uma dúvida prática. O ato descreve o Estado que exigia a nota de um dos dois, e não o que exigia de ambos ou tinha regras por produto. Nesses casos, peça ao comprador e ao contador a norma estadual vigente em 31 de outubro, com o número e o artigo.
+
+## O que mostram as pesquisas com produtores
+Em Restinga Seca, no Rio Grande do Sul, 36 de 40 produtores de arroz disseram ter dificuldade para emitir a nota eletrônica, e o mesmo número previa gastos com certificado, equipamento e internet (Soares; Milanesi, 2019). As entrevistas são de 2016. Em São João do Sul, em Santa Catarina, 15,2% de 56 agricultores ouvidos em 2024 não se sentiam preparados, e 28,6% se davam nota média (Cardoso; Chaves, 2025). São amostras pequenas, de dois municípios, e não medem o país. Indicam, porém, que o aprendizado leva mais do que uma safra.
+
+Para a pessoa física com inscrição estadual, a Nota Fiscal Fácil reduz parte dessa dificuldade, porque a emissão é feita por aplicativo (Confederação da Agricultura e Pecuária do Brasil, 2026). A lista de produtos disponíveis depende do Estado.
+
+## Como a Alemanha trata a nota do leite
+Na Alemanha, é comum que o laticínio emita a fatura no lugar do produtor, desde que os dois tenham combinado isso (ETL, 2026). A semelhança com a primeira linha da Tabela 1 está no resultado: quem tem estrutura administrativa cuida do documento.
+
+A diferença está na origem da tarefa. Lá ela nasce de acordo entre as partes, sem data para acabar. Aqui vem da lei estadual e termina em 2028. O produtor brasileiro que hoje depende do comprador tem dois anos para aprender a emitir ou para ver a regra ser prorrogada, e não deve contar só com a segunda hipótese.
+
+## O que resolver antes da próxima venda
+Em 2027, a nota é emitida por quem já emitia pela regra estadual de 31 de outubro de 2026. Fora do Estado ou sem comprador obrigado a emitir, a responsabilidade volta para a fazenda. Sem o documento, o comprador perde de R$ 2.288 a R$ 4.215 a cada R$ 100.000, conforme o produto.
+
+Reúna três informações ainda em janeiro: a norma do seu Estado, por escrito; a lista dos compradores, com o município e o Estado de cada um; e a confirmação de quem emitirá em cada caso. Se for você, faça uma nota de teste no sistema antes do primeiro carregamento e reserve o dia 5 para a nota mensal.
+""",
+ # credito = V x p / (1 + p): 60.000 x 0,02342 / 1,02342 = 1.373,04; x 12 = 16.476; milho 20 mil/mes: 791,0 x 12 = 9.492; leite 457,7 x 12 = 5.492
+ graficos=[{
+  "titulo": "Crédito que o comprador perde por ano com vendas sem documento", "sub": "Em R$ por ano, em 2027",
+  "x": "Vendas mensais sem documento, em milhares de R$", "eixo_x": [0, 20, 40, 60, 80, 100], "eixo_y": [0, 10000, 20000, 30000, 40000, 50000],
+  "rot": ("R$ {} mil por mês", "R$ {}"), "fonte": "elaboração própria, com os percentuais da Tabela 2, em doze meses de cobrança.",
+  "linhas": [
+   ("Milho", "l", [(0, 0), (20, 9492), (60, 28477), (100, 47461)], [(20, 9492, (-6, -10, "end")), (60, 28477, (-6, -10, "end")), (100, 47461, (-10, -4, "end"))]),
+   ("Leite cru", "r", [(0, 0), (20, 5492), (60, 16476), (100, 27461)], [(20, 5492, (8, 16, "start")), (60, 16476, (8, 16, "start")), (100, 27461, (-2, 28, "end"))]),
+  ]}],
+ refs=[
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. 2026a. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto nº 13.075, de 21 de julho de 2026**. 2026b. Altera o Decreto nº 12.955. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm>. Acesso em: 28 dez. 2026.",
+  "CARDOSO, J. V. M.; CHAVES, E. B. Percepção dos agricultores sobre a contabilidade rural no município de São João do Sul/SC. **Revista UNEMAT de Contabilidade**, v. 14, n. 27, 2025. Disponível em: <https://periodicos.unemat.br/index.php/ruc/article/download/13101/9332/49302>. Acesso em: 28 dez. 2026.",
+  "CONFEDERAÇÃO DA AGRICULTURA E PECUÁRIA DO BRASIL. **Nota Fiscal Fácil**: manual de orientação ao produtor rural. Brasília, DF, 5 fev. 2026. Disponível em: <https://cnabrasil.org.br/publicacoes/nota-fiscal-facil-manual-de-orientacao-ao-produtor-rural>. Acesso em: 28 dez. 2026.",
+  "ETL. **E-Rechnung für Land- und Forstwirtschaft**: was für Rechnungen und Gutschriften gilt. 17 nov. 2026. Disponível em: <https://www.etl.de/e-rechnung/land-forstwirtschaft/>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL; COMITÊ GESTOR DO IBS. **Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026**. 2026b. Disponível em: <https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL; COMITÊ GESTOR DO IBS. **Ato Conjunto RFB/CGIBS nº 8, de 13 de novembro de 2026**. 2026a. Disponível em: <https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf>. Acesso em: 28 dez. 2026.",
+  "SOARES, C. S.; MILANESI, F. M. A obrigatoriedade da nota fiscal eletrônica em operações do agronegócio, na visão de produtores de arroz e contadores em um pequeno município gaúcho. **Revista de Ciências Contábeis (RCiC-UFMT)**, v. 10, n. 19, p. 53-68, jan./jun. 2019. Disponível em: <https://periodicoscientificos.ufmt.br/ojs/index.php/rcic/article/view/9266/pdf>. Acesso em: 28 dez. 2026.",
+  "VALENTE, F. Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos. **Consultor Jurídico**, 18 dez. 2026. Disponível em: <https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Verificamos a regra do seu Estado em 31 de outubro de 2026, separamos as vendas por comprador e por destino e deixamos por escrito quem emite cada nota. Revisamos também os contratos de fornecimento, para definir o que acontece com o preço quando falta o documento.",
+ msg="Olá! Quero saber quem deve emitir a nota fiscal das vendas da minha fazenda em 2027.",
+ chamada="Informe o Estado, o que a fazenda produz e para quem vende hoje.",
+ faq=[("Produtor rural pessoa física precisa emitir nota fiscal em 2027?", "Precisa haver documento em toda venda, mas nem sempre é o produtor que o emite. O regulamento obriga o produtor não contribuinte a documentar a saída dos bens (Brasil, 2026a, art. 244). Até 31 de dezembro de 2028, ele fica dispensado se, em 31 de outubro de 2026, a lei do Estado já o dispensava e exigia a nota de entrada do comprador (Receita Federal; Comitê Gestor do IBS, 2026b, art. 13). A dispensa só alcança vendas dentro do Estado. Nas demais, a regra geral volta a valer, e a fazenda deve confirmar com a Secretaria da Fazenda como emitir."),
+      ("Preciso de CNPJ para emitir a nota?", "Se você é pessoa física, fatura menos de R$ 3,6 milhões por ano e não optou por pagar CBS e IBS, não precisa até 31 de dezembro de 2028 (Receita Federal; Comitê Gestor do IBS, 2026a, art. 2º). A nota continua sendo emitida com o CPF e a inscrição estadual, conforme a regra do Estado. Quem passa do limite ou faz a opção é contribuinte e precisa do CNPJ a partir de 1º de janeiro de 2027 (Brasil, 2026b). As duas obrigações têm prazos próprios: a dispensa do CNPJ não dispensa a nota."),
+      ("Até quando posso fazer uma nota só para o mês inteiro?", "Até 31 de dezembro de 2027, se a lei do seu Estado já autorizava a nota mensal em 31 de outubro de 2026 (Receita Federal; Comitê Gestor do IBS, 2026b, art. 15). É preciso emitir ao menos uma por mês, até o quinto dia do mês seguinte, sem juntar municípios de origem ou de destino diferentes. Quando é o comprador que emite, ele também não pode juntar produtores diferentes (art. 16). A partir de 2028, salvo prorrogação, cada operação terá a sua nota, e por isso convém registrar desde já a data e o volume de cada entrega."),
+      ("O comprador pode pagar menos se eu não entregar a nota?", "O preço é livre, e a falta da nota dá ao comprador um motivo econômico para oferecer menos. Ele só usa o crédito presumido em compra documentada (Brasil, 2026a, art. 245). Em R$ 100.000 de milho, o crédito é de R$ 3.955. Se o contrato já fixou o preço e nada diz sobre o documento, o desconto feito por conta própria pode ser discutido. A solução é prever no contrato quem emite, em que prazo e qual o efeito do atraso, com valor calculado pelo percentual do produto."),
+      ("A nota de janeiro e fevereiro de 2027 já traz CBS e IBS?", "O produtor não contribuinte não destaca esses tributos em mês algum. A nota dele serve para provar a venda e a condição de quem vende. Para o comprador, a cobrança da CBS passou para 1º de março de 2027, por acordo que o Supremo Tribunal Federal homologou em decisão individual e que ainda será examinado pelo plenário. Na nossa leitura, o crédito presumido só tem uso prático a partir da cobrança, porque ele é descontado do tributo devido. Mesmo assim, não localizamos ato que dispense o documento nos dois primeiros meses.")],
+ fontes=[],
+ leia=["cnpj-produtor-rural-2027", "contrato-de-arrendamento-rural-modelo-e-regras", "como-precificar-com-cbs-e-ibs"]),
+dict(slug="cnpj-produtor-rural-2027", data="2026-12-28", chip=("credito", "Setor rural"), crumb="CNPJ do produtor rural",
+ title="CNPJ do produtor rural: quem precisa em 2027",
+ h1="CNPJ do produtor rural: quem precisa e quem está dispensado até 2028",
+ desc="A receita de R$ 3,6 milhões define quem precisa de CNPJ em 2027. Veja o que entra na soma, o que acontece ao passar do limite e por que a pessoa física continua.",
+ alt="Celeiro e silo ao lado de um cartão de CNPJ",
+ llms="CNPJ do produtor rural pessoa física em 2027, limite de R$ 3,6 milhões, receitas que entram e ficam fora da soma, participação em outras empresas, excesso de até 20% e acima de 20%, dispensa até 31/12/2028, inscrição pela Redesim, conta do primeiro ano como contribuinte e comparação com a Alemanha.",
+ curta="o produtor pessoa física precisa de CNPJ a partir de 1º de janeiro de 2027 se for contribuinte da CBS e do IBS, isto é, se a receita rural do ano chegar a R$ 3,6 milhões ou se ele optar por pagar. Os demais estão dispensados até 31 de dezembro de 2028. O número não transforma a fazenda em empresa. O cuidado está na soma da receita, que inclui a das empresas rurais de que você é sócio e pode mudar a sua situação no meio do ano.",
+ corpo="""
+## O CNPJ virou consequência da receita da fazenda
+Muita gente ouviu que todo produtor teria de abrir CNPJ em 2027. A obrigação chegou a ser prevista para todos, e um ato de novembro de 2026 a adiou para a maior parte deles. Restou um grupo que precisa da inscrição já em janeiro e outro que pode esperar, e a fronteira entre os dois é um valor de receita.
+
+Quem precisa do CNPJ em 2027, e como saber se a sua fazenda vai cruzar essa fronteira durante o ano? A pergunta interessa ao produtor pessoa física que fatura mais de R$ 2 milhões, ao que vende também por meio de uma empresa da família e ao que recebeu do comprador ou do banco um pedido de CNPJ.
+
+## CNPJ, contribuinte e empresa são coisas diferentes
+CNPJ é um cadastro. Ele identifica quem tem obrigações perante a Receita Federal, e nem todos que estão nele são empresas.
+
+Contribuinte é quem cobra CBS e IBS na venda e os recolhe. A CBS é a contribuição federal que substitui o PIS e a Cofins, e o IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Integrado é o produtor que cria ou planta para uma indústria, com insumos dela, por contrato de integração. Ele não é contribuinte, qualquer que seja a remuneração (Brasil, 2025, art. 164).
+
+A ordem entre os conceitos resolve a maior parte das dúvidas. A receita define se você é contribuinte. Ser contribuinte define se precisa do CNPJ agora. Já abrir uma empresa é uma decisão separada, que muda o imposto de renda e a sucessão, e que nenhuma dessas regras exige.
+
+## O que a lei exige e o que foi adiado
+O regulamento manda inscrever no CNPJ os contribuintes e também o produtor rural que não é contribuinte (Brasil, 2026a, art. 105). Para a pessoa física, a exigência começa em 1º de janeiro de 2027 (Brasil, 2026b). O ato de novembro dispensou, até 31 de dezembro de 2028, o produtor pessoa física que está fora da CBS e do IBS e não optou por entrar (Receita Federal; Comitê Gestor do IBS, 2026, art. 2º).
+
+O limite é receita inferior a R$ 3,6 milhões no ano. Quem começa no meio do ano usa o valor proporcional aos meses de atividade. O número é corrigido pelo IPCA todo mês de janeiro, a partir de 2027, por ato da Receita e do Comitê Gestor (Brasil, 2026a, art. 239, §§ 3º e 4º). Até a publicação, a referência segura é R$ 3,6 milhões.
+
+A inscrição da pessoa física só produz efeitos para a CBS e o IBS (Brasil, 2026a, art. 105, § 4º). A Receita confirmou que ela não torna o produtor pessoa jurídica nem o equipara a empresa (Portal da Reforma Tributária, 2026). A lei não explica a razão da ressalva. Entendemos que ela protege o regime do imposto de renda da atividade rural, que segue na declaração da pessoa física.
+
+## Que receita entra na soma
+Contam as vendas da atividade rural. Ficam fora a remuneração de integração, a venda de máquinas usadas na produção e a venda da terra. O adiantamento por entrega futura só conta no mês em que o produto é entregue (Brasil, 2026a, art. 239, § 1º).
+
+A regra mais fácil de esquecer é a da participação. Se o produtor é sócio de empresa com atividade agropecuária, somam-se as receitas de todos (Brasil, 2025, art. 164, § 6º). A lei não reduz a soma ao percentual da sua quota. Em nossa leitura, dez por cento de participação trazem para a conta a receita inteira da empresa.
+
+A Tabela 1 aplica essas regras a cinco produtores pessoas físicas.
+
+TAB|Cinco produtores e a exigência de CNPJ (receita do ano, em milhares de R$)|elaboração própria, com base em Brasil (2025; 2026a) e Receita Federal e Comitê Gestor do IBS (2026).
+| Produtor | Receita que conta | CNPJ |
+| Vende 3.400 de soja e um trator por 350 | 3.400 | Dispensado até 2028 |
+| Vende 2.400 de gado e é sócio de empresa rural com 1.500 | 3.900 | Precisa |
+| Recebe 5.000 como integrado de aves | Nenhuma | Dispensado até 2028 |
+| Vende 4.500 de grãos | 4.500 | Precisa |
+| Vende 1.200 de café e optou por pagar CBS e IBS | 1.200 | Precisa, pela opção |
+
+O primeiro recebeu R$ 3,75 milhões, mais do que o limite, e continua dispensado, porque o trator não é receita da atividade. O segundo fatura bem abaixo e precisa do CNPJ, por causa da empresa. O total que passa pela conta bancária, portanto, não responde à pergunta.
+
+## Quando o limite é ultrapassado no meio do ano
+A data em que o produtor vira contribuinte depende do tamanho do excesso. Se for de até 20%, ou seja, receita de até R$ 4,32 milhões, a mudança ocorre em 1º de janeiro do ano seguinte. Acima disso, ocorre no segundo mês depois do excesso (Brasil, 2025, art. 164, §§ 2º e 3º).
+
+O Gráfico 1 acompanha a receita acumulada do segundo e do quarto produtores da Tabela 1.
+
+{grafico}
+
+AD
+
+A fazenda de gado cruza R$ 3,6 milhões em novembro e fecha o ano com R$ 3,9 milhões, um excesso de 8%. Ela passa a contribuinte em janeiro. A de grãos passa de R$ 4,32 milhões em outubro, e a mudança vale já em dezembro. Se em setembro ela tivesse combinado entregar parte da safra em janeiro, terminaria abaixo dos 20% e ganharia um mês.
+
+Contamos o prazo a partir do mês em que a receita passou de R$ 4,32 milhões, porque só então o excesso supera 20%. Quem contar de agosto, quando a receita passou de R$ 3,6 milhões, chegará a outubro. O texto admite as duas leituras, e a mais prudente é avisar o contador já no primeiro cruzamento.
+
+Quem faturou R$ 3,6 milhões ou mais em 2024 não depende dessa contagem, porque o regulamento o trata como contribuinte desde 2026, sem necessidade de pedido (Brasil, 2026a, art. 243).
+
+## Quanto muda no caixa de quem vira contribuinte
+Suponha que a fazenda de grãos repita R$ 4,5 milhões de venda no ano seguinte, com as alíquotas de 2027: 10,5% na regra geral e 4,2% no produto in natura, que tem redução de 60% (Brasil, 2025, art. 137). Débito é o imposto da venda. Crédito é o imposto pago nas compras, que ela passa a descontar.
+
+TAB|CBS e IBS da fazenda de grãos no primeiro ano como contribuinte (em milhares de R$)|elaboração própria, com valores hipotéticos e alíquotas de Brasil (2025).
+| Etapa | Compras tributadas de 1.200 | Compras tributadas de 1.800 |
+| Débito: 4,2% de 4.500 | 189,0 | 189,0 |
+| Crédito: 10,5% das compras | 126,0 | 189,0 |
+=| A recolher | 63,0 | 0 |
+
+A alíquota das compras é mais do que o dobro da alíquota da venda. Por isso, R$ 1,8 milhão em energia, peças, frete e serviços, 40% da receita, bastam para zerar o recolhimento. Adubo, semente e defensivo ficam fora dessa soma: o imposto deles é adiado na venda entre contribuintes e, sem cobrança, não há crédito (Brasil, 2025, arts. 49 e 138, § 2º). Quem supõe que toda a lavoura gera crédito superestima o benefício.
+
+O efeito final depende do preço. Se o comprador aceitar o imposto por fora, a fazenda recupera os R$ 126 mil que antes eram custo. Se mantiver os mesmos R$ 4,5 milhões com o imposto incluído, o débito cai para R$ 181,4 mil, e ela recolhe R$ 55,4 mil que antes não pagava. A comparação completa entre entrar e ficar de fora está na página do [produtor rural](/reforma-tributaria-por-setor/produtores-rurais-pj/).
+
+## CNPJ não obriga a abrir empresa
+O pedido é feito pela Redesim, o portal usado para abrir empresas, com os dados do imóvel e dos contratos de arrendamento ou parceria (Mendes, 2026). A semelhança do caminho alimenta a confusão. Produtores de São Paulo e Alagoas, que já tinham CNPJ como pessoas físicas, não precisam se inscrever de novo (Portal da Reforma Tributária, 2026).
+
+Se a dúvida for passar a fazenda para uma empresa, a conta é outra. Um estudo de quatro casos em Ituiutaba, com dados de 2019, encontrou menos imposto na pessoa jurídica para os três negócios com receita acima de R$ 1 milhão e na pessoa física para o menor, de R$ 202 mil (Belisário, 2020). São quatro casos, anteriores às mudanças recentes do lucro presumido. Servem para mostrar que a resposta varia com o porte, e não para copiar o resultado.
+
+## A Alemanha olha o ano anterior
+A Alemanha também separa o pequeno produtor. Ele pode usar um cálculo simplificado do imposto sobre valor agregado se a receita total do ano anterior foi de até 600 mil euros (ETL, 2026). O mecanismo é parecido, com um limite de receita que alivia a burocracia de quem é menor.
+
+A diferença está no ano observado. O agricultor alemão começa janeiro sabendo em que regime está. O brasileiro é medido pelo ano em curso e pode mudar de condição em plena safra. Aqui, o controle mensal da receita substitui a certeza que lá vem do balanço encerrado.
+
+## O que conferir em janeiro
+Precisa de CNPJ em 2027 o produtor pessoa física que alcança o limite de receita, na soma com as empresas rurais de que participa, e o que opta por pagar CBS e IBS. Os demais têm até o fim de 2028.
+
+Some a receita rural de 2026, com a das empresas, e retire integração, máquinas e terra. Se o resultado passar de R$ 3,6 milhões, faça a inscrição antes da primeira venda do ano. Se ficar entre R$ 3 milhões e R$ 3,6 milhões, acompanhe o acumulado a cada mês e converse com o comprador sobre a data das entregas. Abaixo disso, guarde a conta e refaça-a quando sair o limite corrigido.
+""",
+ # excesso: 3.900/3.600 = 8,3%; 4.500/3.600 = 25%; 4.500/1,042 = 4.318,6 x 4,2% = 181,4 - 126 = 55,4; empate = 189/0,105 = 1.800
+ graficos=[{
+  "titulo": "Receita acumulada no ano e os dois limites, em duas fazendas", "sub": "Em milhares de R$; as linhas de 3.600 e 4.320 marcam os limites",
+  "x": "Mês do ano", "eixo_x": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "eixo_y": [0, 1200, 2400, 3600, 4320, 5000],
+  "rot": ("mês {}", "R$ {} mil"), "fonte": "elaboração própria, com valores hipotéticos e limites de Brasil (2025, art. 164).",
+  "linhas": [
+   ("Grãos", "l", [(1, 300), (2, 900), (3, 1700), (4, 2300), (5, 2800), (6, 3200), (7, 3500), (8, 3800), (9, 4100), (10, 4400), (11, 4450), (12, 4500)], [(8, 3800, (-8, -10, "end")), (10, 4400, (-6, -12, "end"))]),
+   ("Gado e empresa da família", "r", [(1, 300), (2, 600), (3, 900), (4, 1200), (5, 1600), (6, 2000), (7, 2300), (8, 2600), (9, 3000), (10, 3300), (11, 3700), (12, 3900)], [(6, 2000, (8, 18, "start")), (12, 3900, (0, 30, "end"))]),
+  ]}],
+ refs=[
+  "BELISÁRIO, A. da S. **Imposto de renda no setor rural**: um estudo de multicasos no município de Ituiutaba/MG. 2020. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal de Uberlândia. Disponível em: <https://repositorio.ufu.br/handle/123456789/31119>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. 2026a. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-publicacaooriginal-179077-pe.html>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Decreto nº 13.075, de 21 de julho de 2026**. 2026b. Altera o Decreto nº 12.955. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm>. Acesso em: 28 dez. 2026.",
+  "ETL. **E-Rechnung für Land- und Forstwirtschaft**: was für Rechnungen und Gutschriften gilt. 17 nov. 2026. Disponível em: <https://www.etl.de/e-rechnung/land-forstwirtschaft/>. Acesso em: 28 dez. 2026.",
+  "MENDES, C. Novo CNPJ para produtor rural pessoa física: entenda os prazos, impactos e regras de transição. **Notícias Agrícolas**, 1 dez. 2026. Disponível em: <https://www.noticiasagricolas.com.br/noticia/432237>. Acesso em: 28 dez. 2026.",
+  "PORTAL DA REFORMA TRIBUTÁRIA. **Produtor rural de SP e AL com CNPJ não precisa atualizar cadastro para IBS e CBS, diz Receita**. 17 dez. 2026. Disponível em: <https://www.reformatributaria.com/governo/produtor-rural-cnpj-ibs-cbs-receita/>. Acesso em: 28 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL; COMITÊ GESTOR DO IBS. **Ato Conjunto RFB/CGIBS nº 8, de 13 de novembro de 2026**. Disponível em: <https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Somamos a receita da fazenda e das empresas da família pela regra da lei, apontamos o mês em que o limite pode ser ultrapassado e preparamos, com o seu contador, a inscrição e a revisão dos contratos de venda. Se a dúvida for abrir empresa, comparamos os dois caminhos por escrito.",
+ msg="Olá! Quero saber se a minha fazenda precisa de CNPJ em 2027.",
+ chamada="Informe a receita rural de 2026, o que você produz e se participa de alguma empresa rural.",
+ faq=[("Com CNPJ, o produtor vira pessoa jurídica?", "Não. A inscrição da pessoa física produz efeitos apenas para a CBS e o IBS (Brasil, 2026a, art. 105, § 4º), e a Receita Federal declarou que ela não transforma o produtor em empresa nem o equipara a uma (Portal da Reforma Tributária, 2026). O imposto de renda da atividade rural continua na declaração da pessoa física. Isso ocorre porque o CNPJ é um cadastro, usado também por condomínios e outras entidades que não são empresas. Para ter uma pessoa jurídica, é preciso constituir uma sociedade ou registrar a atividade na Junta Comercial, com efeitos próprios no imposto e na sucessão."),
+      ("Faturo menos de R$ 3,6 milhões. Vale a pena fazer o CNPJ agora?", "A lei não exige até 31 de dezembro de 2028, desde que você não opte por pagar CBS e IBS (Receita Federal; Comitê Gestor do IBS, 2026, art. 2º). Antecipar faz sentido se o Estado ou o comprador já pedir o cadastro, ou se a opção pelo regime regular compensar. Mendes (2026) relata pontos ainda sem resposta, como a situação das filiais e das inscrições estaduais e a exigência de contrato social para o certificado digital. Quem pode esperar tem a vantagem de se inscrever quando essas dúvidas estiverem resolvidas."),
+      ("A receita do marido e da mulher é somada?", "A lei manda somar a receita do produtor com a das pessoas jurídicas de atividade agropecuária de que ele participa (Brasil, 2025, art. 164, § 6º). Ela não menciona a soma entre cônjuges. A resposta depende de quem explora a terra: se cada um tem produção, notas e contratos próprios, há argumento para limites separados. Se a exploração é uma só e foi dividida no papel, o Fisco pode tratar as vendas como de um único produtor. Reúna os contratos, as inscrições estaduais e as notas de cada um antes de adotar a separação."),
+      ("Posso optar por pagar CBS e IBS e depois voltar atrás?", "Pode, mas só no ano seguinte. A opção vale a partir do primeiro dia do mês seguinte ao pedido e não pode ser desfeita no mesmo ano (Brasil, 2025, art. 165). A renúncia produz efeito em 1º de janeiro do ano seguinte, se a receita continuar abaixo do limite (art. 166). Quem opta em junho, portanto, fica de julho a dezembro. Como a escolha exige CNPJ e escrituração, calcule a safra inteira antes do pedido, com as compras tributadas e a resposta do comprador sobre o preço."),
+      ("O que acontece se eu passar do limite e não fizer a inscrição?", "Você passa a contribuinte mesmo sem o cadastro, porque a condição decorre da receita, e não do pedido (Brasil, 2025, art. 164, § 2º). O imposto das vendas passa a ser devido, e o comprador perde a base do crédito presumido, que só existe nas compras de quem não é contribuinte (Brasil, 2025, art. 168). O resultado prático é uma dívida com acréscimos e notas a corrigir. Se o limite foi ultrapassado, faça a inscrição, refaça as notas do período com o contador e avise o comprador por escrito.")],
+ fontes=[],
+ leia=["nota-fiscal-produtor-rural-2027", "contrato-de-arrendamento-rural-modelo-e-regras", "holding-familiar-o-que-e-como-funciona"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

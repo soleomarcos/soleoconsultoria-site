@@ -20,6 +20,9 @@ ad.REV_BR = "23/12/2026"
 SITE, r5, r8 = ad.SITE, ad.r5, ad.r8
 
 
+CSS_TAB = """<style id="tab7">.rk-wrap{overflow-x:auto}main table.cmp{display:table;width:100%;border-collapse:collapse;font-size:16px}.cmp th,.cmp td{padding:10px 12px;text-align:left;vertical-align:top}.cmp td.n,.cmp th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}</style>"""
+
+
 def baixar(url, nome, nota):
     return (f'<div class="baixar"><p><b>{html.escape(nome)}</b><small>{html.escape(nota)}</small></p>'
             f'<a href="{url}" download data-ev="baixar" aria-label="Baixar {html.escape(nome)}">Baixar grátis</a></div>')
@@ -46,8 +49,19 @@ def graf(cab, linhas, t=lambda s: s):
     return f'<figure class="graf"><figcaption><b>{esc_(tit)}</b><span>{esc_(sub)}</span></figcaption><ul>{li}</ul><p class="ft">Fonte: {esc_(fonte)}</p></figure>'
 
 
-def md(t):
-    out, ads = [], ["2386684593", "6022356477"]
+def tab(linhas, num):
+    """TAB|título|fonte na primeira linha, depois as linhas da tabela; a que começa com = é o total."""
+    _, tit, fonte = linhas[0].split("|", 2)
+    cel = lambda x: [c.strip() for c in x.strip().lstrip("=").strip("|").split("|")]  # noqa: E731
+    tot = [cel(x) for x in linhas[1:] if x.startswith("=")]
+    rows = [cel(x) for x in linhas[1:] if not x.startswith("=")]
+    assert all(len(r) == len(rows[0]) for r in rows + tot), rows
+    return ad.r6.tabela_propria({"titulo": tit, "cab": rows[0], "linhas": rows[1:], "total": tot[0] if tot else None, "fonte": fonte}, num)
+
+
+def md(t, graficos=()):
+    """Texto do artigo. TAB|, GRAF| e {grafico} são os blocos; {grafico} usa, na ordem, a lista graficos do artigo."""
+    out, ads, ntab, ngraf = [], ["2386684593", "6022356477"], 0, 0
     bl = [b.split("\n") for b in re.split(r"\n\s*\n", t.strip())]
     linhas = [x for b in bl for x in (*b, "")]
     i = 0
@@ -57,6 +71,15 @@ def md(t):
             i += 1
         elif x == "AD":
             out.append(r5.ad(ads.pop(0))); i += 1
+        elif x.startswith("TAB|"):
+            n = i + 1
+            while n < len(linhas) and linhas[n].startswith(("|", "=")):
+                n += 1
+            ntab += 1
+            out.append(tab(linhas[i:n], ntab)); i = n
+        elif x == "{grafico}":
+            ngraf += 1
+            out.append(ad.r6.grafico_linhas(graficos[ngraf - 1], ngraf)); i += 1
         elif x.startswith("BAIXAR|"):
             out.append(baixar(*x.split("|")[1:])); i += 1
         elif x.startswith("GRAF|"):
@@ -106,8 +129,13 @@ def cartao(s):
 
 def monta(a):
     x = dict(a)
-    corpo = md(a["corpo"])
-    x["body"] = (f'<div class="resp"><p><b>Resposta curta:</b> {html.escape(a["curta"], quote=False)}</p></div>' + corpo
+    corpo = md(a["corpo"], a.get("graficos", ()))
+    if a.get("refs"):  # artigo revisado com a skill: referências ABNT no fim do texto, no lugar da lista de fontes
+        x["fontes"] = []
+        refs = '<h2>Fontes consultadas</h2><ul class="rf7">' + "".join(f"<li>{ad.r6.md7(r)}</li>" for r in a["refs"]) + "</ul>"
+    else:
+        refs = ""
+    x["body"] = (f'<div class="resp"><p><b>Resposta curta:</b> {html.escape(a["curta"], quote=False)}</p></div>' + corpo + refs
                  + ad.pitch(html.escape(a["pitch"], quote=False)) + ad.cta(a["msg"], html.escape(a["chamada"], quote=False)))
     n = len(re.sub(r"<[^>]+>", " ", corpo + " ".join(q + " " + r for q, r in a["faq"])).split())
     x["min"] = max(4, round(n / 200))
@@ -122,7 +150,11 @@ if __name__ == "__main__":
         assert len(x["title"]) <= 62 and 110 <= len(x["desc"]) <= 165, (x["slug"], len(x["title"]), len(x["desc"]))
         ad.PUBLICADO = ad.REVISADO = a.get("data", "2026-12-23")
         ad.REV_BR = "/".join(reversed(ad.PUBLICADO.split("-")))
+        if a.get("atual"):
+            ad.REVISADO = "-".join(reversed(a["atual"].split("/")))
         css = ad.CSS
+        if a.get("refs"):
+            ad.CSS += ad.r6.CSS7 + CSS_TAB
         if "GRAF|" in a["corpo"]:
             ad.CSS += f'<link rel="stylesheet" href="/assets/estudos.css?v={hashlib.sha1((ad.ROOT / "assets/estudos.css").read_bytes()).hexdigest()[:8]}">'
         ad.page(x)

@@ -704,7 +704,7 @@ def page(x):
         + x["body"]
         + r5.faq_html(x["faq"])
         + leia(*x["leia"])
-        + fontes(x["fontes"])
+        + (fontes(x["fontes"]) if not x.get("refs") else f'<p class="note">Conteúdo informativo, revisado em {x.get("atual") or REV_BR}. Não substitui a análise do caso. <a href="{SITE}/sobre/#politica-editorial">Política editorial</a>.</p>')
         + "</article></main>"
     )
     h = r5.head(

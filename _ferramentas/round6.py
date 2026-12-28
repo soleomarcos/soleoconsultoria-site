@@ -458,17 +458,17 @@ def exemplo_html(n):
     )
 
 
-def tabela_propria(t):
-    """Tabela 1 escrita em texto_setor.py: primeira coluna de texto, as outras de valores."""
+def tabela_propria(t, num=1):
+    """Tabela numerada de texto_setor.py ou de artigo: primeira coluna de texto, as outras de valores; total é opcional."""
     cel = lambda r, k, i: f'<{k}{" class=" + chr(34) + "n" + chr(34) if i else ""}{" scope=" + chr(34) + "col" + chr(34) if k == "th" else ""}>{esc(r[i])}</{k}>'  # noqa: E731
     lin = lambda r: "<tr>" + "".join(cel(r, "td", i) for i in range(len(r))) + "</tr>"  # noqa: E731
-    tot = t["total"]
+    tot = t.get("total")
+    pe = f'<tfoot><tr><th scope="row">{esc(tot[0])}</th>' + "".join(f'<td class="n"><b>{esc(v)}</b></td>' for v in tot[1:]) + "</tr></tfoot>" if tot else ""
     return (
-        f'<p class="lg7" id="tabela-1"><b>Tabela 1 – {esc(t["titulo"])}</b></p>'
+        f'<p class="lg7" id="tabela-{num}"><b>Tabela {num} – {esc(t["titulo"])}</b></p>'
         '<div class="rk-wrap"><table class="cmp ex6 tp7"><thead><tr>' + "".join(cel(t["cab"], "th", i) for i in range(len(t["cab"])))
         + "</tr></thead><tbody>" + "".join(lin(r) for r in t["linhas"])
-        + f'</tbody><tfoot><tr><th scope="row">{esc(tot[0])}</th>' + "".join(f'<td class="n"><b>{esc(v)}</b></td>' for v in tot[1:])
-        + f'</tr></tfoot></table></div><p class="ft7">Fonte: {esc(t["fonte"])}</p>'
+        + f'</tbody>{pe}</table></div><p class="ft7">Fonte: {esc(t["fonte"])}</p>'
     )
 
 
@@ -478,8 +478,9 @@ def md7(p):
     return p.replace("R$ ", "R$\u00a0")
 
 
-def grafico_linhas(g):
-    """Retas prontas de texto_setor.py, com nome na ponta e valor nos pontos rotulados."""
+def grafico_linhas(g, num=1):
+    """Linhas prontas de texto_setor.py ou de artigo, com valor nos pontos rotulados.
+    rot = como ler x e y no texto alternativo; um ponto pode trazer (dx, dy, âncora) do rótulo."""
     W, H, L, T, B = 440, 300, 50, 22, 250
     ex, ey = g["eixo_x"], g["eixo_y"]
     X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731
@@ -487,17 +488,19 @@ def grafico_linhas(g):
     s = "".join(f'<path class="g" d="M{L} {Y(v)}H{W - 8}"/><text x="{L - 7}" y="{Y(v) + 4}" text-anchor="end">{br(v)}</text>' for v in ey)
     s += "".join(f'<text x="{X(v)}" y="{B + 20}" text-anchor="middle">{br(v)}</text>' for v in ex)
     ax, ay = g.get("alt", ("preço", "imposto"))
+    rx, ry = g.get("rot", (ax + " de R$ {}", ay + " de R$ {}"))
     alt = []
     for nome, cl, reta, pts in g["linhas"]:
         s += f'<path class="{cl}" d="M' + "L".join(f"{X(a)} {Y(b)}" for a, b in reta) + '"/>'
-        for a, b in pts:
-            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: {ax} de R$ {br(a)}, {ay} de R$ {br(b)}</title></circle>' if cl == "l" else ""
-            s += f'{bola}<text class="{"v" if cl == "l" else ""}" x="{X(a) - 9}" y="{Y(b) - 9 if cl == "l" else Y(b) + 20}" text-anchor="end">{br(b)}</text>'
-        alt.append(f"{nome}: " + "; ".join(f"{ax} de R$ {br(a)}, {ay} de R$ {br(b)}" for a, b in pts))
+        for a, b, *d in pts:
+            dx, dy, anc = d[0] if d else (-9, -9 if cl == "l" else 20, "end")
+            bola = f'<circle cx="{X(a)}" cy="{Y(b)}" r="5"><title>{esc(nome)}: {rx.format(br(a))}, {ry.format(br(b))}</title></circle>' if cl == "l" else ""
+            s += f'{bola}<text class="{"v" if cl == "l" else ""}" x="{round(X(a) + dx, 1)}" y="{round(Y(b) + dy, 1)}" text-anchor="{anc}">{br(b)}</text>'
+        alt.append(f"{nome}: " + "; ".join(f"{rx.format(br(a))}, {ry.format(br(b))}" for a, b, *_ in pts))
     leg = "".join(f'<span class="k7 {cl}">{esc(nome)}</span>' for nome, cl, _, _ in g["linhas"])
-    return (f'<figure class="gf7" id="grafico-1"><figcaption><b>Gráfico 1 – {esc(g["titulo"])}</b><span>{esc(g["sub"])}</span><span class="kg7">{leg}</span></figcaption>'
+    return (f'<figure class="gf7" id="grafico-{num}"><figcaption><b>Gráfico {num} – {esc(g["titulo"])}</b><span>{esc(g["sub"])}</span><span class="kg7">{leg}</span></figcaption>'
             f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(g["titulo"])}. {esc(". ".join(alt))}">{s}<text x="{(L + W) / 2}" y="{H - 6}" text-anchor="middle">{esc(g["x"])}</text></svg>'
-            '<p class="ft7">Fonte: elaboração própria, com as premissas da Tabela 1.</p></figure>')
+            f'<p class="ft7">Fonte: {esc(g.get("fonte", "elaboração própria, com as premissas da Tabela 1."))}</p></figure>')
 
 
 def grafico_html(n):

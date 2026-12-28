@@ -97,7 +97,7 @@ TEMAS = [
   desc="CBS e IBS no aluguel, na venda e na construção, holding de imóveis, ITBI, ponto comercial e as decisões de imobiliárias e construtoras até março.",
   intro=["Imóvel ganhou regime próprio na reforma, com redução de 50% na venda e na construção e de 70% no aluguel. Quem tem poucos imóveis pode ficar de fora. Quem vive deles precisa rever o contrato, o preço e em nome de quem os imóveis estão.",
          "Leia o guia de aluguel e venda, veja a página do seu tipo de negócio e, se os imóveis são da família, compare com a holding. O STF decidiu em outubro de 2026 que o ITBI não incide sobre o imóvel usado para formar o capital."],
-  trilha=[A+"reforma-tributaria-aluguel-venda-imoveis/", A+"distrato-imovel-na-planta-quanto-devolver/", A+"contrato-de-arrendamento-rural-modelo-e-regras/", S+"imobiliarias-e-corretores/", S+"locacao-de-imoveis-proprios/", S+"construtoras/", A+"holding-familiar-o-que-e-como-funciona/"],
+  trilha=[A+"reforma-tributaria-aluguel-venda-imoveis/", A+"locacao-comercial-prazo-renovacao-multa/", A+"distrato-imovel-na-planta-quanto-devolver/", A+"contrato-de-arrendamento-rural-modelo-e-regras/", S+"imobiliarias-e-corretores/", S+"locacao-de-imoveis-proprios/", S+"construtoras/", A+"holding-familiar-o-que-e-como-funciona/"],
   mais=[S+"incorporadoras/", S+"compra-e-venda-de-imoveis-e-loteadoras/", S+"administradoras-de-imoveis-e-condominios/", S+"obras-de-infraestrutura/", S+"instalacoes-e-reformas/", S+"coworking-e-escritorios/", S+"holdings/", R+"negocios-imobiliarios/", R+"direito-rural-e-agronegocio/", AUL],
   problemas=["ponto-comercial", "comprador-desistiu", "inquilino-nao-paga", "itbi-na-holding", "retomar-terra-arrendada"]),
  dict(slug="prestadores-de-servicos", nome="Prestadores de serviços", curto="Serviços",
@@ -139,7 +139,7 @@ PRINCIPAL = {
  A+"sair-do-simples-nacional-2027-prazo/": "simples-nacional-e-regimes", A+"impostos-revenda-de-veiculos-usados/": "simples-nacional-e-regimes",
  A+"transacao-pgfn-divida-ativa-desconto/": "caixa-credito-e-dividas", A+"tributacao-de-dividendos-acima-de-50-mil/": "socios-e-sucessao",
  A+"contrato-de-prestacao-de-servicos-modelo-e-clausulas/": "contratos", A+"termo-de-exclusao-do-simples-nacional/": "simples-nacional-e-regimes",
- A+"divida-de-fgts-como-negociar/": "caixa-credito-e-dividas", A+"acordo-de-socios-o-que-incluir/": "socios-e-sucessao",
+ A+"divida-de-fgts-como-negociar/": "caixa-credito-e-dividas", A+"locacao-comercial-prazo-renovacao-multa/": "imoveis", A+"acordo-de-socios-o-que-incluir/": "socios-e-sucessao",
  # Negócios em Dados (estudos.py)
  "/negocios-em-dados/": "abrir-e-organizar", "/decisoes-e-economia/": "caixa-credito-e-dividas",
  A+"imposto-das-janelas-limites-tributarios-empresa/": "simples-nacional-e-regimes",

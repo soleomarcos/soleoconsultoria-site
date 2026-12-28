@@ -1123,6 +1123,126 @@ Antes de assinar, calcule os dois custos na [calculadora de custo de funcionári
       ("O serviço de PJ gera crédito de CBS e IBS?", "Em regra, sim, para a empresa do regime regular. A CBS e o IBS, cobrados a partir de 1º de março de 2027, permitem descontar o imposto das compras feitas com documento fiscal, depois que o débito do fornecedor for extinto (Brasil, 2025, art. 47). O salário não gera esse crédito, porque o trabalho do empregado está fora dos dois tributos (art. 6º, I). O crédito depende do que o prestador recolhe: se ele estiver no Simples, é limitado ao valor pago nesse regime (art. 47, § 9º). A diferença entra na comparação de custos, mas não altera o exame do vínculo, que continua a depender da rotina.")],
  fontes=[],
  leia=["contrato-de-prestacao-de-servicos-modelo-e-clausulas", "escala-5x2-o-que-muda-na-empresa", "trabalho-hibrido-estudo-1612-funcionarios"]),
+dict(slug="recuperacao-de-creditos-tributarios-empresas", data="2026-12-28", chip=("credito", "Tributário"), crumb="Recuperação de créditos",
+ title="Recuperação de créditos tributários: o que dá para rever",
+ h1="Recuperação de créditos tributários: como saber se a sua empresa pagou a mais e pedir de volta",
+ desc="Imposto pago a mais pode ser pedido de volta em até cinco anos, com Selic. Veja a conta de uma loja do Simples, o que rever em cada regime e como pedir.",
+ alt="Documento e uma seta que mostra um valor em reais voltando para a empresa",
+ llms="prazo de cinco anos, conta de uma autopeça do Simples com PIS, Cofins e ICMS cobrados de novo no DAS, correção pela Selic, restituição ou compensação, o que rever em cada regime, cuidados com propostas sem base e comparação com o Reino Unido.",
+ curta="a empresa pode pedir de volta o tributo que pagou a mais nos últimos cinco anos, corrigido pela Selic, desde que mostre o erro com notas e declarações. No nosso exemplo, uma autopeça do Simples que vende R$ 150 mil por mês pagou de novo o PIS e a Cofins já recolhidos pela fábrica. São R$ 1.318 por mês, ou R$ 104.205 em cinco anos com a correção. Se os produtos não tiverem essa regra, ou se a guia já foi calculada certo, não há o que recuperar.",
+ corpo="""
+## Quando a guia cobra um imposto que já foi pago
+Uma loja cadastra o produto novo, emite a nota e deixa que o sistema calcule o imposto. Se o cadastro não informa que aquele produto já foi tributado na fábrica, a guia do mês cobra outra vez. Ninguém percebe, porque ela vence no dia certo e é paga. O valor é pequeno em um mês, mas se repete enquanto o cadastro não for corrigido.
+
+Quanto a empresa pagou a mais, e como pedir de volta com segurança? A pergunta interessa a quem revende produtos no Simples Nacional, a quem está no lucro presumido ou real e a quem recebeu uma proposta de recuperação e quer conferi-la. O momento favorece a revisão, porque o PIS e a Cofins deixam de ser cobrados em 1º de março de 2027, e os documentos dos últimos anos ainda estão à mão.
+
+## Crédito, restituição e compensação
+Crédito tributário, no uso das empresas, é o valor que o governo deve devolver ou descontar. Ele tem duas origens. A primeira é o pagamento indevido, quando a guia foi calculada acima do que a lei manda. A segunda é o crédito das compras, que as empresas do lucro real descontam do PIS e da Cofins, e que pode ter ficado sem registro.
+
+Há duas formas de receber. Na restituição, o dinheiro volta para a conta da empresa. Na compensação, o valor abate um tributo a pagar. A escolha entre elas depende do que a empresa ainda vai dever, como a conta mostrará.
+
+Também é preciso separar erro de tese. O erro é demonstrado com documentos, como o produto lançado na linha errada. A tese é uma interpretação da lei que a empresa defende na Justiça. Se o tributo está em discussão judicial, ele só pode ser compensado depois da decisão definitiva (Brasil, 1966, art. 170-A). Essa diferença define o prazo, o custo e a segurança do pedido.
+
+## O que a lei garante a quem pagou a mais
+O Código Tributário Nacional dá direito à devolução do tributo pago acima do devido, mesmo que a empresa não tenha reclamado na época (Brasil, 1966, art. 165). O prazo para pedir é de cinco anos contados do pagamento (art. 168, I). Como o prazo corre guia por guia, a de janeiro de 2022 pode ser pedida até janeiro de 2027, e a de fevereiro, até o mês seguinte.
+
+No Simples, a lei manda separar as receitas de produtos com tributação concentrada em uma única etapa, chamada de monofásica, e daqueles em que o ICMS já foi recolhido por substituição tributária (Brasil, 2006, art. 18, § 4º-A, I). Nos dois casos, a fábrica ou o importador paga pela cadeia inteira. A loja que não separa essas vendas paga de novo dentro do DAS, a guia única do regime.
+
+As autopeças mostram como as regras se combinam. A indústria recolhe PIS e Cofins com alíquota maior sobre as peças listadas, e o comerciante vende com alíquota zero (Brasil, 2002, art. 3º). O Simples reconhece essa redução, desde que a receita seja informada em separado na declaração mensal, o PGDAS-D. O direito depende, portanto, de um registro que a própria empresa faz.
+
+## A conta de uma loja de autopeças
+No exemplo, a loja vende R$ 150 mil por mês, ou R$ 1,8 milhão por ano, e 60% da receita vem de peças em que PIS, Cofins e ICMS já foram pagos antes. Durante cinco anos, ela declarou tudo como venda comum.
+
+A primeira etapa é achar a alíquota que a loja paga. Na quarta faixa do comércio, a lei aplica 10,7% sobre a receita do ano, desconta R$ 22.500 e divide o resultado pela mesma receita (Brasil, 2006, Anexo I). Chega-se a 9,45%. A segunda é separar a receita que não deveria pagar de novo: 60% de R$ 150 mil são R$ 90 mil, que geraram R$ 8.505 de DAS por mês. A terceira é ver quanto desse valor corresponde a cada tributo, com os percentuais da mesma tabela da lei.
+
+TAB|Tributos pagos de novo pela loja do exemplo (em R$, sem correção)|elaboração própria, com base em Brasil (2006, art. 18 e Anexo I).
+| Tributo | Parte do DAS | Por mês | Em 60 meses |
+| PIS e Cofins | 15,5% | 1.318 | 79.096,50 |
+| ICMS | 33,5% | 2.849 | 170.950,50 |
+=| Total | 49% | 4.167 | 250.047,00 |
+
+A linha do ICMS é maior porque esse imposto ocupa uma parte maior da guia. Ela só existe se as peças estiverem na substituição tributária do estado, o que varia por produto e por unidade da Federação. Por isso, tratamos daqui em diante da primeira linha, que segue uma lei federal igual para o país.
+
+O valor de PIS e Cofins é corrigido pela Selic desde o mês seguinte ao de cada pagamento, com mais 1% no mês da devolução (Brasil, 2006, art. 21, § 6º). Para um pedido atendido em janeiro de 2027, os R$ 79.096,50 passam a R$ 104.205. Os juros respondem por R$ 25.108, quase um quarto do total.
+
+AD
+
+## Os meses mais antigos valem mais e vencem primeiro
+O Gráfico 1 distribui esses R$ 104.205 pelos cinco anos de pagamento. A linha tracejada é o que a loja pagou a mais em cada ano, e a contínua, o que ela recebe com a correção.
+
+{grafico}
+
+O pagamento de 2022 cresceu 56%, e o de 2026, 7%, porque o primeiro acumulou mais meses de juros. É também o ano que sai primeiro do prazo. A guia de janeiro de 2022, por exemplo, vale R$ 2.125 corrigida e deixa de poder ser pedida cinco anos depois do pagamento. A ordem da revisão decorre desse ponto: começa-se pelas guias mais antigas, enquanto o cadastro é corrigido para as próximas.
+
+A premissa que mais altera a conta é a participação dos produtos já tributados. Com 30% da receita, em vez de 60%, o valor sem correção cai pela metade, para R$ 39.548. O tamanho da empresa também pesa. Uma loja que vende R$ 15 mil por mês paga 4% de Simples, e o mesmo erro custaria R$ 56 por mês, ou R$ 3.348 em cinco anos. Nesse caso, corrigir o cadastro vale a pena, mas a revisão completa pode custar mais do que devolve.
+
+## Receber em dinheiro ou abater da guia
+No Simples, a compensação só pode ser feita com débitos do mesmo tributo e do mesmo ente (Brasil, 2006, art. 21, § 11). Isso muda a escolha. Depois da correção, a loja do exemplo passa a dever R$ 879 por mês de PIS e Cofins sobre os 40% restantes da receita. Para abater R$ 104.205 nesse ritmo, levaria quase dez anos. A restituição em dinheiro atende melhor esse caso. A compensação serve quando o crédito é pequeno em relação ao que a empresa paga todo mês.
+
+O pedido começa pela retificação do PGDAS-D dos meses errados, porque é essa declaração que confessa a dívida. A alteração que reduz o débito depende de prova do erro de preenchimento e não produz efeito depois de iniciada uma fiscalização (Comitê Gestor do Simples Nacional, 2018, art. 39). Em seguida, a empresa pede a parte federal à Receita Federal e a do ICMS, ao estado (Reis, 2026).
+
+## O que rever em cada regime
+O exemplo é do Simples, mas cada regime tem o seu ponto de atenção. A Tabela 2 reúne quatro pontos com regra expressa ou decisão já fixada, incluída a folha, comum a todos.
+
+TAB|Onde costuma haver pagamento a mais|elaboração própria, com base nas normas e decisões citadas.
+| Onde procurar | O que conferir | Base |
+| Simples Nacional | Venda de produto já tributado na indústria | Lei Complementar 123, art. 18 |
+| Lucro presumido | ICMS da nota incluído na base de PIS e Cofins | STF, Tema 69 |
+| Lucro real | Insumo que ficou sem crédito de PIS e Cofins | STJ, Tema 779 |
+| Folha de pagamento | Contribuição sobre aviso prévio indenizado | STJ, Tema 478 |
+
+A primeira linha é a do exemplo. A segunda vem de decisão do Supremo Tribunal Federal (STF): o ICMS destacado na nota não integra a base de PIS e Cofins desde 15 de março de 2017, data que cobre todo o período ainda aberto (Pontieri, 2021). A terceira alcança empresas que descontam créditos das compras. Para o Superior Tribunal de Justiça (STJ), insumo é o bem ou serviço essencial ou relevante para a atividade, e isso é examinado caso a caso (Superior Tribunal de Justiça, 2018). A última trata do aviso que a empresa paga sem que o empregado trabalhe. Como ele não remunera trabalho, a contribuição patronal não incide (Superior Tribunal de Justiça, 2024).
+
+Quem tem saldo de PIS e Cofins no lucro real pode usá-lo depois do fim das duas contribuições para abater a CBS, o tributo que as substitui, se o crédito estiver registrado na escrituração (Brasil, 2025, art. 378). Conferir esse registro antes de março de 2027 evita ter de refazê-lo mais tarde.
+
+## Quando o pedido vira problema
+O crédito precisa existir antes do pedido. Em estudo de caso da Universidade Federal de Juiz de Fora, um restaurante do Simples recebeu de volta R$ 30.306, referentes a 2020 a 2023, depois de separar os produtos monofásicos. Uma loja de materiais hidráulicos, no mesmo estudo, foi autuada porque outra assessoria havia declarado créditos sem base legal (Oliveira, 2025). São só duas empresas, e o resultado não pode ser estendido às demais, mas o contraste mostra que o documento pesa mais do que a estimativa.
+
+A lei separa as duas situações. O valor compensado sem direito é cobrado com juros e multa de mora. Se houver declaração falsa, a multa é de 150% do débito compensado (Brasil, 2006, art. 21, §§ 7º e 8º; Brasil, 1996, art. 44, I). A Receita Federal também cruza esses dados: em 2026, avisou empresas sobre R$ 1,3 bilhão em créditos de PIS e Cofins com divergências (Meira Fernandes, 2026).
+
+Resta uma dúvida no caso do ICMS. Quando o tributo é repassado ao preço, a lei só o devolve a quem prova que suportou o custo (Brasil, 1966, art. 166), e os estados podem pedir essa prova. O Reino Unido tem regra parecida para o imposto sobre o consumo: o prazo é de quatro anos, e o governo pode negar a devolução se ela enriquecer a empresa à custa do cliente (Reino Unido, 1994, art. 80). A diferença é que lá cabe ao governo alegar esse enriquecimento, enquanto aqui a empresa precisa provar que arcou com o tributo. Guardar a formação de preço ajuda a atender a essa exigência.
+
+## Como começar a revisão
+A recuperação compensa quando há um erro que se repete, documentos para prová-lo e um valor que justifica o trabalho. No exemplo, as três condições estão presentes. Em uma empresa pequena, ou com cadastro já correto, a conferência pode terminar sem nenhum pedido, e esse também é um resultado útil.
+
+Para começar, separe as declarações mensais, os extratos do Simples e os arquivos das notas de venda e de compra dos últimos cinco anos. Compare o código fiscal dos produtos mais vendidos com as listas da lei e refaça a Tabela 1 com a sua receita. Se aparecer diferença, corrija primeiro o cadastro, depois as declarações, das mais antigas para as mais novas, e só então faça o pedido. As lojas de [autopeças](/reforma-tributaria-por-setor/autopecas/) devem fazer isso antes de março de 2027, quando a tributação na fábrica termina e o cadastro terá de mudar de novo.
+""",
+ # alíquota efetiva: (1.800.000 x 10,7% - 22.500) / 1.800.000 = 9,45%; 90.000 x 9,45% = 8.505; x 15,5% = 1.318,275; x 33,5% = 2.849,175
+ # Selic mensal: série 4390 do Banco Central, do mês seguinte ao pagamento até dez/2026, mais 1% em jan/2027
+ graficos=[{
+  "titulo": "PIS e Cofins pagos de novo, com e sem correção", "sub": "Em R$ por ano de pagamento, pedido atendido em janeiro de 2027",
+  "x": "Ano do pagamento (1 = 2022, 5 = 2026)", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [14000, 16000, 18000, 20000, 22000, 24000, 26000],
+  "rot": ("{}º ano", "R$ {}"), "fonte": "elaboração própria, com a série 4390 (Selic mensal) do Banco Central do Brasil (2026).",
+  "linhas": [
+   ("Com Selic", "l", [(1, 24663.34), (2, 22676.97), (3, 20918.52), (4, 19051.05), (5, 16895.14)], [(1, 24663, (8, -12, "start")), (2, 22677, (8, -10, "start")), (3, 20919, (8, -10, "start")), (4, 19051, (8, -10, "start")), (5, 16895, (-10, 13, "end"))]),
+   ("Valor pago a mais", "r", [(1, 15819.3), (5, 15819.3)], [(1, 15819, (0, 20, "start")), (5, 15819, (6, 20, "end"))]),
+  ]}],
+ refs=[
+  "BANCO CENTRAL DO BRASIL. **Sistema Gerenciador de Séries Temporais**: série 4390, taxa Selic acumulada no mês. Brasília, DF, 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 5.172, de 25 de outubro de 1966**. Código Tributário Nacional. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 9.430, de 27 de dezembro de 1996**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9430.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei nº 10.485, de 3 de julho de 2002**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10485.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 28 dez. 2026.",
+  "COMITÊ GESTOR DO SIMPLES NACIONAL. **Resolução CGSN nº 140, de 22 de maio de 2018**. Texto atualizado. Disponível em: <https://guiatributario.net/wp-content/uploads/2025/10/resolucao-140-cgsn.pdf>. Acesso em: 28 dez. 2026.",
+  "MEIRA FERNANDES. **Receita alerta empresas sobre R$ 1,3 bilhão em créditos de PIS e Cofins**. 17 set. 2026. Disponível em: <https://www.meirafernandes.com.br/noticias/receita-alerta-empresas-sobre-r-13-bilhao-em-creditos-de-pis-e-cofins-prazo-termina-em-novembro/>. Acesso em: 28 dez. 2026.",
+  "OLIVEIRA, M. C. de. **Tributação monofásica de PIS e COFINS**: recuperação de crédito em empresas do Simples Nacional. 2025. Trabalho de conclusão de curso (Ciências Contábeis) – Universidade Federal de Juiz de Fora, Governador Valadares, 2025. Disponível em: <https://repositorio.ufjf.br/jspui/bitstream/ufjf/18504/1/marielecarvalhodeoliveira.pdf>. Acesso em: 28 dez. 2026.",
+  "PONTIERI, A. STF exclui ICMS da base de cálculo do PIS/Cofins a partir de 2017. **Jus Navigandi**, 15 jun. 2021. Disponível em: <https://jus.com.br/artigos/91210/stf-exclui-icms-da-base-de-calculo-do-pis-cofins-a-partir-de-2017>. Acesso em: 28 dez. 2026.",
+  "REINO UNIDO. **Value Added Tax Act 1994**. Section 80. Texto atualizado. Disponível em: <https://www.legislation.gov.uk/ukpga/1994/23/section/80>. Acesso em: 28 dez. 2026.",
+  "REIS, T. **Simples Nacional**: como restituir ou compensar valor pago a maior. TR Advocacia, 2 set. 2026. Disponível em: <https://www.tradv.com.br/insights/simples-nacional-restituicao-compensacao-pago-a-maior>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Primeira Seção define conceito de insumo para creditamento de PIS e Cofins**: REsp 1.221.170, Tema 779. Brasília, DF, 10 maio 2018. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-10_06-51_Primeira-Secao-define-conceito-de-insumo-para-creditamento-de-PIS-e-Cofins.aspx>. Acesso em: 28 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **As controvérsias na base de cálculo da contribuição previdenciária do empregador**. Brasília, DF, 6 out. 2024. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/06102024-As-controversias-na-base-de-calculo-da-contribuicao-previdenciaria-do-empregador.aspx>. Acesso em: 28 dez. 2026.",
+ ],
+ pitch="Conferimos as declarações e as notas dos últimos cinco anos, calculamos a diferença mês a mês e dizemos, por escrito, o que tem base para ser pedido e o que não tem. Depois, preparamos as retificações e o pedido, junto com o contador da sua empresa.",
+ msg="Olá! Li o artigo sobre recuperação de créditos tributários e quero revisar o que a minha empresa pagou.",
+ chamada="Informe o regime tributário, o faturamento mensal, os produtos ou serviços principais e se já houve alguma revisão ou pedido anterior.",
+ faq=[("Quem tem direito à recuperação de créditos tributários?", "A empresa que pagou tributo acima do que a lei manda, em qualquer regime, e consegue demonstrar a diferença (Brasil, 1966, art. 165). O direito nasce do pagamento indevido, e não do porte ou do setor. Na prática, os casos mais claros são os de erro repetido, como produto cadastrado com a tributação errada ou verba incluída na folha sem que devesse. Já o valor que depende de uma discussão na Justiça só pode ser compensado depois da decisão definitiva (art. 170-A). A primeira medida é comparar a declaração com as notas. Se as duas coincidem com a lei, não há crédito a pedir."),
+      ("Empresa do Simples Nacional pode recuperar impostos?", "Pode. O caso mais comum é o da revenda de produtos em que PIS, Cofins ou ICMS já foram pagos em etapa anterior, porque a lei manda separar essa receita e retirar esses tributos da guia (Brasil, 2006, art. 18, §§ 4º-A e 12). O optante do Simples, por outro lado, não desconta créditos das compras, como faz a empresa do lucro real. Quem vende só serviços ou produtos de tributação comum pode não ter nada a rever nesse ponto. Vale verificar o código fiscal dos itens mais vendidos antes de contratar uma revisão completa."),
+      ("Dá para recuperar imposto de quantos anos?", "Dos últimos cinco, contados da data de cada pagamento (Brasil, 1966, art. 168, I). O prazo não é único para a empresa: a cada mês, a guia mais antiga deixa de poder ser pedida. Se o direito depende de uma ação judicial já encerrada, a empresa tem cinco anos, a partir do trânsito em julgado, isto é, do momento em que não cabe mais recurso, para habilitar o valor no órgão que cobra o tributo. Essa regra foi escrita no Código em 2026 (art. 168, §§ 2º e 3º). Guarde notas e declarações por todo o período e até o fim da análise do pedido."),
+      ("O fim do PIS e da Cofins acaba com o meu crédito?", "Não. O direito vem do pagamento feito a mais, e o prazo de cinco anos continua a correr depois de 1º de março de 2027, quando a CBS começa a ser cobrada no lugar das duas contribuições. Para a empresa do lucro real, a lei prevê ainda que o saldo de créditos não utilizado permanece válido e pode abater a CBS, ser compensado com outros tributos federais ou devolvido em dinheiro, conforme as regras de cada forma (Brasil, 2025, art. 378). A condição é que o crédito esteja registrado na escrituração. Por isso, convém conferir os registros antes da mudança."),
+      ("Como avaliar uma proposta de recuperação de créditos?", "Peça quatro informações por escrito: a regra em que o crédito se apoia, a lista de meses e notas, o cálculo de cada mês e quem responde se o pedido for negado. A empresa que declara é a responsável perante o fisco, mesmo que outra pessoa tenha preparado os arquivos, e a compensação sem direito é cobrada com juros e multa (Brasil, 2006, art. 21, § 7º). Um percentual de retorno calculado antes de ver as notas é apenas uma estimativa. No Simples, desconfie também de crédito comprado de outra empresa, porque a lei proíbe a cessão para pagar débitos do regime (art. 21, § 13).")],
+ fontes=[],
+ leia=["credito-de-cbs-e-ibs-como-funciona", "sair-do-simples-nacional-2027-prazo", "transacao-pgfn-divida-ativa-desconto"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

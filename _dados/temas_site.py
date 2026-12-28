@@ -25,7 +25,7 @@ TEMAS = [
   desc="Como funciona o crédito de CBS e IBS, quais despesas geram crédito, o que muda na nota fiscal, os códigos CST e cClassTrib e o split payment.",
   intro=["No sistema novo, o imposto que a sua empresa paga nas compras volta como crédito. Só que isso depende do fornecedor. Se ele emite a nota errada, usa o código errado ou não paga o tributo, quem fica sem o crédito é você.",
          "Aqui estão o funcionamento do crédito, a lista do que gera e do que não gera, a tabela de códigos da nota e o efeito do split payment, que separa o imposto no momento do pagamento."],
-  trilha=[A+"credito-de-cbs-e-ibs-como-funciona/", A+"cbs-e-ibs-na-nota-fiscal-campos-cst/", A+"split-payment-reforma-tributaria-quando-comeca/", A+"pix-reforma-tributaria-2026-taxado/"],
+  trilha=[A+"credito-de-cbs-e-ibs-como-funciona/", A+"recuperacao-de-creditos-tributarios-empresas/", A+"cbs-e-ibs-na-nota-fiscal-campos-cst/", A+"split-payment-reforma-tributaria-quando-comeca/", A+"pix-reforma-tributaria-2026-taxado/"],
   mais=[A+"cbs-e-ibs-2026-ano-de-teste/", R+"consultoria-tributaria/", R+"gestao-administrativa-e-processos/", SIM, GLO],
   problemas=["nota-com-cbs-e-ibs", "imposto-pago-a-mais", "auto-de-infracao", "intimacao-eletronica"]),
  dict(slug="preco-e-margem", nome="Preço, margem e lucro", curto="Preço e margem",
@@ -156,6 +156,7 @@ PRINCIPAL = {
  A+"assumir-o-erro-reduz-processos-estudo-michigan/": "clientes-e-responsabilidade",
  A+"origem-da-sociedade-limitada-ltda-no-brasil/": "socios-e-sucessao",
  A+"contratar-pj-sem-vinculo-de-emprego/": "equipe-e-trabalho",
+ A+"recuperacao-de-creditos-tributarios-empresas/": "credito-e-nota-fiscal",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

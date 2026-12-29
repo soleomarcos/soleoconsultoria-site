@@ -3046,6 +3046,131 @@ Quem vende a Cuba deve identificar o comprador e o banco, conferir se o produto 
       ("O Brasil pode ganhar mercado com a crise?", "Pode haver espaço em alimentos, mas a história recomenda prudência. Quando os Estados Unidos deixaram de comprar açúcar cubano, em 1960, o Brasil entrou na divisão das cotas, mas sua exportação total do produto foi menor em 1964 do que em 1959 (Agroindústria, 1969). Além disso, a ilha tem pouca moeda forte e uma dívida vencida de US$ 705 milhões com a União (Tribuna do Paraná, 2026). Para o exportador, a decisão passa por receber antes do embarque ou por uma garantia de banco aceito no Brasil.")],
  fontes=[],
  leia=["contratos-longo-prazo-reforma-tributaria-clausulas", "nota-fiscal-produtor-rural-2027", "tempo-para-cobrar-contrato-na-justica-por-estado"]),
+dict(slug="cronograma-reforma-tributaria-2026-2033", data="2026-11-11", atual="29/12/2026", chip=("consult", "Reforma Tributária"), crumb="Cronograma da reforma",
+ title="Cronograma da Reforma Tributária 2026 a 2033, ano a ano",
+ h1="Cronograma da Reforma Tributária de 2026 a 2033, ano a ano",
+ desc="Calendário da reforma tributária de 2026 a 2033: CBS, IBS, ICMS, ISS, notas fiscais e split payment. Veja o plano de ação por ano e fale conosco.",
+ alt="Linha do tempo de 2026 a 2033 com tributos antigos diminuindo e CBS e IBS crescendo",
+ llms="calendário da reforma tributária de 2026 a 2033 com base legal, início da cobrança em 1º de março de 2027, redução de ICMS e ISS de 2029 a 2032, extinção em 2033, conta de um contrato de R$ 100 mil por mês em cada fase, prazos de 2028 para benefícios de ICMS, saldo credor em 240 parcelas e comparação com China e Índia.",
+ curta="a cobrança da CBS e do IBS começa em 1º de março de 2027. De 2029 a 2032, o ICMS e o ISS caem para 90%, 80%, 70% e 60% das alíquotas, e os dois acabam em 1º de janeiro de 2033. Para quem tem contrato longo, as datas que mais pesam são a primeira e a última: no nosso exemplo, 73% da perda de um contrato com preço total fixo acontece nesses dois dias.",
+ corpo="""
+## O calendário que entra no preço dos seus contratos
+Um contrato de cinco anos assinado hoje vai atravessar cinco combinações de imposto até 2031. O mesmo vale para um aluguel, um financiamento de máquina ou uma tabela de preços negociada com um cliente grande. Quem conhece as datas consegue decidir, na assinatura, quem suporta cada mudança.
+
+Em que momentos do calendário o imposto altera de fato o resultado da empresa, e de quanto é essa alteração? A pergunta interessa a empresas do lucro presumido e do lucro real que vendem para outras empresas ou para o consumidor e têm preço combinado por mais de um ano. Quem está no Simples Nacional segue um calendário próprio, tratado nas perguntas ao final.
+
+## Quais tributos saem e quais entram
+A reforma mexe em cinco tributos sobre o consumo e cria três. PIS e Cofins, contribuições federais sobre a receita, dão lugar à CBS, a contribuição sobre bens e serviços. O ICMS, imposto estadual sobre mercadorias, e o ISS, imposto municipal sobre serviços, dão lugar ao IBS, o imposto sobre bens e serviços, dividido entre estados e municípios. O IPI, cobrado da indústria, fica com alíquota zero na regra geral. O Imposto Seletivo alcança só os produtos que a lei considera prejudiciais à saúde ou ao meio ambiente.
+
+A troca muda também a forma de cobrar. O ISS e, no lucro presumido, o PIS e a Cofins estão embutidos no preço. A CBS e o IBS são somados ao preço e geram crédito, isto é, um valor que o comprador contribuinte desconta do imposto que ele mesmo deve. Por isso, a mesma nota pode custar mais para o consumidor e menos para uma empresa.
+
+O último conceito é o de alíquota de referência, o percentual calculado para que a arrecadação do tributo novo reponha a do antigo (Brasil, 1988, ADCT, art. 130). O Tribunal de Contas da União faz o cálculo até 15 de setembro, e o Senado fixa o número até 31 de outubro do ano anterior (Brasil, 2025, art. 349). Essa regra explica por que as datas são conhecidas até 2033 e as alíquotas, não.
+
+## As datas em vigor, com a base legal
+A Tabela 1 reúne o calendário. A data de 1º de março de 2027 vem de acordo entre a União, o Comitê Gestor do IBS e confederações empresariais, homologado no Supremo Tribunal Federal em 21 de dezembro (Advocacia-Geral da União, 2026). Até lá, continuam as regras de 2026.
+
+TAB|Calendário da reforma, de 2026 a 2033|elaboração própria, com base em Brasil (1988, ADCT; 2025) e Advocacia-Geral da União (2026).
+| Data | O que muda | Base legal |
+| 2026 | CBS de 0,9% e IBS de 0,1% na nota, sem recolhimento para quem cumpre as obrigações acessórias | LC 214, arts. 343, 346 e 348 |
+| Janeiro e fevereiro de 2027 | Seguem PIS, Cofins, IPI, ICMS e ISS | Acordo no STF |
+| 1º/3/2027 | CBS de 10,4% no lugar de PIS e Cofins, IBS de 0,1%, IPI zero na regra geral e Imposto Seletivo | ADCT, arts. 126 e 127, e acordo no STF |
+| 31/12/2028 | Alíquotas de ICMS e ISS desta data servem de base para a redução; fim do prazo para habilitar benefício oneroso de ICMS | LC 214, arts. 388, 501 e 508 |
+| 2029 a 2032 | ICMS e ISS a 90%, 80%, 70% e 60%; o IBS sobe para repor a diferença | ADCT, art. 128 |
+| 2031 | Avaliação do sistema e da alíquota estimada para 2033 | LC 214, art. 475 |
+| 1º/1/2033 | Fim do ICMS e do ISS; IBS com alíquota cheia | ADCT, art. 129 |
+
+Duas observações evitam erro de leitura. O IPI continua para produtos com industrialização incentivada na Zona Franca de Manaus e, enquanto as alíquotas do Imposto Seletivo não produzirem efeito, para os bens sujeitos a ele (Brasil, 1988, ADCT, art. 126). E a nota fiscal tem agenda própria: a obrigação de informar CBS e IBS na nota de serviço começa em 1º de março de 2027 para o Simples, as locações, os condomínios e os bens imateriais (Comitê Gestor do IBS; Receita Federal, 2026). As demais datas estão no artigo sobre [CBS e IBS na nota fiscal](/artigos/cbs-e-ibs-na-nota-fiscal-campos-cst/).
+
+## A maior troca acontece em um único dia
+A transição costuma ser descrita como gradual, e até 2032 ela é. O Gráfico 1 mostra o que ocorre depois.
+
+{grafico}
+
+Em quatro anos, de 2029 a 2032, o ICMS e o ISS perdem 40% das alíquotas, dez pontos por vez. Os 60% restantes saem de uma vez, em 1º de janeiro de 2033. A linha do IBS é uma proporção implícita: a lei não fixa 10% ou 20% da alíquota cheia, mas manda calcular o percentual que reponha a receita perdida (Brasil, 2025, arts. 361 a 365).
+
+A consequência é prática. Um contrato assinado em 2028 por cinco anos termina em 2033 e atravessa o degrau maior. Se a cláusula de reajuste só mencionar a inflação, essa diferença ficará com quem vende.
+
+AD
+
+## Quanto sobra de um contrato de R$ 100 mil por mês
+Uma empresa de manutenção de equipamentos industriais, no lucro presumido, cobra R$ 100 mil por mês de um cliente. Hoje paga 5% de ISS e 3,65% de PIS e Cofins, e sobram R$ 91.350 para custos, imposto de renda e lucro.
+
+Para as fases seguintes, adotamos quatro premissas. O ISS fica fora da base da CBS e do IBS até 2032, como prevê a lei (Brasil, 2025, art. 12, § 2º, V), e é calculado sobre o preço sem esses tributos. A CBS é mantida em 10,5% a partir de 2029, que é a referência de 2027. O IBS cheio é de 18,7%, estimativa usada pelo Comitê Gestor em seu orçamento (Comitê Gestor do IBS, 2026, p. 5), aplicada a 10%, 20%, 30% e 40% de 2029 a 2032. E os créditos da própria prestadora ficam fora, porque dependem das compras de cada empresa.
+
+Em março de 2027, com a nota limitada a R$ 100 mil, o preço sem CBS e IBS precisa cair. Retirado o ISS, a base é 95% desse preço, e sobre ela incidem 10,5%. O preço que fecha a conta é de R$ 90.930. Dele saem R$ 4.546 de ISS, e a CBS e o IBS somam R$ 9.070. Sobram R$ 86.383.
+
+TAB|O mesmo contrato em cada fase, em R$ por mês|elaboração própria, com as premissas do texto; IBS de 2029 em diante é hipótese.
+| Período | Sobra com a nota fixa em 100 mil | Nota que mantém a sobra de hoje | Custo do cliente após o crédito |
+| Até fev. 2027 | 91.350 | 100.000 | 100.000 |
+| Mar. 2027 a 2028 | 86.383 | 105.750 | 96.158 |
+| 2029 | 85.410 | 106.954 | 95.654 |
+| 2030 | 84.455 | 108.164 | 95.156 |
+| 2031 | 83.516 | 109.380 | 94.663 |
+| 2032 | 82.595 | 110.600 | 94.175 |
+| 2033 | 77.399 | 118.024 | 91.350 |
+
+A segunda coluna traz a resposta à pergunta inicial. Com a nota fixa, a sobra cai R$ 13.951 entre hoje e 2033. Desse total, R$ 4.967 vêm de março de 2027 e R$ 5.196, da virada para 2033. Os quatro anos de redução gradual respondem por R$ 3.788. Assim, 73% do efeito se concentra em duas datas.
+
+As duas últimas colunas mostram a saída. Se a prestadora reajustar a nota para manter os R$ 91.350, o cliente que aproveita o crédito integral passa a gastar menos do que hoje: R$ 96.158 em 2027 e R$ 91.350 em 2033. Há, portanto, espaço para um acordo em que ninguém perde, desde que o cliente hoje não tenha crédito, como ocorre no lucro presumido. O cliente do lucro real que já desconta 9,25% de PIS e Cofins sobre o serviço gasta R$ 90.750 líquidos e não tem essa folga. Se o cliente for consumidor final, sem crédito, a nota de R$ 118.024 é o custo dele, e a negociação é outra. O artigo sobre [preço com CBS e IBS](/artigos/como-precificar-com-cbs-e-ibs/) detalha o cálculo.
+
+## O que pode alterar essa conta
+As compras da prestadora são o primeiro fator. Em 2033, com as alíquotas do exemplo, ela recuperaria os R$ 13.951 se gastasse perto de R$ 61,7 mil por mês, com imposto incluído, em itens que dão crédito integral. Folha de salários não dá crédito, e por isso empresas intensivas em pessoal sentem mais a mudança. Um estudo de técnicos do TCU e da Fundação Getulio Vargas chega ao resultado oposto em contratos públicos com 40% de materiais e alíquota reduzida à metade: o percentual somado ao custo direto para cobrir tributos, despesas e lucro cairia de 23,24% para 18,38% em 2033 (Cavalcante et al., 2026, tab. 2). Os autores tratam as alíquotas como preliminares, mas a direção confirma o peso dos créditos.
+
+A alíquota final também é incerta. Se a estimativa para 2033 passar de 26,5%, o governo terá de propor ao Congresso medidas para reduzi-la (Brasil, 2025, art. 475, § 11). Com esse teto, a sobra em 2033 seria de R$ 79.051, e não de R$ 77.399. O degrau diminui, mas continua.
+
+O início em março ainda depende do plenário do Supremo. O julgamento virtual foi interrompido em 21 de dezembro por pedido do ministro Flávio Dino e irá ao plenário físico, sem data divulgada (Migalhas, 2026). A decisão vale enquanto isso, e o [artigo sobre o adiamento](/artigos/adiamento-reforma-tributaria-cbs-ibs-marco-2027/) acompanha os cenários.
+
+## Benefícios e saldos de ICMS têm prazo próprio
+Os incentivos fiscais de ICMS e ISS diminuem na mesma proporção das alíquotas (Brasil, 1988, ADCT, art. 128, § 1º). Para o benefício oneroso de ICMS, aquele concedido em troca de investimento ou emprego, existe um fundo federal de compensação. Só recebe quem se habilitar na Receita Federal, com pedido apresentado entre 1º de janeiro de 2026 e 31 de dezembro de 2028 (Brasil, 2025, arts. 384 e 388). O prazo termina antes da primeira redução, o que o torna fácil de perder.
+
+O saldo credor de ICMS existente no fim de 2032 continua válido. Depois de reconhecido pelo estado, será compensado com o IBS em 240 parcelas mensais, corrigidas pelo IPCA (Brasil, 1988, ADCT, art. 134). Um saldo de R$ 1,2 milhão voltaria à razão de R$ 5 mil por mês, durante vinte anos. Para o caixa, usar ou transferir esse crédito antes de 2033, quando a lei do estado permitir, tende a valer mais do que carregá-lo.
+
+## China em etapas, Índia em um dia
+A China também substituiu um imposto sobre serviços por um imposto com crédito, em etapas. Começou por Xangai em 2012, passou ao país inteiro em agosto de 2013 e concluiu em maio de 2016, com construção, finanças e imóveis (Dezan Shira & Associates, 2017). Uma pesquisa posterior ainda apontou ineficiências e custos de conformidade no sistema (Wang; Singh-Ladhar; Davey, 2019).
+
+A Índia fez o contrário. Em 1º de julho de 2017, trocou 17 tributos e 13 adicionais por um só (Índia, 2026) e garantiu aos estados, por cinco anos, a receita de 2015-16 com crescimento de 14% ao ano (PRS Legislative Research, 2017).
+
+O Brasil combina os dois modelos: etapas até 2032 e troca em um dia no fim. A diferença é que a China avançou por setor, enquanto aqui todos os setores convivem com os dois sistemas ao mesmo tempo. A lição para a empresa é manter até 2032 a apuração antiga e a nova, e prever no orçamento o custo dessa duplicidade.
+
+## O que decidir em cada etapa
+O imposto altera o resultado principalmente em 1º de março de 2027 e em 1º de janeiro de 2033, e quem suporta a diferença é definido pelo contrato. A lei só garante reequilíbrio próprio aos contratos com a administração pública. Os privados seguem o que as partes combinaram e a legislação comum (Brasil, 2025, arts. 373 e 374).
+
+Até fevereiro de 2027, liste os contratos que passam de março e verifique se o preço é total ou sem imposto. Em 2028, confira os benefícios de ICMS e faça o pedido de habilitação até 31 de dezembro. A cada mês de novembro, a partir de 2027, atualize a tabela de preços com a alíquota fixada pelo Senado. Em todo contrato que chegue a 2033, escreva a regra para essa virada. O artigo sobre [cláusulas para contratos longos](/artigos/contratos-longo-prazo-reforma-tributaria-clausulas/) traz a redação.
+""",
+ # P x (1 + i x (1 - ISS)) = 100.000; sobra = P x (1 - ISS); nota = 91.350 / (1 - ISS) + 91.350 x i. 2033: i = 29,2%; 13.951 / (0,292 / 1,292) = 61,7 mil; 100.000 / 1,265 = 79.051
+ graficos=[{
+  "titulo": "Quanto do ICMS e do ISS continua em cada ano", "sub": "ICMS e ISS em % das alíquotas de 31/12/2028; IBS em % da alíquota cheia", "anos": True,
+  "x": "Ano", "eixo_x": [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033], "eixo_y": [0, 20, 40, 60, 80, 100],
+  "rot": ("{}", "{}%"), "fonte": "elaboração própria, com base em Brasil (1988, ADCT, arts. 128 e 129). A linha do IBS é a proporção implícita.",
+  "linhas": [
+   ("ICMS e ISS", "l", [(2026, 100), (2027, 100), (2028, 100), (2029, 90), (2030, 80), (2031, 70), (2032, 60), (2033, 0)], [(2028, 100, (0, -10, "middle")), (2032, 60, (-8, 20, "end")), (2033, 0, (-10, -8, "end"))]),
+   ("IBS", "r", [(2026, 0), (2027, 0), (2028, 0), (2029, 10), (2030, 20), (2031, 30), (2032, 40), (2033, 100)], [(2032, 40, (0, 22, "middle")), (2033, 100, (-10, -8, "end"))]),
+  ]}],
+ refs=[
+  "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 29 dez. 2026.",
+  "BRASIL. **Constituição da República Federativa do Brasil de 1988**. Ato das Disposições Constitucionais Transitórias (ADCT). Texto atualizado até a Emenda Constitucional nº 143, de 2026. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>. Acesso em: 29 dez. 2026.",
+  "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 29 dez. 2026.",
+  "CAVALCANTE, R. J. et al. **Reforma tributária e o IVA equivalente**: implicações para a formação de preços públicos. SciELO Preprints, versão 2, 23 mar. 2026. Disponível em: <https://preprints.scielo.org/index.php/scielo/preprint/download/15464/30714/31489>. Acesso em: 29 dez. 2026.",
+  "COMITÊ GESTOR DO IBS. **Resolução CGIBS nº 14, de 29 de julho de 2026**. Anexo. Brasília, DF, 2026. Disponível em: <https://www.cgibs.gov.br/upload/arquivos/202607/31144942-resoluc-ao-cgibs-n-14-de-29-de-julho-de-2026-proposta-percentual-ibs-cgibs-2027.pdf>. Acesso em: 29 dez. 2026.",
+  "COMITÊ GESTOR DO IBS; RECEITA FEDERAL DO BRASIL. **Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026**. Brasília, DF, 2026. Disponível em: <https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf>. Acesso em: 29 dez. 2026.",
+  "DEZAN SHIRA & ASSOCIATES. An overview of China's VAT reform. **China Business Review**, 24 fev. 2017. Disponível em: <https://www.uschina.org/?p=4231>. Acesso em: 29 dez. 2026.",
+  "ÍNDIA. Press Information Bureau. **Nine years of GST**: simplifying taxation, strengthening India. Nova Délhi, 30 jun. 2026. Disponível em: <https://pib.gov.in/PressReleasePage.aspx?PRID=2279318>. Acesso em: 29 dez. 2026.",
+  "MIGALHAS. **Após Fachin convocar sessão extraordinária, Dino pede destaque em julgamento sobre reforma tributária**. 21 dez. 2026. Disponível em: <https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria>. Acesso em: 29 dez. 2026.",
+  "PRS LEGISLATIVE RESEARCH. **The Goods and Services Tax (Compensation to States) Bill, 2017**. Nova Délhi, 2017. Disponível em: <https://prsindia.org/billtrack/the-goods-and-services-tax-compensation-to-states-bill-2017>. Acesso em: 29 dez. 2026.",
+  "SPACEMONEY. **Split payment obrigatório deve ficar para 2028, diz Receita**. 30 ago. 2026. Disponível em: <https://www.spacemoney.com.br/economia/split-payment-receita-2028/>. Acesso em: 29 dez. 2026.",
+  "WANG, Z.; SINGH-LADHAR, J.; DAVEY, H. Business tax to value-added tax reform in China. **Pacific Accounting Review**, v. 31, n. 4, p. 602-625, 2019. Disponível em: <https://ideas.repec.org/a/eme/parpps/par-12-2018-0117.html>. Acesso em: 29 dez. 2026.",
+ ],
+ pitch="Analisamos os contratos que passam de março de 2027, refazemos a conta da Tabela 2 com os números da sua empresa e redigimos a cláusula de imposto para cada fase até 2033. O trabalho é feito com o seu contador e entregue por escrito.",
+ msg="Olá! Li o cronograma da reforma tributária e quero revisar os contratos da minha empresa para 2027 a 2033.",
+ chamada="Informe a atividade, o regime tributário e quantos contratos passam de março de 2027. A primeira conversa é gratuita.",
+ faq=[
+  ("A reforma tributária foi adiada para março de 2027?", "Só o início da cobrança. Pelo acordo homologado no Supremo em 21 de dezembro de 2026, a CBS, as novas alíquotas do IBS e o Imposto Seletivo passam a valer em 1º de março de 2027, e janeiro e fevereiro seguem as regras de 2026 (Advocacia-Geral da União, 2026). As datas de 2029 a 2033 estão na Constituição e continuam as mesmas. A decisão produz efeito desde já, mas o plenário ainda precisa confirmá-la. Por isso, prepare preço, contratos e sistema para março e guarde separada a apuração dos dois primeiros meses."),
+  ("Quando o ICMS e o ISS deixam de existir?", "Em 1º de janeiro de 2033 (Brasil, 1988, ADCT, art. 129). Até o fim de 2028, os dois são cobrados com as alíquotas integrais. De 2029 a 2032, ficam em 90%, 80%, 70% e 60% das alíquotas que estiverem em vigor em 31 de dezembro de 2028 (Brasil, 2025, arts. 501 e 508). Isso significa que um aumento aprovado pelo estado ou município até essa data eleva também o imposto dos quatro anos seguintes. Quem projeta margem para 2029 em diante deve acompanhar as leis locais publicadas em 2028."),
+  ("Qual será a alíquota do IBS e da CBS em 2033?", "Ainda não existe número definitivo. Para 2027, a CBS de referência é de 10,5%, cobrada a 10,4%, e o IBS é de 0,1%. O Comitê Gestor trabalhou em seu orçamento com 18,7% para o IBS e 27,91% para a soma dos dois tributos (Comitê Gestor do IBS, 2026), o que é uma estimativa. A lei prevê uma avaliação do sistema antes de 2033 e obriga o governo a propor redução se a soma estimada passar de 26,5% (Brasil, 2025, art. 475, § 11). Em contrato longo, use uma fórmula ligada à alíquota em vigor, em vez de um percentual fixo."),
+  ("Quando o split payment será obrigatório?", "Não há data fixada em norma. O split payment é a separação automática do imposto no momento do pagamento, com repasse direto ao governo. Em agosto de 2026, um subsecretário da Receita Federal declarou que a obrigatoriedade nas operações entre empresas deve ficar para 2028 e que, em 2027, o uso será opcional e gradual, conforme o meio de pagamento (SpaceMoney, 2026). Para o caixa, a mudança importa porque o imposto deixa de passar pela conta da empresa até o vencimento. Vale simular o capital de giro sem esse valor antes de aderir."),
+  ("Empresa do Simples Nacional segue esse cronograma?", "Em parte. Quem permanece no documento único de arrecadação, o DAS, continua com uma guia mensal, e a mudança mais próxima está na nota: a de serviço passa a informar CBS e IBS em 1º de março de 2027. A empresa também pode recolher os dois tributos pelo regime regular e manter os demais no DAS, para que o cliente aproveite o crédito integral. Essa escolha vale por semestre e é feita em setembro ou em março, antes de cada período (Brasil, 2025, art. 517). Para julho a dezembro de 2027, o prazo é março de 2027. A opção tende a interessar a quem vende para outras empresas."),
+ ],
+ fontes=[], leia=["adiamento-reforma-tributaria-cbs-ibs-marco-2027", "contratos-longo-prazo-reforma-tributaria-clausulas", "como-precificar-com-cbs-e-ibs"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

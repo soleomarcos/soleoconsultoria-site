@@ -132,6 +132,10 @@ PRAZOS_2026 = [
     ("2026-12-30", "Editais 9 e 10 da Receita: fim da adesão", "Acordo para débitos em discussão"),
     ("2026-12-31", "Saída do Simples para 2027: último dia", "Em janeiro, só vale para 2028"),
 ]
+# análise em destaque na página inicial, abaixo das notícias; aparece até a data "ate" (a da edição). None retira
+ESPECIAL = dict(foto="porto", selo="Análise especial", titulo="Ataque a Cuba: o que muda na economia brasileira", url=T + "ataque-a-cuba-impactos-economia-brasileira/", ate="2027-01-15",
+    texto="Cuba compra 0,05% do que o Brasil exporta. O estudo parte da troca de fornecedores de açúcar em 1960 e mostra por que o dólar, as sanções e o crédito pesam mais do que o comércio com a ilha.",
+    fatos=[("0,05%", "das exportações brasileiras vão para Cuba"), ("0,77%", "de alta do dólar por um mês custa tanto quanto um ano de vendas à ilha"), ("80%", "da pauta são alimentos, fora do alvo declarado das sanções")])
 # foto (caminho), texto, artigo, crédito da foto quando a licença pede. Três por dia, na ordem
 W = "/img/menu/"
 LER = [

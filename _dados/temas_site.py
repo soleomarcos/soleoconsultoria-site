@@ -41,7 +41,7 @@ TEMAS = [
   desc="Cobrança, multa, rescisão, reajuste, repasse de CBS e IBS e ponto comercial: o que ler para revisar os contratos da empresa.",
   intro=["Ninguém abre o contrato quando está tudo bem. Você vai abrir no dia do atraso, da rescisão ou da mudança de imposto, e é aí que faz falta a cláusula que ninguém escreveu.",
          "Comece pelos contratos que atravessam março de 2027, porque neles o preço pode ficar errado de um mês para o outro. Em seguida, resolva os pontos que mais geram disputa: multa, juros, prazo, garantia e limite de responsabilidade."],
-  trilha=[A+"contrato-de-prestacao-de-servicos-modelo-e-clausulas/", A+"representacao-comercial-comissao-e-rescisao/", A+"contratos-longo-prazo-reforma-tributaria-clausulas/", A+"cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/", R+"contratos-empresariais/", R+"responsabilidade-civil/", A+"reforma-tributaria-aluguel-venda-imoveis/"],
+  trilha=[A+"contrato-de-prestacao-de-servicos-modelo-e-clausulas/", A+"representacao-comercial-comissao-e-rescisao/", A+"ataque-a-cuba-impactos-economia-brasileira/", A+"contratos-longo-prazo-reforma-tributaria-clausulas/", A+"cliente-nao-pagou-como-cobrar-notificacao-extrajudicial/", R+"contratos-empresariais/", R+"responsabilidade-civil/", A+"reforma-tributaria-aluguel-venda-imoveis/"],
   mais=[A+"contrato-de-arrendamento-rural-modelo-e-regras/", A+"distrato-imovel-na-planta-quanto-devolver/", A+"como-precificar-com-cbs-e-ibs/", "/servicos/", PAR, DIA],
   problemas=["cliente-nao-paga", "contrato-sem-multa", "rescindir-antes-do-prazo", "fornecedor-falhou", "reajuste-por-causa-da-cbs", "ponto-comercial"]),
  dict(slug="simples-nacional-e-regimes", nome="Simples Nacional e regime tributário", curto="Simples e regimes",
@@ -172,6 +172,7 @@ PRINCIPAL = {
  A+"emolumento-de-cartorio-quem-paga-cbs-e-ibs/": "credito-e-nota-fiscal",
  A+"locadora-de-veiculos-credito-frota-e-seminovos/": "credito-e-nota-fiscal",
  A+"autopecas-estoque-monofasico-credito-2027/": "credito-e-nota-fiscal",
+ A+"ataque-a-cuba-impactos-economia-brasileira/": "contratos",
  A+"trabalho-hibrido-estudo-1612-funcionarios/": "equipe-e-trabalho",
 }
 # temas dos setores: pelo grupo ou regime de cada nicho; todo setor também recebe REFORMA

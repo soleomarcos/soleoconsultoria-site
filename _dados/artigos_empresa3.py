@@ -2889,6 +2889,163 @@ Some a receita rural de 2026, com a das empresas, e retire integração, máquin
       ("O que acontece se eu passar do limite e não fizer a inscrição?", "Você passa a contribuinte mesmo sem o cadastro, porque a condição decorre da receita, e não do pedido (Brasil, 2025, art. 164, § 2º). O imposto das vendas passa a ser devido, e o comprador perde a base do crédito presumido, que só existe nas compras de quem não é contribuinte (Brasil, 2025, art. 168). O resultado prático é uma dívida com acréscimos e notas a corrigir. Se o limite foi ultrapassado, faça a inscrição, refaça as notas do período com o contador e avise o comprador por escrito.")],
  fontes=[],
  leia=["nota-fiscal-produtor-rural-2027", "contrato-de-arrendamento-rural-modelo-e-regras", "holding-familiar-o-que-e-como-funciona"]),
+dict(slug="ataque-a-cuba-impactos-economia-brasileira", data="2026-12-29", chip=("contratos", "Economia"), crumb="Ataque a Cuba e a economia",
+ title="Ataque a Cuba: os impactos econômicos no Brasil",
+ h1="Ataque a Cuba: o que muda na economia brasileira, do açúcar de 1960 ao dólar de hoje",
+ desc="Cuba compra 0,05% do que o Brasil exporta. Veja por onde o ataque de 28 de dezembro chega às empresas: dólar, sanções dos Estados Unidos, crédito e contratos.",
+ alt="Navio cargueiro entre uma pilha de moedas e uma moeda com o símbolo do dólar",
+ llms="análise dos efeitos econômicos no Brasil do ataque dos Estados Unidos a Cuba em 28/12/2026: comércio bilateral, dólar, petróleo, sanções secundárias da ordem executiva 14.404, dívida de Cuba com a União, história da cota do açúcar em 1960-1962, Convenção de Viena e ponto de equilíbrio entre a perda das vendas e a alta do dólar.",
+ curta="o efeito direto do ataque sobre a economia brasileira é pequeno, porque Cuba compra 0,05% do que o Brasil exporta. O efeito indireto depende do dólar: uma alta de 0,77%, mantida por um mês, encarece as importações do país em valor igual a um ano de vendas à ilha. Para quem negocia com Cuba, o ponto mais sensível são as sanções americanas, que preservam alimentos e medicamentos.",
+ corpo="""
+## Uma ilha pequena no comércio, um assunto grande para a empresa
+Na madrugada de 28 de dezembro de 2026, os Estados Unidos bombardearam instalações militares e um estaleiro no porto de Havana. O governo americano afirma que ali se fabricavam drones de ataque. Cuba nega, informou um ferido e rompeu relações diplomáticas (Euronews, 2026a; AFP, 2026). O Itamaraty condenou a ação como violação do direito internacional (Brasil, 2026a).
+
+O que esse ataque muda na economia brasileira, e por qual caminho ele chega a uma empresa? A pergunta interessa a quem vende para a ilha, a quem importa qualquer produto em dólar e a quem tem contrato internacional em andamento. A resposta exige separar o que é visível, como o navio que deixa de sair, do que passa pelo preço da moeda e pelas regras de outro país. Os fatos deste texto vão até a manhã de 29 de dezembro.
+
+## Os quatro caminhos entre Havana e o seu caixa
+Economistas chamam de canal de transmissão o caminho pelo qual um fato em um lugar altera preços e negócios em outro. Neste caso há quatro.
+
+O primeiro é o comércio, isto é, o que o Brasil vende e compra de Cuba. O segundo é o financeiro. Quando aumenta a incerteza, investidores trocam aplicações arriscadas por outras consideradas seguras, comportamento chamado de aversão a risco, e isso costuma valorizar o dólar.
+
+O terceiro são as sanções, restrições que um governo impõe a negócios com determinado país. A sanção é secundária quando alcança empresas de terceiros países, como uma exportadora brasileira. O quarto é o crédito: o que Cuba deve ao Brasil e pode demorar mais a pagar.
+
+Os canais se combinam. Um embarque de arroz pode estar liberado pelas sanções e, ainda assim, atrasar porque o banco recusou o pagamento ou porque a seguradora mudou a cobertura.
+
+## O que a história ensina: o açúcar de 1960
+Até 1960, Cuba era o maior fornecedor externo de açúcar dos Estados Unidos, que compravam por cotas, quantidades fixadas em lei para cada país. Naquele ano, em meio ao conflito com o governo de Fidel Castro, uma lei autorizou o presidente americano a cortar a cota cubana e buscar o produto em outros lugares (Estados Unidos, 1961). O Gráfico 1 mostra a troca.
+
+{grafico}
+
+Em 1961, a compra de açúcar cubano foi a zero, e a dos demais países passou de 279 mil para 2,9 milhões de toneladas. O total importado pouco mudou. O bloqueio trocou os fornecedores, e a questão econômica passou a ser quem ocuparia o lugar.
+
+O Brasil ocupou parte dele, mas devagar. No início de 1961, a revista Conjuntura Econômica registrava a expectativa de vender de 300 mil a 500 mil toneladas aos americanos e a demora da cota esperada (Açúcar, 1961). A participação brasileira cresceu naquele ano e recuou em 1962 (Comércio, [1963]), quando uma nova lei fixou para o país 6,37% da parcela estrangeira (Estados Unidos, 1962). Ainda assim, a exportação total de açúcar do Brasil, que era de 616 mil toneladas em 1959, caiu para 252 mil em 1964 e só superou 1 milhão em 1966 (Agroindústria, 1969). O acesso ao mercado americano, sozinho, não aumentou o total vendido.
+
+Na política, o Brasil procurou uma posição intermediária. Em janeiro de 1962, absteve-se na votação que suspendeu Cuba da Organização dos Estados Americanos (Franchini Neto, 2005), e em outubro tentou mediar a crise dos mísseis (Domingos, 2018). O regime militar rompeu relações em 1964, e o reatamento veio em junho de 1986 (Bezerra, 2012). O comércio atual nasceu desse retorno.
+
+## Quanto o Brasil vende para Cuba
+As vendas cresceram com a cooperação dos anos 2000, chegaram ao ponto mais alto em 2012 e vêm caindo.
+
+TAB|Exportações brasileiras para Cuba (em milhões de US$)|Santos e Silva (2016), com dados do MDIC, até 2015; Tribuna do Paraná (2026) para 2025; Pereira Jr. (2026) para os 12 meses.
+| Período | Valor |
+| 2000 | 94,6 |
+| 2008 | 526,8 |
+| 2012 | 568,1 |
+| 2015 | 513,6 |
+| 2025 | 283,4 |
+| 12 meses até novembro de 2026 | 211,1 |
+
+A última linha é 63% menor do que a de 2012, e a maior parte da perda ocorreu antes do ataque. Cuba já vinha sem divisas e sem combustível, sob restrição americana ao petróleo desde janeiro, e a Cepal projetava queda de 11,5% do PIB em 2026 (Infobae, 2026).
+
+De janeiro a novembro, o Brasil exportou US$ 356,75 bilhões, dos quais US$ 184,95 milhões foram para Cuba, ou 0,05% (GGN, 2026; Younik, 2026). Para o país, é quase nada. Para algumas empresas, é relevante: quatro estados, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul, respondem por 91% das vendas, e óleo de soja, açúcar, carnes, embutidos e arroz somam cerca de 80% (Pereira Jr., 2026; Younik, 2026).
+
+AD
+
+## Por que o dólar pesa mais do que o comércio
+No dia do ataque, o dólar comercial passou de R$ 5,648 para R$ 5,6796, alta de 0,56%, e a Bolsa fechou estável (Correio Braziliense, 2026; Canal Rural, 2026). Para comparar os canais, colocamos tudo em reais, com a cotação anterior ao ataque.
+
+Primeiro, a perda máxima do comércio. Se Cuba deixasse de comprar do Brasil por um ano, a receita perdida seria de US$ 211,1 milhões vezes 5,648, ou R$ 1,19 bilhão. Depois, o câmbio. O Brasil importou US$ 27,37 bilhões em novembro (GGN, 2026). Se a alta de 0,56% durasse um mês, a mesma compra custaria R$ 865 milhões a mais.
+
+O ponto de equilíbrio sai da divisão de US$ 211,1 milhões por US$ 27,37 bilhões: 0,77%. A partir dessa alta, mantida por um mês, o custo adicional das importações supera um ano inteiro de vendas a Cuba. O Gráfico 2 mostra as duas grandezas.
+
+{grafico}
+
+A conta mede custo bruto, e não prejuízo do país. A mesma alta favorece quem exporta: sobre os US$ 35,04 bilhões vendidos em novembro, seriam R$ 1,11 bilhão a mais em reais. O dólar redistribui renda entre empresas. Ganha a exportadora de soja e perde a clínica que importa equipamento, sem que nenhuma das duas tenha negócio com Havana.
+
+O petróleo, que seria o canal mais temido, não reagiu. O Brent fechou a US$ 90,15, queda de 0,7%, porque Cuba não exporta o produto e nem importava petróleo bruto desde março (Reuters, 2026). O preço alto deste ano vem do fechamento do Estreito de Ormuz.
+
+Dois estudos ajudam a medir o que pode vir depois. Caldara e Iacoviello (2022) construíram um índice de risco geopolítico com notícias de jornais desde 1900, no qual a crise dos mísseis de 1962 aparece como a quarta maior ameaça. Nos Estados Unidos, um choque desse índice reduz o investimento em cerca de 1,5% depois de um ano, e a ameaça já produz efeito mesmo sem se cumprir. Federle et al. (2026), com 150 anos de guerras em 60 países, concluíram que o dano a terceiros se concentra em quem tem fronteira ou comércio intenso com o local do conflito. O Brasil não está em nenhum dos dois grupos.
+
+## O que as sanções americanas alcançam
+A ordem executiva 14.404, de 1º de maio de 2026, permite aos Estados Unidos bloquear bens de estrangeiros que atuem em cinco setores de Cuba (energia, defesa, mineração, serviços financeiros e segurança) ou que forneçam bens ou serviços ao governo cubano e a pessoas já sancionadas (Estados Unidos, 2026a, seção 2). Também permite restringir bancos estrangeiros que façam operação significativa para essas pessoas (seção 4). Em novembro, foram incluídos indústria, tecnologia, eletrônicos e setor marítimo (OFAC, 2026b).
+
+A norma explica por que uma venda sem nenhum americano envolvido pode travar. O banco brasileiro depende de contas nos Estados Unidos para liquidar dólares e tende a recusar a operação que ponha essas contas em risco.
+
+A pauta brasileira, porém, tem uma proteção importante. O OFAC, órgão do Tesouro americano que administra as sanções, declarou que não pretende punir estrangeiros que levem alimentos, medicamentos e equipamentos médicos a Cuba (OFAC, 2026a), nem operações no porto de Mariel com esses produtos (OFAC, 2026b). Assim, os alimentos, cerca de 80% do que vendemos, estão fora do alvo declarado. Máquinas, peças e serviços não estão. A declaração é uma orientação do órgão, que pode mudar, e não uma isenção escrita na ordem.
+
+O Canadá mostra o outro lado. A mineradora Sherritt, sócia de uma estatal cubana de níquel, suspendeu sua participação direta depois que a sociedade foi sancionada, em maio, embora o país tenha lei própria contra os efeitos dessas sanções (Cleary Gottlieb, 2026). A semelhança com o Brasil é a dependência do sistema financeiro em dólar. A diferença está no produto: níquel é alvo, e arroz não.
+
+## Quem paga se Cuba não pagar
+O maior valor em aberto entre os dois países está no crédito. Em 30 de novembro, Cuba devia US$ 1,09 bilhão à União, dos quais US$ 705 milhões vencidos (Tribuna do Paraná, 2026). O atraso equivale a mais de três anos das vendas atuais à ilha.
+
+Parte vem do Porto de Mariel, inaugurado em 2014 com financiamento do BNDES. O banco pagava em reais à exportadora brasileira de serviços, e Cuba assumia a dívida (Revista Fórum, 2026). Como parte das prestações não foi paga, o Fundo de Garantia à Exportação, que é público, já cobriu US$ 395 milhões dos contratos com o país. O ataque não criou essa dívida, mas dificulta a renegociação aberta em 2024. E a lei de 2026 proíbe o BNDES de financiar serviços para governos inadimplentes com o Brasil, salvo renegociação formalizada (Brasil, 2001, art. 3º-A, § 4º).
+
+## O contrato que atravessa o conflito
+Brasil e Cuba são partes da Convenção de Viena sobre compra e venda internacional (UNCITRAL, 2026). Por isso, a venda de mercadorias entre empresas dos dois países segue essa convenção, a menos que o contrato a afaste (Brasil, 2014, arts. 1 e 6). Quem não cumpre fica livre da indenização se provar um impedimento alheio à sua vontade, que não podia prever nem superar, e se avisar a outra parte em prazo razoável (art. 79).
+
+A data da assinatura altera o resultado. Em um contrato de 2024, um porto fechado por bombardeio pode se enquadrar no art. 79, conforme as provas. Em um contrato assinado hoje, o conflito é conhecido, e a proteção precisa estar escrita. A alta do dólar, sozinha, dificilmente serve de impedimento, porque encarece a obrigação sem impedi-la. Essa é a nossa interpretação do texto.
+
+## O que pode mudar esta análise
+A conclusão se inverteria se o conflito durasse. O presidente americano chamou a operação de "sucesso total" e depois disse que pode "ir até o fim", em tradução nossa (Euronews, 2026a; 2026b). Ele afirma que há conversas com Havana, e Cuba nega (Euronews, 2026b). Uma ação prolongada poderia afetar rotas no Caribe, prêmios de seguro e a entrada de capital em países emergentes, e a alta de 0,56% deixaria de ser referência.
+
+Há também um limite na medida. A alta do dólar no dia não pode ser atribuída inteira a Cuba, porque a semana entre o Natal e o Ano-Novo tem poucos negócios e outras notícias influenciaram o mercado. A cotação média do Banco Central, a PTAX, chegou a cair 0,15% em relação à de 24 de dezembro (Banco Central, 2026).
+
+A história do açúcar sugere ainda uma pergunta para quem exporta alimentos. Se outro fornecedor deixar a ilha, haverá espaço. A experiência de 1960 indica que ele será de quem tiver produto, preço e forma segura de receber.
+
+## O que fazer, conforme o seu negócio
+O ataque muda pouco no comércio e pode mudar mais pelo dólar, a partir de altas pequenas e duradouras. As sanções e o crédito pesam para quem negocia diretamente com a ilha.
+
+Quem vende a Cuba deve identificar o comprador e o banco, conferir se o produto está entre os alimentos e medicamentos, pedir à seguradora a cobertura de guerra por escrito e avisar cedo sobre qualquer atraso. Quem importa de qualquer país pode calcular quanto cada 1% do dólar acrescenta à próxima fatura e dividir o fechamento do câmbio em mais de uma data. Quem não importa nem exporta deve perguntar ao fornecedor até quando vale o preço atual. Convém fazer isso antes do primeiro pedido de janeiro.
+""",
+ # base 5,648: 211,1 x 5,648 = 1.192,3; 27.370 x (5,6796 - 5,648) = 864,9; 35.040 x 0,0316 = 1.107,3; equilibrio 211,1 / 27.370 = 0,7713%; 1% = 1.545,9; 184,95 / 356.750 = 0,0518%; 705 / 211,1 = 3,34; 211,1 / 568,1 = -62,8%
+ graficos=[{
+  "titulo": "Açúcar importado pelos Estados Unidos, de 1958 a 1965", "sub": "Em mil toneladas curtas (907 kg cada)",
+  "x": "Ano", "anos": True, "eixo_x": [1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965], "eixo_y": [0, 1000, 2000, 3000, 4000],
+  "rot": ("{}", "{} mil toneladas"), "fonte": "Ballinger (1978, tabela 33). Outros países: exclui Filipinas e inclui o Brasil, sem valor separado na fonte.",
+  "linhas": [
+   ("Outros países, com o Brasil", "l", [(1958, 279), (1959, 279), (1960, 1445), (1961, 2945), (1962, 3340), (1963, 3360), (1964, 2369), (1965, 2647)], [(1958, 279, (0, -12, "start")), (1961, 2945, (-8, -8, "end")), (1963, 3360, (0, -12, "middle")), (1965, 2647, (6, -12, "end"))]),
+   ("Cuba", "r", [(1958, 3438), (1959, 3215), (1960, 2390), (1961, 0), (1965, 0)], [(1958, 3438, (4, -10, "start")), (1960, 2390, (-8, 14, "end")), (1961, 0, (8, -8, "start"))]),
+  ]}, {
+  "titulo": "Custo da alta do dólar em um mês de importações e um ano de vendas a Cuba", "sub": "Em milhões de R$",
+  "x": "Alta do dólar mantida por um mês, em %", "eixo_x": [0, 0.5, 1, 1.5, 2], "eixo_y": [0, 1000, 2000, 3000, 4000],
+  "rot": ("alta de {}%", "R$ {} milhões"), "fonte": "elaboração própria, com importações de novembro de 2026 (GGN, 2026), vendas a Cuba (Pereira Jr., 2026) e dólar de R$ 5,648.",
+  "linhas": [
+   ("Custo a mais das importações", "l", [(0, 0), (2, 3092)], [(0.56, 865, (10, 18, "start")), (1, 1546, (-8, -10, "end")), (2, 3092, (-10, -8, "end"))]),
+   ("Um ano de vendas a Cuba", "r", [(0, 1192), (2, 1192)], [(2, 1192, (0, 18, "end"))]),
+  ]}],
+ refs=[
+  "AÇÚCAR. **Conjuntura Econômica**, Rio de Janeiro, 1961. Disponível em: <https://periodicos.fgv.br/rce/article/download/65848/63557/139320>. Acesso em: 29 dez. 2026.",
+  "AFP. Cuba diz que não vai se render diante de ameaças de novos ataques de Trump. **O Tempo**, 29 dez. 2026. Disponível em: <https://www.otempo.com.br/mundo/2026/12/29/cuba-diz-que-nao-vai-se-render-diante-de-ameacas-de-novos-ataques-de-trump>. Acesso em: 29 dez. 2026.",
+  "AGROINDÚSTRIA açucareira. **Conjuntura Econômica**, Rio de Janeiro, v. 23, n. 6, p. 49-58, jun. 1969. Disponível em: <https://periodicos.fgv.br/rce/article/download/68379/66028/143461>. Acesso em: 29 dez. 2026.",
+  "BALLINGER, R. A. **A history of sugar marketing through 1974**. Washington: U.S. Department of Agriculture, 1978. (Agricultural Economic Report, 382). Disponível em: <https://ers.usda.gov/publications/40540>. Acesso em: 29 dez. 2026.",
+  "BANCO CENTRAL DO BRASIL. **Dólar americano (venda), diário**. Série 1 do Sistema Gerenciador de Séries Temporais. 2026. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=15/12/2026&dataFinal=29/12/2026>. Acesso em: 29 dez. 2026.",
+  "BEZERRA, G. H. M. **Da revolução ao reatamento**: a política externa brasileira e a questão cubana (1959-1986). Brasília, DF: Fundação Alexandre de Gusmão, 2012. Disponível em: <https://funag.gov.br/loja/download/935-Da_Revolucao_ao_Reatamento.pdf>. Acesso em: 29 dez. 2026.",
+  "BRASIL. **Lei nº 10.184, de 12 de fevereiro de 2001**. Com a redação da Lei nº 15.359, de 24 de março de 2026, art. 8º. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15359.htm>. Acesso em: 29 dez. 2026.",
+  "BRASIL. **Decreto nº 8.327, de 16 de outubro de 2014**. Promulga a Convenção das Nações Unidas sobre Contratos de Compra e Venda Internacional de Mercadorias. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8327.htm>. Acesso em: 29 dez. 2026.",
+  "BRASIL. Ministério das Relações Exteriores. **Ataque dos Estados Unidos a Cuba**. Nota à imprensa, 28 dez. 2026a. Reproduzida por DefesaNet. Disponível em: <https://www.defesanet.com.br/geopolitica/agenda-trump/nota-itamaraty-ataque-dos-estados-unidos-a-cuba/>. Acesso em: 29 dez. 2026.",
+  "CALDARA, D.; IACOVIELLO, M. Measuring geopolitical risk. **American Economic Review**, v. 112, n. 4, p. 1194-1225, 2022. Disponível em: <https://www.matteoiacoviello.com/gpr_files/GPR_PAPER.pdf>. Acesso em: 29 dez. 2026.",
+  "CANAL RURAL. **Ibovespa fecha estável e dólar comercial sobe 0,57%**. 28 dez. 2026. Disponível em: <https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/>. Acesso em: 29 dez. 2026.",
+  "CLEARY GOTTLIEB STEEN & HAMILTON. **Trump administration begins to implement new Cuba secondary sanctions regime**. Nova York, maio 2026. Disponível em: <https://www.clearygottlieb.com/-/media/files/alert-memos-2026/trump-administration-begins-to-implement-new-cuba-secondary-sanctions-regime-targeting-business-with.pdf>. Acesso em: 29 dez. 2026.",
+  "COMÉRCIO exterior: prejudicado pela política cambial. **Conjuntura Econômica**, Rio de Janeiro, fev. [1963]. Disponível em: <https://periodicos.fgv.br/rce/article/download/66473/64109/140604>. Acesso em: 29 dez. 2026.",
+  "CORREIO BRAZILIENSE. **Tensão entre EUA e Cuba pressiona mercados e impulsiona dólar no Brasil**. 28 dez. 2026. Disponível em: <https://www.correiobraziliense.com.br/economia/2026/12/7560604-tensao-entre-eua-e-cuba-pressiona-mercados-e-impulsiona-dolar-no-brasil.html>. Acesso em: 29 dez. 2026.",
+  "DOMINGOS, C. S. M. Ligações perigosas: a deterioração das relações entre os governos de João Goulart e John Kennedy no ano de 1962. **Tempo**, v. 24, n. 3, p. 525-545, 2018. Disponível em: <https://www.scielo.br/j/tem/a/c8y7rfkMhvRqmFPcxTbg4rv/?lang=pt>. Acesso em: 29 dez. 2026.",
+  "ESTADOS UNIDOS. Senate. Committee on Finance. **Sugar**. Report n. 125, 87th Congress. Washington, 1961. Disponível em: <https://www.finance.senate.gov/imo/media/doc/Rpt87-125.pdf>. Acesso em: 29 dez. 2026.",
+  "ESTADOS UNIDOS. **Public Law 87-535**. Sugar Act Amendments of 1962. Washington, 1962. Disponível em: <https://usc-cdn.house.gov/statutes/pl/87/535.pdf>. Acesso em: 29 dez. 2026.",
+  "ESTADOS UNIDOS. Presidente. **Executive Order 14404**, 1 maio 2026a. Disponível em: <https://www.presidency.ucsb.edu/documents/executive-order-14404-imposing-sanctions-those-responsible-for-repression-cuba-and-for>. Acesso em: 29 dez. 2026.",
+  "EURONEWS. **Cuba corta relações diplomáticas com os EUA na sequência de um ataque militar**. 28 dez. 2026a. Disponível em: <https://pt.euronews.com/2026/12/28/trump-anuncia-que-os-eua-lancaram-ataque-de-precisao-contra-cuba>. Acesso em: 29 dez. 2026.",
+  "EURONEWS. **Cuba defiant as Trump threatens to 'go all the way' with more US air strikes**. 29 dez. 2026b. Disponível em: <https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes>. Acesso em: 29 dez. 2026.",
+  "FEDERLE, J. et al. The price of war. **American Economic Review**, v. 116, n. 3, p. 791-827, 2026. Disponível em: <https://www.aeaweb.org/doi/10.1257/aer.20241355>. Acesso em: 29 dez. 2026.",
+  "FRANCHINI NETO, H. A Política Externa Independente em ação: a Conferência de Punta del Este de 1962. **Revista Brasileira de Política Internacional**, v. 48, n. 2, p. 129-151, 2005. Disponível em: <https://www.scielo.br/j/rbpi/a/LPmXQQHXrCBLpyXK5SxtBtz/>. Acesso em: 29 dez. 2026.",
+  "GGN. **Balança comercial: superávit de novembro de 2026**. Dez. 2026. Disponível em: <https://jornalggn.com.br/economia/balanca-comercial-superavit-novembro-2026/>. Acesso em: 29 dez. 2026.",
+  "INFOBAE. **Cuba al borde del colapso**: la CEPAL proyecta una caída del 11.5% del PIB. 17 dez. 2026. Disponível em: <https://www.infobae.com/cuba/2026/12/17/cuba-al-borde-del-colapso-la-cepal-proyecta-una-caida-del-115-del-pib-turismo-en-ruinas-y-15-millones-de-emigrantes/>. Acesso em: 29 dez. 2026.",
+  "OFAC. **Frequently asked question 1264**. Washington: U.S. Department of the Treasury, 6 ago. 2026a. Disponível em: <https://ofac.treasury.gov/faqs/1264>. Acesso em: 29 dez. 2026.",
+  "OFAC. **Frequently asked questions 1277 and 1278**. 20 nov. 2026b. Reproduzidas por U.S.-Cuba Trade and Economic Council. Disponível em: <https://www.cubatrade.org/blog/2026/11/21/vbuo4dgma121rm513ic0fefc5jo1lb>. Acesso em: 29 dez. 2026.",
+  "PEREIRA JR., J. Ataque dos EUA a Cuba amplia riscos para exportadores brasileiros. **Economic News Brasil**, 28 dez. 2026. Disponível em: <https://economicnewsbrasil.com.br/2026/12/28/ataque-dos-eua-a-cuba-exportacoes-brasileiras/>. Acesso em: 29 dez. 2026.",
+  "REUTERS. Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba. **InfoMoney**, 28 dez. 2026. Disponível em: <https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/>. Acesso em: 29 dez. 2026.",
+  "REVISTA FÓRUM. **Antes de atacar Cuba, Trump impôs sanções a porto financiado pelo BNDES e inaugurado por Dilma**. 28 dez. 2026. Disponível em: <https://revistaforum.com.br/global/porto-financiado-pelo-bndes-cuba>. Acesso em: 29 dez. 2026.",
+  "SANTOS, B. A.; SILVA, M. A. da. As relações contemporâneas entre Brasil e Cuba: do intercâmbio comercial à cooperação. **Conjuntura Global**, v. 5, n. 3, p. 622-637, 2016. Disponível em: <https://revistas.ufpr.br/conjgloblal/article/download/50549/31595>. Acesso em: 29 dez. 2026.",
+  "TRIBUNA DO PARANÁ. **Cuba acumula dívida de R$ 6,19 bilhões com o Brasil**. 28 dez. 2026. Disponível em: <https://www.tribunapr.com.br/noticias/economia/cuba-acumula-divida-de-r-619-bilhoes-com-o-brasil/>. Acesso em: 29 dez. 2026.",
+  "UNCITRAL. **Status: United Nations Convention on Contracts for the International Sale of Goods**. 2026. Disponível em: <https://uncitral.un.org/en/node/671>. Acesso em: 29 dez. 2026.",
+  "YOUNIK. **Brasil tem negócios com Cuba? Veja o que exporta, o que importa e a dívida do BNDES**. 28 dez. 2026. Com dados do Comex Stat. Disponível em: <https://younik.com.br/brasil-tem-negocios-com-cuba-veja-o-que-exporta-o-que-importa-e-a-divida-do-bndes/>. Acesso em: 29 dez. 2026.",
+ ],
+ pitch="Revisamos contratos de exportação, importação e fornecimento: quem assume a variação do dólar, o que acontece se o porto fechar, quando avisar o comprador e se o produto e o banco estão ao alcance das sanções. Você recebe a análise por escrito, com a redação sugerida para cada cláusula.",
+ msg="Olá! Li a análise sobre o ataque a Cuba e quero revisar os contratos em dólar da minha empresa.",
+ chamada="Informe o que a empresa compra ou vende no exterior, em que moeda e a data do próximo embarque ou pagamento.",
+ faq=[("Empresa brasileira pode continuar vendendo para Cuba?", "Pode. O governo brasileiro pede o fim do embargo americano (Brasil, 2026a), e não localizamos norma brasileira que proíba essa venda. A cautela vem da ordem executiva 14.404, que permite aos Estados Unidos sancionar estrangeiros que forneçam ao governo cubano ou atuem em certos setores (Estados Unidos, 2026a, seção 2). Alimentos, medicamentos e equipamentos médicos estão fora do alvo declarado (OFAC, 2026a). Para outros produtos, verifique antes quem é o comprador, quem o controla e se o seu banco aceita a operação, porque a recusa do pagamento costuma aparecer depois do embarque."),
+      ("O ataque a Cuba vai aumentar a gasolina no Brasil?", "Não há sinal disso até agora. O Brent caiu 0,7% no dia do ataque, porque Cuba não exporta petróleo (Reuters, 2026). O preço do combustível depende mais do Oriente Médio, do dólar e dos tributos. O caminho possível seria indireto: se o conflito se prolongar e o dólar subir por semanas, o petróleo importado fica mais caro em reais, mesmo com a cotação externa parada. Para quem tem frota, pesa mais no orçamento de janeiro a definição dos tributos federais sobre a gasolina, zerados pelo Decreto nº 13.200 só até 31 de dezembro."),
+      ("Posso cancelar um contrato por causa do conflito?", "Depende do que ficou impossível e de quando o contrato foi assinado. Na venda internacional entre empresas do Brasil e de Cuba, o art. 79 da Convenção de Viena afasta a indenização se houver impedimento imprevisível e insuperável, com aviso em prazo razoável (Brasil, 2014). O efeito dura enquanto durar o impedimento, e a outra parte conserva os demais direitos. Se a obrigação apenas ficou mais cara, a via costuma ser a renegociação. Guarde as provas, como aviso do armador, recusa do banco e carta da seguradora, com data."),
+      ("O Brasil pode ganhar mercado com a crise?", "Pode haver espaço em alimentos, mas a história recomenda prudência. Quando os Estados Unidos deixaram de comprar açúcar cubano, em 1960, o Brasil entrou na divisão das cotas, mas sua exportação total do produto foi menor em 1964 do que em 1959 (Agroindústria, 1969). Além disso, a ilha tem pouca moeda forte e uma dívida vencida de US$ 705 milhões com a União (Tribuna do Paraná, 2026). Para o exportador, a decisão passa por receber antes do embarque ou por uma garantia de banco aceito no Brasil.")],
+ fontes=[],
+ leia=["contratos-longo-prazo-reforma-tributaria-clausulas", "nota-fiscal-produtor-rural-2027", "tempo-para-cobrar-contrato-na-justica-por-estado"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

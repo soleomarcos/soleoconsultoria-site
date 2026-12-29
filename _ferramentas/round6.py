@@ -491,7 +491,7 @@ def grafico_linhas(g, num=1):
     """Linhas prontas de texto_setor.py ou de artigo, com valor nos pontos rotulados.
     rot = como ler x e y no texto alternativo; um ponto pode trazer (dx, dy, âncora) do rótulo."""
     W, H, L, T, B = 440, 300, g.get("esq", 50), 22, 250  # esq: margem do eixo y, maior para número longo
-    bx = str if g.get("anos") else br  # ano no eixo x sai sem ponto de milhar
+    bx = str if g.get("anos") else lambda v: br(v) if v == int(v) else str(v).replace(".", ",")  # ano sem ponto de milhar; decimal com vírgula
     ex, ey = g["eixo_x"], g["eixo_y"]
     X = lambda v: round(L + 12 + (v - ex[0]) / (ex[-1] - ex[0]) * (W - L - 44), 1)  # noqa: E731
     Y = lambda v: round(B - (v - ey[0]) / (ey[-1] - ey[0]) * (B - T), 1)  # noqa: E731

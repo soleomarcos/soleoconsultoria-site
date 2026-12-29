@@ -325,6 +325,9 @@ S["cnpj-produtor-rural-2027"] = (
 <rect x="755" y="306" width="270" height="18" rx="9" fill="{INK}" opacity=".75"/><rect x="755" y="342" width="200" height="14" rx="7" fill="{INK}" opacity=".25"/><rect x="755" y="374" width="235" height="14" rx="7" fill="{INK}" opacity=".25"/></g>""",
 )
 
+S["ataque-a-cuba-impactos-economia-brasileira"] = ("contratos", "", f"""
+{_pilha(210, 500, 9, GOLD)}<g filter="url(#sh)"><path d="M350 430 h440 l-52 92 h-330 z" fill="url(#cream)"/><rect x="690" y="330" width="62" height="100" fill="url(#cream)"/><rect x="704" y="346" width="34" height="22" fill="{INK}"/>{"".join(f'<rect x="{402 + i % 4 * 68}" y="{378 - i // 4 * 52}" width="62" height="46" rx="4" fill="{GOLD if i % 3 else CREAM}"/>' for i in range(8))}</g><path d="M330 552 q40 -22 80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="{GOLD}" stroke-width="9" stroke-linecap="round"/>{coin(990, 300, 100, "US$", fs=66)}""")
+
 # ---------- Negócios em Dados (estudos.py) ----------
 def _bar(x, y, w, h, on=False, fill=None):
     return f'<rect x="{x}" y="{y - h}" width="{w}" height="{h}" rx="6" fill="{fill or ("url(#gold)" if on else "url(#cream)")}"/>'

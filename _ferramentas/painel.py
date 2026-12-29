@@ -122,9 +122,19 @@ def hoje():
         f'<section class="pn16" id="economia"><div class="wrap"><div class="hd16"><h2>{"O que a semana traz para a sua empresa" if B.domingo(e) else "O que mudou na semana" if e.get("tipo") == "semana" else "O que mudou para a sua empresa"}</h2>'
         f'<a href="{ed}">Ler a edição completa</a><p><time datetime="{e["data"]}">{B.extenso(e["data"]).capitalize()}</time></p></div>'
         f'<div class="hj16"><div><a class="mc16 bl" href="{esc(m["url"])}">{foto(fs[0], "(max-width:760px) 100vw, 480px")}<span><small>{esc(m["selo"])}</small><b>{esc(m["titulo"])}</b><em>{esc(curto)}</em></span></a><ul class="nt16">{nt}</ul></div>'
-        f'<div class="la16">{barra.boletim("pt", "inicio")}{prazos(dt.date.fromisoformat(e["data"]))}</div></div>'
+        f'<div class="la16">{barra.boletim("pt", "inicio")}{prazos(dt.date.fromisoformat(e["data"]))}</div></div>{especial(e["data"])}'
         f'<div class="ixh" data-l="pt"><div class="ixg">{"".join(I.cel(k) for k in I.HOME)}</div><p class="ixm"><a href="/indices-economicos/">Ver todos os índices →</a><a href="/oportunidades/">Leilões públicos e altas do dia →</a></p></div></div></section>\n'
     )
+
+
+def especial(ref):
+    x = P.ESPECIAL
+    if not x or ref > x["ate"]:
+        return ""
+    assert (ROOT / x["url"].strip("/") / "index.html").exists(), x["url"]
+    li = "".join(f"<li><b>{esc(n)}</b>{esc(t)}</li>" for n, t in x["fatos"])
+    return (f'<a class="es16 bl" id="especial" href="{x["url"]}">{foto(x["foto"], "(max-width:760px) 100vw, 420px")}<span><small>{esc(x["selo"])}</small><b class="t16">{esc(x["titulo"])}</b>'
+            f'<em>{esc(x["texto"])}</em><i>Ler a análise completa</i></span><ul>{li}</ul></a>')
 
 
 def resolver():

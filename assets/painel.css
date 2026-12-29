@@ -43,6 +43,11 @@ html .pn16 .ag16{padding:18px}.ag16 ul{margin-top:6px!important}.ag16 li{display
 .ag16 time{display:grid;place-items:center;align-self:start;border-radius:7px;background:var(--az2);color:#fff;font-weight:700;font-size:20px;line-height:1;padding:8px 0}html .pn16 .ag16 time small{color:#fff;font-size:13.5px;font-weight:600;margin-top:3px}
 .ag16 em{display:block;font-style:normal;font-size:14px;font-weight:700;color:var(--to)}.ag16 em:empty{display:none}.ag16 b{font-weight:600;color:var(--tf)}.ag16 span{display:block;font-size:14.5px;color:var(--t2);margin-top:2px}.ag16>a{display:block;padding:12px 0 0}
 .pn16 .ixh{margin-top:20px}
+/* análise em destaque */
+.es16{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr) minmax(0,.9fr);margin-top:20px}.es16 img{width:100%;height:100%;min-height:250px}.es16>span{padding:24px}
+.es16 .t16{display:block;font:600 27px/1.2 "Source Serif 4",Georgia,serif;color:var(--tf);margin:6px 0 10px}.es16 em{display:block;font-style:normal;line-height:1.5}.es16 i{display:block;font-style:normal;font-weight:600;color:var(--to);margin-top:12px}
+html .pn16 .es16 ul{padding:20px 24px;border-left:1px solid var(--lin);display:grid;align-content:center}.es16 li{padding:10px 0;font-size:15.5px;line-height:1.35;color:var(--t2)}.es16 li+li{border-top:1px solid var(--lin)}.es16 li b{display:block;font-size:24px;line-height:1.2;color:var(--tf);font-variant-numeric:tabular-nums}
+@media(max-width:999px){.es16{grid-template-columns:minmax(0,1fr)}.es16 img{height:200px;min-height:0}html .pn16 .es16 ul{border-left:0;border-top:1px solid var(--lin)}}
 /* resolver, leitura, ferramentas */
 html .pn16 .rs16{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.rs16 a{display:grid;grid-template-rows:auto 1fr;height:100%}.rs16 img{width:100%;height:auto;aspect-ratio:16/9;transition:transform .35s}.rs16 a:hover img{transform:scale(1.05)}
 .rs16 a>span{position:relative;padding:13px 16px 17px;background:var(--sup)}.rs16 b{display:block;font:600 19.5px/1.22 "Source Serif 4",Georgia,serif;color:var(--tf);margin-top:3px}

@@ -156,13 +156,13 @@ def page():
         "<h2>O que o curso não faz pela sua empresa</h2>"
         "<p>O curso explica a regra geral. Já a escolha entre Simples e regime regular, a cláusula de um contrato longo ou a sucessão dependem dos seus números e dos seus documentos. Uma decisão leva à outra, porque o que você muda no imposto afeta o contrato, o preço e o trabalho de quem emite a nota.</p>"
         f'<p>Essa parte é o nosso trabalho. Na Soléo Consultoria Empresarial, olhamos o jurídico, o contábil e o administrativo do caso na mesma conversa, junto com o seu contador.</p>'
-        '<div class="prox"><div><h3>Para empresas</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 50 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
+        '<div class="prox"><div><h3>Para empresas</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 30 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
         f'{a}/servicos/">Ver os serviços para empresas</a></div>'
         '<div><h3>Para escritórios contábeis</h3><p>Retaguarda técnica mensal, com canal para dúvidas, nota técnica por caso e reunião de atualização. O cliente continua sendo do escritório.</p>'
         f'{a}/servicos/">Conhecer a retaguarda técnica</a></div></div>'
         f'<p>Depois da primeira decisão, o acompanhamento pode seguir nas outras <a href="{SITE}/areas-de-atuacao/">áreas de atuação</a>, como {a}/areas-de-atuacao/contratos-empresariais/">contratos</a>, {a}/areas-de-atuacao/lgpd-e-compliance/">compliance</a> e {a}/areas-de-atuacao/holding-e-sucessao/">holding e sucessão</a>.</p>'
         + r5.ad("6022356477") + r5.faq_html(FAQ)
-        + f'<div class="cta"><h2>Fez o curso? Traga as dúvidas para o seu caso</h2><p>Comece pela triagem de 5 minutos no WhatsApp. A primeira reunião de 50 minutos também é sem custo.</p><a class="btn" href="{wa("Olá! Li o artigo dos cursos gratuitos e quero fazer a triagem da minha empresa.")}" target="_blank" rel="noopener">Agendar a triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Fez o curso? Traga as dúvidas para o seu caso</h2><p>Comece pela triagem de 5 minutos no WhatsApp. A primeira reunião de 30 minutos também é sem custo.</p><a class="btn" href="{wa("Olá! Li o artigo dos cursos gratuitos e quero fazer a triagem da minha empresa.")}" target="_blank" rel="noopener">Agendar a triagem pelo WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + r5.card("cbs-e-ibs-o-que-sao-e-diferencas", "rt", "Reforma Tributária", "CBS e IBS: o que são, diferenças e o que substituem", "Ler artigo")
         + r5.card("como-precificar-com-cbs-e-ibs", "preco", "Preço", "Como precificar com CBS e IBS", "Ler artigo")

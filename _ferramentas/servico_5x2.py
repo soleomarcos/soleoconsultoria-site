@@ -77,7 +77,7 @@ def pagina():
         "<p>Você pode contratar o trabalho completo ou só a parte que falta.</p>"
         "<h2>Como funciona</h2><ol>"
         "<li><b>Triagem.</b> Cinco minutos pelo WhatsApp, sem custo. Você conta a atividade, os dias em que abre e quantas pessoas trabalham.</li>"
-        "<li><b>Primeira reunião.</b> São 50 minutos online, também sem custo. No fim, você sabe o que precisa ser resolvido primeiro.</li>"
+        "<li><b>Primeira reunião.</b> São 30 minutos online, também sem custo. No fim, você sabe o que precisa ser resolvido primeiro.</li>"
         "<li><b>Proposta por escrito.</b> Ela traz o que será feito, o prazo e o valor.</li>"
         "<li><b>Escala e custos.</b> Montamos as opções com os seus números, e você escolhe em reunião.</li>"
         "<li><b>Documentos e entrega.</b> Redigimos os avisos e aditivos e passamos as orientações ao seu contador ou RH.</li></ol>"

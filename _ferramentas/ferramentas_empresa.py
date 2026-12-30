@@ -100,7 +100,7 @@ def pg_custo():
         "<h1>Quanto custa um funcionário para a sua empresa</h1>"
         f'<p class="lead">Um salário de R$ 2.500 custa cerca de {redondo(s)} por mês no Simples e {redondo(p)} no Lucro Presumido, antes dos benefícios. Troque os números pelos da sua empresa e veja também quanto é preciso vender para pagar a contratação.</p>'
         + form +
-        f'<div class="cta"><p>Vai contratar ou reduzir a equipe? Envie os números e analisamos com você o contrato, o regime de imposto e o efeito no caixa. A primeira reunião, de 50 minutos, não tem custo.</p>{botao(msg)}</div>'
+        f'<div class="cta"><p>Vai contratar ou reduzir a equipe? Envie os números e analisamos com você o contrato, o regime de imposto e o efeito no caixa. A primeira reunião, de 30 minutos, não tem custo.</p>{botao(msg)}</div>'
         "<h2>O regime de imposto muda o custo</h2>"
         "<p>O mesmo salário de R$ 2.500, com risco médio, FAP 1, contribuição a terceiros de 5,8%, reserva para a multa do FGTS e nenhum benefício:</p>"
         + tabela(["Regime", "Custo médio por mês", "Acima do salário"], [["Simples: Anexos I, II, III e V", reais(s), pct(s)], ["Simples: Anexo IV", reais(iv), pct(iv)], ["Lucro Presumido ou Real", reais(p), pct(p)]])

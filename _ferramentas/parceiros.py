@@ -39,7 +39,7 @@ def pagina():
         "<h1>Você mantém o seu contador, e nós trabalhamos com ele</h1>"
         '<p class="lead">“Vou ter que trocar de contador?” Não. Ele já conhece os seus números e sabe como a empresa chegou até aqui. Recomeçar com outro profissional custaria tempo e informação.</p>'
         "<p>Por isso a Soléo Consultoria Empresarial trabalha com o contador que você já tem. Ele segue com a contabilidade, e nós cuidamos do que está ligado a ela, como um contrato que vai vencer, a saída de um sócio ou a dúvida sobre qual regime de imposto escolher.</p>"
-        f'<div class="cta"><p>A triagem é feita pelo WhatsApp e leva cerca de 5 minutos. A primeira reunião, de 50 minutos, também não tem custo.</p>{botao(MSG, "Fale conosco")}</div>'
+        f'<div class="cta"><p>A triagem é feita pelo WhatsApp e leva cerca de 5 minutos. A primeira reunião, de 30 minutos, também não tem custo.</p>{botao(MSG, "Fale conosco")}</div>'
         "<h2>Como isso funciona no dia a dia</h2>"
         "<p>Primeiro, queremos entender o que está acontecendo. Você conta o problema, diz se já tem contador e sai da reunião com as três prioridades da sua empresa.</p>"
         "<p>Se fizer sentido continuar, enviamos uma proposta por escrito, com o que será feito, o prazo e o valor.</p>"

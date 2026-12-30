@@ -105,3 +105,8 @@ main .stage li,main .dado{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .resp{background:var(--sup);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:16px 20px;margin:18px 0}.resp p{margin:0}
 main .r6home ol li{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 @media(max-width:480px){.contact a[href^="mailto:"]{font-size:14px;overflow-wrap:anywhere}}
+/* chamada de contato no meio do artigo */
+main .ctam{display:flex;gap:18px;align-items:center;justify-content:space-between;background:var(--sup3);border:1px solid var(--lin);border-radius:8px;padding:18px 20px;margin:28px 0}
+main .ctam p{margin:0;color:var(--tf);font-weight:600;text-align:left;line-height:1.5}main .ctam a{flex:none;background:var(--az);color:#fff!important;text-decoration:none;font-weight:700;border-radius:6px;padding:13px 20px}main .ctam a:hover{background:var(--az2)}
+main .ctam a:focus-visible{outline:3px solid var(--to);outline-offset:2px}
+@media(max-width:640px){main .ctam{flex-direction:column;align-items:stretch}main .ctam a{text-align:center}}

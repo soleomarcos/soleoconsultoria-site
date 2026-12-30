@@ -131,7 +131,7 @@ def footer():
         '<footer class="ft8" data-r8><div class="w8 g">'
         '<div><div class="b8"><img src="/brasao-104.webp" alt="" width="52" height="52" loading="lazy"><b>Soléo Consultoria Empresarial</b></div>'
         "<p>Consultoria jurídica, contábil e administrativa para empresas. Atendimento nacional e internacional, 100% online, em português, inglês e espanhol.</p>"
-        '<p class="legal">Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ 68.804.940/0001-77 · © 2026</p></div>'
+        '<p class="legal">Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ 68.804.940/0001-77 · Rua Piauí, 211, Sala 41, 4º andar, Centro, Londrina/PR, CEP 86010-420 · © 2026</p></div>'
         '<div><h3>Atuação</h3><ul><li><a href="/servicos/">Serviços</a></li><li><a href="/areas-de-atuacao/">Áreas de atuação</a></li>'
         '<li><a href="/reforma-tributaria-por-setor/">Reforma Tributária por setor</a></li><li><a href="/diagnostico-empresarial/">Diagnóstico empresarial</a></li><li><a href="/monte-seu-pacote/">Monte seu pacote</a></li><li><a href="/aulas/">Aulas</a></li></ul></div>'
         '<div><h3>Conteúdo</h3><ul><li><a href="/problemas-da-empresa/">Problemas da empresa</a></li><li><a href="/temas/">Temas</a></li><li><a href="/artigos/">Artigos</a></li><li><a href="/boletim/">Boletim diário</a></li><li><a href="/simulador-cbs-ibs/">Simulador de CBS e IBS</a></li>'

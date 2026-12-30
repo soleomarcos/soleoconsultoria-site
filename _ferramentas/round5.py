@@ -659,6 +659,7 @@ def page_servicos():
             "@type": "Organization",
             "telephone": "+55-43-99156-0185",
             "email": "atendimento@soleoconsultoria.com.br",
+            "address": {"@type": "PostalAddress", "streetAddress": "Rua Piauí, 211, Sala 41, 4º andar, Centro", "addressLocality": "Londrina", "addressRegion": "PR", "postalCode": "86010-420", "addressCountry": "BR"},
             "areaServed": "BR",
             "image": f"{SITE}/og-selo.jpg",
             "hasOfferCatalog": catalog,

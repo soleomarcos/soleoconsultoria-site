@@ -35,6 +35,7 @@
   d.addEventListener("click", function (e) {
     var a = e.target.closest("a[href]"); if (!a) return;
     if (a.href.indexOf("wa.me/55") > -1) set("s11_ct", "ok");
+    if (a.dataset.ev === "wa_meio") ev("contato_meio", { page_path: P });
     if (a.href.indexOf("calendar.app.google") > -1) ev("agenda_click", { page_path: P });
   });
 
@@ -168,10 +169,10 @@
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && cx && cx.classList.contains("v")) fecha(); });
   $$("[data-nl11]").forEach(function (b) { b.addEventListener("click", function () { abre(true); }); });
 
-  /* ---- convite de contato: setores, serviços, áreas e problemas ----
+  /* ---- convite de contato: setores, serviços, áreas, problemas e artigos com chamada no meio (.ctam) ----
      Quem lê essas páginas procura solução para a própria empresa: o convite automático é para conversar, e o boletim fica como segunda opção.
      Mesmo gatilho do boletim. Fechou: 30 dias sem repetir. Já chamou no WhatsApp: nunca mais. */
-  var ct = null, ctOn = lg === "pt" && pag && /^\/(reforma-tributaria-por-setor|servicos|areas-de-atuacao|problemas-da-empresa)\//.test(P);
+  var ct = null, ctOn = lg === "pt" && pag && (/^\/(reforma-tributaria-por-setor|servicos|areas-de-atuacao|problemas-da-empresa)\//.test(P) || (/^\/artigos\/.+/.test(P) && $(".ctam")));
   function abreCt() {
     var setor = /^\/reforma-tributaria-por-setor\/.+/.test(P);
     ct = d.createElement("div"); ct.className = "nl11 ct16"; ct.setAttribute("role", "dialog"); ct.setAttribute("aria-labelledby", "ct16-t");

@@ -79,7 +79,7 @@ def pe(lang):
     m = TX["es"]["marca"]
     return (f'<footer class="ft8"><div class="w8 g"><div><div class="b8"><img src="/brasao-104.webp" alt="" width="52" height="52" loading="lazy"><b>{m}</b></div>'
             "<p>Atención a empresas en Brasil y en el exterior, 100% en línea, en español, inglés y portugués.</p>"
-            f'<p class="legal">{m} es el nombre comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (registro de empresa en Brasil) 68.804.940/0001-77 · © 2026</p></div>'
+            f'<p class="legal">{m} es el nombre comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (registro de empresa en Brasil) 68.804.940/0001-77 · Rua Piauí, 211, Sala 41, 4.º piso, Centro, Londrina, PR, 86010-420, Brasil · © 2026</p></div>'
             f'<div><h3>Contenido</h3><ul><li><a href="{RAIZ["es"]}">Estudios y datos</a></li><li><a href="/es/#reforma">Calendario de la reforma</a></li></ul></div>'
             '<div><h3>Servicios</h3><ul><li><a href="/es/consultoria-reforma-tributaria-brasil/">Consultoría en CBS e IBS</a></li><li><a href="/es/simulador-cbs-ibs/">Simulador CBS e IBS</a></li></ul></div>'
             f'<div><h3>Contacto</h3><ul><li><a href="{en.WA}{quote(TX["es"]["wa"])}" target="_blank" rel="noopener">WhatsApp +55 43 99156-0185</a></li><li><a href="mailto:{en.MAIL}">{en.MAIL}</a></li><li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.youtube.com/@soleoconsultoria" target="_blank" rel="noopener">YouTube</a></li>'

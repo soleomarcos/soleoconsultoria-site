@@ -260,7 +260,7 @@ def header(cur):
 
 FOOT = ('<footer class="ft8"><div class="w8 g"><div><div class="b8"><img src="/brasao-104.webp" alt="" width="52" height="52" loading="lazy"><b>Soléo Business Consulting</b></div>'
         "<p>Support for companies in Brazil and abroad, 100% online, in English, Spanish and Portuguese.</p>"
-        '<p class="legal">Soléo Business Consulting is the trade name of 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (Brazilian company ID) 68.804.940/0001-77 · © 2026</p></div>'
+        '<p class="legal">Soléo Business Consulting is the trade name of 68.804.940 MARCOS ANTONIO GONCALVES SOLEO · CNPJ (Brazilian company ID) 68.804.940/0001-77 · Rua Piauí, 211, Room 41, 4th floor, Centro, Londrina, PR, 86010-420, Brazil · © 2026</p></div>'
         f'<div><h3>Foreign companies</h3><ul><li><a href="{HUB}">Overview</a></li><li><a href="{LIT}">Litigation defense</a></li><li><a href="{REP}">Legal representative and entry</a></li><li><a href="{CUS}">Import and customs</a></li></ul></div>'
         f'<div><h3>Tax Reform</h3><ul><li><a href="{TAX}">CBS and IBS consulting</a></li><li><a href="{SIM}">CBS and IBS simulator</a></li><li><a href="/en/insights/">Business insights</a></li></ul></div>'
         f'<div><h3>Contact</h3><ul><li><a href="{WA}{quote("Hello! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">WhatsApp +55 43 99156-0185</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li><a href="https://www.linkedin.com/company/soleoconsultoria/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.youtube.com/@soleoconsultoria" target="_blank" rel="noopener">YouTube</a></li>'
@@ -272,7 +272,8 @@ def pagina(u, p, base):
     crumbs = [("Home", "/en/")] + ([] if u == HUB else [("Foreign companies", HUB)]) + [(p["nav"], u)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "@id": url + "#service", "name": p["h1"], "url": url, "description": p["desc"], "serviceType": p["eb"],
-         "provider": {"@type": "Organization", "@id": SITE + "/#org", "name": "Soléo Business Consulting", "url": SITE + "/", "email": MAIL, "telephone": "+55 43 99156-0185"},
+         "provider": {"@type": "Organization", "@id": SITE + "/#org", "name": "Soléo Business Consulting", "url": SITE + "/", "email": MAIL, "telephone": "+55 43 99156-0185",
+                      "address": {"@type": "PostalAddress", "streetAddress": "Rua Piauí, 211, Sala 41, 4º andar, Centro", "addressLocality": "Londrina", "addressRegion": "PR", "postalCode": "86010-420", "addressCountry": "BR"}},
          "areaServed": {"@type": "Country", "name": "Brazil"}, "audience": {"@type": "BusinessAudience", "audienceType": "Foreign companies with interests in Brazil"},
          "availableChannel": {"@type": "ServiceChannel", "serviceUrl": url, "availableLanguage": ["en", "es", "pt-BR"]}},
         {"@type": "WebPage", "@id": url, "url": url, "name": p["title"], "inLanguage": "en", "datePublished": DATA, "dateModified": DATA,

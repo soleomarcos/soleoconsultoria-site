@@ -52,8 +52,8 @@ def baixa(url, tentativas=3, espera=30):
                 if r.length:
                     raise ConnectionError("arquivo incompleto")
                 return b"".join(partes)
-        except Exception:
-            if i == tentativas - 1 or (PRAZO[0] and time.monotonic() + 5 > PRAZO[0]):
+        except Exception as e:
+            if getattr(e, "code", 0) == 304 or i == tentativas - 1 or (PRAZO[0] and time.monotonic() + 5 > PRAZO[0]):
                 raise
             time.sleep(3 * (i + 1))
 
@@ -85,8 +85,15 @@ def uma_vez(f):
 
 # ---------- Banco Central (SGS) ----------
 def sgs(cod, dias):
-    ini = (HOJE - dt.timedelta(days=dias)).strftime("%d/%m/%Y")
-    d = js(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{cod}/dados?formato=json&dataInicial={ini}&dataFinal={HOJE:%d/%m/%Y}")
+    for extra in range(3):
+        ini = (HOJE - dt.timedelta(days=dias + extra)).strftime("%d/%m/%Y")
+        try:
+            d = js(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{cod}/dados?formato=json&dataInicial={ini}&dataFinal={HOJE:%d/%m/%Y}")
+            break
+        except urllib.error.HTTPError as e:
+            # o Banco Central às vezes responde 304, sem dados, para um endereço exato; com um dia a mais, responde certo
+            if e.code != 304 or extra == 2:
+                raise
     s = [(dt.datetime.strptime(x["data"], "%d/%m/%Y").date().isoformat(), float(x["valor"])) for x in d if x["valor"] not in ("", None)]
     if not s:
         raise ValueError(f"série {cod} vazia")

@@ -1,36 +1,36 @@
 {
- "data": "2026-12-29",
- "edicao": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/",
+ "data": "2026-12-30",
+ "edicao": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/",
  "o_que_muda": [
-  "Com margem de 20%, uma venda de R$ 10 mil não paga exige quase cinco vendas iguais para ser reposta. Com 10%, quase 14.",
-  "Sem cláusula de multa e juros, a regra legal não cobre o custo de um atraso de 90 dias financiado no banco.",
-  "Antes de liberar os pedidos de janeiro, defina o limite de cada cliente e o dia em que a entrega é suspensa."
+  "Um aluguel de R$ 10 mil corrigido pelo IGP-M passa a R$ 10.673 em janeiro. Pelo IPCA até novembro, iria a R$ 10.482.",
+  "Se for propor a troca do índice, peça que ela valha só para os próximos reajustes, sem recalcular os anos anteriores.",
+  "Confira no contrato o índice, o mês de referência e a data do último aumento. Reajuste antes de um ano é nulo."
  ],
  "itens": [
   {
+   "selo": "Imóveis",
+   "titulo": "IGP-M fecha 2026 em 6,73% e corrige parte dos aluguéis de janeiro",
+   "url": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/#n1"
+  },
+  {
    "selo": "Brasil",
-   "titulo": "Atrasos no crédito chegam a 5,2% e batem recorde",
-   "url": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/#n1"
+   "titulo": "Desemprego cai a 5%, o menor da série, e a renda média é recorde",
+   "url": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/#n2"
   },
   {
    "selo": "Mundo",
-   "titulo": "Estados Unidos atacam alvos militares em Havana, e Cuba rompe relações",
-   "url": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/#n2"
-  },
-  {
-   "selo": "Mercados",
-   "titulo": "Magazine Luiza sobe 12,39% com notícia de possível sócio chinês",
-   "url": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/#n4"
+   "titulo": "Juro longo dos Estados Unidos chega a 5,1%, e a Bolsa de Nova York cai",
+   "url": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/#n5"
   },
   {
    "selo": "Energia e combustíveis",
-   "titulo": "Petróleo cai a US$ 90,15, e a gasolina segue sem regra para janeiro",
-   "url": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/#n5"
+   "titulo": "Governo planeja retomar R$ 0,10 de tributo por litro de gasolina em janeiro",
+   "url": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/#n3"
   },
   {
    "selo": "Campo",
-   "titulo": "Milho termina 2026 com safra recorde e saca entre R$ 55 e R$ 63 no Sul",
-   "url": "/boletim/2026-12-29-inadimplencia-recorde-venda-a-prazo/#n6"
+   "titulo": "Boi gordo sobe até R$ 15 por arroba em Mato Grosso no fim do ano",
+   "url": "/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/#n6"
   }
  ]
 }

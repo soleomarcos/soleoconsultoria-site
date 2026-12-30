@@ -1,6 +1,6 @@
 # Soléo Consultoria Empresarial
 
-> Consultoria para empresas com atendimento nacional e internacional, 100% online, em português, inglês e espanhol, sobre Reforma Tributária, contratos, crédito e formação de preço. Atendimento em três etapas: triagem de 5 minutos e primeira reunião de 50 minutos, sem compromisso e sem custo, e parecer escrito em até 3 dias úteis, contratado por proposta.
+> Consultoria para empresas com atendimento nacional e internacional, 100% online, em português, inglês e espanhol, sobre Reforma Tributária, contratos, crédito e formação de preço. Atendimento em três etapas: triagem de 5 minutos e primeira reunião de 30 minutos, sem compromisso e sem custo, e parecer escrito em até 3 dias úteis, contratado por proposta.
 
 ## Páginas
 - [Início](https://www.soleoconsultoria.com.br/): atendimento, soluções, calendário da Reforma Tributária (2026 a 2033), perguntas frequentes e contato.
@@ -36,6 +36,7 @@
 ## Contato
 - WhatsApp: (43) 99156-0185
 - E-mail: atendimento@soleoconsultoria.com.br
+- Endereço: Rua Piauí, 211, Sala 41, 4º andar, Centro, Londrina/PR, CEP 86010-420
 - Responsável: Marcos Soléo, consultor empresarial
 - Identificação: Soléo Consultoria Empresarial é o nome comercial de 68.804.940 MARCOS ANTONIO GONCALVES SOLEO, CNPJ 68.804.940/0001-77
 

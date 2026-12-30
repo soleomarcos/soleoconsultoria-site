@@ -29,7 +29,7 @@ CSS = """<style id="artd">.prox{display:grid;grid-template-columns:repeat(auto-f
 def pitch(tema):
     return (
         f"<h2>Como podemos ajudar</h2><p>{tema} Na Soléo Consultoria Empresarial, o jurídico, o contábil e o administrativo olham o caso na mesma conversa, e o seu contador participa.</p>"
-        '<div class="prox"><div><h3>Para empresas e famílias empresárias</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 50 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
+        '<div class="prox"><div><h3>Para empresas e famílias empresárias</h3><p>A primeira conversa é sem custo e sem compromisso: triagem de 5 minutos pelo WhatsApp e reunião online de 30 minutos, que termina com as três prioridades do caso. O parecer escrito, com prazos e base legal, é contratado por proposta e sai em até 3 dias úteis.</p>'
         f'{a}/servicos/">Ver os serviços para empresas</a></div>'
         "<div><h3>Para escritórios contábeis</h3><p>Retaguarda técnica mensal, com canal para dúvidas, nota técnica por caso e reunião de atualização. O cliente continua sendo do escritório.</p>"
         f'{a}/servicos/">Conhecer a retaguarda técnica</a></div></div>'

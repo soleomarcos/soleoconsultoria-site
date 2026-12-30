@@ -484,7 +484,7 @@ PACOTES = [
         "desc": "Antes de qualquer contratação, analisamos a sua empresa e dizemos o que é urgente e o que pode esperar.",
         "itens": [
             "Triagem de 5 minutos pelo WhatsApp",
-            "Reunião online de 50 minutos sobre o caso",
+            "Reunião online de 30 minutos sobre o caso",
             "As três prioridades do caso, ditas ao fim da reunião",
         ],
         "obs": "Sem custo e sem compromisso.",
@@ -610,7 +610,7 @@ def page_servicos():
     faq = [
         (
             "Quanto custa?",
-            "A triagem e a primeira reunião, de 50 minutos, são sem custo. No parecer e nos demais serviços, o escopo, o prazo e o valor vêm na proposta, depois dessa conversa.",
+            "A triagem e a primeira reunião, de 30 minutos, são sem custo. No parecer e nos demais serviços, o escopo, o prazo e o valor vêm na proposta, depois dessa conversa.",
         ),
         (
             "O atendimento é presencial?",
@@ -659,6 +659,7 @@ def page_servicos():
             "@type": "Organization",
             "telephone": "+55-43-99156-0185",
             "email": "atendimento@soleoconsultoria.com.br",
+            "address": {"@type": "PostalAddress", "streetAddress": "Rua Piauí, 211, Sala 41, 4º andar, Centro", "addressLocality": "Londrina", "addressRegion": "PR", "postalCode": "86010-420", "addressCountry": "BR"},
             "areaServed": "BR",
             "image": f"{SITE}/og-selo.jpg",
             "hasOfferCatalog": catalog,
@@ -715,7 +716,7 @@ def page_servicos():
         "<li>Proposta por escrito com escopo, prazo e valor, apresentada em reunião.</li>"
         "<li>Execução e entrega com a recomendação e o prazo de cada decisão.</li></ol>"
         + faq_html(faq)
-        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 50 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a><p>Se preferir escrever antes, <a href="/pre-atendimento/">conte o caso no pré-atendimento</a>. Nenhuma pergunta é obrigatória.</p></div>'
+        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 30 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a><p>Se preferir escrever antes, <a href="/pre-atendimento/">conte o caso no pré-atendimento</a>. Nenhuma pergunta é obrigatória.</p></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,

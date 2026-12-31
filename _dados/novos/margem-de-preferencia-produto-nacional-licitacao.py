@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='margem-de-preferencia-produto-nacional-licitacao',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Margem de preferência',
     title='Margem de preferência: quanto o nacional pode custar a mais',

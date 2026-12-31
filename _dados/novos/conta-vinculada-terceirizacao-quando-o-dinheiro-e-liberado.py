@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='conta-vinculada-terceirizacao-quando-o-dinheiro-e-liberado',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Conta vinculada',
     title='Conta vinculada na terceirização: quando sai o dinheiro',

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='fiscal-recusou-o-servico-contrato-publico-como-receber',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Fiscal recusou o serviço',
     title='Fiscal recusou o serviço: como registrar e receber',

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='inexigibilidade-exclusivo-artista-advogado-que-prova-serve',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Inexigibilidade',
     title='Inexigibilidade de licitação: que prova o órgão aceita',

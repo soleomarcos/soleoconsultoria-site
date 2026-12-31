@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='credenciamento-vender-ao-governo-sem-disputar-preco',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Credenciamento',
     title='Credenciamento: vender ao governo sem disputar preço',

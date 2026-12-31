@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='diligencia-na-licitacao-documento-que-faltou',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Documento que faltou',
     title='Diligência na licitação: dá para enviar o que faltou?',

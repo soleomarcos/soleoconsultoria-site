@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='matriz-de-riscos-licitacao-antes-de-dar-o-preco',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Matriz de riscos',
     title='Matriz de riscos na licitação: o que ler antes do preço',

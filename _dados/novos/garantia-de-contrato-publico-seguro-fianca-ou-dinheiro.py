@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='garantia-de-contrato-publico-seguro-fianca-ou-dinheiro',
-    data='2027-01-11',
+    data='2027-01-21',
     chip=('contratos', 'Licitações'),
     crumb='Garantia do contrato',
     title='Garantia de contrato público: seguro, fiança ou dinheiro',

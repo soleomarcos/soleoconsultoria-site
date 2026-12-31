@@ -26,7 +26,7 @@ A ligação entre os níveis é o ponto central. Irregularidades que, em conjunt
 ## A lista que o fiscal tem na mão
 A instrução da fiscalização traz 23 indicadores de condição degradante (Brasil, 2021, Anexo II). Entre eles: falta de água potável; água sem higiene; ausência de sanitários; alojamento sem vedação, segurança, higiene ou conforto; pessoas demais no espaço; falta de cama ou rede; famílias diferentes na mesma moradia; e salário retido.
 
-A mesma norma avisa que a lista não fecha o assunto e que a avaliação considera a qualidade do conjunto, e não uma soma de pontos. Isso explica por que não existe resposta para "quantos itens são tolerados".
+A mesma norma avisa que a lista não fecha o assunto e que a avaliação é qualitativa, feita sobre o conjunto. Isso explica por que não existe resposta para "quantos itens são tolerados".
 
 A medida do que é adequado está em outra norma, a **NR-31**, que trata da segurança no trabalho rural (Brasil, 2024a). As duas funcionam juntas: a NR-31 diz como deve ser, e a instrução diz quando a distância ficou grave.
 
@@ -72,7 +72,7 @@ A Constituição ainda prevê a perda da terra onde houver exploração de traba
 
 A Justiça também discute quanta prova é necessária. Rocha e Moura (2025) analisaram um processo no Pará, com 43 trabalhadores que bebiam água de córrego. A discussão sobre a precariedade habitual do lugar chegou ao STF, que reconheceu a repercussão geral do tema. Não localizamos julgamento final. Até lá, dizer que "na região é assim" é uma defesa de resultado incerto.
 
-Nos Estados Unidos, a regra federal para alojamento temporário pede 50 pés quadrados por pessoa no dormitório, cerca de 4,65 m² (Estados Unidos, [20--]). Nos mesmos 36 m², dormiriam sete pessoas, e não 16. Lá também há um chuveiro para cada dez e proibição de beliche triplo. A comparação mostra que a medida brasileira é um mínimo apertado, e que uma folga no projeto evita discussão na próxima fiscalização.
+Nos Estados Unidos, a regra federal para alojamento temporário pede 50 pés quadrados por pessoa no dormitório, cerca de 4,65 m² (Estados Unidos, [20--]). Nos mesmos 36 m², dormiriam sete pessoas, contra 16 em beliches no Brasil. Lá também há um chuveiro para cada dez e proibição de beliche triplo. A comparação mostra que a medida brasileira é um mínimo apertado, e que uma folga no projeto evita discussão na próxima fiscalização.
 
 ## Cinco dias para deixar pronto
 Degradante é o que tira a dignidade, e isso se mede no colchão, no banheiro e na água. Para os 24 trabalhadores do exemplo, a ordem é: água potável com laudo; camas e metragem; banheiros e chuveiros; local de refeição; e, por último, o registro com fotos datadas e lista de quem ocupa cada cama.

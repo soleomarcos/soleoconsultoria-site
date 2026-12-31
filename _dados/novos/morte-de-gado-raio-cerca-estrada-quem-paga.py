@@ -32,7 +32,7 @@ As três partem da mesma pergunta, que é quem controlava o risco. Ninguém cont
 ## Três vacas, R$ 25 mil e o pedido que ficou pelo caminho
 Em outubro de 2023, um produtor de Itapagipe, em Minas, encontrou três vacas leiteiras mortas sob a fiação rompida. O Tribunal de Justiça manteve a condenação da distribuidora em R$ 25 mil pelos animais, com apoio em uma declaração do sindicato rural sobre o preço (Consultor Jurídico, 2026).
 
-O produtor também pedia R$ 78.870 pelo leite que deixou de vender. Não levou, por falta de prova. Perdeu ainda os R$ 15 mil de dano moral que a primeira instância havia dado, porque a morte de bovinos, sozinha, não gera esse direito.
+O produtor também pedia R$ 78.870 pelo leite que deixou de vender. O tribunal negou esse pedido por falta de prova. Perdeu ainda os R$ 15 mil de dano moral que a primeira instância havia dado, porque a morte de bovinos, sozinha, não gera esse direito.
 
 GRAF|Gráfico 1 – A maior parte do pedido caiu por falta de prova|Valores discutidos no caso de Itapagipe (MG), em R$|Consultor Jurídico (2026)
 : Leite não vendido, negado = 78870 | R$ 78.870 | *
@@ -48,7 +48,7 @@ AD
 ## O raio: raro no país, pesado para quem perde
 De 2010 a 2020, 2.973 bovinos morreram por raio no Brasil, segundo levantamento citado por Ambrósio, Toledo e Amaral (2022). A perda foi estimada em R$ 15 milhões, cerca de R$ 5 mil por cabeça. Mato Grosso liderou, com 437 mortes. A média, de 270 por ano, parece pequena, mas esconde a concentração: em um dos casos relatados no estudo, morreram 16 de 30 vacas.
 
-Por isso, a conta do seguro não deve ser feita pela média do país, e sim pela sua pior noite. Se o rebanho dorme junto, perto de cerca longa ou de árvore isolada, um único raio pode levar metade do lote. Confira se a apólice cobre raio, eletrocussão e transporte, que costumam vir separados.
+Por isso, faça a conta do seguro pensando na pior noite do seu rebanho. Se o rebanho dorme junto, perto de cerca longa ou de árvore isolada, um único raio pode levar metade do lote. Confira se a apólice cobre raio, eletrocussão e transporte, que costumam vir separados.
 
 Com a morte, a lei do seguro manda avisar a seguradora prontamente e evitar que o dano aumente (Brasil, 2024, art. 66). Ela tem até 30 dias para dizer se cobre, contados da entrega dos documentos, e outros 30 para pagar (arts. 86 e 87). O pedido justificado de novos documentos suspende a contagem. Recusado o pagamento, o segurado tem um ano para ir à Justiça (art. 126).
 

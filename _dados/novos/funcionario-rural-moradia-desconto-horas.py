@@ -8,7 +8,7 @@ ARTIGO = dict(slug="funcionario-rural-moradia-desconto-horas", data="2027-01-11"
  curta="em 2027, dá para descontar até R$ 348,60 por mês pela casa e até R$ 435,75 pela comida, com autorização escrita e anterior. Os limites são calculados sobre o salário mínimo, mesmo que o empregado ganhe mais. O trajeto de casa até o serviço não entra na jornada. O deslocamento entre uma frente e outra, durante o dia, entra.",
  corpo="""
 ## A casa era de graça, até virar processo
-O dono cede a casa da sede ao vaqueiro, põe a energia na conta da fazenda e almoça com a equipe. Na folha, aparece um desconto simbólico ou nenhum. Funciona por anos. Quando o contrato acaba, a casa que era favor passa a ser discutida como salário.
+O dono cede a casa da sede ao vaqueiro, põe a energia na conta da fazenda e almoça com a equipe. Na folha, aparece um desconto simbólico ou nenhum. O arranjo funciona por anos. Quando o contrato acaba, a casa que era favor passa a ser discutida como salário.
 
 A cena é comum porque a fazenda mistura três coisas que a cidade separa: trabalho, moradia e transporte. Quanto pode ser descontado de cada uma, e que hora conta como trabalho? A resposta interessa a quem tem empregado rural fixo, a quem contrata para a safra e a quem faz a folha dos dois.
 
@@ -60,7 +60,7 @@ Desde 16 de dezembro de 2026, o limite é de 42 horas por semana, com dois dias 
 
 **Espera por máquina, chuva ou ordem: conta**, se o empregado precisa ficar no local. Se foi dispensado e pode ir embora, a situação muda, e o registro deve mostrar a hora da dispensa.
 
-O ponto em que a conclusão se inverte está no embarque. Se antes de entrar no ônibus o empregado abastece, carrega ferramenta ou recebe tarefas, a jornada começou ali. A decisão do TST trata do trajeto, e não do trabalho feito antes dele.
+O ponto em que a conclusão se inverte está no embarque. Se antes de entrar no ônibus o empregado abastece, carrega ferramenta ou recebe tarefas, a jornada começou ali. A decisão do TST trata só do trajeto.
 
 No País de Gales, o limite da casa é um valor fixo: £1,97 por semana quando o empregador cede uma casa ao trabalhador, e £6,31 por dia em outra acomodação, para quem trabalhou ao menos 15 horas na semana (País de Gales, 2025). Lá, não há porcentagem para errar. A lição é escrever o desconto em reais no contrato e atualizá-lo em janeiro, quando muda o mínimo.
 

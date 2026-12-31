@@ -47,7 +47,7 @@ GRAF|Gráfico 1 – Cada animal revendido tira R$ 3.500 da garantia|Parte do sal
 
 AD
 
-O gráfico mostra o ponto de virada. Com 40 garrotes no pasto, o gado cobre o saldo. Abaixo disso, falta. E o número muda com o preço: se o garrote cair 10%, para R$ 3.150, serão precisos 45 animais para cobrir os mesmos R$ 140 mil. Por isso a garantia só em gado pede vistoria mensal, e não apenas registro.
+O gráfico mostra o ponto de virada. Com 40 garrotes no pasto, o gado cobre o saldo. Abaixo disso, falta. E o número muda com o preço: se o garrote cair 10%, para R$ 3.150, serão precisos 45 animais para cobrir os mesmos R$ 140 mil. Por isso a garantia só em gado pede vistoria mensal, além do registro.
 
 Há um limite na reserva de domínio. O vendedor escolhe entre cobrar as parcelas ou retomar os animais, depois de protestar o título ou interpelar o comprador (Brasil, 2002, arts. 525 e 526). Se retomar, retém do que recebeu o necessário para cobrir a depreciação e as despesas, devolve o excesso e cobra o que faltar (art. 527).
 

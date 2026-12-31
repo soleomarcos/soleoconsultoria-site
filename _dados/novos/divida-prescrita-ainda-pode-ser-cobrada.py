@@ -4,7 +4,7 @@ ARTIGO = dict(slug="divida-prescrita-ainda-pode-ser-cobrada", data="2026-12-31",
  h1="Dívida prescrita ainda pode ser cobrada? Os prazos, o protesto e o que o STJ vai decidir",
  desc="Contrato prescreve em 5 anos e duplicata em 3, mas uma mensagem reconhecendo a dívida recomeça a conta. Veja os prazos e o que falta o STJ definir.",
  alt="Calendário de cinco anos ao lado de um contrato vencido",
- llms="cobrança de dívida prescrita entre empresas no Brasil: prazos dos arts. 205 e 206 do Código Civil e da Lei das Duplicatas, interrupção pelo reconhecimento (art. 202, VI), renúncia (art. 191), pagamento de dívida prescrita (art. 882), protesto, REsp 2.088.100/SP, Tema repetitivo 1.264 ainda sem tese em 30/12/2026 e regra dos Estados Unidos.",
+ llms="cobrança de dívida prescrita entre empresas no Brasil: prazos dos arts. 205 e 206 do Código Civil e da Lei das Duplicatas, interrupção pelo reconhecimento (art. 202, VI), renúncia (art. 191), pagamento de dívida prescrita (art. 882), protesto, REsp 2.088.100/SP, Tema repetitivo 1.264 ainda sem tese em 31/12/2026 e regra dos Estados Unidos.",
  curta="depois da prescrição, o credor perde o direito de exigir o pagamento na Justiça, embora a dívida continue existindo e quem paga por vontade própria não receba o dinheiro de volta. Sobre a cobrança por telefone, carta ou plataforma, a Terceira Turma do STJ já disse que não pode, e o tribunal ainda vai fixar uma regra para todos os casos no Tema 1.264. Antes de responder a uma cobrança antiga, confira a data.",
  corpo="""
 ## A cobrança chega anos depois
@@ -47,7 +47,7 @@ AD
 ## Telefone, protesto e plataforma: o que está decidido e o que não está
 Em 2023, a Terceira Turma do STJ decidiu que a prescrição impede também a cobrança fora da Justiça, como ligações e mensagens (Instituto de Registro Imobiliário do Brasil, 2023). No ano seguinte, a mesma Turma entendeu que deixar o nome do devedor em uma plataforma de renegociação não é, por si, cobrança. Bastiani e Pitta (2026) examinam essa distinção e as dúvidas que ela deixou.
 
-O tribunal decidiu então uniformizar o assunto no Tema 1.264, que valerá para todos os processos iguais. O julgamento começou em 10 de junho de 2026, e o relator pediu mais tempo para examinar o caso (Conjur, 2026; Trilhante, 2026). Até 30 de dezembro de 2026, não havia tese. Quem cobra e quem é cobrado deve reler este ponto antes de agir, porque a regra pode mudar.
+O tribunal decidiu então uniformizar o assunto no Tema 1.264, que valerá para todos os processos iguais. O julgamento começou em 10 de junho de 2026, e o relator pediu mais tempo para examinar o caso (Conjur, 2026; Trilhante, 2026). Até 31 de dezembro de 2026, não havia tese. Quem cobra e quem é cobrado deve reler este ponto antes de agir, porque a regra pode mudar.
 
 O cartório de protesto não verifica se o título prescreveu (Brasil, 1997, art. 9º). Se isso ocorrer, o STJ só reconheceu dano moral quando já não havia nenhum outro meio de cobrar o valor, como a ação monitória (Migalhas, 2017). Já o registro em cadastro de inadimplentes tem limite próprio: cinco anos, ainda que a execução não esteja prescrita (Superior Tribunal de Justiça, 2009).
 

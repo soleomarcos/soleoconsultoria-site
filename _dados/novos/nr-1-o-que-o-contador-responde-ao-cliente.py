@@ -54,7 +54,7 @@ O corte por número de pessoas só existe lá. Os seis pontos, porém, servem co
 ## Multa suspensa não quer dizer regra suspensa
 O Supremo prorrogou, em dezembro de 2026, a suspensão das penalidades ligadas aos riscos psicossociais por mais 90 dias, contados do dia 23, o que leva a março de 2027 (STF, 2026). As demais exigências da NR-1 continuam sujeitas a multa, e o empregado adoecido continua podendo ir à Justiça.
 
-Coloque a data no calendário do escritório. Quando a decisão for renovada ou cair, a carteira inteira vai perguntar no mesmo dia, e quem já tem a mensagem pronta ganha a semana. Deixe duas versões escritas, uma para cada resultado, e a lista de clientes separada por grupo, para o envio sair em poucos minutos naquele dia.
+Coloque a data no calendário do escritório. Quando a decisão for renovada ou cair, a carteira inteira vai perguntar no mesmo dia, e quem já tem a mensagem pronta ganha a semana. Deixe duas versões escritas, uma para cada resultado, e a lista de clientes separada por grupo, para o envio sair em poucos minutos naquele mesmo dia da decisão.
 
 ## Quando a pergunta esconde outro problema
 Algumas perguntas sobre a NR-1 não são sobre a NR-1. "Preciso fazer alguma coisa com funcionário que chora?" é um caso de saúde e, talvez, de chefia. "Tenho três afastados no mesmo setor" é um sinal que a folha já mostrava. O escritório vê afastamentos, horas extras e trocas de pessoal de cada setor antes de todo mundo.

@@ -56,7 +56,7 @@ Aproveite para checar o ponto. No emprego doméstico, o registro de horário é 
 ## Descontos que o sócio vai pedir
 Ele vai perguntar se pode descontar almoço, produto de higiene e moradia. A lei proíbe descontar alimentação, vestuário, higiene e moradia fornecidos no trabalho. Permite, com acordo escrito, plano de saúde, seguro e previdência, até 20% do salário (art. 18). Moradia só entra quando é em outro local e foi combinada.
 
-Viagem em família tem regra também: exige acordo escrito e acréscimo na hora. Diga isso antes das férias dele. Se a família quer que alguém cubra um fim de semana inteiro, calcule as horas e as folgas que serão devidas e mande o valor por escrito. Com o número à vista, quem decide é o sócio.
+Viagem em família tem regra também: exige acordo escrito e acréscimo na hora. Diga isso antes das férias dele. Se a família quer que alguém cubra um fim de semana inteiro, calcule as horas e as folgas que serão devidas e mande o valor por escrito. Com o número à vista, quem decide é o sócio, já sabendo o que vai pagar.
 
 ## Na Alemanha, o governo faz a folha
 Na Alemanha, a família que contrata alguém com ganho médio de até 603 euros por mês informa os dados a uma central pública. A central calcula as contribuições, recolhe o seguro contra acidentes e debita tudo da conta, duas vezes por ano. A parte do empregador é de no máximo 14,62% do salário em 2026 (Alemanha, 2026).

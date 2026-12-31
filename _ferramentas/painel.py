@@ -55,7 +55,7 @@ def empresa():
         '<img src="/selo-soleo-360.webp" alt="Selo da Soléo Consultoria Empresarial" width="150" height="150" fetchpriority="high">'
         '<div class="tx16"><p class="ola16" id="ola16">Soléo Consultoria Empresarial</p><h1>Consultoria jurídica, contábil e administrativa para a sua empresa</h1>'
         f"<p>A <b>Soléo Consultoria Empresarial</b> atende empresas em {len(P.AREAS)} áreas, entre elas contratos, impostos e questões entre sócios. Nesta página estão as notícias, os prazos e os índices do dia.</p></div>"
-        '<div class="ac16"><a class="btn" href="/pre-atendimento/" data-form>Agendar atendimento</a><button type="button" class="b16" id="ini16">Usar como página inicial</button>'
+        '<div class="ac16"><a class="btn" href="/pre-atendimento/" data-form>Agendar reunião</a><button type="button" class="b16" id="ini16">Usar como página inicial</button>'
         "<small>A triagem e a primeira reunião não têm custo.</small></div></div></section>\n"
     )
 

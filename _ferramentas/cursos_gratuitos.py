@@ -162,7 +162,7 @@ def page():
         f'{a}/servicos/">Conhecer a retaguarda técnica</a></div></div>'
         f'<p>Depois da primeira decisão, o acompanhamento pode seguir nas outras <a href="{SITE}/areas-de-atuacao/">áreas de atuação</a>, como {a}/areas-de-atuacao/contratos-empresariais/">contratos</a>, {a}/areas-de-atuacao/lgpd-e-compliance/">compliance</a> e {a}/areas-de-atuacao/holding-e-sucessao/">holding e sucessão</a>.</p>'
         + r5.ad("6022356477") + r5.faq_html(FAQ)
-        + f'<div class="cta"><h2>Fez o curso? Traga as dúvidas para o seu caso</h2><p>Comece pela triagem de 5 minutos no WhatsApp. A primeira reunião de 30 minutos também é sem custo.</p><a class="btn" href="{wa("Olá! Li o artigo dos cursos gratuitos e quero fazer a triagem da minha empresa.")}" target="_blank" rel="noopener">Agendar a triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Fez o curso? Traga as dúvidas para o seu caso</h2><p>Comece pela triagem de 5 minutos no WhatsApp. A primeira reunião de 30 minutos também é sem custo.</p><a class="btn" href="{wa("Olá! Li o artigo dos cursos gratuitos e quero fazer a triagem da minha empresa.")}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + r5.card("cbs-e-ibs-o-que-sao-e-diferencas", "rt", "Reforma Tributária", "CBS e IBS: o que são, diferenças e o que substituem", "Ler artigo")
         + r5.card("como-precificar-com-cbs-e-ibs", "preco", "Preço", "Como precificar com CBS e IBS", "Ler artigo")

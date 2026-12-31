@@ -489,7 +489,7 @@ PACOTES = [
         ],
         "obs": "Sem custo e sem compromisso.",
         "wa": "Olá! Gostaria de agendar a triagem para a minha empresa.",
-        "btn": "Agendar a triagem",
+        "btn": "Fale conosco no WhatsApp",
     },
     {
         "id": "imoveis",
@@ -506,7 +506,7 @@ PACOTES = [
         ],
         "obs": "Escopo, prazo e valor na proposta, depois de uma conversa técnica de 30 minutos.",
         "wa": "Olá! Quero conversar sobre o Projeto Reforma Tributária nos Imóveis para a minha empresa.",
-        "btn": "Marcar a conversa de 30 minutos",
+        "btn": "Fale conosco no WhatsApp",
     },
     {
         "id": "contratos-riscos",
@@ -716,7 +716,7 @@ def page_servicos():
         "<li>Proposta por escrito com escopo, prazo e valor, apresentada em reunião.</li>"
         "<li>Execução e entrega com a recomendação e o prazo de cada decisão.</li></ol>"
         + faq_html(faq)
-        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 30 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a><p>Se preferir escrever antes, <a href="/pre-atendimento/">conte o caso no pré-atendimento</a>. Nenhuma pergunta é obrigatória.</p></div>'
+        + f'<div class="cta"><h2>Comece pela triagem de 5 minutos</h2><p>Conte o que a empresa precisa pelo WhatsApp {WA_TXT}. A triagem e a primeira reunião, de 30 minutos, são sem custo e sem compromisso.</p><a class="btn" href="{wa("Olá! Gostaria de agendar um atendimento para a minha empresa.")}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><p>Se preferir escrever antes, <a href="/pre-atendimento/">conte o caso no pré-atendimento</a>. Nenhuma pergunta é obrigatória.</p></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             IMOVEIS_SLUG,
@@ -864,7 +864,7 @@ def page_imoveis():
         "<li>Revisar a cláusula tributária e de reajuste dos contratos longos.</li></ol>"
         + ad("6022356477")
         + faq_html(faq)
-        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma Tributária nos Imóveis</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Marcar conversa pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Quer fazer essa conta para a sua empresa?</h2><p>O <a href="{SITE}/servicos/#imoveis" style="color:#f4ead6">Projeto Reforma Tributária nos Imóveis</a> faz o levantamento, a simulação e a recomendação de cada decisão, junto com o seu contador. Comece por uma conversa técnica de 30 minutos.</p><a class="btn" href="{wa("Olá! Li o guia de imóveis e quero conversar sobre o meu caso.")}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div>'
         + '<section class="rel"><h2>Leia também</h2><div class="cards">'
         + card(
             "reforma-tributaria-simples-nacional-o-que-muda",

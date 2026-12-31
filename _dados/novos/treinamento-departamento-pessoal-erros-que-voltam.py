@@ -80,7 +80,7 @@ Comece pelo material que já existe. As [12 conferências da rescisão](/artigos
  casos=[
   ("A equipe é nova e aprende no susto", "Montamos seis casos com situações da sua carteira, sem nomes, e conduzimos os encontros com o seu coordenador. No fim, ele tem o material e o método para seguir sozinho.", "Olá! Quero treinar a equipe de departamento pessoal do meu escritório contábil."),
   ("Os erros vêm da informação do cliente", "Escrevemos as perguntas que faltam, o calendário de entrega e a cláusula de prazo para o contrato de honorários. A equipe para de adivinhar e o cliente sabe o que mandar.", "Olá! Os erros da folha vêm de informação atrasada dos clientes e quero resolver."),
-  ("As dúvidas são de lei, e não de cálculo", "Abrimos um canal para o departamento pessoal enviar dúvidas e respondemos com a fonte. As perguntas repetidas viram um manual curto do próprio escritório.", "Olá! Quero apoio para as dúvidas trabalhistas do departamento pessoal do meu escritório."),
+  ("As dúvidas são sobre a lei", "Abrimos um canal para o departamento pessoal enviar dúvidas e respondemos com a fonte. As perguntas repetidas viram um manual curto do próprio escritório.", "Olá! Quero apoio para as dúvidas trabalhistas do departamento pessoal do meu escritório."),
  ],
  venda=dict(h="23 horas por mês de retrabalho cabem em seis encontros",
   abre="O melhor material de treino está nos erros que o seu escritório já corrigiu. O que costuma faltar é tempo para transformá-los em caso e alguém de fora para conduzir sem constranger ninguém. Fazemos isso com:",

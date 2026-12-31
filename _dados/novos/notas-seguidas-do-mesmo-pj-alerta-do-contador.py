@@ -74,7 +74,7 @@ Não sugira que o prestador emita notas para outra empresa do grupo só para que
 Se o prestador também é seu cliente, há outro cuidado: você tem informação dos dois lados. Combine por escrito o que pode ser dito a cada um.
 
 ## A busca de uma hora no seu sistema
-Filtre os fornecedores pessoa jurídica com dez ou mais notas no ano e valor igual. Cruze o nome dos sócios com a folha dos últimos dois anos. Em uma carteira média, sobram poucos casos, e eles merecem uma ligação, e não um comunicado geral. Repita a busca em julho, porque contratos novos aparecem no meio do ano.
+Filtre os fornecedores pessoa jurídica com dez ou mais notas no ano e valor igual. Cruze o nome dos sócios com a folha dos últimos dois anos. Em uma carteira média, sobram poucos casos, e eles merecem uma ligação. Repita a busca em julho, porque contratos novos aparecem no meio do ano.
 
 Os que preocupam entram na [estimativa de risco](/artigos/risco-trabalhista-do-cliente-estimar-pela-folha/). Quando o prestador traz equipe própria, a conferência é a da [empresa terceirizada](/artigos/terceirizada-do-cliente-conferencia-mensal/). E a área [para contadores](/para-contadores/) mostra como analisamos cada contrato e assinamos o parecer que acompanha o seu alerta.
 """,

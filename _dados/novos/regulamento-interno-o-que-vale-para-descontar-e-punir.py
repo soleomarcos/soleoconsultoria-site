@@ -12,7 +12,7 @@ O cliente mandou o regulamento interno para o escritório aplicar. São 14 pági
 
 O departamento pessoal precisa saber o que lançar. Metade das regras não sustenta um desconto, e uma delas joga contra o próprio cliente. Quais mudam a folha de verdade?
 
-O **regulamento interno** é o conjunto de regras que a empresa escreve para o trabalho. Ele passa a fazer parte do contrato de quem o recebe. É por isso que ajuda tanto quando está certo e atrapalha tanto quando está errado.
+O **regulamento interno** é o conjunto de regras que a empresa escreve para o trabalho. Ele passa a fazer parte do contrato de quem o recebe. Um texto certo sustenta o desconto, e um texto errado serve de prova contra a empresa.
 
 ## Cláusula 1: o desconto por dano
 **Como veio:** "Todo dano ao patrimônio será descontado do salário."

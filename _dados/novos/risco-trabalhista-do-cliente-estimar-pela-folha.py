@@ -49,7 +49,7 @@ Mostre também o que a tabela deixa de fora. Sobre as diferenças de salário h�
 ## Como chegar à chance sem adivinhar
 Use três perguntas e some pontos. Existe documento que contradiz a folha, como ponto ou relatório de vendas? A regra é clara ou discutida nos tribunais? Alguém já saiu e reclamou disso? Três respostas ruins levam a chance para perto de 70%. Uma só, para perto de 30%.
 
-A decisão também varia de juiz para juiz. Na França, Cahuc e colegas (2020) analisaram mais de 145 mil julgamentos e mediram o efeito de cair com um juiz mais ou menos favorável ao empregado: cerca de dois meses de salário de diferença, ou 20% da indenização média. Para as empresas em geral, isso não mudou o rumo do negócio. Para as que têm menos de dez empregados e resultado fraco, sim. A lição para a estimativa é apresentar uma faixa de valores e dar mais atenção ao cliente pequeno e apertado.
+A decisão também varia de juiz para juiz. Na França, Cahuc e colegas (2020) analisaram mais de 145 mil julgamentos e mediram o efeito de cair com um juiz mais ou menos favorável ao empregado: cerca de dois meses de salário de diferença, ou 20% da indenização média. Para as empresas em geral, isso não mudou o rumo do negócio. Para as que têm menos de dez empregados e resultado fraco, sim. Na estimativa, convém apresentar uma faixa de valores e dar mais atenção ao cliente pequeno e apertado.
 
 ## O que vai para o balanço
 A norma contábil pede provisão quando há obrigação de fato já ocorrido, saída **provável** de dinheiro e valor que se consegue estimar (CPC, 2009, item 14). Se a saída é apenas **possível**, não se lança: informa-se em nota. Se é **remota**, nem isso (itens 27 e 28).

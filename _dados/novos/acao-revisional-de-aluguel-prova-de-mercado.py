@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="acao-revisional-de-aluguel-prova-de-mercado", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Revisional de aluguel",
+ARTIGO = dict(slug="acao-revisional-de-aluguel-prova-de-mercado", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Revisional de aluguel",
  title="Ação revisional de aluguel: que prova convence o juiz?",
  h1="Ação revisional de aluguel: como provar que o valor está fora do mercado",
  desc="Depois de três anos, dono ou lojista pode pedir o aluguel de mercado. Veja as provas aceitas, a regra dos 80% e a diferença que se acumula no processo.",

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="iptu-seguro-condominio-aluguel-comercial-quem-paga", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="IPTU e condomínio",
+ARTIGO = dict(slug="iptu-seguro-condominio-aluguel-comercial-quem-paga", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="IPTU e condomínio",
  title="IPTU, seguro e condomínio: quem paga no aluguel comercial",
  h1="IPTU, seguro e condomínio no aluguel comercial: o que é seu e o que é do dono",
  desc="O contrato pode passar IPTU e seguro ao inquilino. Fachada, fundo de reserva e taxa da imobiliária são do dono. Veja como separar o boleto linha por linha.",

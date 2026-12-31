@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="distrato-de-locacao-entrega-das-chaves", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Distrato de locação",
+ARTIGO = dict(slug="distrato-de-locacao-entrega-das-chaves", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Distrato de locação",
  title="Distrato de locação: chaves, vistoria e pintura",
  h1="Distrato de locação: até quando corre o aluguel e o que se pode cobrar na saída",
  desc="O dono não pode recusar as chaves por causa de pintura ou reparo. Veja como encerrar o aluguel comercial, o que cobrar na vistoria e o que pôr no distrato.",

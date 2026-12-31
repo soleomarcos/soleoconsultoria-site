@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="taxas-de-shopping-fundo-de-promocao-condominio", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Taxas de shopping",
+ARTIGO = dict(slug="taxas-de-shopping-fundo-de-promocao-condominio", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Taxas de shopping",
  title="Taxas de shopping: que contas o lojista pode exigir",
  h1="Taxas de shopping: o que são, quanto pesam e que contas o lojista pode exigir",
  desc="Aluguel mínimo, percentual, 13º, condomínio e fundo de promoção: veja quanto a loja precisa vender para pagar o shopping e como pedir a prestação de contas.",

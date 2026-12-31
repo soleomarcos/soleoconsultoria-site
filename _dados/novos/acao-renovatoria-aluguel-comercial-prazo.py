@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="acao-renovatoria-aluguel-comercial-prazo", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Ação renovatória",
+ARTIGO = dict(slug="acao-renovatoria-aluguel-comercial-prazo", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Ação renovatória",
  title="Ação renovatória: o prazo que fecha 6 meses antes do fim",
  h1="Ação renovatória: a janela de seis meses que protege o ponto da loja",
  desc="O lojista tem de um ano a seis meses antes do fim do contrato para pedir a renovação. Veja a sua janela, os documentos e o que se perde ao deixar passar.",
@@ -21,10 +21,10 @@ O pedido exige três condições ao mesmo tempo: contrato escrito com prazo dete
 Procure no contrato a data do último dia e use a linha mais próxima.
 
 TAB|Janela da ação renovatória conforme o fim do contrato|elaboração própria, com base em Brasil (1991, art. 51, § 5º).
-| O contrato termina em | A janela abre em | A janela fecha em | Situação em 8 de janeiro de 2027 |
+| O contrato termina em | A janela abre em | A janela fecha em | Situação em 19 de janeiro de 2027 |
 | 30 de junho de 2027 | 30 de junho de 2026 | 30 de dezembro de 2026 | Fechada |
 | 31 de agosto de 2027 | 31 de agosto de 2026 | 28 de fevereiro de 2027 | Aberta, últimas semanas |
-| 31 de dezembro de 2027 | 31 de dezembro de 2026 | 30 de junho de 2027 | Acabou de abrir |
+| 31 de dezembro de 2027 | 31 de dezembro de 2026 | 30 de junho de 2027 | Aberta há poucas semanas |
 | 31 de março de 2028 | 31 de março de 2027 | 30 de setembro de 2027 | Ainda não abriu |
 
 A segunda linha pede atenção: 28 de fevereiro de 2027 cai em um domingo. Contar com a prorrogação para segunda-feira é um risco sem recompensa. Em Santos, o Tribunal de Justiça de São Paulo manteve a derrota de um lojista que entrou com a ação um dia depois do prazo (Armani; Zotini, 2026). Trate o fim da janela como 30 dias antes da data da tabela.

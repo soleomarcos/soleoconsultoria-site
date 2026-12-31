@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="luvas-aluguel-comercial-quando-pode-cobrar", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Luvas no aluguel",
+ARTIGO = dict(slug="luvas-aluguel-comercial-quando-pode-cobrar", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Luvas no aluguel",
  title="Luvas no aluguel comercial: quando o dono pode cobrar",
  h1="Luvas no aluguel comercial: permitidas na entrada, proibidas na renovação",
  desc="O dono pode pedir luvas no primeiro contrato, mas não para renovar. Veja quanto R$ 120 mil de entrada acrescentam ao aluguel e o que exigir em troca.",

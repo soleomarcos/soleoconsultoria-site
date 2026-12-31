@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="clausula-de-vigencia-comprador-respeitar-aluguel", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Cláusula de vigência",
+ARTIGO = dict(slug="clausula-de-vigencia-comprador-respeitar-aluguel", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Cláusula de vigência",
  title="Cláusula de vigência: o comprador respeita o aluguel?",
  h1="Venderam o imóvel da loja: o comprador precisa respeitar o aluguel?",
  desc="O comprador pode pedir o imóvel em 90 dias se a cláusula de vigência não estiver na matrícula. Veja a conta que ele faz e a redação que protege o ponto.",

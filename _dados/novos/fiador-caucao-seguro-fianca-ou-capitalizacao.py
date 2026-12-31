@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="fiador-caucao-seguro-fianca-ou-capitalizacao", data="2027-01-08", chip=("preco", "Imobiliário"), crumb="Garantia do aluguel",
+ARTIGO = dict(slug="fiador-caucao-seguro-fianca-ou-capitalizacao", data="2027-01-19", chip=("preco", "Imobiliário"), crumb="Garantia do aluguel",
  title="Aluguel comercial: fiador, caução, seguro ou título?",
  h1="Contrato de aluguel com fiador ou caução? Quanto custa e quanto protege cada garantia",
  desc="Comparamos fiador, caução, seguro-fiança e título de capitalização em um aluguel de R$ 8 mil: quanto o inquilino gasta e quanto o dono recebe se houver calote.",

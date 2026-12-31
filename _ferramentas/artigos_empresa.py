@@ -137,6 +137,7 @@ def monta(a):
         refs = ""
     x["body"] = (f'<div class="resp"><p><b>Resposta curta:</b> {html.escape(a["curta"], quote=False)}</p></div>' + corpo + refs
                  + ad.pitch(html.escape(a["pitch"], quote=False)) + ad.cta(a["msg"], html.escape(a["chamada"], quote=False)))
+    x["faq"] = [(q, re.sub(r"\[([^\]]+)\]\((/[^)\s]*)\)", r"<a href='\2'>\1</a>", r)) for q, r in a["faq"]]  # link em Markdown também nas perguntas
     n = len(re.sub(r"<[^>]+>", " ", corpo + " ".join(q + " " + r for q, r in a["faq"])).split())
     x["min"] = max(4, round(n / 200))
     x["leia"] = [cartao(s) for s in a["leia"]]

@@ -80,3 +80,7 @@ SETORES = {
 from novos_artigos import junta_convites  # noqa: E402
 
 junta_convites(CONVITES)
+
+from chamadas_setores import SETORES_CH  # noqa: E402
+
+SETORES.update({k: c["meio"] for k, c in SETORES_CH.items() if c.get("meio")})

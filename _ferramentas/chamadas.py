@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Bloco "Qual é o caso da sua empresa?" e tópico comercial dos artigos (textos em _dados/chamadas.py
-e, nos artigos novos, nos campos casos e venda de _dados/artigos_empresa*.py).
+e, nos artigos novos, nos campos casos e venda de _dados/artigos_empresa*.py). Páginas de setor: _dados/chamadas_setores.py.
 
 Uso: python3 _ferramentas/chamadas.py <repo> [--conferir]. Idempotente. Rodar depois do convite_meio e antes do round9.
-O bloco dos casos entra antes do primeiro subtítulo; o tópico ocupa o lugar de "Como podemos ajudar".
+O bloco dos casos entra antes do primeiro subtítulo; o tópico ocupa o lugar de "Como podemos ajudar"
+(no setor, o da caixa com a pergunta do setor, antes das perguntas frequentes).
 """
 import html, re, sys
 from pathlib import Path
@@ -13,12 +14,16 @@ ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(ROOT / "_dados"))
 from artigos_empresa import ARTIGOS  # noqa: E402
 from chamadas import CHAMADAS  # noqa: E402
+from chamadas_setores import SETORES_CH  # noqa: E402
 from novos_artigos import NOVOS  # noqa: E402
 
 CHAMADAS = {**{a["slug"]: a for a in ARTIGOS if a.get("venda")}, **CHAMADAS}
 
 FORA = re.compile(r"\ba gente\b|garantimos|garantid[oa]|gr[áa]tis|última chance|não perca|corra|urgente|imperdível|—|vale lembrar|é importante destacar|essencial|crucial|fundamental|jornada", re.I)
 AJUDA = re.compile(r'(?:<!--vend-->.*?<!--/vend-->|<h2(?: id="como-podemos-ajudar")?>Como podemos ajudar</h2>.*?)(?=<section class="faq")', re.S)
+CAIXA = re.compile(r'(?:<!--vend-->.*?<!--/vend-->|<section class="cta6">(?:(?!</section>).)*</section>)(?=<section class="faq")', re.S)
+AULA = re.compile(r' ?<a class="alt" href="[^"]*/aulas/#.*?</a>', re.S)
+SETOR = "reforma-tributaria-por-setor"
 
 
 def confere(k, c):
@@ -53,7 +58,7 @@ def bloco(c):
     return f'<!--caso--><div class="caso"><p>Qual é o caso da sua empresa?</p>{itens}</div><!--/caso-->'
 
 
-def topico(c):
+def topico(c, aula=""):
     v = c["venda"]
     li = "".join(f"<li>{t(x)}</li>" for x in v["faz"])
     return (
@@ -64,21 +69,25 @@ def topico(c):
         + f'<div class="bt"><a class="btn" href="{wa(v["msg"])}" target="_blank" rel="noopener" data-ev="wa_topico">Fale conosco no WhatsApp</a>'
         '<a href="https://www.soleoconsultoria.com.br/pre-atendimento/">Prefiro escrever pelo formulário</a></div>'
         '<p class="peq">O parecer escrito é contratado por proposta e sai em até 3 dias úteis. É contador? '
-        '<a href="https://www.soleoconsultoria.com.br/servicos/">Conheça a retaguarda técnica para escritórios</a>.</p></section><!--/vend-->'
+        f'<a href="https://www.soleoconsultoria.com.br/servicos/">Conheça a retaguarda técnica para escritórios</a>.{aula}</p></section><!--/vend-->'
     )
 
 
-def poe(k, c):
-    p = ROOT / "artigos" / k / "index.html"
+def poe(k, c, pasta="artigos"):
+    p = ROOT / pasta / k / "index.html"
     if not p.exists():
         return f"{k}: página não existe"
     s = velho = p.read_text(encoding="utf-8")
     s = re.sub(r"<!--caso-->.*?<!--/caso-->", "", s, flags=re.S)
+    if pasta == SETOR:  # a mensagem começa pelo nome do setor, tirado dos dados estruturados da página
+        oi = f'Olá! Li a página de {re.search(r"Consultoria em Reforma Tributária para ([^\"]+)", s)[1]}. '
+        c = dict(casos=[(r, x, oi + m) for r, x, m in c["casos"]], venda={**c["venda"], "msg": oi + c["venda"]["msg"]})
     a = s.index("<article")
     h = re.search(r"(?:<!--ctm-->.*?<!--/ctm-->)?<h2[ >]", s[a:], re.S)
     i = a + h.start()
     s = s[:i] + bloco(c) + s[i:]
-    s, n = AJUDA.subn(lambda m: topico(c), s, count=1)
+    alvo = CAIXA if pasta == SETOR else AJUDA
+    s, n = alvo.subn(lambda m: topico(c, (AULA.search(m[0]) or [""])[0] if pasta == SETOR else ""), s, count=1)
     if not n:
         return f"{k}: não achei o tópico 'Como podemos ajudar' antes das perguntas frequentes"
     # sumário já montado (o round11 refaz quando a cadeia roda inteira)
@@ -89,9 +98,9 @@ def poe(k, c):
 
 erros = [f"{d['ARTIGO']['slug']}: faltam casos ou venda" for d in NOVOS if not (d["ARTIGO"].get("casos") and d["ARTIGO"].get("venda"))]
 CHAMADAS = {k: c for k, c in CHAMADAS.items() if c.get("casos")}
-erros += [x for k, c in CHAMADAS.items() for x in confere(k, c)]
+erros += [x for k, c in CHAMADAS.items() for x in confere(k, c)] + [x for k, c in SETORES_CH.items() for x in confere(k, c)]
 if not erros and "--conferir" not in sys.argv:
-    erros = [x for x in (poe(k, c) for k, c in CHAMADAS.items()) if x]
+    erros = [x for x in [poe(k, c) for k, c in CHAMADAS.items()] + [poe(k, c, SETOR) for k, c in SETORES_CH.items()] if x]
 if erros:
     sys.exit("\n".join(erros))
-print(f"chamadas: {len(CHAMADAS)} artigos")
+print(f"chamadas: {len(CHAMADAS)} artigos e {len(SETORES_CH)} setores")

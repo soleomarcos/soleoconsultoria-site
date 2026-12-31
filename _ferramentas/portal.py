@@ -11,6 +11,7 @@ import re
 import sys
 from html import escape as esc
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path[:0] = [str(ROOT / "_ferramentas"), str(ROOT / "_dados")]
@@ -107,7 +108,7 @@ def faixa(G):
 
 def barra(G, url):
     fer = next(i for i, g in enumerate(G) if g[0] == "Ferramentas")
-    xs = [("Início", "/", "", '<path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8"/>'),
+    xs = [("Fale conosco", "https://wa.me/5543991560185?text=" + quote("Olá! Gostaria de agendar um atendimento para a minha empresa."), ' target="_blank" rel="noopener"', '<path d="M4 5h16v11H9l-5 4z"/>'),
           ("Meu setor", "/reforma-tributaria-por-setor/", " data-setor", '<path d="M4 10v10h16V10M3 10l2-6h14l2 6zM9 20v-6h6v6"/>'),
           ("Resolver", "/problemas-da-empresa/", "", '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>'),
           ("Calcular", "/calculadora-custo-funcionario/", f' data-abre="{fer}"', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2"/>'),
@@ -175,8 +176,8 @@ header.hd8 .w8,header.top .wrap{height:66px;gap:14px}
 html .au15{top:var(--topo,113px);height:var(--faixa,44px);margin:calc(var(--faixa,44px)*-1) 0 0 auto;width:max-content;z-index:49;box-shadow:none;border-left:1px solid #c89f54;box-sizing:border-box}html .au15 span{display:none}html .au15 a{display:flex;align-items:center;gap:8px;height:100%;padding:0 22px;box-sizing:border-box;font-size:15px}html .au15 u{margin:0;color:#d8b371}
 html .ixf>div{max-width:none;margin-right:340px;justify-content:safe flex-end;gap:4px}}
 @media(max-width:999px){.mg14,.bq14,header .pm14{display:none!important}html body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-.bx14{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:58;background:#0b1d40;border-top:2px solid #c89f54;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 16px rgba(11,29,64,.28)}.bx14 a{display:grid;justify-items:center;align-content:center;gap:4px;min-height:62px;color:#fff;font:600 13.5px/1.1 Inter,system-ui,sans-serif;text-decoration:none;text-align:center}.bx14 svg{color:#d8b371}.bx14 a[aria-current]{background:#132a55}
-html .wa11{bottom:calc(78px + env(safe-area-inset-bottom))}html .nl11{bottom:calc(76px + env(safe-area-inset-bottom));max-height:calc(100vh - 100px)}html .tray{bottom:76px}}
+.bx14{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:58;background:#0b1d40;border-top:2px solid #c89f54;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 16px rgba(11,29,64,.28)}.bx14 a{display:grid;justify-items:center;align-content:center;gap:4px;min-height:62px;color:#fff;font:600 13.5px/1.1 Inter,system-ui,sans-serif;text-decoration:none;text-align:center}.bx14 svg{color:#d8b371}.bx14 a[aria-current]{background:#132a55}
+.bx14 a{white-space:nowrap}html .wa11{display:none}html .nl11{bottom:calc(76px + env(safe-area-inset-bottom));max-height:calc(100vh - 100px)}html .tray{bottom:76px}}
 @media(max-width:620px){header.top .hdr-cta{display:none}header.hd8 .w8,header.top .wrap{height:60px;gap:8px}}
 @media print{.mg14,.bx14,.bq14{display:none!important}}
 .dw14{position:fixed;inset:0 auto 0 0;margin:0;width:min(390px,92vw);height:100%;max-height:none;box-sizing:border-box;border:0;border-right:3px solid #c89f54;padding:0 18px 40px;background:#fff;color:#1f2937;overflow-y:auto;overscroll-behavior:contain;font:400 16px/1.4 Inter,system-ui,sans-serif}

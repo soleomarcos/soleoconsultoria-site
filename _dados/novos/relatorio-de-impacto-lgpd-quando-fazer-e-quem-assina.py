@@ -69,7 +69,7 @@ GRAF|Gráfico 1 – As medidas cortam 69% da pontuação de risco|Nota de cada r
 : Outro uso, antes = 12 | 12 | *
 : Outro uso, depois = 4 | 4
 
-O Gráfico 1 mostra onde a medida rende mais. A nota dos adolescentes cai de 16 para 4 com uma decisão que não custa equipamento: manter o cartão para eles. O vazamento continua com 5, o maior risco final, e é ele que a direção aceita ao assinar.
+O Gráfico 1 mostra onde a medida rende mais. A soma cai de 55 para 17 pontos, e a maior queda está nos menores de idade. A nota dos adolescentes cai de 16 para 4 com uma decisão que não custa equipamento: manter o cartão para eles. O vazamento continua com 5, o maior risco final, e é ele que a direção aceita ao assinar.
 
 A conclusão pode virar. Se a única medida possível deixasse a nota do vazamento em 15, o relatório recomendaria não instalar. Um documento que nunca pode dizer não perde a utilidade.
 

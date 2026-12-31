@@ -1,0 +1,490 @@
+{
+ "tipo": "noticiario",
+ "data": "2026-12-31",
+ "slug": "2026-12-31-dolar-573-quanto-custa-travar-cambio-importacao",
+ "tema": "Câmbio e importação",
+ "title_seo": "Dólar a R$ 5,73: quanto custa travar o câmbio?",
+ "titulo": "Dólar fecha 2026 a R$ 5,73: quanto custa travar o câmbio da sua compra importada",
+ "descricao": "A conta de uma compra de US$ 50 mil com e sem proteção e a opção fiscal que só abre em janeiro. E mais: emprego, gasolina, Fed, split payment e soja.",
+ "assunto": "Dólar a R$ 5,73: quanto custa travar o câmbio?",
+ "preheader": "A conta de uma compra de US$ 50 mil em 90 dias. E mais: emprego formal, gasolina em janeiro, juro nos EUA, split payment e soja.",
+ "numeros": [
+  {
+   "nome": "Dólar comercial",
+   "valor": "R$ 5,73",
+   "variacao": "+0,89% no dia",
+   "data": "30/12/2026",
+   "fonte_nome": "O Tempo"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "168.104 pontos",
+   "variacao": "-0,07% no dia",
+   "data": "30/12/2026",
+   "fonte_nome": "SpaceMoney"
+  },
+  {
+   "nome": "Selic",
+   "valor": "13,75% ao ano",
+   "variacao": "-0,25 p.p. na última mudança",
+   "data": "31/12/2026",
+   "fonte_nome": "Banco Central"
+  },
+  {
+   "nome": "IPCA em 12 meses",
+   "valor": "4,82%",
+   "variacao": "+0,19 p.p. sobre o mês anterior",
+   "data": "11/2026",
+   "fonte_nome": "IBGE"
+  },
+  {
+   "nome": "IGP-M em 12 meses",
+   "valor": "6,73%",
+   "variacao": "+0,47 p.p. sobre o mês anterior",
+   "data": "12/2026",
+   "fonte_nome": "FGV IBRE"
+  },
+  {
+   "nome": "Petróleo Brent",
+   "valor": "US$ 87,03",
+   "variacao": "-2,62% no dia",
+   "data": "30/12/2026",
+   "fonte_nome": "The Nation"
+  },
+  {
+   "nome": "Gasolina",
+   "valor": "R$ 6,44 o litro",
+   "variacao": "-0,16% na semana",
+   "data": "26/12/2026",
+   "fonte_nome": "ANP"
+  },
+  {
+   "nome": "Soja",
+   "valor": "R$ 137,40 a saca",
+   "variacao": "-0,87% na semana",
+   "data": "25/12/2026",
+   "fonte_nome": "Conab"
+  },
+  {
+   "nome": "Boi gordo",
+   "valor": "R$ 386,40 a arroba",
+   "variacao": "-1,19% na semana",
+   "data": "25/12/2026",
+   "fonte_nome": "Conab"
+  }
+ ],
+ "o_que_muda": [
+  "Travar hoje o dólar de uma compra de US$ 50 mil, com vencimento em 90 dias, custa perto de R$ 6 mil, antes da margem do banco.",
+  "Calcule a cotação em que o lucro da compra acaba. Quanto mais perto ela estiver de R$ 5,73, maior a parte a proteger.",
+  "Janeiro é o único mês para escolher como a variação do dólar entra no imposto de renda e na CSLL do ano. Decida com o contador."
+ ],
+ "artigo": {
+  "titulo": "Compra em dólar com pagamento a prazo: vale pagar para fixar a cotação?",
+  "lead": "O dólar fechou 2026 a R$ 5,73, depois de variar entre R$ 4,89 e R$ 5,97. O país perdeu 12.751 empregos formais em novembro, e a gasolina volta a pagar R$ 0,10 de tributo por litro. Para quem importa a prazo, fixar o câmbio por 90 dias custa cerca de 2% e compensa quando uma alta do dólar consumiria o lucro da compra.",
+  "secoes": [
+   {
+    "h2": "O preço da mercadoria foi fechado, mas o custo em reais ainda não",
+    "html": "<p>Uma empresa compra peças no exterior, recebe a mercadoria e tem 90 dias para pagar. O preço em dólar está no contrato. O custo em reais só será conhecido no dia do pagamento, e a venda ao cliente brasileiro muitas vezes é fechada antes disso.</p><p>Em 2026, essa espera pesou. Quem comprou em 25 de agosto, com o dólar a R$ 5,15, e pagou em 23 de novembro encontrou a cotação a R$ 5,97, uma alta de 16% (Banco Central do Brasil, 2026a). Vale a pena, então, pagar para fixar a cotação? A pergunta interessa a quem importa, a quem assina serviços em dólar e, com o sinal trocado, a quem exporta.</p>"
+   },
+   {
+    "h2": "Como funciona a proteção e de onde vem o seu custo",
+    "html": "<p><b>Risco cambial</b> é a possibilidade de o resultado mudar porque a moeda mudou de preço. Ele existe enquanto houver valor em dólar a pagar ou a receber.</p><p><b>Contrato a termo de moeda</b>, conhecido pela sigla em inglês NDF, fixa hoje a cotação de uma data futura. No vencimento não há entrega de dólares: a empresa e o banco acertam em reais a diferença entre a cotação combinada e a do dia. O produto dispensa depósito de garantia diário, mas exige um contrato geral assinado com o banco (B3, 2026).</p><p><b>Cotação a termo</b> é o preço fixado. Ela costuma ficar acima do dólar de hoje porque o juro no Brasil é maior do que nos Estados Unidos. Quem vende dólar para o futuro compra a moeda agora e deixa de aplicar em reais, e cobra por isso. O custo da proteção, portanto, sai da distância entre os dois juros e do prazo, sem envolver previsão sobre o dólar.</p>"
+   },
+   {
+    "h2": "O que a lei permite e a escolha que só se faz em janeiro",
+    "html": "<p>Contratos de comércio exterior podem ser fixados em moeda estrangeira. Fora das situações previstas em lei, a cláusula é nula (Brasil, 2021, art. 13). Por isso, a empresa que importa em dólar e revende no país em geral cobra em reais, e o risco fica com ela.</p><p>A lei tributária abre outra decisão. A regra geral manda considerar a variação cambial no imposto de renda e na CSLL, a contribuição sobre o lucro, só quando a operação é paga. A empresa pode optar pelo regime de competência, que reconhece a variação mês a mês, antes do pagamento (Brasil, 2001, art. 30). Essa opção só pode ser feita em janeiro, ou no início das atividades, e vale para o ano todo. A mudança no meio do ano depende de o dólar oscilar mais de 10% em um único mês (Receita Federal do Brasil, 2010, arts. 3º e 5º-A).</p><p>Veja a diferença. Uma compra de US$ 50 mil feita a R$ 5,97, em 23 de novembro, valia R$ 14.700 a menos em 30 de dezembro. Pela competência, esse ganho já entrou no cálculo de novembro e de dezembro, embora nada tenha sido pago. Pela regra geral, espera o pagamento. Em nossa leitura, a regra geral protege o caixa, e a competência aproxima o imposto da contabilidade.</p>"
+   },
+   {
+    "h2": "A conta de uma compra de US$ 50 mil em 90 dias",
+    "html": "<p>O exemplo usa o dólar a R$ 5,73, juro de 13,65% ao ano no Brasil (Banco Central do Brasil, 2026b) e de 4,125% nos Estados Unidos, o meio da faixa atual. Corrigimos a cotação pelo juro brasileiro de 90 dias, cerca de 3,1%, e descontamos o americano, cerca de 1%. O resultado é R$ 5,85. A margem do banco, as tarifas e os tributos da operação ficam de fora, e a cotação oferecida será diferente.</p><p>A compra vai de R$ 286.500 para R$ 292.500. A proteção custa R$ 6.000, ou 2,1%.</p>[[tabela 1]]<p>A Tabela 1 mostra o que esse valor compra. Suponha que o lote seja revendido por R$ 380 mil e tenha R$ 60 mil de outras despesas. Com a cotação fixada, sobram R$ 27.500 em qualquer situação. Sem ela, podem sobrar R$ 55.000 com o dólar a R$ 5,30 ou faltar R$ 12.500 a R$ 6,65.</p><p>O número que decide é a cotação em que o lucro acaba. Aqui, são R$ 320 mil divididos por US$ 50 mil: R$ 6,40, ou 11,7% acima da atual. Para comparar, tomar R$ 286.500 emprestados e pagar o fornecedor hoje custaria cerca de R$ 15.700 em 90 dias, pela taxa média do capital de giro, de 24,11% ao ano (Banco Central do Brasil, 2026c).</p>"
+   },
+   {
+    "h2": "Com que frequência o dólar sobe o bastante para compensar",
+    "html": "[[grafico 1]]<p>O Gráfico 1 traz a maior alta em 90 dias de cada ano. Em nove dos dez, ela passou de 9%. Refizemos a conta para todos os 2.509 períodos de 90 dias encerrados entre 2017 e 2026: a alta superou 2,1%, o custo de hoje, em 41% deles, e superou 11,7% em 6%. Na maioria dos casos, portanto, a proteção teria custado mais do que rendeu. Ela se comporta como um seguro, pago para cobrir os casos restantes. O passado não dá a probabilidade de 2027, e os períodos se sobrepõem.</p><p>O prazo altera a resposta. Em 180 dias, a cotação a termo sobe para R$ 5,98, e o custo dobra, para 4,3%. Se o lucro do lote fosse de 3% do valor da compra, a proteção o consumiria, e o caminho seria renegociar preço ou prazo. O exportador vive o inverso: ao fixar a venda, recebe a cotação maior. As projeções para o fim de 2027 vão de R$ 5,30 a R$ 6 (TV Sim Brasil, 2026), distância que mostra o limite de decidir por previsão.</p><p>Um estudo com os registros de operações em moeda estrangeira das empresas do Chile, de 2005 a 2018, encontrou prazo mediano de 88 dias nesses contratos e proteção apenas parcial, mais comum nas operações maiores. O uso apareceu associado a mais comércio e crescimento, o que não prova causa (Alfaro; Calani; Varela, 2021).</p><p>A Coreia do Sul mostra o erro oposto. Em 2008, 571 pequenas e médias exportadoras perderam dinheiro com contratos que limitavam o ganho e dobravam a perda (Dodd, 2009). Eles não tinham custo inicial e excediam a necessidade das empresas. O contrato a termo comum, no valor da fatura, não tem essa multiplicação.</p>"
+   },
+   {
+    "h2": "O que decidir antes do próximo pagamento em dólar",
+    "html": "<p>Vale fixar a cotação quando o custo cabe no lucro e uma alta possível do dólar não cabe. No exemplo, R$ 6.000 evitam que uma alta como a de agosto a novembro transforme lucro em perda. Se o preço de venda puder ser corrigido, ou se houver receita em dólar na mesma data, a proteção pode ser menor ou dispensável.</p><p>Na primeira semana de janeiro, liste as faturas em dólar, com valor e vencimento, e calcule a cotação em que cada uma deixa de dar lucro. Peça a cotação a termo a pelo menos dois bancos, para o mesmo valor e a mesma data. Recuse contrato maior do que a fatura ou com perda multiplicada. Até o fim do mês, defina com o contador o regime da variação cambial. O artigo sobre <a href=\"/artigos/financiamento-ou-capital-de-giro-custo-total/\">capital de giro</a> ajuda a comparar a proteção com o pagamento antecipado.</p>"
+   }
+  ],
+  "tabelas": [
+   {
+    "titulo": "Custo de uma compra de US$ 50 mil conforme o dólar no vencimento, em R$",
+    "cabecalho": [
+     "Dólar no vencimento",
+     "Sem proteção",
+     "Metade protegida",
+     "Tudo a R$ 5,85",
+     "Lucro do lote sem proteção"
+    ],
+    "linhas": [
+     [
+      "5,30",
+      "265.000",
+      "278.750",
+      "292.500",
+      "55.000"
+     ],
+     [
+      "5,55",
+      "277.500",
+      "285.000",
+      "292.500",
+      "42.500"
+     ],
+     [
+      "5,73",
+      "286.500",
+      "289.500",
+      "292.500",
+      "33.500"
+     ],
+     [
+      "6,00",
+      "300.000",
+      "296.250",
+      "292.500",
+      "20.000"
+     ],
+     [
+      "6,65",
+      "332.500",
+      "312.500",
+      "292.500",
+      "-12.500"
+     ]
+    ],
+    "fonte": "elaboração própria. R$ 5,30 e R$ 6 são os extremos das projeções para 2027 (TV Sim Brasil, 2026), R$ 5,55 é a mediana apurada pelo Banco Central, e R$ 6,65 repete a alta de 16% de agosto a novembro de 2026"
+   }
+  ],
+  "graficos": [
+   {
+    "titulo": "Maior alta do dólar em 90 dias, por ano",
+    "unidade": "Em %, pelo ano em que o período terminou",
+    "fonte": "elaboração própria, com base em Banco Central do Brasil (2026a)",
+    "barras": [
+     [
+      "2017",
+      9.2,
+      "9,2%"
+     ],
+     [
+      "2018",
+      20.0,
+      "20,0%"
+     ],
+     [
+      "2019",
+      11.3,
+      "11,3%"
+     ],
+     [
+      "2020",
+      37.6,
+      "37,6%"
+     ],
+     [
+      "2021",
+      14.3,
+      "14,3%"
+     ],
+     [
+      "2022",
+      16.2,
+      "16,2%"
+     ],
+     [
+      "2023",
+      6.0,
+      "6,0%"
+     ],
+     [
+      "2024",
+      14.0,
+      "14,0%"
+     ],
+     [
+      "2025",
+      13.5,
+      "13,5%"
+     ],
+     [
+      "2026",
+      16.0,
+      "16,0%",
+      true
+     ]
+    ]
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "editoria": "mercados",
+   "data": "2026-12-30",
+   "titulo": "Dólar fecha 2026 a R$ 5,73, e a Bolsa sobe 4,33% no ano",
+   "resumo": "O dólar comercial subiu 0,89% na quarta-feira, 30 de dezembro, e encerrou 2026 a R$ 5,73, com alta de cerca de 4,4% no ano, enquanto o Ibovespa, principal índice da Bolsa, ganhou 4,33%.",
+   "texto": "<p>Em 2025, o dólar havia terminado a R$ 5,49, e a Bolsa subira 33,66% (Folhapress, 2026). O dado interessa a quem importa, exporta ou tem parcela em moeda estrangeira, porque a virada do ano fecha balanços e abre orçamentos.</p><p>A moeda oscilou bem mais do que o resultado do ano sugere. Foi de R$ 4,89, em maio, a R$ 5,97, em novembro, e subiu no fim do ano com a dúvida sobre as contas públicas e com o juro americano mais alto (TV Sim Brasil, 2026). No mesmo dia, o Banco Central informou que o endividamento bruto do governo chegou a 83,6% do PIB, a soma do que o país produz, o maior nível desde março de 2021 (Reuters, 2026a).</p><p>Uma assinatura de software de US$ 1.000 por mês custava R$ 5.490 pela cotação do fim de 2025 e custa agora R$ 5.730, diferença de R$ 2.880 em um ano.</p><p>A mediana das projeções reunidas pelo Banco Central aponta R$ 5,55 no fim de 2027. As estimativas de bancos vão de R$ 5,30 a R$ 6, e o ajuste das contas do governo pode deslocá-las.</p>",
+   "impacto": "Monte o orçamento de 2027 com duas cotações, uma perto de R$ 5,55 e outra de R$ 6, e veja em qual delas o preço de venda deixa de cobrir o custo. A análise desta edição mostra quanto custa fixar o câmbio.",
+   "fonte": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727",
+   "fonte_nome": "O Tempo, com Folhapress"
+  },
+  {
+   "editoria": "brasil",
+   "data": "2026-12-30",
+   "titulo": "País perde 12.751 empregos formais em novembro, contra expectativa de alta",
+   "resumo": "O Brasil fechou 12.751 vagas com carteira assinada em novembro, o pior novembro da série atual, iniciada em 2020, segundo dados do Ministério do Trabalho divulgados na quarta-feira, 30 de dezembro.",
+   "texto": "<p>O número vem do Caged, o cadastro em que as empresas informam admissões e desligamentos. Foram 1.909.758 contratações e 1.922.509 saídas. A expectativa era de 27,5 mil vagas abertas; em novembro de 2025, foram 79,6 mil (Agência Estado, 2026). O dado interessa a quem planeja contratar e a quem vende para o consumidor.</p><p>A construção perdeu 41.933 vagas, a indústria, 36.691, e a agropecuária, 19.323. O comércio abriu 55.969, com as vendas de fim de ano. Parte da queda é própria da época: descontado esse efeito, a gestora ASA estima abertura de 13,9 mil vagas (IstoÉ Dinheiro, 2026).</p><p>O desemprego de 5%, divulgado na véspera, considera também quem trabalha sem carteira ou por conta própria. Por isso, a taxa pode cair enquanto o emprego formal encolhe.</p><p>O salário médio de admissão foi de R$ 2.414,72, com queda de 0,37% em um ano, já descontada a inflação. A XP calcula 200 mil vagas em 2027, contra cerca de 600 mil em 2026. A projeção supõe crescimento de 0,3% e será revista.</p>",
+   "impacto": "Compare o salário que pretende oferecer com a média de admissão da sua função e da sua cidade. Se a sua venda depende de renda do trabalhador, sobretudo na construção, reveja a meta do primeiro trimestre antes de repor estoque.",
+   "fonte": "https://istoedinheiro.com.br/caged-novembro-2026-emprego-formal-2027",
+   "fonte_nome": "IstoÉ Dinheiro"
+  },
+  {
+   "editoria": "energia",
+   "data": "2026-12-31",
+   "titulo": "Decreto confirma R$ 0,10 de tributo por litro de gasolina em janeiro",
+   "resumo": "O Decreto nº 13.226, assinado na quarta-feira e publicado hoje, 31 de dezembro, no Diário Oficial, volta a cobrar R$ 0,10 de tributo federal por litro de gasolina durante o mês de janeiro.",
+   "texto": "<p>Até hoje estavam zerados o PIS, a Cofins e a Cide, tributos federais que somam R$ 0,89 por litro. A regra nova interessa a transportadoras, empresas com frota e postos.</p><p>A cobrança voltou pelo PIS e pela Cofins, contribuições sobre a receita: R$ 17,81 e R$ 82,21 por mil litros. A Cide segue zerada até 31 de janeiro, assim como o PIS e a Cofins do etanol hidratado, vendido na bomba (Atlas Público, 2026). Na edição de ontem, informamos o plano de cobrar os mesmos R$ 0,10 por meio da Cide; o decreto escolheu outro tributo, com valor igual.</p><p>O valor incide sobre a gasolina pura, que compõe 68% do litro vendido (Peres, 2026a). Se o repasse for integral, a alta será de cerca de R$ 0,07 na bomba. Uma empresa que abastece 1.000 litros por mês gastará perto de R$ 68 a mais.</p><p>O decreto trata só de janeiro, e fevereiro depende de novo ato. No dia 1º de fevereiro, o ICMS, imposto estadual, sobe de R$ 1,57 para R$ 1,64 por litro. O posto define o próprio preço, e o repasse pode ser diferente do cálculo.</p>",
+   "impacto": "Inclua R$ 0,07 por litro no custo de janeiro e mais R$ 0,07 a partir de fevereiro, se o repasse for total. Em contrato de entrega, registre qual preço de combustível serviu de base, para poder pedir a revisão.",
+   "fonte": "https://atlaspublico.com.br/noticias/decreto-fixa-pis-pasep-e-cofins-sobre-gasolina-em-rs-17-81-116350",
+   "fonte_nome": "Atlas Público, com dados do Diário Oficial"
+  },
+  {
+   "editoria": "mundo",
+   "data": "2026-12-30",
+   "titulo": "Quase todos os dirigentes do Fed veem novas altas de juros em 2027",
+   "resumo": "Quase todos os dirigentes do Fed, o banco central dos Estados Unidos, consideram apropriadas novas altas de juros em 2027, segundo a ata da reunião de 8 e 9 de dezembro, divulgada na quarta-feira.",
+   "texto": "<p>Nessa reunião, a taxa básica subiu 0,25 ponto, para a faixa de 4% a 4,25% ao ano. A decisão foi unânime (Reuters, 2026b). O assunto interessa a quem tem financiamento em dólar ou depende de insumo importado, porque o juro americano mais alto tende a fortalecer a moeda.</p><p>O motivo é a inflação. O PCE, índice de preços que o Fed acompanha, subiu 3,8% em 12 meses até novembro, e a meta é de 2%. A ata cita a demanda dos centros de dados de inteligência artificial, a energia e o repasse das tarifas de importação (Peres, 2026b).</p><p>Entre os 18 dirigentes, nove projetam duas altas em 2027, oito projetam três e um espera cortes. Para uma empresa que deve US$ 50 mil com taxa variável, duas altas de 0,25 ponto acrescentam US$ 125 em seis meses, cerca de R$ 716 pela cotação de quarta-feira.</p><p>A próxima reunião será em 26 e 27 de janeiro, e o mercado atribuía cerca de 85% de chance a nova alta. A ata condiciona os aumentos ao comportamento da inflação, que ainda pode mudar o plano.</p>",
+   "impacto": "Quem tem contrato em dólar deve verificar se a taxa é fixa ou variável e em que data ela é recalculada. Se for variável e vencer depois de janeiro, peça ao banco a simulação com 0,25 e 0,50 ponto a mais. Sem operação externa, nada muda agora.",
+   "fonte": "https://melhorinvestimento.net/noticias/ata-do-fed-dezembro-2026",
+   "fonte_nome": "Melhor Investimento"
+  },
+  {
+   "editoria": "empresas",
+   "data": "2026-12-30",
+   "titulo": "Imposto separado no pagamento será opcional e só entre empresas em 2027",
+   "resumo": "A Receita Federal e o Comitê Gestor do IBS anunciaram na quarta-feira, 30 de dezembro, que o split payment começará aos poucos em 2027, de forma opcional e só em vendas entre empresas.",
+   "texto": "<p>O split payment é a separação do imposto na hora do pagamento: o banco repassa ao governo a CBS e o IBS, tributos criados pela reforma, e entrega ao vendedor o restante. Hoje, a empresa recebe o valor inteiro e recolhe depois. A mudança interessa a quem usa esse intervalo como capital de giro.</p><p>O mecanismo está na lei da reforma (Brasil, 2025, art. 27). Os testes com bancos e empresas de pagamento começaram em 15 de outubro. As principais instituições devem oferecê-lo no segundo semestre de 2027, e a implantação termina em 2028 (Receita Federal do Brasil; Comitê Gestor do IBS, 2026).</p><p>Em uma venda de R$ 10.000 antes do imposto, a alíquota de referência de 10,5% aprovada para a CBS (Agência Senado, 2026) soma R$ 1.050. Com a separação, o vendedor recebe R$ 10.000 e deixa de ter os R$ 1.050 em conta até o vencimento.</p><p>A cobrança da CBS e do IBS continua marcada para 1º de março. O comprador pode aproveitar o crédito do imposto pago por qualquer das formas previstas em lei. Falta conhecer a data em que cada banco entrará no sistema.</p>",
+   "impacto": "Nada muda no recebimento de janeiro. Em fevereiro, projete o caixa de março separando a CBS e o IBS do valor das vendas, para não contar com esse dinheiro. Antes de aderir ao mecanismo, calcule quantos dias de giro a empresa perderia.",
+   "fonte": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "fonte_nome": "Ministério da Fazenda"
+  },
+  {
+   "editoria": "campo",
+   "data": "2026-12-29",
+   "titulo": "Soja perde R$ 3 por saca em Paranaguá, e a venda para março paga menos",
+   "resumo": "A saca de soja caiu de R$ 167,50 para R$ 164,50 em Paranaguá, no Paraná, entre 15 e 23 de dezembro, segundo análise da Scot Consultoria publicada na terça-feira, 29 de dezembro.",
+   "texto": "<p>Na média de 34 praças, o preço ficou em R$ 147,94, com queda de 1,9% na quinzena e alta de 14,8% em um ano (Gonçalves, 2026). O dado interessa ao produtor que ainda tem grão para vender e a quem compra ração.</p><p>Três fatores explicam a queda: o dólar recuou no período, a colheita se aproxima e o prêmio diminuiu. Prêmio é o valor somado ou descontado da cotação de Chicago para formar o preço no porto brasileiro. A trégua comercial levou parte da procura chinesa de volta aos Estados Unidos.</p><p>O preço de exportação calculado para embarque em janeiro é de R$ 166,46 por saca; para março, de R$ 154,17. Em mil sacas, a diferença é de R$ 12.290, antes do custo de armazenar.</p><p>A Conab, companhia federal de abastecimento, prevê safra recorde de 181,6 milhões de toneladas, o que pressiona o preço. O El Niño, aquecimento do Pacífico que altera as chuvas, pode reduzir esse número. O dólar voltou a subir na quarta-feira, depois da análise, e favorece o preço em reais.</p>",
+   "impacto": "Quem tem soja guardada deve comparar a oferta de janeiro com a de março, já descontados armazenagem e juros. Quem compra farelo ou ração pode esperar a colheita para fechar volumes maiores, mantendo o estoque mínimo.",
+   "fonte": "https://www.scotconsultoria.com.br/noticias/cartas/61229/carta-graos-e-agricultura-a-cotacao-da-soja-recua-na-segunda-quinzena-de-dezembro-com-dolar-e-premio-menores.htm",
+   "fonte_nome": "Scot Consultoria"
+  },
+  {
+   "editoria": "tribunais",
+   "tribunal": "TRF-3",
+   "tema": "Tributos federais",
+   "data": "2026-12-28",
+   "titulo": "Posto poderá quitar tributo com crédito judicial comprado de outra empresa",
+   "resumo": "A Justiça Federal em Mato Grosso do Sul manteve a sentença que permite a um posto de combustíveis quitar R$ 22,8 mil em tributos federais com crédito judicial comprado de outra empresa, noticiou o Migalhas em 28 de dezembro.",
+   "texto": "<p>Crédito judicial é o valor que a União foi condenada a pagar, sem possibilidade de novo recurso. Quem não quer esperar o pagamento pode vendê-lo, em geral com desconto. A decisão interessa a quem tem tributo parcelado e a quem tem valores a receber do governo.</p><p>Um decreto federal aceita o crédito próprio ou comprado de terceiros e autoriza quitar com ele débitos parcelados (Brasil, 2022, arts. 1º e 2º). A União alegou falta de documentos sobre as sucessivas vendas do crédito. A 2ª Turma Recursal rejeitou o recurso por unanimidade e mandou analisar e homologar o encontro de contas (Migalhas, 2026).</p><p>A cobrança ficou suspensa porque a empresa apresentou carta de fiança de R$ 31,1 mil. Em uma hipótese nossa, se o crédito de R$ 22,8 mil fosse comprado com 20% de desconto, o custo seria de R$ 18.240 e a economia, de R$ 4.560, antes do custo da fiança.</p><p>A decisão vale para esse posto (recurso nº 5003820-79.2025.4.03.6002). A notícia não informa se ainda cabe recurso.</p>",
+   "impacto": "Antes de comprar um crédito, exija a certidão da decisão definitiva, os contratos de todas as vendas anteriores e a prova de que o valor não foi usado. Compare o desconto com o da negociação oferecida pelo próprio governo.",
+   "fonte": "https://www.migalhas.com.br/quentes/471225/empresa-podera-quitar-debitos-fiscais-com-credito-judicial-de-terceiro",
+   "fonte_nome": "Migalhas"
+  }
+ ],
+ "opinioes": [
+  {
+   "nome": "Rodolfo Margato",
+   "cargo": "economista da XP",
+   "texto": "Atribui a perda de força do emprego formal em 2026 à demanda menor e à falta de trabalhadores, com efeito maior na construção, na alimentação e hospedagem e nos serviços domésticos. Ele espera que o crédito caro e o endividamento continuem a pesar sobre a atividade.",
+   "fonte": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
+   "fonte_nome": "InfoMoney"
+  },
+  {
+   "nome": "Paula Zogbi",
+   "cargo": "estrategista-chefe da Nomad",
+   "texto": "Considera que o cumprimento do ajuste das contas públicas é o fator que mais importa para o comportamento do dólar em 2027.",
+   "fonte": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/30/por-que-dolar-fechou-2026-alta-r573-apos-cair-abaixo-r5",
+   "fonte_nome": "TV Sim Brasil"
+  }
+ ],
+ "historia": {
+  "rotulo": "Hoje na história dos negócios",
+  "titulo": "Em 31 de dezembro de 1600, Elizabeth I autorizou uma companhia que levantava dinheiro a cada viagem",
+  "html": "<p>No último dia de 1600, a rainha Elizabeth I concedeu a um grupo de mercadores de Londres o direito exclusivo de comerciar com as Índias Orientais. A carta tinha caráter de teste e valia por 15 anos. O alvo era o mercado de especiarias, dominado pelos holandeses.</p><p>Quatro navios partiram em 1601, sob o comando de James Lancaster, e voltaram em setembro de 1603. A pimenta comprada na Ásia por menos de 6 pence a libra era vendida na Inglaterra por 3 a 8 xelins. O dinheiro, porém, demorou: os lucros das duas primeiras viagens, de 95% sobre o valor investido, só terminaram de ser distribuídos em 1609.</p><p>Cada expedição tinha investidores e contas próprias. Terminada uma, era preciso convencer as pessoas de novo, e a segunda viagem reuniu apenas £ 11 mil. Alguns sócios receberam em pimenta e tiveram de vendê-la por conta própria.</p><p>A partir de 1612, a companhia passou a juntar o capital de várias viagens. Em 1657, uma nova carta tornou esse capital permanente: o dinheiro ficava na empresa, e não era devolvido a cada retorno. A companhia também se tornou instrumento do domínio britânico na Índia, onde manteve exército próprio, até o governo assumir o controle em 1858.</p>",
+  "fontes": [
+   {
+    "nome": "History",
+    "url": "https://www.history.com/this-day-in-history/december-31/charter-granted-to-the-east-india-company"
+   },
+   {
+    "nome": "Encyclopedia of Western Colonialism",
+    "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/english-east-india-company-eic"
+   },
+   {
+    "nome": "Jackson, History of India, v. 7",
+    "url": "https://ibiblio.org/britishraj/Jackson7/chapter01.html"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "quando": "31/12, quinta",
+   "o_que": "Agências bancárias sem atendimento ao público e Bolsa sem pregão. Último dia de tributo federal zerado na gasolina"
+  },
+  {
+   "quando": "1º/1, sexta",
+   "o_que": "Salário mínimo de R$ 1.743, licença-paternidade de 10 dias e R$ 0,10 de PIS e Cofins por litro de gasolina"
+  },
+  {
+   "quando": "4/1, segunda",
+   "o_que": "Bancos e Bolsa voltam a funcionar"
+  },
+  {
+   "quando": "7/1, quinta",
+   "o_que": "Produção industrial de novembro, às 9h"
+  },
+  {
+   "quando": "8/1, sexta",
+   "o_que": "IGP-DI de dezembro"
+  },
+  {
+   "quando": "12/1, terça",
+   "o_que": "IPCA de dezembro, que fecha a inflação oficial de 2026, às 9h"
+  },
+  {
+   "quando": "27/1, quarta",
+   "o_que": "Decisões de juros no Brasil, às 18h30, e nos Estados Unidos"
+  },
+  {
+   "quando": "29/1, sexta",
+   "o_que": "Último dia útil de janeiro, mês da opção pelo regime de competência da variação cambial"
+  },
+  {
+   "quando": "1º/2, segunda",
+   "o_que": "ICMS da gasolina passa de R$ 1,57 para R$ 1,64 por litro, e o do diesel, de R$ 1,17 para R$ 1,30"
+  }
+ ],
+ "referencias": [
+  {
+   "texto": "AGÊNCIA ESTADO. Brasil fecha 12,8 mil vagas formais em novembro, mostra Caged. A Crítica de Campo Grande, 30 dez. 2026.",
+   "url": "https://acritica.net/economia/brasil-fecha-12-mil-vagas-formais-novembro-2026-caged/",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "AGÊNCIA SENADO. Alíquota da CBS para 2027 é aprovada. Brasília, DF, 9 dez. 2026.",
+   "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "ALFARO, Laura; CALANI, Mauricio; VARELA, Liliana. Granular corporate hedging under dominant currency. Cambridge, MA: National Bureau of Economic Research, 2021. (NBER Working Paper, 28910).",
+   "url": "https://www.nber.org/system/files/working_papers/w28910/revisions/w28910.rev1.pdf",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "ATLAS PÚBLICO. Decreto fixa PIS/Pasep e Cofins sobre gasolina em R$ 17,81 e R$ 82,21 por m³ em janeiro de 2027. 31 dez. 2026.",
+   "url": "https://atlaspublico.com.br/noticias/decreto-fixa-pis-pasep-e-cofins-sobre-gasolina-em-rs-17-81-116350",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "B3. NDF de moeda. São Paulo, 2026.",
+   "url": "https://www.b3.com.br/data/files/39/D5/99/53/740477108F39C077AC094EA8/B3_NDF%20de%20Moeda_v2.pdf",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BANCO CENTRAL DO BRASIL. Série 1: dólar comercial, venda, diária. Brasília, DF, 2026a.",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2017&dataFinal=30/12/2026",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BANCO CENTRAL DO BRASIL. Série 4389: taxa de juros CDI anualizada. Brasília, DF, 2026b.",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=01/12/2026&dataFinal=30/12/2026",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BANCO CENTRAL DO BRASIL. Série 20725: taxa média de juros do capital de giro para empresas. Brasília, DF, 2026c.",
+   "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20725/dados/ultimos/3?formato=json",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Medida Provisória nº 2.158-35, de 24 de agosto de 2001. Altera a legislação da Cofins, do PIS e do imposto de renda. Brasília, DF, 2001.",
+   "url": "https://www2.camara.leg.br/legin/fed/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.pdf",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Lei nº 14.286, de 29 de dezembro de 2021. Dispõe sobre o mercado de câmbio brasileiro. Brasília, DF, 2021.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14286-29-dezembro-2021-792180-publicacaooriginal-164253-pl.html",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Decreto nº 11.249, de 9 de novembro de 2022. Dispõe sobre a oferta de créditos reconhecidos em decisão judicial. Brasília, DF, 2022.",
+   "url": "https://www2.camara.leg.br/legin/fed/decret/2022/decreto-11249-9-novembro-2022-793379-normaatualizada-pe.html",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "BRASIL. Lei Complementar nº 214, de 16 de janeiro de 2025. Institui o IBS, a CBS e o Imposto Seletivo. Brasília, DF, 2025.",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "DODD, Randall. Playing with fire. Finance & Development, Washington, DC, v. 46, n. 2, jun. 2009.",
+   "url": "https://www.imf.org/external/pubs/ft/fandd/2009/06/dodd.htm",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "FOLHAPRESS. Bolsa de Valores fecha 2026 com alta de 4,33%; dólar sobe 4,37% e vai a R$ 5,727. O Tempo, 30 dez. 2026.",
+   "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "GONÇALVES, Pedro. A cotação da soja recua na segunda quinzena de dezembro, com dólar e prêmio menores. Scot Consultoria, 29 dez. 2026.",
+   "url": "https://www.scotconsultoria.com.br/noticias/cartas/61229/carta-graos-e-agricultura-a-cotacao-da-soja-recua-na-segunda-quinzena-de-dezembro-com-dolar-e-premio-menores.htm",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "ISTOÉ DINHEIRO. Caged aponta perda de 12.751 vagas e XP vê emprego mais fraco em 2027. 30 dez. 2026.",
+   "url": "https://istoedinheiro.com.br/caged-novembro-2026-emprego-formal-2027",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "MIGALHAS. Empresa poderá quitar débitos fiscais com crédito judicial de terceiro. 28 dez. 2026.",
+   "url": "https://www.migalhas.com.br/quentes/471225/empresa-podera-quitar-debitos-fiscais-com-credito-judicial-de-terceiro",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "PERES, Julia. Subsídio à gasolina deve cair R$ 0,10 por litro em janeiro; veja quanto sobe o tanque. Melhor Investimento, 29 dez. 2026a.",
+   "url": "https://melhorinvestimento.net/noticias/subsidio-a-gasolina-janeiro-2027",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "PERES, Julia. Ata do Fed: quase todos os dirigentes veem novas altas de juros em 2027. Melhor Investimento, 30 dez. 2026b.",
+   "url": "https://melhorinvestimento.net/noticias/ata-do-fed-dezembro-2026",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "RECEITA FEDERAL DO BRASIL. Instrução Normativa RFB nº 1.079, de 3 de novembro de 2010. Dispõe sobre o tratamento tributário das variações monetárias por taxa de câmbio. Brasília, DF, 2010.",
+   "url": "https://www.normaslegais.com.br/legislacao/in_rfb_1079_2010.htm",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "RECEITA FEDERAL DO BRASIL; COMITÊ GESTOR DO IBS. Implementação gradual do split payment a partir de 2027. Brasília, DF, 30 dez. 2026.",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "REUTERS. Dívida pública brasileira sobe para 83,6% do PIB em novembro. Forbes Brasil, 30 dez. 2026a.",
+   "url": "https://forbes.com.br/forbes-money/2026/12/divida-publica-brasileira-sobe-para-836-do-pib-em-novembro-e-atinge-maior-nivel-desde-2021/",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "REUTERS. Maioria dos membros do Fed defende continuidade da alta de juros em 2027. Forbes Brasil, 30 dez. 2026b.",
+   "url": "https://forbes.com.br/forbes-money/2026/12/maioria-dos-membros-do-fed-defende-continuidade-da-alta-de-juros-em-2027/",
+   "acesso": "31 dez. 2026"
+  },
+  {
+   "texto": "TV SIM BRASIL. Por que o dólar fechou 2026 a R$ 5,73 após cair abaixo de R$ 5. 30 dez. 2026.",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/30/por-que-dolar-fechou-2026-alta-r573-apos-cair-abaixo-r5",
+   "acesso": "31 dez. 2026"
+  }
+ ]
+}

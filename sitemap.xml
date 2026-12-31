@@ -325,9 +325,15 @@
 <url><loc>https://www.soleoconsultoria.com.br/artigos/aval-e-fianca-o-que-o-socio-poe-em-risco/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.soleoconsultoria.com.br/img/capas/aval-e-fianca-o-que-o-socio-poe-em-risco.jpg</image:loc></image:image></url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-31-dolar-573-quanto-custa-travar-cambio-importacao/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-30-igp-m-aluguel-da-empresa-trocar-indice/</loc>

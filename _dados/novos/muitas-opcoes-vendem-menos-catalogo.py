@@ -18,7 +18,7 @@ O teste virou argumento de palestra: corte o catálogo e venda mais. Quem tem 12
 Cada palavra responde a uma pergunta diferente. Variedade pode atrair mais gente e converter menos. E um corte que aumenta a conversão ainda pode reduzir o lucro, se o cliente do item retirado for comprar no vizinho.
 
 ## O que aconteceu na mesa
-TAB|O teste das geleias, para cada 100 pessoas que passaram|elaboração própria, com base em Misuraca *et al.* (2024), que descreve o experimento de Iyengar e Lepper.
+TAB|O teste das geleias, para cada 100 pessoas que passaram|elaboração própria, com base em Misuraca et al. (2024), que descreve o experimento de Iyengar e Lepper.
 | Mesa | Pararam | Compraram, entre os que pararam | Compras por 100 pessoas |
 | 24 sabores | 60 | 3% | 1,8 |
 | 6 sabores | 40 | 30% | 12 |
@@ -30,7 +30,7 @@ Scheibehenne, Greifeneder e Todd (2010) juntaram 50 experimentos, publicados ou 
 
 Zero na média pode esconder dois grupos opostos. Chernev, Böckenholt e Goodman (2015) reexaminaram 99 resultados, com 7.202 participantes, e identificaram quatro condições em que o excesso pesa: opções difíceis de comparar entre si, tarefa difícil ou com pressa, cliente que ainda não sabe o que prefere e cliente que está só olhando, sem intenção de decidir.
 
-O contrário também foi observado. Quando um mercado on-line reduziu o sortimento em larga escala, os clientes passaram a comprar com menor frequência e a levar menos em cada compra (Borle *et al.*, 2005). Quem fazia a compra da semana ali foi procurar em outro lugar o que sumiu.
+O contrário também foi observado. Quando um mercado on-line reduziu o sortimento em larga escala, os clientes passaram a comprar com menor frequência e a levar menos em cada compra (Borle et al., 2005). Quem fazia a compra da semana ali foi procurar em outro lugar o que sumiu.
 
 ## Em qual dos grupos está a sua loja
 Um comprador de peças que chega com o código na mão não se confunde com dez mil itens. Quer achar o dele. Um casal que escolhe piso pela primeira vez diante de oitenta amostras parecidas reúne três das quatro condições.

@@ -37,7 +37,7 @@ O valor é o do salário de hoje, mesmo que a hora tenha sido feita com salário
 ## A linha de 16 de dezembro
 A jornada de 42 horas dividiu os saldos em dois. O que foi acumulado até 15 de dezembro de 2026 segue as regras do acordo original, com o prazo dele. A partir do dia 16, a conta das horas a mais já considera o limite novo (MTE, 2026a, art. 13, § 5º).
 
-Na prática, peça ao cliente dois relatórios: um fechado em 15 de dezembro e outro do dia 16 em diante. Um relatório único mistura horas que nasceram com limites diferentes, e a semana de 44 horas que antes gerava saldo zero agora gera duas horas.
+Na prática, peça ao cliente dois relatórios: um fechado em 15 de dezembro e outro do dia 16 em diante. Um relatório único mistura horas que nasceram com limites diferentes, e a semana de 44 horas que antes gerava saldo zero agora gera duas horas. Peça a assinatura do empregado no relatório de 15 de dezembro, que será a prova do ponto de partida. Quem não fechou o saldo nessa data ainda pode refazê-lo pelo ponto.
 
 ## Folgar ou pagar: a decisão antes do vencimento
 Enquanto o prazo não termina, o cliente ainda escolhe. A folga custa a hora normal, que já está no salário. O pagamento custa a hora com adicional e reflexo.

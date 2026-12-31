@@ -62,7 +62,7 @@ Nossa lei não impõe esse rito a toda empresa. Mas ele vale quando o próprio r
 ## Quando não dá para esperar
 Agressão, ameaça e furto em flagrante exigem afastar a pessoa no mesmo dia. A saída é separar o afastamento da decisão. A suspensão disciplinar não serve para isso, porque já é punição e gasta a falta. A empresa dispensa a presença com salário pago, por poucos dias, enquanto reúne imagens e relatos. O escritório recebe um aviso, e não um pedido de rescisão.
 
-Há também o erro inverso. O cliente que espera a pessoa pedir para sair, retira tarefas e muda o horário cria um caso contra si. Se a confiança acabou e a prova é fraca, a dispensa comum é a saída mais barata.
+Há também o erro inverso. O cliente que espera a pessoa pedir para sair, retira tarefas e muda o horário cria um caso contra si. Se a confiança acabou e a prova é fraca, a dispensa comum é a saída mais barata. Mostre a ele os dois valores antes que decida.
 
 ## A resposta pronta para as 17h41
 Copie e adapte: "Recebi. Para lançar com segurança, preciso de cinco respostas: o que houve e quando, quem viu ou qual documento mostra, se ele já foi punido por isso, quando vocês souberam e se houve caso igual antes. Com isso, confirmo o motivo no eSocial. O prazo de pagamento é de dez dias e não fica prejudicado."

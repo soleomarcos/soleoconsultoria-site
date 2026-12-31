@@ -56,7 +56,7 @@ O Tribunal Superior do Trabalho fechou a questão no Tema 88: a conduta do empre
 
 Para a folha, a consequência é direta. **Teve alta, tem salário.** O cliente pode adaptar a função, pedir nova avaliação ou contestar a decisão do INSS, mas paga enquanto isso. O escritório encerra o afastamento no S-2230, com a data final do último dia afastado, e recoloca a pessoa na folha do mês.
 
-O exame de retorno, exigido quando a ausência chega a 30 dias por doença ou acidente, deve ser marcado para o primeiro dia de volta. Avise o cliente uma semana antes da data prevista.
+O exame de retorno, exigido quando a ausência chega a 30 dias por doença ou acidente, deve ser marcado para o primeiro dia de volta. Sem ele, a empresa não sabe se a função antiga ainda serve, e a dúvida aparece no pior momento. Avise o cliente uma semana antes da data prevista.
 
 ## Depois da volta: doze meses com cuidado
 Quem recebeu benefício por acidente do trabalho tem estabilidade por 12 meses após o fim do benefício (Brasil, 1991, art. 118). Marque essa data no cadastro. É ela que responde, lá na frente, à pergunta "posso dispensar?".

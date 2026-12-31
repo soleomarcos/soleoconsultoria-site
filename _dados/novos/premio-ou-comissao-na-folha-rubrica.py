@@ -44,7 +44,7 @@ AD
 
 A conta: 1.000 mais 166,67 de descanso, 97,22 de décimo terceiro e 32,41 do terço, total de R$ 1.296,30. Com 8% de FGTS, R$ 1.400,00. Com 27,8% de INSS, R$ 1.760,37.
 
-São R$ 760 por mês por pessoa. Em cinco vendedores e um ano, passa de R$ 45 mil. O empregado também perde ou ganha com o nome: a comissão conta para férias, décimo terceiro, FGTS e aposentadoria. É por isso que o cliente insiste, e é por isso que a fiscalização olha.
+São R$ 760 por mês por pessoa. Em cinco vendedores e um ano, passa de R$ 45 mil. O empregado também perde ou ganha com o nome: a comissão conta para férias, décimo terceiro, FGTS e aposentadoria. É por isso que o cliente insiste, e é por isso que a fiscalização olha. Mostre a conta inteira ao dono, com o custo da comissão e o que pode ser cobrado depois se o prêmio não tiver prova. Muitos preferem ajustar o percentual da comissão a conviver com a dúvida todos os meses.
 
 ## Os americanos fizeram a mesma pergunta
 Nos Estados Unidos, o bônus só fica fora do cálculo da hora extra se for discricionário: a empresa decide se paga e quanto paga perto do fim do período, sem promessa anterior que leve o empregado a esperar o dinheiro. Bônus por fórmula, assiduidade ou segurança entra na conta (Estados Unidos, 2026). O tributo é outro, mas o teste é igual ao nosso: havia expectativa criada antes?

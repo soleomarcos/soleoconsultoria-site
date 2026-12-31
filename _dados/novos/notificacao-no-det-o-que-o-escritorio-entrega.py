@@ -33,7 +33,7 @@ TAB|Divisão de tarefas para uma notificação comum|elaboração própria; os d
 | Contratos com terceiros e acordos coletivos | Cliente e apoio jurídico | Ler as cláusulas antes |
 | Explicação sobre item em falta | Cliente, com texto revisado | Dizer o fato e o prazo da correção |
 
-Nunca reconstrua documento com data antiga. Se o cartão de ponto não existe, a resposta honesta é dizer que não existe e mostrar o que foi implantado desde então.
+Nunca reconstrua documento com data antiga. Se o cartão de ponto não existe, a resposta honesta é dizer que não existe e mostrar o que foi implantado desde então. Um papel refeito, que não bate com o que já está no eSocial, pode transformar uma falta comum em suspeita de fraude contra o cliente e contra quem enviou.
 
 ## Os dias até a entrega
 **No dia 1**, baixe a notificação, liste os itens com prazo e responsável e mande ao cliente uma mensagem com três linhas: o que chegou, até quando e o que ele precisa enviar.

@@ -51,7 +51,7 @@ O total é de R$ 2.324,00. Mostre esse número antes de o sócio combinar o sal�
 ## O que mudou em dezembro
 A jornada de 42 horas e as duas folgas por semana também valem para o doméstico. Até 15 de janeiro de 2027, o empregador precisa abrir o contrato no eSocial e confirmar os dias, as folgas e o horário, mesmo que nada mude na rotina (eSocial, 2026b). O sistema passou a pedir a informação de outra forma, e o contrato antigo ficou incompleto.
 
-Aproveite para checar o ponto. No emprego doméstico, o registro de horário é obrigatório, por qualquer meio, inclusive um caderno, desde que real (Brasil, 2015, art. 12). É o documento que mais falta quando há processo.
+Aproveite para checar o ponto. No emprego doméstico, o registro de horário é obrigatório, por qualquer meio, inclusive um caderno, desde que real (Brasil, 2015, art. 12). É o documento que mais falta quando há processo. Um modelo de folha mensal, com entrada, intervalo e saída, resolve isso em cinco minutos por semana, sem sistema.
 
 ## Descontos que o sócio vai pedir
 Ele vai perguntar se pode descontar almoço, produto de higiene e moradia. A lei proíbe descontar alimentação, vestuário, higiene e moradia fornecidos no trabalho. Permite, com acordo escrito, plano de saúde, seguro e previdência, até 20% do salário (art. 18). Moradia só entra quando é em outro local e foi combinada.

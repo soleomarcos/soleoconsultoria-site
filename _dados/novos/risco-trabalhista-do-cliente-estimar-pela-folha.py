@@ -61,7 +61,7 @@ A classificação de provável, possível ou remota nos processos vem do advogad
 ## Onde a estimativa engana
 A folha não mostra o que ficou fora dela: pagamento em dinheiro, ponto que não registra a saída real, prestador que trabalha como empregado. Se o cliente mencionar qualquer um desses, a conta acima é só o piso. Uma pergunta aberta ajuda: o que um ex-empregado chateado contaria ao advogado dele? A resposta costuma trazer o item que nenhuma rubrica mostra.
 
-Ela também não capta o acidente e o assédio, que têm valor alto e pouca relação com salário. E o passado de ex-empregados encolhe com o tempo, porque eles têm dois anos após a saída para agir. Quem saiu há três anos sai da conta.
+Ela também não capta o acidente e o assédio, que têm valor alto e pouca relação com salário. E o passado de ex-empregados encolhe com o tempo, porque eles têm dois anos após a saída para agir. Quem saiu há três anos sai da conta. Refaça a tabela uma vez por ano, para retirar o que venceu e somar o que continuou.
 
 ## Do número para a decisão
 Leve ao cliente uma folha com três colunas: o que corrigir agora, o que negociar e o que acompanhar. Corrigir a rubrica daqui para a frente é barato e para de aumentar a dívida. O passado pode ser pago aos poucos, por acordo, ou aguardar, com o risco conhecido.

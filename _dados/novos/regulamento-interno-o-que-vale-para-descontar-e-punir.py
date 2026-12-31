@@ -76,7 +76,7 @@ Na França, o regulamento interno é obrigatório para empresas com pelo menos 5
 O Brasil não exige o documento. A comparação sugere um bom teste para o texto do cliente: se um fiscal lesse cada cláusula, qual ele mandaria riscar? No modelo de 14 páginas, a 22 e a 31 cairiam primeiro.
 
 ## Entregar vale tanto quanto escrever
-Regra que ninguém leu não pune. O empregado precisa receber o texto, com tempo para perguntar, e assinar. Quem entrou depois recebe na admissão. O escritório pode incluir a entrega na lista de documentos admissionais.
+Regra que ninguém leu não pune. O empregado precisa receber o texto, com tempo para perguntar, e assinar. Quem entrou depois recebe na admissão. O escritório pode incluir a entrega na lista de documentos admissionais. Se a empresa usa aplicativo ou intranet, guarde o registro de leitura com nome e data. Em uma reunião curta, o gerente explica as três regras mais cobradas e responde às dúvidas, o que evita ouvir depois que ninguém avisou.
 
 O cuidado final é com o tamanho. Um regulamento de três páginas, que o gerente conhece, vale mais do que quatorze que só aparecem no processo. Corte tudo o que a lei já diz e o que a empresa não pretende cobrar.
 

@@ -26,7 +26,7 @@ Serras, lixadeiras, cola e poeira de madeira. O dono diz que todos usam protetor
 
 **Não pode enviar como ausência.** O equipamento reduz a exposição e não a apaga do evento. O manual manda informar o agente mesmo que ele esteja neutralizado (eSocial, 2026, item 3.1). Alguém precisa medir o ruído, avaliar a poeira e os produtos e dizer se o protetor é eficaz.
 
-O laudo é feito por médico do trabalho ou engenheiro de segurança (Brasil, 1991, art. 58, § 1º). Enquanto o laudo não vem, a marcenaria pode adiantar três coisas: a lista de máquinas e produtos, a função de cada pessoa e as fichas de entrega dos protetores. Com isso em mãos, a visita técnica rende mais e o documento sai antes. O nome e o CPF do responsável entram no evento. É ele quem responde pelo conteúdo técnico.
+O laudo é feito por médico do trabalho ou engenheiro de segurança (Brasil, 1991, art. 58, § 1º). Enquanto o laudo não vem, a marcenaria pode adiantar três coisas: a lista de máquinas e produtos, a função de cada pessoa e as fichas de entrega dos protetores. Com isso em mãos, a visita técnica rende mais e o documento sai antes. O nome e o CPF do responsável entram no evento. É ele quem responde pelo conteúdo técnico. Explique isso ao dono com uma frase simples: o protetor é parte da resposta, e a medição mostra se ele basta. Muitos clientes aceitam pagar a avaliação quando entendem que ela também defende a empresa em um pedido de insalubridade.
 
 ## Terceiro cliente: oficina com ruído medido em 77 decibéis
 Aqui existe laudo, e o cliente quer saber por que o ruído não apareceu.

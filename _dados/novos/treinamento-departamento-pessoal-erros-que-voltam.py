@@ -60,7 +60,7 @@ Suponha que o mês termine com 40 registros e média de 35 minutos. São 23 hora
 
 Repita o tema três semanas depois, com outros números. A regra que mudou em lei entra com a fonte aberta na tela, para que todos saibam onde conferir da próxima vez.
 
-Mude quem apresenta. Quando a auxiliar mais nova conduz o caso, a pergunta básica aparece, e metade da sala agradece em silêncio.
+Mude quem apresenta. Quando a auxiliar mais nova conduz o caso, a pergunta básica aparece, e metade da sala agradece em silêncio. Anote também o tempo que a equipe gastou em cada caso. Quando o mesmo problema sai em dez minutos na segunda vez, a equipe percebe o próprio avanço, e o coordenador ganha um argumento para manter a hora reservada na agenda do mês seguinte.
 
 ## O que o treino não resolve
 Se uma pessoa fecha folhas demais nos mesmos três dias do mês, o erro é de volume. Se o cliente manda o ponto na véspera, o erro é de contrato. Se o sistema não importa a média, o erro é de configuração. Nesses casos, mais aula só aumenta a culpa.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="barter-imposto-e-nota-na-troca-por-graos", data="2027-01-11", chip=("consult", "Rural"), crumb="Barter e imposto",
+ARTIGO = dict(slug="barter-imposto-e-nota-na-troca-por-graos", data="2027-01-20", chip=("consult", "Rural"), crumb="Barter e imposto",
  title="Barter: imposto e nota na troca de insumo por grão",
  h1="Barter: como a troca de adubo por soja é tributada e registrada na nota em 2027",
  desc="Insumo de R$ 200 mil trocado por 1.400 sacas que valem R$ 217 mil na entrega. Veja que nota emitir, sobre qual valor e onde o imposto muda.",

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="penhor-de-safra-e-gado-o-que-o-credor-pode-levar", data="2027-01-11", chip=("contratos", "Rural"), crumb="Penhor rural",
+ARTIGO = dict(slug="penhor-de-safra-e-gado-o-que-o-credor-pode-levar", data="2027-01-20", chip=("contratos", "Rural"), crumb="Penhor rural",
  title="Penhor de safra e de gado: o que o credor pode levar",
  h1="Penhor de safra e de gado: até onde vai o direito do credor, e o que acontece com quem vende o bem",
  desc="Dívida de R$ 400 mil garantida por 3.000 sacas de soja. Veja o que sobra ao produtor, o que ocorre na quebra e o risco de vender o bem empenhado.",

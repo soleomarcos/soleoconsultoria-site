@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="alojamento-rural-trabalho-degradante-lista-suja", data="2027-01-11", chip=("consult", "Rural"), crumb="Alojamento no campo",
+ARTIGO = dict(slug="alojamento-rural-trabalho-degradante-lista-suja", data="2027-01-20", chip=("consult", "Rural"), crumb="Alojamento no campo",
  title="Alojamento rural: o que é degradante e leva à lista suja",
  h1="Alojamento e água no campo: o que a fiscalização considera degradante e como uma fazenda chega à lista suja",
  desc="Um quarto de 36 m² recebe 12 camas ou 8 beliches, não mais. Veja a medida de camas, banheiros e água e o caminho até o cadastro de empregadores.",

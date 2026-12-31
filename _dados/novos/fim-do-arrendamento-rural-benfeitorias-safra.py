@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="fim-do-arrendamento-rural-benfeitorias-safra", data="2027-01-11", chip=("contratos", "Rural"), crumb="Fim do arrendamento",
+ARTIGO = dict(slug="fim-do-arrendamento-rural-benfeitorias-safra", data="2027-01-20", chip=("contratos", "Rural"), crumb="Fim do arrendamento",
  title="Fim do arrendamento rural: quem fica com cerca e safra?",
  h1="Fim do arrendamento rural: quem fica com a cerca, o pasto formado e a safra que ainda está em pé",
  desc="Cerca de R$ 60 mil, pasto de R$ 90 mil e soja por colher em agosto. Veja o que o arrendatário recebe, até quando avisar e como perder o direito.",

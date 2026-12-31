@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="cpr-fisica-ou-financeira-quebra-de-safra", data="2027-01-11", chip=("consult", "Rural"), crumb="CPR e quebra de safra",
+ARTIGO = dict(slug="cpr-fisica-ou-financeira-quebra-de-safra", data="2027-01-20", chip=("consult", "Rural"), crumb="CPR e quebra de safra",
  title="CPR, cédula de produto rural: física, financeira e a quebra",
  h1="Cédula de Produto Rural (CPR): o que muda entre física e financeira quando a colheita quebra",
  desc="CPR de 5.000 sacas e colheita de 4.000. Na física faltam R$ 155 mil; na financeira de valor fixo, R$ 30 mil. Veja quando a conta se inverte.",

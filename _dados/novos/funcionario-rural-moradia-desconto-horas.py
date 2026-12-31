@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="funcionario-rural-moradia-desconto-horas", data="2027-01-11", chip=("consult", "Rural"), crumb="Funcionário rural",
+ARTIGO = dict(slug="funcionario-rural-moradia-desconto-horas", data="2027-01-20", chip=("consult", "Rural"), crumb="Funcionário rural",
  title="Funcionário rural: desconto de moradia e horas na estrada",
  h1="Funcionário rural: o que pode ser descontado pela casa e pela comida, e que hora entra na jornada",
  desc="Desconto de R$ 1.170 quando o limite era R$ 784,35. Veja a base certa em 2027, o que fazer com a moradia e qual deslocamento conta como hora.",

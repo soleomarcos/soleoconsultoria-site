@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="venda-de-gado-a-prazo-garantia", data="2027-01-11", chip=("contratos", "Rural"), crumb="Gado a prazo",
+ARTIGO = dict(slug="venda-de-gado-a-prazo-garantia", data="2027-01-20", chip=("contratos", "Rural"), crumb="Gado a prazo",
  title="Venda de gado a prazo: que garantia funciona depois?",
  h1="Venda de gado a prazo: a garantia que ainda funciona quando o rebanho já saiu da fazenda",
  desc="Sessenta garrotes vendidos por R$ 210 mil em três vezes. Compare reserva de domínio, penhor, fiador e duplicata rural e veja quanto cada um alcança.",

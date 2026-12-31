@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="morte-de-gado-raio-cerca-estrada-quem-paga", data="2027-01-11", chip=("consult", "Rural"), crumb="Morte de gado",
+ARTIGO = dict(slug="morte-de-gado-raio-cerca-estrada-quem-paga", data="2027-01-20", chip=("consult", "Rural"), crumb="Morte de gado",
  title="Gado morto por raio, cabo elétrico ou na estrada: quem paga?",
  h1="Gado morto por raio, cabo de energia ou na estrada: quem paga a conta em cada caso",
  desc="Três vacas eletrocutadas renderam R$ 25 mil de indenização, e R$ 78.870 foram negados por falta de prova. Veja quem paga em cada caso e o que guardar.",

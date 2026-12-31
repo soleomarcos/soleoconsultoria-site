@@ -233,7 +233,7 @@ def guias(lang, xs):
     """Lista dos artigos originais na página de empresas estrangeiras."""
     f = ROOT / en.HUB.strip("/") / "index.html"
     t = re.sub(r"<!--guias-->.*?<!--/guias-->", "", f.read_text(encoding="utf-8"), flags=re.S)
-    m = '<h2 id="who">'
+    m = '<section class="who">'
     if xs:
         assert m in t
         t = t.replace(m, f'<!--guias--><h2 id="guides">{VEND[lang][4]}</h2><ul>' + "".join(f'<li><a href="{RAIZ[lang]}{a["slug"]}/">{esc(a["h1"])}</a></li>' for a in xs) + "</ul><!--/guias-->" + m, 1)

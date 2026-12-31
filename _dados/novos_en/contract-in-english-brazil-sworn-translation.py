@@ -29,7 +29,7 @@ TAB|Where an English-only contract is enough|prepared by the authors, based on t
 ## R$ 8,069 to translate, R$ 100,000 to be allowed to sue
 Suppose a supplier from Canada, with no assets in Brazil, wants to collect R$ 1 million under a 30-page contract. At 2,500 characters a page and R$ 107.58 per unit of 1,000 characters, the reference for specialized text, the translation costs R$ 8,069 (BTS, 2026). Plan for one or two weeks.
 
-There is a larger amount that few contracts mention. A claimant living abroad, without real estate in Brazil, must give security for court costs and for the opposing lawyer's fees (Brazil, 2015, art. 83). Those fees are set between 10% and 20% of the amount in dispute (Brazil, 2015, art. 85). The judge defines the value of the security, and the range gives an idea of its size.
+There is a larger amount that few contracts mention. A claimant living abroad, without real estate in Brazil, must give security for court costs and for the opposing lawyer's fees (Brazil, 2015, art. 83). Those fees are set between 10% and 20% of the amount in dispute (Brazil, 2015, art. 85). On a claim of R$ 1 million, that means R$ 100,000 to R$ 200,000, and the judge defines the value of the security.
 
 GRAF|The security weighs far more than the translation|Amounts for a claim of R$ 1 million by a creditor domiciled abroad, in reais|prepared by the authors, with the translators' reference table and arts. 83 and 85 of the Code of Civil Procedure
 : Security, with fees at 20% = 200000 | R$ 200,000 | *

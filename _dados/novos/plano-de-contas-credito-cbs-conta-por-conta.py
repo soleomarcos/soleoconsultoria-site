@@ -41,7 +41,7 @@ TAB|Crédito de CBS e IBS por conta, em R$|elaboração própria, com base em Br
 | Folha e encargos | 90.000 | zero | 0 | Fora do campo do imposto |
 = Total | 453.000 |  | 33.894 | Sem limpeza e combustível |
 
-Compare com o atalho comum. Tirando a folha, sobram R$ 363.000, e 10,5% deles dariam R$ 38.115. A diferença para a conta aberta é de R$ 4.221 em um mês. Parte volta com o valor das notas da limpeza e do combustível. O restante nunca existiu.
+Compare com o atalho comum. Tirando a folha, sobram R$ 363.000, e 10,5% deles dariam R$ 38.115. A diferença para a conta aberta é de R$ 4.221 em um mês. Parte volta com o valor das notas da limpeza e do combustível. O restante nunca existiu. Repetida por doze meses, a diferença chega a R$ 50.652, e é na projeção de caixa que ela engana, porque no fechamento a apuração da Receita mostra o número certo.
 
 GRAF|Gráfico 1 – A mesma despesa de R$ 10.000 rende créditos diferentes|Crédito de CBS e IBS, em R$, por R$ 10.000 de gasto|elaboração própria, com base em Brasil (2025)
 : Mercadoria, energia, sistema = 1050 | R$ 1.050 | *

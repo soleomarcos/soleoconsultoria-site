@@ -48,6 +48,8 @@ AD
 
 A primeira distância, de R$ 3.780 por mês, é o erro comum. De março a dezembro, são dez meses e R$ 37.800, sem acréscimos. A segunda distância, até R$ 42.000, é a que quase ninguém calcula: o que acontece se a clínica tiver direito e não conseguir mostrar. Uma pasta com a descrição do procedimento e a licença evita R$ 21.420 mensais de discussão.
 
+A descrição da nota também é prova. Na linha da estética, escreva o nome do procedimento, como limpeza de pele. Se vier "atendimento clínico", quem confere não sabe qual das duas alíquotas se aplica, e a dúvida alcança as consultas, que tinham direito. A separação começa, portanto, no cadastro de serviços da recepção, antes de a nota existir.
+
 Dois detalhes entram na conta. O valor que o plano de saúde recusa, a glosa, fica fora da base. E a redução não corta os créditos das compras (Brasil, 2025, art. 47, § 10), de modo que o recolhimento real é menor do que o mostrado.
 
 ## Onde a prova muda de lugar

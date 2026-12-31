@@ -23,14 +23,14 @@ A loja emite uma nota na compra. Ela deve trazer quem vendeu, o valor pago, a de
 A nota é da própria loja, e por isso o decreto pede provas de fora: contrato, recibo de pagamento, registros contábeis e laudos, se houver (Brasil, 2026, art. 258, § 3º). A norma contábil diz o mesmo para qualquer lançamento, que deve se apoiar em documento capaz de mostrar o fato (CFC, 2014). A lógica é simples: quem ganha com um valor alto de compra é quem escreveu o valor.
 
 ## A ficha preenchida, com o motivo de cada campo
-O carro do exemplo foi comprado de uma pessoa física em fevereiro de 2027, por R$ 40.000. A preparação custou R$ 2.700, mais R$ 283,50 de CBS e IBS destacados nas notas de pneus e funilaria. Foi vendido em abril por R$ 48.000. A soma de CBS e IBS usada é de 10,5%.
+O carro do exemplo foi comprado de uma pessoa física em março de 2027, primeiro mês de cobrança da CBS, por R$ 40.000. A preparação custou R$ 2.700, mais R$ 283,50 de CBS e IBS destacados nas notas de pneus e funilaria. Foi vendido em abril por R$ 48.000. A soma de CBS e IBS usada é de 10,5%.
 
 TAB|Modelo de ficha por veículo|elaboração própria, com base em Brasil (1998; 2025; 2026); dados de exemplo.
 | Campo | Exemplo | Por que está na ficha |
 | Número da ficha | 2027-014 | Sequência sem falhas mostra que nenhum carro ficou fora |
 | Renavam, placa e chassi | Conferidos no documento | Liga a compra à venda |
 | Vendedor | Pessoa física, com CPF | Define se há crédito presumido |
-| Declaração do vendedor | Assinada em 12/02/2027 | Condição da nota de entrada |
+| Declaração do vendedor | Assinada em 12/03/2027 | Condição da nota de entrada |
 | Nota de entrada | R$ 40.000,00 | Valor sobre o qual se calcula o crédito |
 | Pagamento | Transferência à conta do vendedor | Prova de fora da loja |
 | Preparação | R$ 2.700,00 mais R$ 283,50 | Custo, com crédito da nota de cada fornecedor |
@@ -53,7 +53,7 @@ As notas da preparação valem R$ 283,50. A prova da compra vale R$ 4.200, quase
 ## Quando a ficha muda de formato
 **Carro comprado de empresa.** Se a vendedora emitiu nota com CBS e IBS, o crédito é o da nota, e não o presumido. A ficha precisa de um campo para dizer qual dos dois se aplica.
 
-**Carro comprado até 31 de dezembro de 2026.** O crédito da compra de pessoa física usa a alíquota da data da revenda. Nas compras feitas a partir de 2027, usa a da data da compra (Brasil, 2025, art. 171, § 1º). Marque as fichas do estoque da virada, porque a diferença aparece quando a alíquota mudar.
+**Carro comprado até 31 de dezembro de 2026.** O crédito da compra de pessoa física usa a alíquota da data da revenda. Nas compras feitas a partir de 2027, usa a da data da compra (Brasil, 2025, art. 171, § 1º). Marque as fichas do estoque da virada, porque a diferença aparece quando a alíquota mudar. Para as compras de janeiro e fevereiro de 2027, meses de teste, não localizamos orientação sobre o percentual: separe essas fichas até a Receita responder.
 
 **Carro desmontado para peças.** O crédito presumido não existe nesse caso (Brasil, 2026, art. 258, § 8º). A ficha deve ser baixada por outro motivo.
 

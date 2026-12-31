@@ -77,7 +77,7 @@ Grupos, itens e fotos em `_dados/menu.py`. O `portal.py` põe a faixa de menus n
 
 ## Chamadas dos artigos
 
-Modelo aprovado em 31/12/2026. Todo artigo tem três chamadas: a pergunta "Qual é o caso da sua empresa?" antes do primeiro subtítulo, a pergunta do tema no meio (`_dados/convite_meio.py`) e o tópico comercial antes das perguntas frequentes, no lugar de "Como podemos ajudar". Os textos ficam nos campos `casos` e `venda` do artigo, em `_dados/artigos_empresa*.py`, ou em `_dados/chamadas.py` para os publicados antes disso. `python3 _ferramentas/chamadas.py . --conferir` aponta o que está fora do padrão.
+Modelo aprovado em 31/12/2026. Todo artigo tem três chamadas: a pergunta "Qual é o caso da sua empresa?" antes do primeiro subtítulo, a pergunta do tema no meio (`_dados/convite_meio.py`) e o tópico comercial antes das perguntas frequentes, no lugar de "Como podemos ajudar". Os textos ficam nos campos `casos` e `venda` do artigo, em `_dados/artigos_empresa*.py`, ou em `_dados/chamadas.py` para os publicados antes disso. `python3 _ferramentas/chamadas.py . --conferir` aponta o que está fora do padrão. Páginas de setor usam os mesmos campos em `_dados/chamadas_setores.py`, com `meio` no lugar do convite_meio; a mensagem do WhatsApp recebe sozinha o começo com o nome do setor.
 
 - Rótulo do caso: a situação como o empresário a descreve, até 60 letras. Texto de 20 a 60 palavras: a regra que muda no caso dele, já explicada no artigo, e o que fazemos.
 - `venda.h`: um número ou fato do exemplo do próprio artigo, até 80 letras. `abre`: 25 a 75 palavras, com a perda medida, sem ameaça.

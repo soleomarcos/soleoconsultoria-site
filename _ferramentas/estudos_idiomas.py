@@ -2,6 +2,7 @@
 """Negócios em Dados em inglês e espanhol: /en/insights/<slug>/ e /es/estudios/<slug>/, com índice em cada idioma.
 
 Textos em _dados/estudos_en.py e _dados/estudos_es.py ("pt" aponta o artigo original, de onde saem capa, fontes e data).
+Artigos escritos direto em inglês ou espanhol, sem original em português: _dados/novos_en/ e _dados/novos_es/.
 Liga as três versões por hreflang, põe o aviso de idioma no artigo em português e atualiza sitemap e llms.txt.
 Idempotente. Rodar depois do en_empresas e antes da paleta. Uso: python3 _ferramentas/estudos_idiomas.py .
 """
@@ -20,7 +21,8 @@ es_pt = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(es_pt)
 from estudos_en import EN  # noqa: E402
 from estudos_es import ES  # noqa: E402
-from chamadas_idiomas import EN_CH, ES_CH, casos, passos  # noqa: E402
+from chamadas_idiomas import EN_CH, ES_CH, TX_CH, casos, passos  # noqa: E402
+from novos_idiomas import ORIG  # noqa: E402
 
 ROOT, SITE, r8, r11, esc = en.ROOT, en.SITE, en.r8, en.r11, en.esc
 PT = {a["slug"]: a for a in es_pt.ESTUDOS}
@@ -175,6 +177,69 @@ def artigo(lang, a, todos, base, alt):
     pagina(lang, u, dict(title=a["title"], desc=a["desc"], crumb=a["crumb"], eb=f'{L["sec"]} · {a["area"]}', h1=a["h1"], lead=esc(a["desc"]), meta=meta, capa=a["pt"], col=col, ld=ld, msg=a["msg"]), base, alt)
 
 
+VEND = {"en": ("Contact us on WhatsApp", "I prefer to write through the form", "Table", "Graph", "Practical guides for foreign companies"),
+        "es": ("Contáctenos por WhatsApp", "Prefiero escribir por el formulario", "Tabla", "Gráfico", "Guías prácticas para empresas extranjeras")}
+
+
+def topico(lang, v, h1):
+    """Tópico comercial dos artigos originais, com o desenho e a medição das páginas em português."""
+    t, x = TX_CH[lang], VEND[lang]
+    p2, p3 = t["p"][1:]
+    return (f'<section class="vend"><h2 id="help">{esc(v["h"])}</h2><p>{esc(v["abre"])}</p><ul>' + "".join(f"<li>{esc(i)}</li>" for i in v["faz"])
+            + f'</ul><h3>{t["h"]}</h3><ol><li>{esc(v["manda"])}</li><li>{p2}</li><li>{p3}</li></ol>' + (f'<p>{esc(v["prazo"])}</p>' if v.get("prazo") else "")
+            + f'<div class="bt"><a class="btn" href="{en.WA}{quote(t["oi"].format(h=h1) + v["msg"])}" target="_blank" rel="noopener" data-ev="wa_topico">{x[0]}</a><a href="#contact">{x[1]}</a></div>'
+            f'<p class="peq">{t["n"]}</p></section>')
+
+
+def referencia(x):
+    x = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", esc(x).replace("&lt;", "<").replace("&gt;", ">"))
+    return "<li>" + re.sub(r"<(https://[^>]+)>", r'<a href="\1" target="_blank" rel="noopener">\1</a>', x) + "</li>"
+
+
+def original(lang, a, todos, base):
+    """Artigo sem versão em português: capa, fontes, casos e tópico comercial vêm do próprio arquivo."""
+    L, u, n, g = TX[lang], f'{RAIZ[lang]}{a["slug"]}/', 0, 0
+
+    def h2(m):
+        nonlocal n
+        n += 1
+        return f'<h2 id="s{n}">{m[1]}</h2>'
+
+    def fig(m):
+        nonlocal g
+        g += 1
+        return f'{m[0]}{VEND[lang][3]} {g} – '
+    corpo = re.sub(r"<h2>(.*?)</h2>", h2, tabelas(a["html"], L["item"]))
+    corpo = re.sub(r'<figure class="graf"><figcaption><b>', fig, corpo)
+    corpo = corpo.replace("<h2 ", casos(lang, a["h1"], a["casos"]) + "<h2 ", 1)
+    faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>" for q, r in a["faq"])
+    por = {x["slug"]: x for x in todos}
+    leia = [por[s] for s in a["leia"]][:4]
+    col = (f'<div class="resp"><p><b>{L["curta"]}:</b> {esc(a["curta"])}</p></div>{corpo}{topico(lang, a["venda"], a["h1"])}'
+           + f'<section class="fq"><h2 id="faq">{L["faq"]}</h2>{faq}</section><h2 id="src">{L["fontes"]}</h2><ul class="fts">{"".join(map(referencia, a["refs"]))}</ul>'
+           + f'<h2 id="next">{L["leia"]}</h2>{cartoes(lang, leia)}')
+    org = {"@type": "Organization", "@id": SITE + "/#org", "name": L["marca"], "url": SITE + "/", "email": en.MAIL, "logo": SITE + "/og-selo.jpg"}
+    rev = a.get("rev", a["data"])
+    ld = [{"@type": "Article", "@id": SITE + u + "#article", "headline": a["h1"], "description": a["desc"], "inLanguage": lang, "datePublished": a["data"], "dateModified": rev, "image": f'{SITE}/img/capas/{a["slug"]}.jpg',
+           "mainEntityOfPage": SITE + u, "author": [{"@type": "Person", "name": "Marcos Soléo", "url": SITE + "/sobre/"}, {"@type": "Person", "name": "Mariana Ehlers Pinto", "url": SITE + "/sobre/"}], "publisher": org,
+           "citation": [m for x in a["refs"] for m in re.findall(r"<(https://[^>]+)>", x)]},
+          {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in a["faq"]]}]
+    meta = f'<p class="meti">{L["por"]} · {L["atual"]} {data(lang, rev)} · {a["min"]} {L["min"]}</p>'
+    pagina(lang, u, dict(title=a["title"], desc=a["desc"], crumb=a["crumb"], eb=f'{L["sec"]} · {a["area"]}', h1=a["h1"], lead=esc(a["desc"]), meta=meta, capa=a["slug"], col=col, ld=ld, msg=TX_CH[lang]["oi"].format(h=a["h1"]) + a["venda"]["msg"]), base, {lang: u, "x-default": u})
+    return u, rev
+
+
+def guias(lang, xs):
+    """Lista dos artigos originais na página de empresas estrangeiras."""
+    f = ROOT / en.HUB.strip("/") / "index.html"
+    t = re.sub(r"<!--guias-->.*?<!--/guias-->", "", f.read_text(encoding="utf-8"), flags=re.S)
+    m = '<h2 id="who">'
+    if xs:
+        assert m in t
+        t = t.replace(m, f'<!--guias--><h2 id="guides">{VEND[lang][4]}</h2><ul>' + "".join(f'<li><a href="{RAIZ[lang]}{a["slug"]}/">{esc(a["h1"])}</a></li>' for a in xs) + "</ul><!--/guias-->" + m, 1)
+    f.write_text(t, encoding="utf-8")
+
+
 def main():
     base = (ROOT / "en/foreign-companies-brazil/index.html").read_text(encoding="utf-8")
     mapa = {}
@@ -185,6 +250,11 @@ def main():
             mapa.setdefault(a["pt"], {"pt-BR": f'/artigos/{a["pt"]}/'})[lang] = f'{RAIZ[lang]}{a["slug"]}/'
             a["html"] = es_pt.md(a["corpo"], lang, L["bt"], L["ficha"], L["fonte"])
             a["min"] = max(4, round(len(re.sub(r"<[^>]+>", " ", a["html"] + " ".join(q + " " + r for q, r in a["faq"])).split()) / 200))
+        for a in ORIG[lang]:
+            assert len(a["title"]) <= 62 and 110 <= len(a["desc"]) <= 165, a["slug"]
+            h = es_pt.md(a["corpo"], lang, L["bt"], L["ficha"], L["fonte"])
+            a["html"] = h.replace("Tabela ", VEND[lang][2] + " ").replace("Fonte: ", L["fonte"] + ": ")
+            a["min"] = max(4, round(len(re.sub(r"<[^>]+>", " ", a["html"] + " ".join(q + " " + r for q, r in a["faq"])).split()) / 200))
     for m in mapa.values():
         m["x-default"] = m["en"]
     urls = {}
@@ -194,11 +264,17 @@ def main():
         for a in xs:
             artigo(lang, a, xs, base, mapa[a["pt"]])
             urls[mapa[a["pt"]][lang]] = PT[a["pt"]].get("rev", PT[a["pt"]].get("data", "2026-12-23"))
+        novos = ORIG[lang]
+        for a in novos:
+            u, d = original(lang, a, novos + xs, base)
+            urls[u] = d
+        xs = novos + xs
         u = RAIZ[lang]
         urls[u] = max(urls.values())
         ld = [{"@type": "CollectionPage", "@id": SITE + u, "url": SITE + u, "name": L["h"], "description": L["d"], "inLanguage": lang, "dateModified": urls[u],
                "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{SITE}{u}{a["slug"]}/', "name": a["title"]} for i, a in enumerate(xs, 1)]}}]
-        pagina(lang, u, dict(title=L["t"], desc=L["d"], crumb=L["sec"], eb=L["marca"], h1=L["h"], lead=L["l"], meta="", capa=xs[1]["pt"], col=f'<p>{L["p"]}</p>' + cartoes(lang, xs) + es_pt.ctam(L["wa"], L["c"], L["bt"]), ld=ld, msg=L["wa"]), base, alt)
+        pagina(lang, u, dict(title=L["t"], desc=L["d"], crumb=L["sec"], eb=L["marca"], h1=L["h"], lead=L["l"], meta="", capa=xs[len(novos) + 1]["pt"], col=f'<p>{L["p"]}</p>' + cartoes(lang, xs) + es_pt.ctam(L["wa"], L["c"], L["bt"]), ld=ld, msg=L["wa"]), base, alt)
+    guias("en", ORIG["en"])
     # artigos em português: hreflang e link para as traduções
     for s, m in [*mapa.items(), (None, alt)]:
         f = ROOT / m["pt-BR"].strip("/") / "index.html"

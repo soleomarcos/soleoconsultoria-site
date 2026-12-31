@@ -427,6 +427,9 @@ sys.path.insert(0, str(AQUI.parent / "_dados"))
 from novos_artigos import junta_capas  # noqa: E402
 
 junta_capas(S, SimpleNamespace(**globals()))
+from novos_idiomas import junta_capas as junta_capas_idiomas  # noqa: E402
+
+junta_capas_idiomas(S, SimpleNamespace(**globals()))
 
 
 def main():

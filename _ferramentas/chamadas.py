@@ -13,6 +13,7 @@ ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(ROOT / "_dados"))
 from artigos_empresa import ARTIGOS  # noqa: E402
 from chamadas import CHAMADAS  # noqa: E402
+from novos_artigos import NOVOS  # noqa: E402
 
 CHAMADAS = {**{a["slug"]: a for a in ARTIGOS if a.get("venda")}, **CHAMADAS}
 
@@ -86,7 +87,9 @@ def poe(k, c):
         p.write_text(s, encoding="utf-8")
 
 
-erros = [x for k, c in CHAMADAS.items() for x in confere(k, c)]
+erros = [f"{d['ARTIGO']['slug']}: faltam casos ou venda" for d in NOVOS if not (d["ARTIGO"].get("casos") and d["ARTIGO"].get("venda"))]
+CHAMADAS = {k: c for k, c in CHAMADAS.items() if c.get("casos")}
+erros += [x for k, c in CHAMADAS.items() for x in confere(k, c)]
 if not erros and "--conferir" not in sys.argv:
     erros = [x for x in (poe(k, c) for k, c in CHAMADAS.items()) if x]
 if erros:

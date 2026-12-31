@@ -206,3 +206,7 @@ PRINCIPAL["/materiais/"] = "abrir-e-organizar"
 for _m in _MAT:
     PRINCIPAL[f"/materiais/{_m['slug']}/"] = _m["tema"]
     next(t for t in TEMAS if t["slug"] == _m["tema"])["mais"].append(f"/materiais/{_m['slug']}/")
+
+# artigos de _dados/novos/
+from novos_artigos import junta_temas  # noqa: E402
+junta_temas(PRINCIPAL, TEMAS)

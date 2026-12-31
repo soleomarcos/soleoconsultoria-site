@@ -76,3 +76,7 @@ SETORES = {
     "postos-de-combustiveis": "Quer saber quanto de capital de giro o seu posto vai precisar? Fazemos a conta com os seus litros e prazos.",
     "produtores-rurais-pj": "Quer ver a conta com a safra e os insumos da sua fazenda? Fazemos com você e com o seu contador.",
 }
+
+from novos_artigos import junta_convites  # noqa: E402
+
+junta_convites(CONVITES)

@@ -59,18 +59,21 @@
   });
 
   /* ---- calculadoras: botão ao lado do resultado, com o valor calculado na mensagem ---- */
-  if (lg === "pt") [["form.sim #out", "o simulador de CBS e IBS"], ['form[data-calc="clt"] .r', "a calculadora de custo de um funcionário"], ['form[data-calc="cet"] .r', "a calculadora de custo do crédito"], ['form[data-calc="das"] .r', "a calculadora do Simples"]].forEach(function (x) {
+  var RS = lg === "en" ? { q: "Would you like to check this result with people who handle both the numbers and the contract? Send us the figures and we tell you what to adjust. The first meeting has no cost.", b: "Contact us", o: "Hello! I used the CBS and IBS simulator. ", v: "Sales of ", c: " and purchases of ", m: " in the month. ", f: " I would like to check the result with you.", s: "en-US" }
+    : lg === "es" ? { q: "¿Quiere revisar este resultado con quien hace la cuenta y el contrato? Envíenos los valores y le decimos qué ajustar. La primera reunión no tiene costo.", b: "Contáctenos", o: "¡Hola! Usé el simulador de CBS e IBS. ", v: "Ventas de ", c: " y compras de ", m: " en el mes. ", f: " Quiero revisar el resultado con ustedes.", s: "es" }
+    : { q: "Quer conferir este resultado com quem faz a conta e o contrato? Envie os valores e dizemos o que ajustar. A primeira reunião não tem custo.", b: "Fale conosco", v: "Vendas de ", c: " e compras de ", m: " no mês. ", f: " Quero conferir o resultado com vocês.", s: "pt-BR" };
+  if (lg !== "pt-pt") [["form.sim #out", "o simulador de CBS e IBS"], ['form[data-calc="clt"] .r', "a calculadora de custo de um funcionário"], ['form[data-calc="cet"] .r', "a calculadora de custo do crédito"], ['form[data-calc="das"] .r', "a calculadora do Simples"]].forEach(function (x) {
     var o = $(x[0]); if (!o) return;
     var b = d.createElement("div"); b.className = "ctam rs11"; b.hidden = true;
-    b.innerHTML = '<p>Quer conferir este resultado com quem faz a conta e o contrato? Envie os valores e dizemos o que ajustar. A primeira reunião não tem custo.</p><a target="_blank" rel="noopener">Fale conosco</a>';
+    b.innerHTML = '<p>' + RS.q + '</p><a target="_blank" rel="noopener">' + RS.b + '</a>';
     o.after(b);
     var f = o.closest("form"), monta = function () {
-      var l = $("tr.hl", o), v = $(".v", o), c = l && $$("td", l), t = "", R = function (n) { return "R$ " + (+n || 0).toLocaleString("pt-BR"); };
-      if (c && x[0].indexOf("#out") > -1) t = +$("#rev").value > 0 ? "Vendas de " + R($("#rev").value) + " e compras de " + R($("#pur").value) + " no mês. " + c[0].textContent + ": " + c[1].textContent + "." : "";
+      var l = $("tr.hl", o), v = $(".v", o), c = l && $$("td", l), t = "", R = function (n) { return "R$ " + (+n || 0).toLocaleString(RS.s); };
+      if (c && x[0].indexOf("#out") > -1) t = +$("#rev").value > 0 ? RS.v + R($("#rev").value) + RS.c + R($("#pur").value) + RS.m + c[0].textContent + ": " + c[1].textContent + "." : "";
       else if (c && x[0].indexOf("clt") > -1) t = "Salário de " + R(f.elements.sal.value) + ". Custo médio por mês: " + c[1].textContent + ".";
       else if (c && v) t = v.textContent.split(". ")[0].replace(/\.$/, "") + ".";
       b.hidden = !t;
-      if (t) $("a", b).href = "https://wa.me/5543991560185?text=" + encodeURIComponent("Olá! Usei " + x[1] + " do site. " + t.replace(/\u00a0/g, " ") + " Quero conferir o resultado com vocês.");
+      if (t) $("a", b).href = "https://wa.me/5543991560185?text=" + encodeURIComponent((RS.o || "Olá! Usei " + x[1] + " do site. ") + t.replace(/\u00a0/g, " ") + RS.f);
     };
     new MutationObserver(monta).observe(o, { childList: true }); monta();
   });

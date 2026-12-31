@@ -27,9 +27,9 @@ MSG_CASO = "Olá! Sou contador e tenho um caso de cliente para enviar. O assunto
 
 URLS = URL + "servicos/"
 AREAS = json.loads((ROOT / "_dados" / "servicos_contadores.json").read_text(encoding="utf-8"))
-TOTAL = sum(len(v) for v in AREAS.values())
-TITLES = f"{TOTAL} serviços para contadores e seus clientes"
-DESCS = f"Lista com {TOTAL} serviços para escritórios de contabilidade: tributos, contratos, sócios, equipe, dívidas e reforma. Busque, marque e envie o seu pedido."
+assert sum(len(v) for v in AREAS.values()) > 200, "os textos dizem mais de 200 serviços"
+TITLES = "Mais de 200 serviços para contadores e clientes"
+DESCS = "Lista com mais de 200 serviços para escritórios de contabilidade: tributos, contratos, sócios, equipe, dívidas e reforma. Busque, marque e envie o seu pedido."
 CRC = "https://www.omie.com.br/assets/docs/report_sondagem_omie_contabil_1S2026.pdf"
 
 NIVEIS = [
@@ -150,7 +150,7 @@ def pagina():
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/servicos/">Serviços</a> › Para contadores</nav>'
         "<h1>Consultoria para escritórios de contabilidade</h1>"
         '<p class="lead">O seu cliente faz uma pergunta que vai além da rotina contábil e espera a resposta de você. Nós estudamos o caso, respondemos por escrito e, se você quiser, participamos da reunião. O cliente continua sendo seu.</p>'
-        f'<p><a href="{URLS}">Ver os {TOTAL} serviços, com busca</a></p>'
+        f'<p><a href="{URLS}">Ver os mais de 200 serviços, com busca</a></p>'
         + bloco
         + '<h2 id="numeros">O cliente já está perguntando</h2>'
         '<div class="nm"><div><b>68%</b>dos contadores já foram procurados por clientes por causa da reforma</div><div><b>56%</b>acompanham o tema sem um plano definido</div><div><b>61%</b>dos empresários pagariam mais a um contador que oferece consultoria</div></div>'
@@ -165,7 +165,7 @@ def pagina():
         + tabela(["Documento", "Quando usar", "O que vem nele"], [(f"<b>{a}</b>", b, c) for a, b, c in ESCRITOS])
         + f'<p>Veja um <a href="{SITE}/exemplo-de-parecer/">exemplo de parecer</a>.</p><h2 id="reunioes">Reuniões</h2>'
         + tabela(["Reunião", "Duração", "O que acontece"], [(f"<b>{a}</b>", b, c) for a, b, c in REUNIOES])
-        + f'<h2 id="servicos">{TOTAL} serviços em {len(AREAS)} assuntos</h2><p>Abra um assunto, marque o que os seus clientes têm perguntado e envie a lista pelo WhatsApp.</p><ul class="ar17">'
+        + f'<h2 id="servicos">Mais de 200 serviços em {len(AREAS)} assuntos</h2><p>Abra um assunto, marque o que os seus clientes têm perguntado e envie a lista pelo WhatsApp.</p><ul class="ar17">'
         + "".join(f'<li><a href="{URLS}#{slug(a)}"><span>{esc(a)}</span><span>{len(v)}</span></a></li>' for a, v in AREAS.items()) + "</ul>"
         + top + r5.faq_html(FAQ)
         + f'<p>Para o imposto do próprio escritório, veja <a href="{SITE}/reforma-tributaria-por-setor/escritorios-de-contabilidade/">a Reforma Tributária nos escritórios de contabilidade</a>. O seu cliente quer saber se precisa trocar de contador? Mostre a ele <a href="{SITE}/parceiros/">como trabalhamos com quem já o atende</a>.</p></main>')
@@ -175,7 +175,7 @@ def pagina():
 JSL = ("<script id=\"cont17-js\">(function(){var q=document.getElementById('s-q'),c=document.getElementById('s-c'),n=document.getElementById('s-n'),L=[].slice.call(document.querySelectorAll('.sv17')),G=[].slice.call(document.querySelectorAll('.gr17')),p=document.getElementById('s-p'),t=document.getElementById('s-t'),m=document.getElementById('s-m'),a=p.querySelector('.btn');"
        "function z(x){return x.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}L.forEach(function(e){e._t=z(e.textContent)});"
        "function f(){var w=z(q.value).split(/\\s+/).filter(Boolean),k=0;L.forEach(function(e){var ok=w.every(function(x){return e._t.indexOf(x)>-1})&&(!c.value||e.dataset.q===c.value)&&(!n.value||e.dataset.n===n.value);e.hidden=!ok;if(ok)k++});"
-       "G.forEach(function(g){g.hidden=!g.querySelector('.sv17:not([hidden])')});t.textContent=k===1?'1 serviço encontrado':k+' serviços encontrados'}"
+       "G.forEach(function(g){g.hidden=!g.querySelector('.sv17:not([hidden])')});t.textContent=k===L.length?'Mais de 200 serviços na lista':k===1?'1 serviço encontrado':k+' serviços encontrados'}"
        "function s(){var v=L.filter(function(e){return e.querySelector('input').checked}).map(function(e){return e.querySelector('summary').textContent});p.hidden=!v.length;m.textContent=v.length===1?'1 serviço marcado':v.length+' serviços marcados';"
        f"a.href='https://wa.me/{r5.WA_NUM}?text='+encodeURIComponent('Olá! Tenho um escritório de contabilidade e marquei estes serviços no site:\\n- '+v.join('\\n- ')+'\\nQuero conversar sobre eles.')}}"
        "[q,c,n].forEach(function(e){e.addEventListener('input',f)});document.addEventListener('change',function(e){if(e.target.name==='sv')s()});f();s()})();</script>")
@@ -191,11 +191,11 @@ def lista():
     ops = lambda k: "".join(f"<option>{esc(o)}</option>" for o in dict.fromkeys(x[k] for v in AREAS.values() for x in v))  # noqa: E731
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/servicos/">Serviços</a> › <a href="{URL}">Para contadores</a> › Lista de serviços</nav>'
-        f"<h1>{TOTAL} serviços para o seu escritório e os seus clientes</h1>"
+        f"<h1>Mais de 200 serviços para o seu escritório e os seus clientes</h1>"
         '<p class="lead">Procure pela dúvida que chegou hoje. Cada serviço diz o problema que resolve, o que inclui, o que fica de fora e o que você recebe. Marque os que interessam e envie a lista.</p>'
         '<form class="fl17" onsubmit="return false"><label for="s-q">Buscar<input id="s-q" type="search" placeholder="Ex.: sócio, aluguel, Simples, rescisão" autocomplete="off"></label>'
         f'<label for="s-c">Quem contrata<select id="s-c"><option value="">Todos</option>{ops("quem")}</select></label><label for="s-n">Nível<select id="s-n"><option value="">Todos</option>{ops("nivel")}</select></label></form>'
-        f'<p id="s-t" role="status">{TOTAL} serviços encontrados</p>'
+        f'<p id="s-t" role="status">Mais de 200 serviços na lista</p>'
         + "".join(f'<section class="gr17"><h2 id="{slug(a)}">{esc(a)}</h2>' + "".join(item(x) for x in v) + "</section>" for a, v in AREAS.items())
         + f'<div class="pd17" id="s-p" role="status" hidden><p id="s-m"></p>{botao(MSG, "Enviar pelo WhatsApp")}</div>'
         + r5.faq_html(FAQS)

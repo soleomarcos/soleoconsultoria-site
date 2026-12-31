@@ -368,4 +368,470 @@ SETORES_CH = {
     faz=["separamos os clientes que recuperam o imposto dos que não recuperam;", "calculamos o preço novo por posto de trabalho;", "redigimos aditivos com repasse, prazo de pagamento e garantias."],
     manda="Você manda a lista de contratos, com valor, prazo de pagamento e tipo de cliente.", prazo=CBS,
     msg="Quero saber quanto repassar em cada contrato.")),
+"incorporadoras": dict(
+  meio="Qual regime custa menos no seu empreendimento? Comparamos os dois com o cronograma da obra.",
+  casos=[
+    ("Vou lançar empreendimento", "O regime novo dá redutores e crédito, e a opção de 2,08% da receita não dá nenhum dos dois. Simulamos a obra inteira nos dois caminhos antes do registro da incorporação.", "Vou lançar um empreendimento e quero comparar os regimes."),
+    ("Tenho obra em andamento no RET", "A escolha vale para o empreendimento inteiro, e o melhor caminho muda conforme a fase da obra. Conferimos patrimônio de afetação, prazos e parcelas que ainda vão entrar.", "Tenho obra no RET e quero saber se vale mudar."),
+    ("Vou comprar ou permutar terreno", "O custo do terreno reduz a base, e a permuta fica fora do imposto, exceto a torna. Revisamos o contrato para o redutor não se perder na escritura.", "Vou comprar ou permutar terreno e quero rever o contrato."),
+  ],
+  venda=dict(
+    h="R$ 5.250 ou R$ 20.800 no mês: qual regime cabe na sua obra?",
+    abre="São os dois caminhos do exemplo para a mesma receita de R$ 1 milhão. Em um mês sem compras, o regime novo cobra R$ 31.500 e a vantagem se inverte. Quem decide olhando um mês só escolhe no escuro, e a opção vale até o fim do empreendimento. Nós simulamos a obra inteira:",
+    faz=["projetamos débitos e créditos mês a mês, do terreno às chaves;", "calculamos o redutor de ajuste e o redutor social por unidade;", "revisamos contrato de compra e venda, permuta e quadro-resumo."],
+    manda="Você manda o valor geral de vendas, o custo do terreno e o cronograma da obra.", prazo="A opção pelo RET precisa ser feita antes de 2029.",
+    msg="Quero comparar os dois regimes no meu empreendimento.")),
+"compra-e-venda-de-imoveis-e-loteadoras": dict(
+  meio="Quanto cada lote vai pagar? Calculamos com o custo da terra e da infraestrutura.",
+  casos=[
+    ("Tenho loteamento para registrar", "O pedido de registro efetivado antes de 2029 permite optar por 3,65% da receita bruta, sem crédito. Comparamos com o regime novo, do primeiro ao último lote.", "Tenho loteamento para registrar e quero comparar os regimes."),
+    ("Já vendo lotes em parcelas", "O imposto acompanha cada pagamento, com o redutor aplicado na proporção. Conferimos a escrituração por loteamento e o contrato, inclusive a retomada em caso de atraso.", "Já vendo lotes em parcelas e quero conferir a apuração."),
+    ("Compro e revendo imóveis usados", "Sem o redutor de ajuste, o imposto recai sobre o valor todo da venda. Levantamos o custo de aquisição de cada imóvel e os documentos que o comprovam.", "Compro e revendo imóveis e quero calcular o redutor."),
+  ],
+  venda=dict(
+    h="R$ 9.240 ou R$ 18.250 no mês: o que o seu loteamento vai pagar?",
+    abre="Os dois valores vêm da mesma receita de R$ 500.000 do exemplo. O menor é o do regime novo em 2027, com redutores de R$ 220.000 comprovados. Só que a alíquota dele sobe até 2033, e a da opção não. A resposta certa depende do prazo de venda dos lotes. Nós fazemos a conta completa:",
+    faz=["comparamos os dois regimes ano a ano, até o último recebimento;", "levantamos terra, ITBI, contrapartidas e áreas doadas que entram no redutor;", "revisamos contratos, registro e regra de retomada."],
+    manda="Você manda o número de lotes, o preço médio, o custo da terra e o prazo de venda.", prazo="O pedido de registro precisa ser efetivado antes de 2029 para permitir a opção.",
+    msg="Quero calcular o imposto por lote do meu loteamento.")),
+"construtoras": dict(
+  meio="Tem obra que atravessa 2027? Lemos o contrato e refazemos o preço com você.",
+  casos=[
+    ("Tenho empreitada em andamento", "O contrato assinado com o imposto antigo precisa dizer quem paga a diferença. Lemos reajuste, medição e impostos e preparamos o aditivo antes da próxima medição.", "Tenho empreitada em andamento e quero rever o contrato."),
+    ("Construo para pessoa física", "Quando a obra inclui material, o crédito dele para no débito da própria obra. Calculamos o preço com e sem material e mostramos qual contrato protege a margem.", "Construo para pessoa física e quero calcular o preço."),
+    ("Subcontrato muito", "Subempreiteiro no Simples transfere crédito limitado, e a diferença entra no seu custo. Comparamos os orçamentos pelo valor líquido e revisamos os contratos.", "Trabalho com subempreiteiros e quero comparar o custo líquido."),
+  ],
+  venda=dict(
+    h="R$ 31.500 de débito que o crédito zera, se cada nota estiver certa",
+    abre="A construtora do exemplo mede R$ 600.000 e não recolhe nada no mês, porque comprova material, subempreiteiro e locação. Faltando 20% desses créditos, saem R$ 6.300 do caixa. Obra com compra feita na pressa e nota no nome errado perde esse dinheiro. Nós organizamos antes:",
+    faz=["revisamos os contratos em andamento, do maior para o menor;", "conferimos os créditos de material, equipamento e subcontratação por obra;", "calculamos o preço novo para as próximas propostas."],
+    manda="Você manda a lista de obras, com valor, tipo de cliente e previsão de término.", prazo=CBS,
+    msg="Quero rever os contratos das minhas obras.")),
+"vigilancia-e-seguranca": dict(
+  meio="Qual contrato repactuar primeiro? Ordenamos a sua carteira por margem e prazo.",
+  casos=[
+    ("Tenho contratos públicos", "A administração decide o pedido de reequilíbrio em até 90 dias, prorrogáveis uma vez. Montamos a planilha de custos e o requerimento de cada contrato durante a vigência.", "Tenho contratos públicos e quero pedir o reequilíbrio."),
+    ("Atendo empresas e condomínios", "No contrato privado vale o que está escrito. A empresa do regime regular recupera o imposto, e o condomínio não. Preparamos um aditivo e um argumento para cada um.", "Atendo empresas e condomínios e quero preparar os aditivos."),
+    ("Ofereço monitoramento eletrônico", "O monitoramento tem mais equipamento e menos folha, então gera mais crédito. Separamos os dois serviços no preço e mostramos a margem de cada um.", "Ofereço monitoramento e quero separar preço e margem."),
+  ],
+  venda=dict(
+    h="De R$ 18.250 para R$ 46.200 por mês, com os mesmos postos",
+    abre="A empresa do exemplo fatura R$ 500.000 e hoje recolhe PIS e Cofins no lucro presumido. Salário não gera crédito, então os R$ 27.950 de diferença só saem do seu bolso ou do contrato. Cliente avisado com planilha negocia. Nós preparamos a planilha e a conversa:",
+    faz=["calculamos o preço novo por posto, com os créditos de uniforme, armamento e frota;", "ordenamos os contratos por margem, vigência e tipo de cliente;", "redigimos os pedidos de reequilíbrio e os aditivos."],
+    manda="Você manda a lista de contratos, com valor mensal, vigência e tipo de cliente.", prazo=CBS,
+    msg="Quero repactuar os contratos da minha empresa de segurança.")),
+"locacao-de-imoveis-proprios": dict(
+  meio="Seu contrato antigo pode ficar nos 3,65%? Conferimos data, prazo e registro com você.",
+  casos=[
+    ("Tenho contratos comerciais antigos", "O contrato por prazo certo, firmado até a publicação da lei, em janeiro de 2025, pode ter opção própria. Conferimos a prova da data, o registro e qual regra custa menos.", "Tenho contratos comerciais antigos e quero conferir a opção."),
+    ("Alugo imóveis residenciais", "O aluguel residencial abate R$ 600 por imóvel ao mês antes do imposto. Organizamos os contratos, os recibos e a apuração por unidade.", "Alugo imóveis residenciais e quero organizar a apuração."),
+    ("Meu inquilino é empresa", "O inquilino do regime regular pode tomar crédito do imposto destacado, e isso ajuda na renovação. Preparamos o aditivo que trata do imposto por fora do aluguel.", "Meu inquilino é empresa e quero rever o contrato."),
+  ],
+  venda=dict(
+    h="R$ 2.520 em vez de R$ 3.650 por mês, para quem se organiza",
+    abre="É a carteira do exemplo, com R$ 100.000 de aluguéis em 2027, comparada com o PIS e a Cofins do presumido. A economia tem prazo, porque o IBS cresce a partir de 2029. O contrato assinado agora ainda vai estar valendo quando isso acontecer. Nós escrevemos a regra nele:",
+    faz=["comparamos a opção de transição e o regime novo, contrato por contrato;", "calculamos o efeito do IBS nos aluguéis de 2029 em diante;", "redigimos aditivos com imposto, reajuste e garantia."],
+    manda="Você manda a lista de imóveis, com valor do aluguel, tipo e data do contrato.", prazo=CBS,
+    msg="Quero conferir os contratos de aluguel da minha empresa.")),
+"holdings": dict(
+  meio="Sua holding aluga, vende ou só recebe lucros? A resposta muda a conta. Fazemos com você.",
+  casos=[
+    ("Minha holding aluga imóveis", "A locação tem redução de 70%, com abatimento de R$ 600 por imóvel residencial ao mês. Comparamos a holding com a pessoa física e conferimos os contratos antigos.", "Minha holding aluga imóveis e quero comparar o custo."),
+    ("Vamos vender imóvel da holding", "A venda tem redução de 50% e abate o valor do imóvel em 31 de dezembro de 2026 ou o custo de aquisição. Levantamos esse valor e os documentos que o provam.", "Vamos vender imóvel da holding e queremos calcular o imposto."),
+    ("Recebo lucros de outras empresas", "A participação não paga CBS e IBS, mas dividendos acima de R$ 50 mil por mês passaram a ter retenção. Revisamos a distribuição e o acordo entre os sócios.", "Recebo lucros pela holding e quero rever a distribuição."),
+  ],
+  venda=dict(
+    h="R$ 1.838 por mês em 2027. E em 2033, a sua holding compensa?",
+    abre="A holding do exemplo recebe R$ 75.000 de aluguéis e paga menos do que os R$ 2.738 de hoje. O IBS cresce de 2029 em diante, e a sucessão ainda passa pelo ITCMD do seu Estado. Uma estrutura familiar dura décadas, e a conta de um ano não responde por ela. Nós olhamos o período inteiro:",
+    faz=["comparamos holding e pessoa física, ano a ano, com os seus imóveis;", "conferimos contratos, valor dos bens e distribuição de lucros;", "revisamos doação de quotas, usufruto, voto e acordo de sócios."],
+    manda="Você manda a lista de imóveis, o total de aluguéis e o número de sócios.", prazo=CBS,
+    msg="Quero saber se a minha holding ainda compensa.")),
+"software-e-saas": dict(
+  meio="A assinatura de R$ 100 vai a R$ 110,50 ou a sua margem cai? Calculamos por tipo de cliente.",
+  casos=[
+    ("Vendo para empresas", "O cliente do regime regular recupera o imposto destacado. Preparamos a tabela com o imposto por fora, o aviso aos assinantes e a cláusula para os contratos em vigor.", "Vendo software para empresas e quero ajustar preço e contrato."),
+    ("Vendo para consumidor final", "A pessoa física vê o preço cheio e não recupera nada. Simulamos quanto repassar, por plano, e o que muda na sua receita com cada opção.", "Vendo para consumidor final e quero simular o repasse."),
+    ("Tenho cliente ou nuvem no exterior", "A exportação é imune, e o serviço importado paga CBS e IBS com crédito para o contribuinte regular. Conferimos contratos, cadastro e notas dos dois lados.", "Tenho cliente ou nuvem no exterior e quero conferir as regras."),
+  ],
+  venda=dict(
+    h="De R$ 6.570 para R$ 12.600 por mês: quem absorve, você ou o plano?",
+    abre="O SaaS do exemplo fatura R$ 200.000 e hoje recolhe PIS e Cofins no lucro presumido. O assinante empresa recupera o imposto, e o assinante pessoa física não. Reajustar todos igual faz perder um dos dois. Nós montamos a transição por carteira:",
+    faz=["calculamos o preço de cada plano, com o crédito de nuvem, ferramentas e anúncios;", "verificamos se algum serviço de segurança da informação tem redução de 60%;", "revisamos termos de uso, contratos em vigor e cessão do código."],
+    manda="Você manda a receita mensal por tipo de cliente e a despesa com nuvem e ferramentas.", prazo=SIMPLES,
+    msg="Quero calcular o preço das minhas assinaturas em 2027.")),
+"obras-de-infraestrutura": dict(
+  meio="Tem contrato público assinado antes da reforma? Calculamos a carga e montamos o pedido.",
+  casos=[
+    ("Tenho contrato público em vigor", "O reequilíbrio pede cálculo da carga efetiva, durante a vigência e antes da prorrogação. Montamos o pedido e acompanhamos o prazo de 90 dias da resposta.", "Tenho contrato público em vigor e quero pedir o reequilíbrio."),
+    ("Meu imposto pode cair", "A regra vale para os dois lados, e o órgão pode revisar o contrato de ofício. Calculamos o seu número antes, para você discutir com a conta na mão.", "Quero calcular a carga dos meus contratos antes do órgão."),
+    ("Vou comprar máquinas ou disputar editais", "Máquina nova gera crédito integral no mês da compra. Colocamos esse efeito no caixa e no preço das próximas propostas.", "Vou comprar máquinas e quero planejar crédito e propostas."),
+  ],
+  venda=dict(
+    h="R$ 42.000 de débito e R$ 39.900 de crédito na mesma medição",
+    abre="A construtora do exemplo recolhe só R$ 2.100 sobre R$ 800.000 de obra privada. Na obra pública, o redutor das compras do governo muda a alíquota, e o contrato antigo pode ser revisto para mais ou para menos. Quem chega com a carga calculada conduz a revisão. Nós calculamos:",
+    faz=["apuramos a carga de cada contrato, antes e depois da reforma;", "preparamos o pedido de reequilíbrio ou a defesa contra a revisão do órgão;", "conferimos créditos de insumos, frete, locação e máquinas."],
+    manda="Você manda a lista de contratos, com órgão, valor, data de assinatura e saldo.", prazo=CBS,
+    msg="Quero calcular o reequilíbrio dos meus contratos.")),
+"consultoria-empresarial": dict(
+  meio="A sua consultoria cumpre os requisitos dos 30%? Conferimos contrato social e registros.",
+  casos=[
+    ("Somos administradores ou economistas", "As duas profissões estão na lista da redução de 30%, com registro no conselho e regras para a sociedade. Conferimos quadro de sócios, atividade e contrato social.", "Somos administradores ou economistas e queremos conferir a redução."),
+    ("Dou consultoria sem profissão da lista", "Marketing, vendas, processos e tecnologia ficam na regra geral. Calculamos o preço novo e preparamos a explicação do crédito para o cliente empresa.", "Dou consultoria fora da lista e quero calcular o preço."),
+    ("Repasso viagens e terceiros", "A despesa paga em nome da consultoria entra no preço e na base. Ajustamos contrato, reembolso e nota para tributar só o que é seu.", "Repasso despesas ao cliente e quero ajustar contrato e nota."),
+  ],
+  venda=dict(
+    h="R$ 7.350 ou R$ 10.500 de débito: o contrato social decide",
+    abre="São os mesmos R$ 100.000 de receita do exemplo, com e sem a redução de 30%. Um sócio sem registro, uma empresa no quadro ou uma atividade a mais no objeto tira a sociedade da regra. A alteração leva tempo e precisa vir antes da nota. Nós conferimos:",
+    faz=["analisamos contrato social, registros e atividades;", "calculamos o preço líquido para o cliente que recupera o imposto e para o que não recupera;", "revisamos o contrato de consultoria, com marcos, aceite e reembolso."],
+    manda="Você manda o contrato social e o modelo de contrato que usa com clientes.", prazo=SIMPLES,
+    msg="Quero saber se a minha consultoria tem redução de 30%.")),
+"consultoria-em-ti": dict(
+  meio="Contrata PJs? Comparamos o crédito e o risco de cada formato com você.",
+  casos=[
+    ("Minha equipe é de PJs", "O PJ no Simples transfere crédito limitado, e a subordinação aproxima a relação de um emprego. Comparamos o custo líquido e revisamos os contratos.", "Minha equipe é de PJs e quero comparar custo e contrato."),
+    ("Aloco profissionais no cliente", "Quase todo o custo é gente e gera pouco crédito, mas o cliente empresa recupera o destaque. Preparamos o preço por profissional e o aditivo.", "Aloco profissionais e quero refazer o preço."),
+    ("Revendo licenças ou faço segurança", "A licença revendida gera débito e crédito, e a comissão de parceiro é outra receita. Alguns serviços de segurança da informação podem ter redução de 60%. Conferimos cada linha.", "Revendo licenças ou faço segurança e quero conferir cada receita."),
+  ],
+  venda=dict(
+    h="De R$ 5.475 para R$ 11.025 por mês: o contrato prevê o repasse?",
+    abre="A consultoria do exemplo fatura R$ 150.000 e hoje recolhe PIS e Cofins no lucro presumido. A conta já supõe PJs que destacam o imposto cheio. Com a equipe no Simples, o crédito diminui e o valor sobe. Nós calculamos com a sua equipe real:",
+    faz=["comparamos PJ no Simples, PJ no regime regular e empregado, por função;", "calculamos o preço de projeto, suporte e revenda;", "revisamos contratos com clientes e PJs, com escopo, aceite e acesso a sistemas."],
+    manda="Você manda o faturamento por tipo de serviço e a lista de PJs com o regime de cada um.", prazo=SIMPLES,
+    msg="Quero calcular o custo da minha equipe e o preço em 2027.")),
+"escritorios-de-advocacia": dict(
+  meio="A sua sociedade cumpre os requisitos do art. 127? Conferimos o contrato social com você.",
+  casos=[
+    ("Atendo empresas", "O cliente do regime regular recupera o imposto destacado nos honorários. Preparamos a cláusula, a proposta de renovação e a explicação para o financeiro dele.", "Atendo empresas e quero rever os contratos de honorários."),
+    ("Atendo pessoas físicas", "O cliente não recupera o imposto, e o honorário precisa cobrir a diferença. Calculamos o valor por tipo de causa e o efeito no êxito que ainda vai entrar.", "Atendo pessoas físicas e quero calcular os honorários."),
+    ("Pago custas e correspondentes", "A custa paga em nome do cliente sai da base quando o documento está no nome dele. Organizamos reembolso, nota e os créditos de sistemas e correspondentes.", "Pago custas e correspondentes e quero organizar os reembolsos."),
+  ],
+  venda=dict(
+    h="R$ 8.820 ou R$ 12.600 de débito sobre os mesmos honorários",
+    abre="O primeiro valor é o da sociedade do exemplo com a redução de 30%, sobre R$ 120.000 por mês. O segundo é o da sociedade que descumpre um requisito, como ter empresa entre os sócios. O escritório cuida do contrato de todo mundo e costuma deixar o próprio para depois. Nós revisamos com você:",
+    faz=["conferimos contrato social, sócios e atividades diante do art. 127;", "comparamos Simples, lucro presumido e regime regular de CBS e IBS;", "ajustamos honorários, reembolso e o acordo de saída entre sócios."],
+    manda="Você manda o contrato social e o faturamento médio do mês.", prazo=SIMPLES,
+    msg="Quero conferir a situação da minha sociedade de advogados.")),
+"representantes-comerciais": dict(
+  meio="A sua comissão é com ou sem o imposto? Lemos o contrato de representação com você.",
+  casos=[
+    ("Meu contrato só fala em percentual", "Sem dizer se CBS e IBS estão dentro ou fora, a representada tende a pagar o mesmo total. Redigimos o aditivo e a carta que mostra o crédito dela.", "Meu contrato só traz o percentual e quero propor o aditivo."),
+    ("Estou no Simples", "Manter tudo no DAS é mais simples, mas transfere menos crédito à representada. Comparamos os dois caminhos com as suas comissões e com o que ela pede.", "Estou no Simples e quero comparar os dois caminhos."),
+    ("Querem trocar ou encerrar o contrato", "Na rescisão sem justa causa, a indenização mínima é de um doze avos do total recebido. Calculamos o valor e conferimos o aviso prévio antes de você assinar.", "Querem encerrar meu contrato e quero calcular a indenização."),
+  ],
+  venda=dict(
+    h="De R$ 1.460 para R$ 3.360 por mês, sobre a mesma comissão",
+    abre="O representante do exemplo recebe R$ 40.000 e hoje recolhe PIS e Cofins no lucro presumido. Com o imposto por fora, a representada do regime regular recupera os R$ 4.200 destacados e o seu líquido fica protegido. Com tudo dentro, a comissão encolhe. Nós preparamos a negociação:",
+    faz=["calculamos a comissão líquida nas duas formas;", "redigimos o aditivo e a apresentação para a representada;", "conferimos estorno, exclusividade de zona e indenização de cada contrato."],
+    manda="Você manda o contrato de representação e a média de comissões do mês.", prazo=SIMPLES,
+    msg="Quero negociar o imposto da minha comissão.")),
+"fornecimento-de-refeicoes": dict(
+  meio="Seu contrato diz quem paga o imposto novo? Lemos a cláusula e refazemos o preço por refeição.",
+  casos=[
+    ("Atendo indústrias e hospitais", "O cliente do regime regular pode recuperar o imposto da refeição servida aos empregados. Preparamos o preço sem tributo e a planilha para o comprador.", "Atendo indústrias e hospitais e quero rever o preço."),
+    ("Atendo escolas ou órgãos públicos", "Quem não toma crédito sente o aumento inteiro, e o contrato público tem rito de reequilíbrio. Montamos o cálculo e o pedido.", "Atendo escolas ou órgãos públicos e quero pedir revisão."),
+    ("Também tenho restaurante aberto ao público", "O restaurante tem redução de 40%, e a refeição por contrato com empresa não tem. Separamos as duas operações na nota e no cadastro.", "Tenho restaurante e contratos e quero separar as operações."),
+  ],
+  venda=dict(
+    h="De R$ 7.300 para R$ 16.863 por mês: quanto isso dá por refeição?",
+    abre="A cozinha do exemplo fatura R$ 200.000 e hoje recolhe PIS e Cofins no lucro presumido. Arroz, feijão e carne entram com alíquota zero e não geram crédito, e a venda sai com a alíquota padrão. Sem ajuste de contrato, a diferença sai da sua margem. Nós fazemos a conta por prato:",
+    faz=["calculamos o preço por refeição, com os créditos reais da cozinha;", "separamos os clientes que recuperam o imposto dos que não recuperam;", "redigimos o aditivo, com imposto, reajuste e responsabilidade pela cozinha."],
+    manda="Você manda os contratos, com número de refeições e preço unitário.", prazo=SIMPLES,
+    msg="Quero calcular o preço por refeição em 2027.")),
+"engenharia": dict(
+  meio="Seu contrato separa projeto, laudo e execução? Conferimos a alíquota de cada parte.",
+  casos=[
+    ("Faço projetos, laudos e consultoria", "A redução de 30% pede sócios habilitados, nenhuma empresa no quadro e objeto dentro da profissão. Conferimos contrato social e registros antes da virada.", "Faço projetos e laudos e quero conferir a redução de 30%."),
+    ("Também executo obras", "A execução tem redução de 50%, e o projeto tem outra. Separamos as duas partes no contrato e na nota e avaliamos se convém uma empresa para cada.", "Faço projeto e execução e quero separar as duas partes."),
+    ("Tenho contrato público ou edital em aberto", "A proposta apresentada antes da lei e assinada depois também entra na regra de ajuste. Montamos o cálculo e o pedido de reequilíbrio.", "Tenho contrato público e quero pedir o reequilíbrio."),
+  ],
+  venda=dict(
+    h="R$ 13.230 ou R$ 18.900 de débito pelo mesmo projeto",
+    abre="A empresa do exemplo fatura R$ 180.000, com a redução de 30% no primeiro valor e sem ela no segundo. O requisito que mais reprova está no contrato social, e não na obra. Corrigir a sociedade antes da nota evita discutir depois. Nós revisamos:",
+    faz=["conferimos sócios, participações e objeto social;", "calculamos o preço líquido por tipo de serviço e de cliente;", "ajustamos contratos longos, com imposto, escopo e limite de responsabilidade."],
+    manda="Você manda o contrato social e a lista de contratos que passam de março de 2027.", prazo=SIMPLES,
+    msg="Quero conferir a redução e os contratos da minha empresa de engenharia.")),
+"escritorios-de-contabilidade": dict(
+  meio="Quer uma retaguarda técnica para os casos difíceis da carteira? O cliente continua sendo seu.",
+  casos=[
+    ("Tenho muitos clientes no Simples", "A escolha de recolher CBS e IBS fora do DAS passa a ser semestral. Montamos com você o critério e a planilha para decidir cliente por cliente.", "Tenho muitos clientes no Simples e quero organizar a escolha."),
+    ("Preciso rever meus honorários", "Classificação fiscal, conferência de crédito e conciliação mensal são trabalho novo. Definimos o escopo, o preço e o aditivo que apresenta a mudança ao cliente.", "Quero rever honorários e contratos do escritório."),
+    ("Apareceu um caso que foge da rotina", "Trabalhamos na retaguarda, com nota técnica por caso e reunião de atualização. O contato com o cliente continua com o seu escritório.", "Tenho um caso técnico e quero apoio de retaguarda."),
+  ],
+  venda=dict(
+    h="Mais trabalho por cliente: o seu honorário já inclui a reforma?",
+    abre="O escritório do exemplo recolhe R$ 5.481 no lugar de R$ 3.285 e ainda assume a conferência de crédito de toda a carteira. Sem aditivo, o cliente paga o mesmo e a responsabilidade cresce. Nós ajudamos a cobrar por isso e a entregar com segurança:",
+    faz=["definimos o que entra no honorário e o que vira serviço à parte;", "redigimos o aditivo, com prazo de documentos e limite de responsabilidade;", "atendemos os casos difíceis na retaguarda, com nota técnica por caso."],
+    manda="Você manda o número de clientes, quantos estão no Simples e o contrato que usa hoje.", prazo="A próxima escolha do Simples vai de 1º a 31 de março de 2027.",
+    msg="Quero preparar a minha carteira de clientes para 2027.")),
+"administradoras-de-imoveis-e-condominios": dict(
+  meio="O aluguel dos clientes passa pela sua conta? Separamos o repasse da taxa com você.",
+  casos=[
+    ("Administro aluguéis", "O aluguel é do proprietário, e só a sua taxa entra na base, com redução de 50%. Conferimos conta, relatório e contrato para o repasse não virar receita sua.", "Administro aluguéis e quero separar repasse e taxa."),
+    ("Administro condomínios", "O enquadramento na redução depende do código do serviço, e o condomínio, em regra, não recupera o imposto. Conferimos a classificação e calculamos a nova taxa.", "Administro condomínios e quero conferir a alíquota."),
+    ("Vendo seguro, cobrança ou portaria junto", "Cada serviço acessório tem tratamento e nota próprios. Separamos as receitas e revisamos o contrato que hoje cobra tudo em um valor só.", "Vendo serviços acessórios e quero separar as receitas."),
+  ],
+  venda=dict(
+    h="R$ 3.150 ou R$ 6.300 de débito sobre a mesma taxa",
+    abre="São R$ 60.000 de taxas por mês, com e sem a redução de 50%. O código do serviço e o texto do contrato definem em qual dos dois você fica. E o dinheiro do proprietário misturado na conta da empresa abre uma discussão ainda maior. Nós acertamos os três pontos:",
+    faz=["conferimos o código de cada serviço e a alíquota correspondente;", "separamos repasse, taxa e serviços acessórios na conta e na nota;", "revisamos o contrato de administração e a prestação de contas."],
+    manda="Você manda o contrato padrão e a receita do mês por tipo de serviço.", prazo=SIMPLES,
+    msg="Quero conferir a alíquota e os repasses da minha administradora.")),
+"servicos-de-engenharia-ambiental-e-laudos": dict(
+  meio="Há empresa no seu quadro de sócios? Isso muda a alíquota. Conferimos com você.",
+  casos=[
+    ("Somos engenheiros, químicos ou biólogos", "As três profissões podem atuar na mesma sociedade com redução de 30%, cada uma na sua habilitação. Conferimos registros, objeto e responsabilidade técnica.", "Somos profissionais da lista e queremos conferir a redução."),
+    ("O laboratório tem investidor", "Pessoa jurídica entre os sócios impede a redução. Comparamos o custo de manter a estrutura com o de reorganizar a participação do investidor.", "O laboratório tem investidor e quero avaliar a estrutura."),
+    ("Também vendo kits e treinamentos", "Uma atividade diferente pode derrubar a redução do laudo. Separamos os serviços e avaliamos uma segunda empresa, com o custo de cada opção.", "Vendo kits e treinamentos e quero separar as atividades."),
+  ],
+  venda=dict(
+    h="R$ 6.615 ou R$ 9.450 de débito pelos mesmos laudos",
+    abre="A empresa do exemplo fatura R$ 90.000 em análises, com a redução de 30% no primeiro valor e a alíquota padrão no segundo. Um kit vendido no mesmo CNPJ ou um sócio investidor pode levar você de um para o outro. Nós conferimos a estrutura antes:",
+    faz=["analisamos quadro de sócios, objeto social e atividades;", "calculamos o imposto do mês com a estrutura atual e com a ajustada;", "revisamos contratos de laudo, com escopo, sigilo e responsabilidade técnica."],
+    manda="Você manda o contrato social e a receita do mês por tipo de serviço.", prazo=SIMPLES,
+    msg="Quero saber se o meu laboratório tem redução de 30%.")),
+"seguradoras": dict(
+  meio="Seus contratos com corretores e prestadores tratam do imposto novo? Revisamos com você.",
+  casos=[
+    ("Tenho muitos segurados empresas", "O segurado do regime regular passa a tomar crédito do imposto pago sobre o prêmio. Preparamos o texto das propostas e o documento que comprova esse valor.", "Tenho segurados empresas e quero tratar do crédito do prêmio."),
+    ("Quero conferir as deduções", "A base considera prêmios recebidos menos as indenizações que a lei admite. Revisamos quais sinistros entram, por tipo de segurado, e a prova de cada um.", "Quero conferir as deduções de sinistros."),
+    ("Preciso adequar contratos à nova lei do seguro", "A Lei 15.040/2024 fixou prazos para aceitar a proposta, regular e pagar o sinistro. Refazemos questionários, cartas e o fluxo de negativa.", "Quero adequar contratos e cartas à Lei 15.040/2024."),
+  ],
+  venda=dict(
+    h="O prêmio passa a gerar crédito. O seu cliente já sabe disso?",
+    abre="Para a empresa do regime regular, o seguro deixa de ser só despesa e passa a trazer um crédito que hoje não existe. Quem explicar primeiro chega à renovação com um argumento a mais. Para isso, base, dedução e documento precisam estar certos dentro da seguradora. Nós preparamos os dois lados:",
+    faz=["revisamos a base de cálculo e as deduções por carteira;", "conferimos os créditos de tecnologia e de serviços contratados;", "ajustamos propostas, apólices e cartas ao segurado."],
+    manda="Você descreve as carteiras e o modelo de proposta usado hoje.", prazo=CBS,
+    msg="Quero preparar a seguradora para o regime novo.")),
+"comercio-exterior": dict(
+  meio="Quanto do seu caixa fica preso na entrada da carga? Calculamos por operação.",
+  casos=[
+    ("Importo por conta própria", "O imposto é pago na entrada e vira crédito, mas o dinheiro sai antes da venda. Calculamos o capital de giro por embarque e o prazo de estoque que cabe nele.", "Importo por conta própria e quero calcular o caixa."),
+    ("Importo por conta e ordem ou encomenda", "Cada modelo tem um responsável diferente, e o real comprador precisa aparecer. Revisamos contratos, documentos e o fluxo do pagamento.", "Importo por conta e ordem ou encomenda e quero rever contratos."),
+    ("Dependo de benefício de ICMS no porto", "O benefício perde força de 2029 a 2032 e acaba em 2033. Projetamos a margem sem ele e comparamos portos, regimes aduaneiros e modelos de operação.", "Dependo de benefício de ICMS e quero projetar a margem."),
+  ],
+  venda=dict(
+    h="R$ 37.800 saem na entrada, antes de a mercadoria ser vendida",
+    abre="É o imposto sobre os R$ 360.000 importados no mês do exemplo. Ele volta como crédito, e a empresa recolhe só R$ 8.400 no fim. Entre uma data e outra, quem financia é você. O contrato, o estoque e o regime aduaneiro decidem por quanto tempo. Nós trabalhamos nesses pontos:",
+    faz=["calculamos o caixa e a margem por operação, com câmbio e prazo;", "conferimos drawback, entreposto e exportação indireta;", "revisamos contratos internacionais, com Incoterm, foro e moeda."],
+    manda="Você manda o valor importado e exportado por mês e o prazo médio de estoque.", prazo=SIMPLES,
+    msg="Quero calcular o efeito da reforma nas minhas importações.")),
+"mineracao": dict(
+  meio="Vende para construtora, prefeitura ou exterior? O preço muda em cada caso. Calculamos com você.",
+  casos=[
+    ("Extraio areia, brita, argila ou calcário", "Esses minerais estão fora da lista do Imposto Seletivo. A conta é de CBS e IBS, com crédito de diesel, explosivo, energia e máquina. Calculamos o preço por tonelada.", "Extraio areia, brita ou similar e quero calcular o preço."),
+    ("Trabalho com minério de ferro ou carvão", "Os dois estão entre os alcançados pelo Seletivo, com teto de 0,25%. Calculamos o custo por contrato e conferimos a cláusula que define quem o suporta.", "Trabalho com minério de ferro ou carvão e quero calcular o Seletivo."),
+    ("Exporto rocha ou minério", "A exportação é imune a CBS e IBS e mantém os créditos das compras. Calculamos o saldo e organizamos o pedido de ressarcimento.", "Exporto e quero aproveitar os créditos."),
+  ],
+  venda=dict(
+    h="R$ 31.500 de débito, R$ 17.850 de crédito: falta alguma nota?",
+    abre="A mineradora do exemplo recolhe a diferença, R$ 13.650, contra R$ 10.950 de PIS e Cofins no lucro presumido. O crédito vem de diesel, explosivo, peça, energia, frete e locação. Cada despesa sem documento encarece a tonelada. Nós revisamos a operação da frente de lavra à balança:",
+    faz=["conferimos os créditos por tipo de despesa e de fornecedor;", "calculamos o preço para construtora, órgão público e exportação;", "conferimos os prazos do título na ANM e da licença ambiental."],
+    manda="Você manda a produção do mês, o preço por tonelada e as maiores despesas.", prazo=SIMPLES,
+    msg="Quero calcular o imposto e os créditos da minha mineradora.")),
+"factoring-e-securitizadoras": dict(
+  meio="O cliente vai comparar o seu desconto com o do banco. Fazemos essa conta com você.",
+  casos=[
+    ("Compro duplicatas de empresas", "O cliente do regime regular pode ter crédito na operação, e a nota precisa trazer os dados. Preparamos o documento e o argumento para a sua mesa comercial.", "Compro duplicatas e quero preparar nota e argumento."),
+    ("Tenho perdas e custo de captação altos", "Captação, custos da securitização e perdas a valor de mercado podem reduzir a base, e o que sobra passa para os períodos seguintes. Conferimos o controle de cada item.", "Quero conferir as deduções de captação e perdas."),
+    ("Meu contrato cobra o cedente", "Muitas decisões barram a cobrança do cedente só porque o devedor não pagou. Revisamos o contrato, a prova da venda e o registro da duplicata escritural.", "Quero rever o contrato com os cedentes."),
+  ],
+  venda=dict(
+    h="Seu deságio é a base. O que você já pode descontar dele?",
+    abre="A lei tributa o desconto cobrado e permite abater captação, custos e perdas. Análise e cobrança vendidas à parte seguem a regra geral: no exemplo, R$ 30.000 desses serviços geram R$ 1.890 de imposto no mês. Receita misturada dificulta provar a dedução. Nós separamos:",
+    faz=["dividimos deságio, serviços e reembolsos na nota e na contabilidade;", "montamos o controle de captação, custos e perdas;", "revisamos contrato de cessão, lastro e cadastro de sacados."],
+    manda="Você manda o volume comprado no mês, o deságio médio e o contrato de cessão.", prazo=CBS,
+    msg="Quero calcular a base e as deduções da minha operação.")),
+"industria-quimica-e-cosmeticos": dict(
+  meio="Só sete itens de higiene têm redução. Conferimos a NCM da sua linha com você.",
+  casos=[
+    ("Fabrico higiene e limpeza", "Sabonete, pasta de dente, papel higiênico, água sanitária, sabão em barra, escova e fraldas têm redução de 60%. Conferimos código e descrição de cada produto.", "Fabrico higiene e limpeza e quero conferir as NCMs."),
+    ("Fabrico cosméticos", "O PIS e a Cofins cobrados só na indústria acabam em março, e cada etapa passa a pagar a sua parte. Refazemos a tabela do distribuidor e a do salão.", "Fabrico cosméticos e quero refazer a tabela de preços."),
+    ("Fabrico insumo agropecuário", "Defensivo e fertilizante têm redução de 60%, e parte das vendas tem o recolhimento adiado. Conferimos quais operações entram e o crédito do comprador.", "Fabrico insumo agropecuário e quero conferir as regras."),
+  ],
+  venda=dict(
+    h="De R$ 25.550 para R$ 16.800 por mês: e o seu preço, muda?",
+    abre="A indústria do exemplo recolhe menos porque deixa de pagar PIS e Cofins pela cadeia inteira. O distribuidor passa a pagar a parte dele e vai pedir desconto. Quem chega sem a tabela nova negocia com a conta do outro. Nós montamos a sua:",
+    faz=["conferimos a NCM de cada item da linha;", "calculamos o preço líquido para distribuidor, varejo e salão;", "revisamos contratos de distribuição, marca e embalagem."],
+    manda="Você manda a lista de produtos com NCM, preço e canal de venda.", prazo=CBS,
+    msg="Quero refazer a tabela de preços da minha linha.")),
+"planos-de-saude": dict(
+  meio="Os contratos com a rede dizem se o preço inclui o imposto? Revisamos os maiores com você.",
+  casos=[
+    ("Tenho muitos planos empresariais", "A empresa que oferece plano por acordo ou convenção coletiva pode tomar crédito proporcional. Preparamos a orientação e o demonstrativo para esse cliente.", "Tenho planos empresariais e quero tratar do crédito do cliente."),
+    ("Preciso rever a rede credenciada", "Hospital, clínica e laboratório mudam de preço líquido. Definimos em cada contrato se o valor é com ou sem tributo, junto com glosa e reajuste.", "Quero rever os contratos da rede credenciada."),
+    ("Quero conferir a base de cálculo", "Entram os prêmios recebidos, menos os custos assistenciais, cancelamentos e intermediação que a lei admite. Conferimos cada dedução e a prova correspondente.", "Quero conferir a base e as deduções da operadora."),
+  ],
+  venda=dict(
+    h="R$ 20.055 por mês, se todas as deduções forem aceitas",
+    abre="A operadora do exemplo tem base de R$ 800.000 depois das deduções. Cada R$ 100.000 de despesa assistencial recusada acrescentam R$ 4.200 de imposto. A dedução depende de como o contrato da rede e a conta médica foram registrados. Nós conferimos o caminho todo:",
+    faz=["revisamos as deduções por tipo de despesa;", "ajustamos os contratos da rede, com preço, glosa e reajuste;", "orientamos a corretagem e o material para os clientes empresariais."],
+    manda="Você manda a receita, a sinistralidade e o número de contratos da rede.", prazo=CBS,
+    msg="Quero conferir as deduções da minha operadora.")),
+"transporte-de-cargas": dict(
+  meio="Frota própria, autônomo ou subcontratada? Comparamos o custo por rota com você.",
+  casos=[
+    ("Contrato autônomos", "O frete do autônomo pessoa física ou MEI gera crédito presumido, e o contrato precisa mostrar autonomia de verdade. Conferimos documentos, pagamento e custo.", "Contrato autônomos e quero conferir crédito e contrato."),
+    ("Tenho frota própria", "Diesel, pneu, peça e pedágio com documento geram crédito, e o caminhão novo gera crédito integral. Montamos o calendário de renovação da frota.", "Tenho frota própria e quero planejar os créditos."),
+    ("Meu cliente pede desconto pelo crédito", "O embarcador do regime regular recupera o imposto do frete e vai negociar pelo preço líquido. Montamos a tabela por rota e a resposta para essa conversa.", "Meu cliente pede desconto e quero montar a tabela por rota."),
+  ],
+  venda=dict(
+    h="R$ 42.000 de débito, R$ 25.200 de crédito: quem controla o diesel?",
+    abre="A transportadora do exemplo recolhe R$ 16.800, contra R$ 14.600 de PIS e Cofins no lucro presumido. Só o diesel responde por R$ 11.550 do crédito, e cupom sem os dados da empresa não abate nada. Nós organizamos o abastecimento, a frota e a tabela de frete:",
+    faz=["conferimos créditos de diesel, pneu, peça, pedágio e subcontratação;", "comparamos frota própria, autônomo e subcontratada por rota;", "revisamos contratos com embarcadores, com estadia, avaria e seguro."],
+    manda="Você manda o faturamento, o gasto com diesel e a divisão entre frota e terceiros.", prazo=SIMPLES,
+    msg="Quero calcular o frete e os créditos da minha transportadora.")),
+"cursos-livres-e-treinamentos": dict(
+  meio="Vende para empresa ou para aluno? O preço muda em cada caso. Calculamos os dois com você.",
+  casos=[
+    ("Vendo treinamento para empresas", "O cliente do regime regular recupera o imposto destacado. Preparamos a proposta com o valor por fora e a cláusula para os contratos anuais.", "Vendo treinamento para empresas e quero rever propostas."),
+    ("Vendo curso para pessoa física", "O aluno não recupera o imposto, e o preço final muda ou a margem cai. Simulamos as duas saídas com os seus custos de anúncio e plataforma.", "Vendo curso para pessoa física e quero simular o preço."),
+    ("Vendo e-book, comunidade ou mentoria", "O livro digital é imune, e o acesso à plataforma é serviço. Separamos cada produto do pacote e revisamos o contrato com coprodutores.", "Vendo produtos digitais e quero separar cada receita."),
+  ],
+  venda=dict(
+    h="De R$ 3.650 para R$ 6.825 por mês, com a mesma turma",
+    abre="A escola do exemplo fatura R$ 100.000 e hoje recolhe PIS e Cofins no lucro presumido. Curso livre fica fora da redução da educação, mas anúncio, plataforma e produção geram crédito. O próximo lançamento já pode sair com o preço certo. Nós preparamos:",
+    faz=["calculamos o preço por produto e por tipo de aluno;", "conferimos os créditos de tráfego pago, plataforma e produção;", "revisamos contratos com professores, coprodutores e plataforma."],
+    manda="Você manda a lista de produtos com preço e o gasto mensal com anúncios.", prazo=SIMPLES,
+    msg="Quero calcular o preço dos meus cursos em 2027.")),
+"cooperativas-agro": dict(
+  meio="A opção pelo regime da cooperativa compensa? Simulamos com a sua operação.",
+  casos=[
+    ("Ainda não fizemos a opção", "O regime em que a operação com o associado tem alíquota zero é opcional e anual, escolhido no ano anterior. Simulamos os dois cenários para levar à diretoria.", "Queremos simular a opção pelo regime da cooperativa."),
+    ("Temos loja agropecuária", "Cada item da loja pode ter redução, recolhimento adiado ou alíquota padrão, conforme o produto e o comprador. Conferimos o cadastro e a nota.", "Temos loja agropecuária e queremos conferir o cadastro."),
+    ("Recebemos de pequenos produtores", "O produtor não contribuinte gera crédito presumido, e o associado do regime regular pode transferir créditos. Organizamos documentos e controle por associado.", "Recebemos de pequenos produtores e queremos organizar os créditos."),
+  ],
+  venda=dict(
+    h="R$ 53.550 por mês antes do crédito presumido. Quanto falta abater?",
+    abre="A cooperativa do exemplo tem R$ 105.000 de débito e comprova R$ 51.450 de crédito com frete, energia, armazém e mercadorias. O crédito das compras de pequenos produtores ainda não entrou nessa conta. Ele depende de documento por entrega. Nós levantamos o que falta:",
+    faz=["simulamos a opção anual, com e sem o regime próprio;", "calculamos o crédito presumido e o transferido por associados;", "preparamos o material da assembleia e revisamos o estatuto."],
+    manda="Você manda a receita por produto, o número de associados e quantos são contribuintes.", prazo="A opção é feita no ano anterior ao dos efeitos.",
+    msg="Queremos simular a opção da cooperativa.")),
+"atacado-em-geral": dict(
+  meio="Seu centro de distribuição compensa sem o benefício de ICMS? Calculamos com você.",
+  casos=[
+    ("Tenho benefício de ICMS no centro de distribuição", "O benefício cai de 2029 a 2032, e o oneroso pode ter compensação para quem se habilita. Conferimos o ato, os prazos e o custo de ficar ou mudar.", "Tenho benefício de ICMS e quero saber até quando compensa."),
+    ("Compro de fornecedor no Simples", "O crédito dele é limitado, e a mercadoria pode custar mais com o mesmo preço. Comparamos os fornecedores pelo valor líquido e preparamos a renegociação.", "Compro de fornecedor no Simples e quero comparar o custo."),
+    ("Vendo com prazo longo", "O split payment separa o imposto no recebimento, e esse valor deixa de girar no caixa. Projetamos o capital de giro e revisamos limite, garantia e cobrança.", "Vendo a prazo e quero projetar o caixa."),
+  ],
+  venda=dict(
+    h="R$ 94.500 de imposto passam pela venda. Quanto fica no seu caixa?",
+    abre="O atacadista do exemplo recolhe só R$ 10.500 no mês, porque o crédito das compras cobre o resto. Mas o imposto da venda é separado no pagamento, e a margem fina sente o prazo. Fornecedor errado e cliente sem limite custam mais do que a alíquota. Nós refazemos a operação no papel:",
+    faz=["comparamos fornecedores pelo custo líquido;", "projetamos o caixa com o imposto separado no recebimento;", "revisamos contratos com representantes, fornecedores e clientes a prazo."],
+    manda="Você manda a venda e a compra do mês, os prazos médios e o Estado de cada depósito.", prazo=CBS,
+    msg="Quero calcular custo e caixa do meu atacado.")),
+"correspondentes-e-fintechs": dict(
+  meio="Sua empresa entra no regime financeiro ou na regra geral? Conferimos receita por receita.",
+  casos=[
+    ("Sou correspondente bancário", "O correspondente registrado no Banco Central entra no regime financeiro. Conferimos o registro, a comissão e o contrato com o banco, inclusive a regra de descredenciamento.", "Sou correspondente bancário e quero conferir regime e contrato."),
+    ("Tenho meio de pagamento ou maquininha", "A base é a remuneração cobrada do lojista, e ele pode tomar crédito dela. Ajustamos contrato, extrato e a informação que chega ao lojista.", "Tenho meio de pagamento e quero ajustar contrato e extrato."),
+    ("Vou operar o split payment", "Separar o tributo na liquidação é obrigação com prazo e responsabilidade. Revisamos os contratos com bancos e lojistas e o que cada parte responde se falhar.", "Vou operar o split payment e quero rever responsabilidades."),
+  ],
+  venda=dict(
+    h="Duas receitas, dois regimes: a sua fintech já separa?",
+    abre="A receita financeira tem alíquota própria, e tecnologia, cadastro e análise seguem a regra geral. No exemplo, R$ 50.000 desses serviços passam de R$ 1.825 para R$ 3.150 por mês. Contrato que cobra tudo em uma tarifa só mistura os dois. Nós separamos:",
+    faz=["classificamos cada receita e a base correspondente;", "conferimos os créditos de nuvem, antifraude e terceiros;", "revisamos contratos com bancos parceiros, lojistas e clientes."],
+    manda="Você descreve os produtos, as tarifas e as autorizações que a empresa tem.", prazo=CBS,
+    msg="Quero separar as receitas da minha fintech.")),
+"supermercados": dict(
+  meio="Quantos itens do seu cadastro estão na faixa errada? Começamos pelos mais vendidos.",
+  casos=[
+    ("Tenho milhares de itens no cadastro", "Cesta básica, redução de 60% e alíquota padrão dividem a mesma gôndola. Conferimos a NCM pela ordem de venda, para acertar primeiro o que pesa mais.", "Quero conferir o cadastro de itens do meu supermercado."),
+    ("Tenho açougue, padaria e rotisseria", "Carne e pão francês têm alíquota zero, e o prato pronto pode ter outra regra. Definimos o tratamento de cada seção e a nota correspondente.", "Tenho açougue, padaria ou rotisseria e quero conferir as regras."),
+    ("Negocio verba e bonificação", "Verba, bonificação e devolução passam a alterar a base e o crédito. Revisamos os acordos com a indústria e o documento de cada ação.", "Negocio verbas com a indústria e quero rever os acordos."),
+  ],
+  venda=dict(
+    h="Dois por cento do cadastro errado custam R$ 840 por mês",
+    abre="É a conta do supermercado do exemplo, que vende R$ 1 milhão. O valor aparece quando itens da alíquota padrão são lançados na faixa zero, e cresce com a venda. O erro contrário também existe, e nele a loja paga a mais. Nós conferimos os dois lados:",
+    faz=["revisamos o cadastro, dos itens mais vendidos para os menos vendidos;", "conferimos os créditos de compras, energia e aluguel;", "ajustamos contratos com a indústria e a política de preço da gôndola."],
+    manda="Você manda a lista dos 500 itens mais vendidos, com NCM.", prazo=CBS,
+    msg="Quero conferir o cadastro do meu supermercado.")),
+"atacado-de-alimentos": dict(
+  meio="O seu cliente quer crédito ou preço? Montamos a tabela para cada um com você.",
+  casos=[
+    ("Vendo para mercados e restaurantes", "Item com alíquota zero não gera crédito ao cliente, e item com redução gera menos. Montamos a tabela que mostra o preço líquido de cada faixa.", "Vendo para mercados e restaurantes e quero montar a tabela."),
+    ("Compro direto do produtor", "A compra do produtor não contribuinte gera crédito presumido. Conferimos cadastro, nota e o efeito no custo de cada produto.", "Compro do produtor rural e quero calcular o crédito."),
+    ("Trabalho com substituição tributária", "Até 2032, o ICMS antigo convive com CBS e IBS por fora. Refazemos a formação de preço com os dois sistemas e conferimos o que já foi recolhido.", "Trabalho com substituição tributária e quero refazer o preço."),
+  ],
+  venda=dict(
+    h="R$ 33.600 de débito e R$ 32.550 de crédito: a margem está ali",
+    abre="O atacadista do exemplo vende R$ 1 milhão e recolhe R$ 1.050. Um item na faixa errada ou uma compra sem crédito muda o resultado do mês inteiro. Com margem fina, a conferência vale mais do que o desconto do fornecedor. Nós fazemos por grupo de produto:",
+    faz=["classificamos os itens entre alíquota zero, redução de 60% e padrão;", "calculamos créditos de compra, frete, energia e produtor rural;", "montamos a tabela por tipo de cliente, com limite e prazo."],
+    manda="Você manda a venda por grupo de produto e a lista dos maiores fornecedores.", prazo=SIMPLES,
+    msg="Quero calcular preço e crédito do meu atacado de alimentos.")),
+"energia-eletrica-e-gas": dict(
+  meio="Seu contrato no mercado livre diz quem suporta o imposto? Lemos a cláusula com você.",
+  casos=[
+    ("Comercializo no mercado livre", "O vendedor recolhe no fornecimento para consumo, sobre o valor cheio. Calculamos capital de giro e garantias e revisamos a cláusula de tributos dos contratos longos.", "Comercializo energia e quero rever contratos e caixa."),
+    ("Sou empresa consumidora", "A conta de luz inteira passa a gerar crédito para quem está no regime regular. Comparamos os contratos de energia pelo custo líquido.", "Minha empresa consome muita energia e quero comparar contratos."),
+    ("Trabalho com geração própria", "A energia injetada e compensada até 1 MW sai da base, mas demanda, uso da rede e custo de disponibilidade não. Conferimos projeto e fatura.", "Trabalho com geração própria e quero conferir a base."),
+  ],
+  venda=dict(
+    h="R$ 88.200 por mês sobre R$ 900.000: o contrato cobre?",
+    abre="O comercializador do exemplo recolhe no fornecimento para consumo, e a compra de energia para revenda não entra como crédito. Contrato fechado antes da reforma, sem regra de tributo, deixa essa conta em aberto entre as partes. Nós fechamos a conta e o texto:",
+    faz=["revisamos a cláusula de tributos, garantia e rescisão dos contratos;", "projetamos o capital de giro com o imposto no fornecimento;", "conferimos quem recolhe em cada operação da carteira."],
+    manda="Você manda a lista de contratos, com volume, prazo e tipo de comprador.", prazo=CBS,
+    msg="Quero rever os meus contratos de energia.")),
+"imobiliarias-e-corretores": dict(
+  meio="A comissão dos parceiros passa pela sua conta? Vemos o contrato e a nota com você.",
+  casos=[
+    ("Divido comissão com corretores", "O que é pago direto ao outro corretor fica fora da sua base. Ajustamos proposta, contrato e recibo para o rateio aparecer separado desde a assinatura.", "Divido comissão e quero separar o rateio."),
+    ("Administro aluguéis", "A sua taxa tem redução de 50%, e o aluguel é repasse do proprietário. Conferimos conta, relatório e contrato de administração.", "Administro aluguéis e quero conferir taxa e repasse."),
+    ("Sou corretor pessoa física", "O corretor pode ser contribuinte e precisar de cadastro. Comparamos continuar como pessoa física, abrir empresa ou se associar a uma imobiliária.", "Sou corretor pessoa física e quero comparar os formatos."),
+  ],
+  venda=dict(
+    h="R$ 3.150 a mais por mês, só por causa do caminho da comissão",
+    abre="Na imobiliária do exemplo, isso acontece quando R$ 60.000 dos corretores parceiros entram na receita da empresa. O negócio é o mesmo, e o imposto muda conforme quem recebe e o que está escrito. Dá para corrigir no próximo contrato. Nós ajustamos com você:",
+    faz=["redigimos a cláusula de rateio e o modelo de recibo;", "calculamos o imposto por venda, locação e administração;", "revisamos o contrato de corretor associado e o de corretagem."],
+    manda="Você manda o contrato de corretagem e diz como paga os parceiros.", prazo=SIMPLES,
+    msg="Quero ajustar o rateio de comissão da minha imobiliária.")),
+"traducao-e-servicos-administrativos": dict(
+  meio="O dinheiro do credor passa pela sua conta? Organizamos o repasse e o contrato com você.",
+  casos=[
+    ("Faço cobrança para terceiros", "Só a comissão entra na base, e o valor recuperado é do credor. Ajustamos conta separada, prestação de contas e contrato para provar isso.", "Faço cobrança e quero separar repasse e comissão."),
+    ("Faço tradução ou apoio administrativo", "Há pouco crédito, porque o custo é trabalho, mas o cliente empresa recupera o imposto. Calculamos o preço por página, hora ou contrato.", "Faço tradução ou apoio e quero calcular o preço."),
+    ("Atendo cliente no exterior", "O serviço usado fora do país pode ser exportação imune. Conferimos contrato, pagamento e a prova do local de consumo.", "Atendo cliente no exterior e quero saber se é exportação."),
+  ],
+  venda=dict(
+    h="R$ 200 mil recuperados na sua conta: de quem é essa receita?",
+    abre="A empresa do exemplo ganha R$ 25.000 de comissão e recolhe R$ 5.040 no mês. Se os R$ 200.000 dos credores entrarem na conta sem controle, a discussão passa a ser sobre R$ 21.000 de débito. Contrato, conta e relatório mostram de quem é o dinheiro. Nós montamos os três:",
+    faz=["definimos conta, conciliação e prestação de contas ao credor;", "calculamos o preço de cada serviço, com e sem crédito do cliente;", "revisamos contratos, uso de dados do devedor e limites da cobrança."],
+    manda="Você manda o contrato com o credor ou o cliente e a receita do mês por serviço.", prazo=SIMPLES,
+    msg="Quero organizar os repasses e o preço dos meus serviços.")),
+"arquitetura": dict(
+  meio="Tem projeto que termina depois de março? Conferimos as etapas e o contrato com você.",
+  casos=[
+    ("Tenho projetos em andamento", "Estudo, anteprojeto e executivo atravessam a virada, e cada etapa precisa de data e nota. Revisamos o contrato e o calendário de faturamento.", "Tenho projetos em andamento e quero rever as etapas."),
+    ("Também administro ou executo obra", "Projeto tem redução de 30%, e construção civil tem 50%. O contrato precisa dizer qual serviço é prestado. Separamos escopo, honorário e nota.", "Projeto e acompanho obras e quero separar os serviços."),
+    ("Recebo reserva técnica de lojas", "Ela não é honorário de projeto e fica sujeita à alíquota padrão. Ajustamos o tratamento, a nota e a informação ao cliente.", "Recebo reserva técnica e quero ajustar o tratamento."),
+  ],
+  venda=dict(
+    h="R$ 3.675 ou R$ 5.250 de débito pelos mesmos projetos",
+    abre="O escritório do exemplo fatura R$ 50.000 em projetos, com a redução de 30% no primeiro valor e sem ela no segundo. Um sócio de fora da profissão ou uma loja no mesmo CNPJ pode custar essa diferença todo mês. Nós conferimos a sociedade e os contratos:",
+    faz=["analisamos sócios, objeto social e atividades do CNPJ;", "separamos projeto, administração, obra e reserva técnica;", "revisamos o contrato, com etapas, revisões, visitas e direito autoral."],
+    manda="Você manda o contrato social e um contrato de projeto recente.", prazo=SIMPLES,
+    msg="Quero conferir a redução e os contratos do meu escritório.")),
+"bares": dict(
+  casos=[
+    ("Vendo mais bebida do que comida", "Cerveja, chope, vinho e drinque pagam a alíquota padrão e chegam com o Seletivo no preço. Refazemos a carta com o custo novo e a margem de cada item.", "Vendo mais bebida do que comida e quero refazer a carta."),
+    ("Tenho cozinha forte", "A comida e a bebida sem álcool preparada na casa têm redução de 40%. Conferimos o cadastro do caixa, para a porção não sair com o imposto do chope.", "Tenho cozinha no bar e quero conferir o cadastro."),
+    ("Tenho contrato com cervejaria", "Meta de compra, multa e equipamento emprestado pesam mais quando o custo muda. Simulamos o contrato com o seu pior trimestre e negociamos os pontos críticos.", "Tenho contrato com cervejaria e quero rever as condições."),
+  ],
+  venda=dict(
+    h="R$ 4.557 por mês: quanto disso está no preço do seu chope?",
+    abre="O bar do exemplo vende R$ 70.000 em bebida alcoólica e R$ 30.000 em cozinha e bebida sem álcool. Se o caixa registrar tudo como bebida, são mais R$ 1.260 por mês. O cardápio de 2027 precisa sair com cada item na regra certa. Nós montamos com você:",
+    faz=["calculamos custo e margem de cada bebida e de cada prato;", "conferimos cadastro, notas de compra e créditos;", "revisamos contratos com cervejaria, distribuidora e dono do imóvel."],
+    manda="Você manda o cardápio e a venda do mês, dividida entre bebida e cozinha.", prazo=SIMPLES,
+    msg="Quero refazer os preços do meu bar.")),
+"produtores-rurais-pj": dict(
+  casos=[
+    ("Faturo menos de R$ 3,6 milhões", "Você pode ficar fora do imposto ou entrar por escolha. Comparamos os dois caminhos com a sua safra, os seus insumos e quem compra de você.", "Faturo menos de R$ 3,6 milhões e quero comparar os caminhos."),
+    ("Estou perto do limite ou tenho outra empresa", "Passar do limite traz o imposto no segundo mês seguinte, com regra própria para excesso de até 20%. A participação em outra agropecuária soma. Projetamos a receita do ano.", "Estou perto do limite e quero projetar a receita."),
+    ("Vou vender antecipado ou fazer barter", "A CPR fixa quantidade e qualidade, e o credor pode ir direto à execução. Revisamos volume, quebra de safra, frete e classificação antes da assinatura.", "Vou fazer venda antecipada ou barter e quero rever o contrato."),
+  ],
+  venda=dict(
+    h="R$ 100.238 ou R$ 100.000: qual opção rende mais na sua safra?",
+    abre="No exemplo, ficar fora rende um pouco mais, porque o comprador desconta o crédito presumido e pode pagar por ele. Basta comprar uma máquina no ano ou vender para quem não toma crédito, e o resultado muda. A diferença depende do preço que você negocia. Nós comparamos:",
+    faz=["fazemos a conta das duas opções com a safra e os gastos da fazenda;", "calculamos o crédito de quem compra e o que pedir no preço;", "revisamos arrendamento, parceria, CPR e a sucessão da fazenda."],
+    manda="Você manda a receita da última safra, o que pretende comprar e para quem vende.", prazo=CBS,
+    msg="Quero saber qual opção compensa para a minha fazenda.")),
 }

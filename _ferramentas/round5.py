@@ -206,6 +206,11 @@ def crumbs_ld(*items):
     }
 
 
+def faq_link(a):
+    """Link em marcação simples, [texto](endereço), nas respostas."""
+    return re.sub(r"\[([^\]]+)\]\(((?:/|https?://)[^\s)]+)\)", r'<a href="\2">\1</a>', a)
+
+
 def faq_ld(faq):
     return {
         "@type": "FAQPage",
@@ -213,7 +218,7 @@ def faq_ld(faq):
             {
                 "@type": "Question",
                 "name": q,
-                "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)},
+                "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", faq_link(a))},
             }
             for q, a in faq
         ],
@@ -224,7 +229,7 @@ def faq_html(faq):
     return (
         '<section class="faq"><h2>Perguntas frequentes</h2>'
         + "".join(
-            f"<details><summary>{esc(q)}</summary><p>{a}</p></details>" for q, a in faq
+            f"<details><summary>{esc(q)}</summary><p>{faq_link(a)}</p></details>" for q, a in faq
         )
         + "</section>"
     )

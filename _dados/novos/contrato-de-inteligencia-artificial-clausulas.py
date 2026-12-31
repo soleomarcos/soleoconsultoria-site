@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='contrato-de-inteligencia-artificial-clausulas',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contrato de IA'),
     crumb='Contrato de IA',
     title='Contrato de inteligência artificial: dados, erro e saída',

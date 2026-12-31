@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='ia-para-triar-curriculo-risco-de-discriminacao',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('rt', 'Trabalho e IA'),
     crumb='IA na triagem de currículo',
     title='IA no recrutamento: discriminação e quem responde pelo filtro',

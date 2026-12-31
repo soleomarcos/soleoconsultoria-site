@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='funcionario-colou-contrato-de-cliente-em-ferramenta-de-ia',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('consult', 'LGPD e sigilo'),
     crumb='Contrato colado na IA',
     title='Funcionário colou dados no ChatGPT: o que fazer no mesmo dia',

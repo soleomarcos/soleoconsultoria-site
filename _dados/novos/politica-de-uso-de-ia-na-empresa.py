@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='politica-de-uso-de-ia-na-empresa',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('consult', 'IA e equipe'),
     crumb='Política de uso de IA',
     title='Política de uso de IA na empresa: que dado não pode entrar',

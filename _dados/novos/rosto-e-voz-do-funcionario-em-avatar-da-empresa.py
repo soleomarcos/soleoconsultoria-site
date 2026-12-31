@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='rosto-e-voz-do-funcionario-em-avatar-da-empresa',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('rt', 'Trabalho e IA'),
     crumb='Avatar do funcionário',
     title='Uso de imagem do funcionário em avatar: quanto dura?',

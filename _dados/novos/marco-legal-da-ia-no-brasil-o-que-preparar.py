@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='marco-legal-da-ia-no-brasil-o-que-preparar',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('consult', 'IA e regulação'),
     crumb='Marco legal da IA',
     title='Marco legal da inteligência artificial: o que muda na empresa',

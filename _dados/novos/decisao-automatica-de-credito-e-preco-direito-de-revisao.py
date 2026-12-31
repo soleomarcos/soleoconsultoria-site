@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='decisao-automatica-de-credito-e-preco-direito-de-revisao',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('consult', 'LGPD e crédito'),
     crumb='Decisão automática',
     title='Decisão automatizada na LGPD: como explicar o não ao cliente',

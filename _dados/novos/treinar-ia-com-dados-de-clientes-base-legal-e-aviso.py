@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='treinar-ia-com-dados-de-clientes-base-legal-e-aviso',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('consult', 'LGPD e IA'),
     crumb='Treinar IA com dados',
     title='Treinar IA com dados de clientes: base legal e aviso na LGPD',

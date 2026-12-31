@@ -37,6 +37,17 @@
     if (a.href.indexOf("wa.me/55") > -1) set("s11_ct", "ok");
     if (a.dataset.ev === "wa_meio") ev("contato_meio", { page_path: P });
     if (a.href.indexOf("calendar.app.google") > -1) ev("agenda_click", { page_path: P });
+    /* medição única das chamadas: method = tipo, section = lugar na página */
+    var h = a.href, tp = /wa\.me\/|\/pre-atendimento\//.test(h) ? "contato" : /calendar\.app\.google/.test(h) ? "agenda" : /simulador|calculadora|diagnostico|monte-seu-pacote/.test(h) ? "simulador" : /\/(materiais|baixar)\//.test(h) ? "material" : "";
+    if (tp && h.split("#")[0] !== location.href.split("#")[0]) ev("chamada", { method: tp, section: lugar(a), link_text: a.textContent.trim().slice(0, 40), page_path: P });
+  });
+  function lugar(a) {
+    var r = { ".caso": "caso", ".vend": "topico", ".ctam": "meio", ".ct16": "convite", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
+    for (k in r) if (a.closest(k)) return r[k];
+    return "fixo";
+  }
+  $$(".caso details").forEach(function (x) {
+    x.addEventListener("toggle", function () { if (x.open) ev("chamada", { method: "caso", section: "caso", link_text: $("summary", x).textContent.slice(0, 40), page_path: P }); });
   });
 
   /* ---- anúncio bloqueado pelo navegador: não deixa espaço vazio ---- */

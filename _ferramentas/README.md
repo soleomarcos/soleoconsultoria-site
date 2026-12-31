@@ -85,3 +85,6 @@ Modelo aprovado em 31/12/2026. Todo artigo tem três chamadas: a pergunta "Qual 
 - `venda.h`: um número ou fato do exemplo do próprio artigo, até 80 letras. `abre`: 25 a 75 palavras, com a perda medida, sem ameaça.
 - `prazo`: só data de lei, edital ou contrato. Nada de promessa de resultado. "Nós", nunca "a gente". Só a triagem e a primeira reunião são sem custo.
 - Medição no Google Analytics: evento `chamada`, com `method` (contato, agenda, simulador, material, caso) e `section` (caso, topico, meio, convite, lateral, topo, texto, fixo).
+
+## Assuntos, seções e classificação
+Árvore em `_dados/arvore.py` (editoria > tema > subassunto) e textos dos temas em `_dados/temas_site.py` e `_dados/temas_novos.py`. Regras para classificar artigo: `_dados/PROTOCOLO-TEMAS.md`. O `round11.py` monta `/temas/`, a página de cada tema e a de cada subassunto. Lista longa: pôr `data-mais="6"` no contêiner; o botão "Mostrar mais" sai de `assets/r11.js`.

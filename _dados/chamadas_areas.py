@@ -283,3 +283,6 @@ TEMAS_CH = {
         None,
         "Quero organizar as regras entre os sócios e a sucessão."),
 }
+
+from temas_novos import TEMAS_NOVOS  # noqa: E402
+TEMAS_CH.update({t["slug"]: t["ch"] for t in TEMAS_NOVOS})

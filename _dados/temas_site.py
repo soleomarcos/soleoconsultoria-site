@@ -72,7 +72,7 @@ TEMAS = [
   title="Equipe e relações de trabalho: guia para empresas",
   desc="Contratação de PJ, ponto, horas extras, justa causa, acordo de demissão, NR-1 e ação trabalhista: respostas diretas para quem emprega.",
   intro=["O ponto que ninguém confere, o prestador que virou empregado, o acordo feito por fora. Nada disso incomoda no dia. Só que, quando a ação chega, ela cobra os últimos cinco anos de uma vez.",
-         "Os textos abaixo tratam do que mais gera processo e do que mudou em 2026, como a escala 5x2 em feriados, o vale-refeição e os riscos psicossociais da NR-1, cujas multas estão suspensas até março de 2027."],
+         "Os textos desta página tratam do que mais gera processo e do que mudou em 2026, como a escala 5x2 em feriados, o vale-refeição e os riscos psicossociais da NR-1, cujas multas estão suspensas até março de 2027."],
   trilha=[A+"contratar-pj-sem-vinculo-de-emprego/", A+"quanto-custa-demitir-um-funcionario/", A+"escala-5x2-o-que-muda-na-empresa/", A+"nr-1-riscos-psicossociais-o-que-a-empresa-precisa-fazer/", R+"trabalhista-preventivo/", B+"2026-11-26-escala-5x2-portaria-mte-2041-o-que-muda/", B+"2026-11-27-vale-refeicao-pat-decreto-12712-trf1/"],
   mais=["/servicos/adequacao-escala-5x2/", S+"terceirizacao-de-mao-de-obra/", S+"limpeza-e-conservacao/", S+"vigilancia-e-seguranca/", R+"gestao-administrativa-e-processos/"],
   problemas=["contratar-pj", "controle-de-ponto", "justa-causa", "demissao-por-acordo", "nr-1-riscos-psicossociais", "acao-trabalhista"]),
@@ -115,8 +115,7 @@ TEMAS = [
          "Se você não sabe por onde começar, responda ao diagnóstico de 16 perguntas. No fim ele mostra o que resolver primeiro na sua empresa e como começar."],
   trilha=[DIA, A+"como-participar-de-licitacao-mei-pequena-empresa/", A+"como-dar-baixa-no-cnpj-encerrar-empresa/", R+"gestao-administrativa-e-processos/", R+"contabilidade-consultiva-e-financas/", A+"cursos-gratuitos-reforma-tributaria-gestao/"],
   mais=[R+"societario-e-governanca/", R+"licitacoes-e-contratos-publicos/", "/servicos/", "/monte-seu-pacote/", PAR],
-  problemas=["tipo-de-empresa", "certidao-negativa", "alvara-e-licencas", "vender-para-o-governo", "dispensa-de-licitacao", "licitacao-so-para-pequenas", "tudo-depende-de-mim", "alterar-contrato-social"]),
-]
+  problemas=["tipo-de-empresa", "certidao-negativa", "alvara-e-licencas", "vender-para-o-governo", "dispensa-de-licitacao", "licitacao-so-para-pequenas", "tudo-depende-de-mim", "alterar-contrato-social"]),]
 
 # tema principal, quando a página está em mais de um
 PRINCIPAL = {
@@ -187,6 +186,45 @@ PRINCIPAL = {
 SETOR_TEMA = {"imoveis": "imoveis", "red30": "prestadores-de-servicos"}
 SETOR_PADRAO = ["preco-e-margem"]
 
+# materiais com cadastro (materiais.py): entram no tema de cada um
+from materiais_info import M as _MAT  # noqa: E402
+PRINCIPAL["/materiais/"] = "abrir-e-organizar"
+for _m in _MAT:
+    PRINCIPAL[f"/materiais/{_m['slug']}/"] = _m["tema"]
+    next(t for t in TEMAS if t["slug"] == _m["tema"])["mais"].append(f"/materiais/{_m['slug']}/")
+
+# árvore de conteúdos e artigos de _dados/novos/
+from novos_artigos import junta_temas  # noqa: E402
+from arvore import MIN_TEMA, PESSOAS, RESERVA, TROCA  # noqa: E402
+from temas_novos import TEMAS_NOVOS  # noqa: E402
+SECUNDARIOS = {}  # /artigos/<slug>/: temas secundários declarados no arquivo do artigo
+_NOVO = {t["slug"]: t for t in TEMAS_NOVOS}
+junta_temas(PRINCIPAL, SECUNDARIOS, [t["slug"] for t in TEMAS] + list(_NOVO))
+
+
+def _liga_arvore():
+    """Leva os artigos para os temas novos e inclui no site só os que já têm o mínimo de artigos."""
+    from pathlib import Path
+    raiz = Path(__file__).resolve().parents[1]
+    ha = lambda s: (raiz / "_dados/novos" / f"{s}.py").exists() or (raiz / "artigos" / s / "index.html").exists()
+    velho = dict(PRINCIPAL)
+    for tema, ss in TROCA.items():
+        PRINCIPAL.update({f"/artigos/{s}/": tema for s in ss.split() if ha(s)})
+    por = {t: [u for u, x in PRINCIPAL.items() if x == t and u.startswith("/artigos/")] for t in _NOVO}
+    for slug, us in por.items():
+        if len(us) >= (1 if slug == PESSOAS else MIN_TEMA):
+            TEMAS.append({**_NOVO[slug], "trilha": us, "mais": []})
+            continue
+        for u in us:  # ainda sem página: o artigo fica no tema antigo ou no de reserva
+            PRINCIPAL[u] = velho[u] if velho.get(u) not in (None, slug) else RESERVA[slug]
+    ok = {t["slug"] for t in TEMAS}
+    for u, xs in SECUNDARIOS.items():
+        SECUNDARIOS[u] = [x for x in xs if x in ok and x != PRINCIPAL[u]]
+
+
+_liga_arvore()
+
+
 if __name__ == "__main__":
     import sys
     from pathlib import Path
@@ -199,14 +237,3 @@ if __name__ == "__main__":
             assert (raiz / u.strip("/") / "index.html").exists(), u
         assert set(t["problemas"]) <= ids, set(t["problemas"]) - ids
     print(len(TEMAS), "temas ok")
-
-# materiais com cadastro (materiais.py): entram no tema de cada um
-from materiais_info import M as _MAT  # noqa: E402
-PRINCIPAL["/materiais/"] = "abrir-e-organizar"
-for _m in _MAT:
-    PRINCIPAL[f"/materiais/{_m['slug']}/"] = _m["tema"]
-    next(t for t in TEMAS if t["slug"] == _m["tema"])["mais"].append(f"/materiais/{_m['slug']}/")
-
-# artigos de _dados/novos/
-from novos_artigos import junta_temas  # noqa: E402
-junta_temas(PRINCIPAL, TEMAS)

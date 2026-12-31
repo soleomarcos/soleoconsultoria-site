@@ -45,7 +45,7 @@ responsabilidade-civil=shield-warning societario-e-governanca=handshake trabalhi
 TEMA = dict(x.split("=") for x in """
 abrir-e-organizar=storefront caixa-credito-e-dividas=wallet clientes-e-responsabilidade=chats-circle contratos=signature credito-e-nota-fiscal=receipt
 equipe-e-trabalho=identification-badge imoveis=house marca-software-e-dados=fingerprint preco-e-margem=tag prestadores-de-servicos=briefcase
-reforma-tributaria-2027=calendar-check simples-nacional-e-regimes=arrows-split socios-e-sucessao=users
+grandes-empresarios=crown-simple processos-e-cobranca=gavel licitacoes=bank contabilidade-e-resultados=chart-line-up campo-e-agronegocio=plant comercio-exterior=boat setores-regulados=certificate economia-e-comportamento=chart-pie-slice reforma-tributaria-2027=calendar-check simples-nacional-e-regimes=arrows-split socios-e-sucessao=users
 """.split())
 PAGINA = dict(x.split("=") for x in """
 aulas=presentation-chart diagnostico-empresarial=clipboard-text exemplo-de-parecer=article glossario-reforma-tributaria=book-open-text
@@ -82,6 +82,8 @@ def nome_de(u):
     if u in OUTRAS:
         return OUTRAS[u]
     p = u.strip("/").split("/")
+    if len(p) == 3 and p[0] == "temas" and p[1] in TEMA:  # subassunto usa a imagem do tema
+        return "tema-" + p[1]
     if len(p) == 2:
         for raiz, tab, pre in (("reforma-tributaria-por-setor", SETOR, "setor-"), ("areas-de-atuacao", AREA, "area-"), ("temas", TEMA, "tema-")):
             if p[0] == raiz and p[1] in tab:

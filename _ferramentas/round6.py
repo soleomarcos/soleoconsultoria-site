@@ -960,7 +960,7 @@ def page_hub():
         f"Dos 100, {ncat('cheia')} pagam a alíquota padrão, {ncat('esp')} têm regime específico, {ncat('red')} têm redução de alíquota e {ncat('zero')} vendem itens com alíquota zero. "
         f'<a href="#metodo">Método</a> · <a href="{HUB_URL}{CSV_PUB}" download>Baixar a tabela em CSV</a> · <a href="#citar">Como citar</a></p>'
         f'<ul class="grp" aria-label="Grupos de setores">{chips}</ul>'
-        '<h2>Top 10 em detalhe</h2><ol class="top10">'
+        '<h2>Top 10 em detalhe</h2><ol class="top10" data-mais="3" data-nome="setores">'
         + "".join(top_item(n) for n in RANK[:10])
         + "</ol>"
         + r5.ad("2386684593")

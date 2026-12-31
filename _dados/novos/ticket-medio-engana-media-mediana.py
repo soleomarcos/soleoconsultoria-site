@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='ticket-medio-engana-media-mediana',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('preco', 'Números'),
     crumb='Tíquete médio',
     title='Tíquete médio: por que ele engana e o que usar no lugar',

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='fazer-ou-comprar-terceirizar-producao-conta',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'Decisão'),
     crumb='Fazer ou comprar',
     title='Fazer ou comprar pronto: a conta para decidir a produção',

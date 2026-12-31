@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='juros-por-porte-quanto-a-pequena-empresa-paga-a-mais',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('credito', 'Números'),
     crumb='Juros por porte',
     title='Juros por porte: quanto a pequena empresa paga a mais',

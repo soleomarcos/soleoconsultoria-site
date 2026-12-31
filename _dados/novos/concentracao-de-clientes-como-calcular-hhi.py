@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='concentracao-de-clientes-como-calcular-hhi',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('credito', 'Números'),
     crumb='Concentração de clientes',
     title='Concentração de clientes: como calcular o HHI da carteira',

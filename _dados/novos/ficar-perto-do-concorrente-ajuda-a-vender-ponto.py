@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='ficar-perto-do-concorrente-ajuda-a-vender-ponto',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('preco', 'Números'),
     crumb='Ponto e concorrente',
     title='Abrir perto do concorrente ajuda a vender? Como decidir',

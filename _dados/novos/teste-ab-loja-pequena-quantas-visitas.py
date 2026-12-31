@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='teste-ab-loja-pequena-quantas-visitas',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('tool', 'Números'),
     crumb='Teste A/B',
     title='Teste A/B em loja pequena: quantas visitas para decidir?',

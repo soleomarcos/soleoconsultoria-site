@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='1501-horas-para-pagar-impostos-o-que-mede',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('rt', 'Números'),
     crumb='1.501 horas',
     title='1.501 horas para pagar impostos: o que o número mede',

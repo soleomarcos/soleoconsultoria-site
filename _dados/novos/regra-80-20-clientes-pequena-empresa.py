@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='regra-80-20-clientes-pequena-empresa',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('credito', 'Números'),
     crumb='Regra 80/20',
     title='Regra 80/20: vale para os clientes da pequena empresa?',

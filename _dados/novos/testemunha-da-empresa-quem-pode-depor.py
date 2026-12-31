@@ -29,7 +29,7 @@ TAB|Quem pode depor pela empresa e com que peso|elaboração própria, com base 
 | Contador ou advogado | Com limite | Pode se recusar a falar do que está sob sigilo profissional |
 | Cliente, fornecedor, vizinho | Sim | Costuma convencer mais, por não depender da empresa |
 
-A linha do parente é leitura nossa. O Código fala em parente da parte, e a parte é a pessoa jurídica. Já houve discussão nos dois sentidos, e o caminho prudente é ter outra pessoa para o mesmo fato.
+A linha do parente é leitura nossa. O Código fala em parente da parte, e a parte é a pessoa jurídica. O juiz pode entender de outro modo, e por isso convém ter outra pessoa para o mesmo fato.
 
 ## O gerente pode depor? O TST respondeu em 2025
 Na Justiça do Trabalho, a dúvida mais frequente é sobre o gerente. O Tribunal Superior do Trabalho fixou, no Tema 307, que o cargo de gerência ou de confiança não torna a testemunha suspeita por si só (Almeida, 2026). Há duas exceções: a falta de isenção demonstrada no caso e o gerente com poderes equivalentes aos do empregador.

@@ -209,7 +209,7 @@
     var setor = /^\/reforma-tributaria-por-setor\//.test(P);
     cf = d.createElement("div"); cf.className = "nl11 fim17"; cf.setAttribute("role", "dialog"); cf.setAttribute("aria-labelledby", "fim17-t");
     cf.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="fim17-t">' + (tmQ || (setor ? "Quer fazer esta conta com os números da sua empresa?" : "Quer analisar este assunto no caso da sua empresa?")) + '</h2><p>A triagem e a primeira reunião não têm custo.</p>' +
-      '<a class="ev11" data-m="whatsapp" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><div class="op17"><a data-m="agenda" href="https://calendar.app.google/mGPh5BEN2R7zxZkr6" target="_blank" rel="noopener">Agendar reunião</a><a data-m="material">' + m[2] + '</a><button type="button" data-m="email">Boletim por e-mail</button></div>';
+      '<a class="ev11" data-m="whatsapp" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><div class="op17"><a data-m="agenda" href="https://calendar.app.google/mGPh5BEN2R7zxZkr6" target="_blank" rel="noopener">Agendar reunião</a><a data-m="material">' + m[2] + '</a><button type="button" data-m="email"><span>Boletim por <span style="white-space:nowrap">e-mail</span></span></button></div>';
     $("[data-m=whatsapp]", cf).href = tmH || $("a", bal).href;
     $("[data-m=material]", cf).href = l ? l.href : "/materiais/" + (m[1] ? m[1] + "/" : "");
     var mede = function (x) { ev("convite_fim", { method: x, page_path: P }); };

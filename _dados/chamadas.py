@@ -412,3 +412,488 @@ CHAMADAS.update({
         ),
     ),
 })
+
+
+# Artigos já publicados, bloco 2 (31/12/2026): decisões de sócio, contrato, dívida, imóvel, veículo e reforma
+CHAMADAS.update({
+    "acordo-de-socios-o-que-incluir": dict(
+        casos=[
+            ("Somos dois sócios, metade de cada um", "Com 50% para cada lado, o empate vai para o juiz e a empresa espera. Escrevemos com vocês as etapas para resolver o impasse, da reunião com prazo até a compra da parte do outro.", "Olá! Li o artigo sobre acordo de sócios. Somos dois sócios com metade cada um e queremos definir as regras."),
+            ("Um sócio trabalha mais do que o outro", "Pró-labore paga o trabalho, e lucro paga a participação. Separamos os dois por escrito, com função, horário, valor e o que muda se alguém deixar o dia a dia.", "Olá! Li o artigo sobre acordo de sócios. Um sócio trabalha mais do que o outro e queremos acertar isso."),
+            ("Vai entrar um sócio ou investidor", "É a hora de definir voto, preço de saída e venda conjunta, antes de o dinheiro entrar. Revisamos o contrato social e preparamos o acordo para os dois dizerem a mesma coisa.", "Olá! Li o artigo sobre acordo de sócios. Vai entrar um sócio novo e quero preparar os documentos."),
+        ],
+        venda=dict(
+            h="O melhor dia para combinar a saída é antes de alguém querer sair",
+            abre="Enquanto todos se entendem, preço, prazo e voto se resolvem em uma conversa. Depois do primeiro conflito, cada ponto vira disputa, e o modelo da abertura não responde a nenhum deles. Nós conduzimos essa conversa e colocamos o resultado no papel:",
+            faz=["ouvimos os sócios e listamos as decisões que ainda não têm regra;", "redigimos o acordo com voto, trabalho, lucro, saída, morte e concorrência;", "ajustamos o contrato social no que precisa valer contra terceiros e registramos na junta."],
+            manda="Você manda o contrato social, o número de sócios e o ponto em que vocês mais discordam.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre acordo de sócios. Quero colocar por escrito as regras entre os sócios da minha empresa.",
+        ),
+    ),
+    "adiamento-reforma-tributaria-cbs-ibs-marco-2027": dict(
+        casos=[
+            ("Já tinha mudado preço ou sistema para janeiro", "Em janeiro e fevereiro continuam PIS, Cofins e IPI. Conferimos o que precisa voltar atrás, o que pode ficar pronto e a data certa de cada mudança na nota e na tabela.", "Olá! Li o artigo sobre o adiamento da CBS. Já tinha preparado a empresa para janeiro e quero rever as datas."),
+            ("Estou no Simples e preciso decidir em março", "A opção de recolher CBS e IBS fora do DAS não foi adiada. Simulamos os dois caminhos em janeiro e fevereiro, com o tipo de cliente e as compras da sua empresa.", "Olá! Li o artigo sobre o adiamento da CBS. Estou no Simples e quero simular a opção de março."),
+            ("Tenho contrato ou estoque na virada", "O que é entregue antes e depois de 1º de março segue regras diferentes. Separamos contratos, pedidos e estoque por data e dizemos o que assinar ou antecipar.", "Olá! Li o artigo sobre o adiamento da CBS. Tenho contratos e estoque que passam por 1º de março."),
+        ],
+        venda=dict(
+            h="Dois meses a mais. O que a sua empresa faz com eles?",
+            abre="A cobrança passou para 1º de março, e o acordo diz que a prorrogação é única. O tempo extra serve para refazer preço, contrato e cadastro com calma. Quem espera um novo adiamento pode chegar a março com a tabela antiga. Nós organizamos esses dois meses com você:",
+            faz=["definimos o que fica como está até fevereiro e o que muda em março;", "refazemos preço e contratos com a CBS de 10,4%;", "acompanhamos o julgamento no STF e avisamos se algo mudar para o seu caso."],
+            manda="Você manda o regime, a atividade e o que já tinha sido alterado para janeiro.",
+            prazo="A cobrança começa em 1º de março de 2027. A opção do Simples vai de 1º a 31 de março.",
+            msg="Olá! Li o artigo sobre o adiamento da CBS. Quero preparar a minha empresa até 1º de março.",
+        ),
+    ),
+    "alteracao-do-contrato-social-prazo-e-registro": dict(
+        casos=[
+            ("Um sócio vai entrar ou sair", "A data do registro define até quando cada um responde pelas dívidas. Preparamos a alteração, a quitação entre os sócios e o pedido à junta dentro dos 30 dias.", "Olá! Li o artigo sobre alteração do contrato social. Um sócio vai entrar ou sair da empresa."),
+            ("Assinamos e não registramos", "Passados 30 dias da assinatura, a mudança só vale a partir do registro. Conferimos o documento, o que aconteceu nesse intervalo e a melhor forma de regularizar.", "Olá! Li o artigo sobre alteração do contrato social. Assinamos uma alteração e ainda não registramos."),
+            ("Vou mudar endereço, atividade ou capital", "Atividade nova pode mexer em imposto e licença, e a redução de capital tem prazo de 90 dias. Verificamos os efeitos antes e incluímos tudo em uma só alteração.", "Olá! Li o artigo sobre alteração do contrato social. Vou mudar endereço, atividade ou capital."),
+        ],
+        venda=dict(
+            h="Assinado há mais de 30 dias? Só vale a partir do registro",
+            abre="Nesse intervalo, o sócio que saiu continua aparecendo para o banco e para o Fisco, e o que entrou ainda não tem poder reconhecido. O documento é simples, mas o erro nele aparece anos depois. Nós cuidamos da mudança inteira:",
+            faz=["conferimos quem precisa aprovar e com quantos votos;", "redigimos a alteração e corrigimos as cláusulas antigas que atrapalham;", "acompanhamos o registro e a atualização nos demais cadastros com o seu contador."],
+            manda="Você manda o contrato social em vigor e diz o que vai mudar.",
+            prazo="São 30 dias, contados da assinatura, para levar o documento à junta.",
+            msg="Olá! Li o artigo sobre alteração do contrato social. Preciso alterar o contrato da minha empresa.",
+        ),
+    ),
+    "autopecas-estoque-monofasico-credito-2027": dict(
+        casos=[
+            ("Compro a maior parte de distribuidor", "Nessas peças o crédito é discutível, porque a venda do distribuidor teve alíquota zero. Calculamos o valor em jogo e apresentamos as duas leituras antes de você decidir se usa.", "Olá! Li o artigo sobre estoque de autopeças. Compro de distribuidor e quero saber se tenho o crédito."),
+            ("Meu inventário não separa por fornecedor", "Sem essa separação, o crédito fica difícil de provar. Cruzamos a lista de 31 de dezembro com as notas de compra e montamos a memória de cálculo por item.", "Olá! Li o artigo sobre estoque de autopeças. Meu inventário não está separado e quero organizar."),
+            ("Tenho oficina e vendo peças no serviço", "Peça e mão de obra seguem contas diferentes, e o estoque da oficina também entra. Separamos as duas receitas e verificamos quais peças dão direito ao crédito.", "Olá! Li o artigo sobre estoque de autopeças. Tenho oficina e quero ver o crédito das peças."),
+        ],
+        venda=dict(
+            h="R$ 18,5 mil de diferença no estoque de uma só loja",
+            abre="É a distância entre as duas leituras da lei em um estoque de R$ 800 mil. O crédito é de 9,25% do custo, em doze parcelas, e depende de inventário e nota que batam. Usar a mais traz cobrança, e deixar de usar é dinheiro perdido. Nós fazemos a conta com o seu contador:",
+            faz=["conferimos o inventário de 31 de dezembro com as notas de compra;", "separamos as peças por fornecedor e calculamos o crédito de cada grupo;", "preparamos a memória de cálculo que o regulamento manda guardar por cinco anos."],
+            manda="Você manda o valor do estoque em 31 de dezembro, os principais fornecedores e o regime da empresa.",
+            prazo="O crédito precisa ser apropriado até 30 de junho de 2027.",
+            msg="Olá! Li o artigo sobre estoque de autopeças. Quero saber quanto do meu estoque gera crédito.",
+        ),
+    ),
+    "aval-e-fianca-o-que-o-socio-poe-em-risco": dict(
+        casos=[
+            ("O banco pediu a minha assinatura", "Antes de assinar, dá para negociar o limite da garantia, o prazo e até trocá-la por outro bem. Lemos o contrato e mostramos o que muda para você e para a sua família.", "Olá! Li o artigo sobre aval e fiança. O banco pediu a minha assinatura e quero conferir antes."),
+            ("Saí da sociedade e o aval continua", "A alteração do contrato social não libera o avalista. Listamos as garantias ativas e pedimos a liberação ou a substituição ao credor, por escrito.", "Olá! Li o artigo sobre aval e fiança. Saí da empresa e ainda tenho garantia no banco."),
+            ("Estou sendo cobrado pela dívida da empresa", "O credor pode exigir tudo de quem assinou, mas a dívida pode ter sido alterada sem a sua assinatura. Verificamos o título, o contrato e a defesa que cabe em cada um.", "Olá! Li o artigo sobre aval e fiança. Estou sendo cobrado por uma dívida da empresa."),
+        ],
+        venda=dict(
+            h="Na segunda assinatura, a dívida da empresa passa a ser sua",
+            abre="A limitada separa os patrimônios, e o aval junta os dois de novo naquela dívida. Muitos sócios só descobrem quantas garantias assinaram quando vendem a participação ou quando a parcela atrasa. Nós levantamos isso antes:",
+            faz=["listamos avais e fianças ativos, com valor, prazo e credor;", "negociamos limite, substituição ou liberação da garantia;", "defendemos o sócio que já está sendo cobrado, com o contrato na mão."],
+            manda="Você manda o contrato, ou a proposta do banco, e diz se ainda é sócio da empresa.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre aval e fiança. Quero saber por quais dívidas da empresa eu respondo.",
+        ),
+    ),
+    "carro-comprado-de-pessoa-fisica-credito-cbs-ibs": dict(
+        casos=[
+            ("Tenho loja e compro de particular", "O crédito é de 10,5% do valor pago e só abate o imposto daquele carro. Revisamos a nota de entrada, a declaração do vendedor e o preço máximo que vale pagar em cada compra.", "Olá! Li o artigo sobre carro comprado de pessoa física. Tenho loja e quero conferir o crédito."),
+            ("Compro carro para uso da empresa", "Comprando de particular, a empresa fica sem crédito. Comparamos o preço real das ofertas, de loja e de particular, já com o imposto que a empresa consegue descontar.", "Olá! Li o artigo sobre carro comprado de pessoa física. Quero comprar carro para uso da empresa."),
+            ("Minha loja está no Simples", "O crédito do artigo vale para quem está no regime regular. Comparamos continuar na guia única, recolher por fora ou trocar de regime com os carros que você vende.", "Olá! Li o artigo sobre carro comprado de pessoa física. Minha loja está no Simples e quero comparar."),
+        ],
+        venda=dict(
+            h="R$ 60 mil na loja pode sair mais barato que R$ 56 mil fora dela",
+            abre="Para a empresa que usa o carro, o crédito inverte a comparação. Para a loja, ele define até quanto dá para pagar ao dono sem perder a margem. Nos dois casos, o documento da compra decide se o desconto existe. Nós conferimos com você:",
+            faz=["calculamos o custo de cada compra depois do crédito;", "montamos o modelo de nota de entrada e a declaração do vendedor;", "definimos a rotina de compra com quem avalia o carro e com o contador."],
+            manda="Você manda o preço de compra e de venda de um carro recente e o regime da empresa.",
+            prazo="A regra passa a valer com a cobrança, em 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre carro comprado de pessoa física. Quero saber se a minha empresa tem direito ao crédito.",
+        ),
+    ),
+    "cbs-e-ibs-fora-do-das-simples-nacional": dict(
+        casos=[
+            ("Vendo principalmente para empresas", "O cliente passa a comparar o crédito que cada fornecedor entrega. Calculamos quanto a sua nota dá hoje, quanto daria por fora do DAS e o que isso muda na negociação.", "Olá! Li o artigo sobre CBS e IBS fora do DAS. Vendo para empresas e quero fazer a simulação."),
+            ("Compro muito de fornecedor fora do Simples", "Quem sai da guia passa a descontar o imposto das compras. Somamos as suas compras com crédito e mostramos a partir de que ponto a mudança compensa.", "Olá! Li o artigo sobre CBS e IBS fora do DAS. Compro muito e quero ver se compensa mudar."),
+            ("Já fiz a opção na primeira janela", "Ainda é preciso acertar nota, preço e caixa para o recolhimento separado. Conferimos o que muda em cada um e se vale continuar ou renunciar na próxima janela.", "Olá! Li o artigo sobre CBS e IBS fora do DAS. Já fiz a opção e quero conferir se está tudo certo."),
+        ],
+        venda=dict(
+            h="15% ou 87%: a partir de quanto compensa para você?",
+            abre="No exemplo, o atacadista ganha com a mudança quando 15% das vendas vão para empresas. A prestadora de serviços precisa de mais de 87%. A sua empresa está em algum ponto entre os dois, e a escolha vale para o semestre inteiro. Nós achamos esse ponto:",
+            faz=["levantamos vendas para empresas e compras com crédito, junto com o seu contador;", "calculamos o imposto e o preço para o cliente nas duas opções;", "preparamos nota, tabela de preços e o pedido no portal, se compensar."],
+            manda="Você manda o faturamento, a parte vendida a empresas e o valor das compras por mês.",
+            prazo="A opção vai de 1º a 31 de março de 2027 e vale a partir de 1º de julho.",
+            msg="Olá! Li o artigo sobre CBS e IBS fora do DAS. Quero saber se compensa para a minha empresa.",
+        ),
+    ),
+    "cbs-e-ibs-na-nota-fiscal-campos-cst": dict(
+        casos=[
+            ("Minhas notas estão sendo rejeitadas", "A rejeição quase sempre vem do cadastro do item ou da versão do emissor. Vemos a mensagem de erro, o código usado e a regra do produto e dizemos o que corrigir.", "Olá! Li o artigo sobre CBS e IBS na nota. Minhas notas estão sendo rejeitadas."),
+            ("Uso o mesmo código em todos os itens", "Quem usa 000001 em tudo pode pagar alíquota cheia no que teria redução. Conferimos os itens que mais faturam, um a um, com o artigo da lei de cada código.", "Olá! Li o artigo sobre CBS e IBS na nota. Uso o mesmo código para tudo e quero revisar."),
+            ("Estou no Simples e começo em março", "Os campos passam a ser exigidos em todos os documentos em 1º de março, inclusive na nota de serviço. Preparamos cadastro, emissor e quem emite antes dessa data.", "Olá! Li o artigo sobre CBS e IBS na nota. Estou no Simples e quero me preparar para março."),
+        ],
+        venda=dict(
+            h="Um código errado custa imposto a mais ou crédito do cliente",
+            abre="O cadastro da nota deixou de ser assunto só do sistema. Ele define a alíquota que a empresa paga e o crédito que o comprador consegue usar. Um erro nos itens principais se repete em todas as vendas do mês. Nós revisamos com o seu contador:",
+            faz=["classificamos os itens que mais faturam, com CST, cClassTrib e base legal;", "testamos a nota de cada tipo de operação que a empresa faz;", "deixamos uma tabela pronta para quem cadastra produto novo."],
+            manda="Você manda o regime, o tipo de nota que emite e a lista dos itens mais vendidos.",
+            prazo="Para o Simples, os campos passam a ser obrigatórios em 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre CBS e IBS na nota. Quero revisar os códigos dos meus produtos ou serviços.",
+        ),
+    ),
+    "cnpj-produtor-rural-2027": dict(
+        casos=[
+            ("Minha receita passa de R$ 3,6 milhões", "Você é contribuinte e precisa do CNPJ em janeiro. Organizamos a inscrição, a nota, o crédito das compras e o caixa para o imposto que começa em março.", "Olá! Li o artigo sobre CNPJ do produtor rural. Minha receita passa de R$ 3,6 milhões."),
+            ("Tenho parte em empresa rural da família", "A receita da empresa pode entrar na sua soma e mudar a sua situação no meio do ano. Juntamos os números de todos e mostramos a que distância você está do limite.", "Olá! Li o artigo sobre CNPJ do produtor rural. Sou sócio de empresa da família e quero somar as receitas."),
+            ("O comprador ou o banco pediu CNPJ", "Quem está fora da CBS e do IBS foi dispensado até o fim de 2028. Verificamos o seu caso e preparamos a resposta, ou a inscrição, se ela for mesmo necessária.", "Olá! Li o artigo sobre CNPJ do produtor rural. O comprador ou o banco me pediu CNPJ."),
+        ],
+        venda=dict(
+            h="R$ 3,6 milhões: a sua fazenda passa desse limite em 2027?",
+            abre="A linha é a receita rural do ano, somada à das empresas de que você participa. Quem cruza no meio do ano passa a cobrar imposto na venda, com nota e prazo novos, em plena safra. Saber antes permite planejar a entrega e o contrato. Nós fazemos essa conta:",
+            faz=["somamos a receita da fazenda e das empresas da família;", "comparamos ficar fora, optar por entrar ou organizar a produção em empresa;", "preparamos CNPJ, nota e contratos com o seu contador."],
+            manda="Você manda a venda do último ano, o que produz e se tem parte em outra empresa rural.",
+            prazo="Para o contribuinte, a inscrição é exigida desde 1º de janeiro de 2027.",
+            msg="Olá! Li o artigo sobre CNPJ do produtor rural. Quero saber se a minha fazenda precisa em 2027.",
+        ),
+    ),
+    "como-calcular-o-valor-de-uma-empresa-para-venda": dict(
+        casos=[
+            ("Recebi uma proposta pela empresa", "O preço é só uma parte: forma de pagamento, dívidas e garantia mudam o que chega a você. Conferimos a conta do comprador e preparamos a sua resposta por escrito.", "Olá! Li o artigo sobre valor da empresa. Recebi uma proposta e quero conferir antes de responder."),
+            ("Quero vender em um ou dois anos", "É tempo suficiente para corrigir o que derruba o preço, como dono que faz tudo, conta misturada e contrato vencido. Apontamos o que rende mais e em que ordem.", "Olá! Li o artigo sobre valor da empresa. Quero vender em um ou dois anos e preparar a empresa."),
+            ("Vou comprar uma empresa ou a parte de um sócio", "O lucro apresentado nem sempre é o que fica depois que o dono sai. Refazemos o lucro ajustado, levantamos as dívidas e indicamos o que incluir no contrato.", "Olá! Li o artigo sobre valor da empresa. Vou comprar uma empresa e quero verificar o preço."),
+        ],
+        venda=dict(
+            h="Preço de R$ 784 mil, R$ 587.900 no bolso do dono",
+            abre="A loja do exemplo vale R$ 784 mil para quem exige 25% ao ano, mas o empréstimo e o imposto saem antes. Quem negocia só pelo preço cheio descobre a diferença no dia de assinar. Nós fazemos a conta completa antes da primeira reunião:",
+            faz=["calculamos o lucro ajustado e a faixa de preço que dá para defender;", "estimamos o imposto e as dívidas para chegar ao valor líquido;", "conduzimos proposta, verificação dos documentos e contrato de venda."],
+            manda="Você manda o faturamento, o lucro aproximado, as dívidas e quanto o dono retira por mês.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre valor da empresa. Quero saber quanto a minha empresa vale e quanto sobra para mim.",
+        ),
+    ),
+    "como-dar-baixa-no-cnpj-encerrar-empresa": dict(
+        casos=[
+            ("A empresa parou e o CNPJ está aberto", "Declaração que não foi entregue gera multa mesmo sem faturamento. Levantamos o que ficou pendente, quanto custa acertar e a ordem para pedir a baixa.", "Olá! Li o artigo sobre baixa de CNPJ. A empresa está parada e o CNPJ continua aberto."),
+            ("Tenho dívidas e quero encerrar", "A baixa é aceita, mas a cobrança passa para sócios e administradores. Listamos as dívidas, vemos o que negociar antes e o que cada um assume no distrato.", "Olá! Li o artigo sobre baixa de CNPJ. Quero encerrar e a empresa tem dívidas."),
+            ("Ainda não sei se fecho ou vendo", "Clientela, contrato de aluguel e marca podem ter comprador. Comparamos baixar, vender o ponto ou suspender, com o que sobra e o que continua sob sua responsabilidade.", "Olá! Li o artigo sobre baixa de CNPJ. Estou em dúvida entre fechar e vender a empresa."),
+        ],
+        venda=dict(
+            h="A Junta não cobra pela baixa. O custo está no que ficou para trás",
+            abre="Rescisão, tributo em aberto, multa de contrato e declaração esquecida não somem com o CNPJ. Quem abandona o endereço fica em situação pior, porque a Justiça presume encerramento irregular. Nós fechamos a empresa na ordem certa:",
+            faz=["levantamos débitos, contratos e declarações pendentes;", "negociamos as dívidas e preparamos rescisões e distrato;", "acompanhamos a baixa e as declarações finais com o seu contador."],
+            manda="Você manda o CNPJ, o regime e diz desde quando a empresa está parada e se há empregados.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre baixa de CNPJ. Quero encerrar a minha empresa sem deixar pendência.",
+        ),
+    ),
+    "como-precificar-com-cbs-e-ibs": dict(
+        casos=[
+            ("Vendo para empresas", "O cliente desconta o imposto da nota e olha o preço líquido. Refazemos a tabela e escrevemos a explicação que o seu vendedor leva para a renegociação.", "Olá! Li o artigo sobre preço com CBS e IBS. Vendo para empresas e quero refazer a tabela."),
+            ("Vendo para o consumidor final", "Aqui o imposto a mais aparece inteiro no preço. Calculamos quanto repassar, quanto absorver e o que o crédito das compras devolve à sua margem.", "Olá! Li o artigo sobre preço com CBS e IBS. Vendo para o consumidor e quero proteger a margem."),
+            ("Tenho muitos produtos ou serviços", "Refazer item por item leva tempo, e poucos deles respondem pela maior parte do lucro. Começamos por esses e deixamos a planilha pronta para os demais.", "Olá! Li o artigo sobre preço com CBS e IBS. Tenho muitos itens e quero saber por onde começar."),
+        ],
+        venda=dict(
+            h="R$ 365 a menos para um cliente, R$ 646,68 a mais para outro",
+            abre="É o mesmo serviço de R$ 10 mil, vendido a uma empresa e a um consumidor. Quem soma 10,5% ao preço de hoje cobra o imposto antigo e o novo juntos. Quem não mexe em nada perde margem. Nós refazemos o preço com você:",
+            faz=["retiramos o PIS e a Cofins e calculamos o preço líquido de cada item;", "incluímos o crédito das compras e a redução da atividade, quando houver;", "preparamos a cláusula de imposto e a mensagem para os clientes atuais."],
+            manda="Você manda três itens com custo e preço atual, o regime e quem compra de você.",
+            prazo="A tabela nova precisa estar pronta para 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre preço com CBS e IBS. Quero refazer os preços da minha empresa para março.",
+        ),
+    ),
+    "contrato-com-distribuidora-multa-galonagem-e-saida-do-posto": dict(
+        casos=[
+            ("Quero trocar de bandeira", "O custo vem de três números: litros que faltam, bônus não amortizado e equipamentos. Calculamos os três e comparamos com o que a nova distribuidora oferece.", "Olá! Li o artigo sobre contrato com distribuidora. Quero trocar a bandeira do meu posto."),
+            ("Não consigo cumprir a galonagem", "A diferença se acumula todo mês e aparece de uma vez na saída. Organizamos o histórico de compras e levamos à distribuidora uma proposta de revisão do volume.", "Olá! Li o artigo sobre contrato com distribuidora. Meu posto não atinge a galonagem do contrato."),
+            ("Vou renovar ou comprar um posto", "O volume assinado agora define a multa dos próximos anos. Lemos o contrato, testamos o volume com as vendas reais e indicamos o que negociar antes de assinar.", "Olá! Li o artigo sobre contrato com distribuidora. Vou renovar ou comprar um posto e quero revisar o contrato."),
+        ],
+        venda=dict(
+            h="Sair no terceiro ano: R$ 360 mil ou R$ 504 mil?",
+            abre="A diferença de R$ 144 mil, no exemplo, vem do volume que um dos postos deixou de comprar. O juiz pode reduzir a multa, mas quem prova é o histórico de compras, e não a reclamação. Nós preparamos a negociação com números:",
+            faz=["calculamos multa, bônus e equipamentos na data em que você quer sair;", "reunimos as provas de volume, preço e investimento já devolvido;", "negociamos a saída ou o contrato novo com a distribuidora."],
+            manda="Você manda o contrato, os litros comprados por mês e a data em que ele termina.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre contrato com distribuidora. Quero saber quanto custa sair do contrato do meu posto.",
+        ),
+    ),
+    "contratos-longo-prazo-reforma-tributaria-clausulas": dict(
+        casos=[
+            ("Sou fornecedor com preço fechado", "Entre empresas, a lei não garante reajuste por causa do imposto novo. Lemos o contrato, calculamos a diferença e preparamos o aditivo antes de março.", "Olá! Li o artigo sobre contratos de longo prazo. Sou fornecedor e o meu preço está fechado."),
+            ("Sou cliente e recebi pedido de aumento", "Se a sua empresa toma crédito, o preço líquido pode até cair. Refazemos a conta do fornecedor e indicamos o que aceitar, recusar ou condicionar.", "Olá! Li o artigo sobre contratos de longo prazo. Recebi pedido de aumento por causa da reforma."),
+            ("Tenho contrato com órgão público", "Aqui a lei garante o reequilíbrio, com cálculo e pedido durante a vigência. Montamos a planilha e o requerimento, com prazo de resposta de 90 dias.", "Olá! Li o artigo sobre contratos de longo prazo. Tenho contrato público e quero pedir o reequilíbrio."),
+        ],
+        venda=dict(
+            h="Sem cláusula, quem paga a diferença do imposto?",
+            abre="Quem o contrato disser, e muitos contratos não dizem nada. Depois de março, a conversa acontece com a margem já menor e a outra parte sem pressa de resolver. Um aditivo assinado antes custa pouco e evita essa disputa. Nós cuidamos dos seus contratos:",
+            faz=["listamos os contratos que passam de fevereiro, por valor e risco;", "calculamos o preço sem PIS e Cofins e com o imposto destacado;", "redigimos o aditivo e ajudamos na negociação com a outra parte."],
+            manda="Você manda os contratos de maior valor e diz se é fornecedor ou cliente em cada um.",
+            prazo="O aditivo precisa estar assinado antes de 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre contratos de longo prazo. Quero revisar os contratos que passam de março.",
+        ),
+    ),
+    "distrato-imovel-na-planta-quanto-devolver": dict(
+        casos=[
+            ("Sou construtora e o comprador desistiu", "O percentual depende do patrimônio de afetação e do quadro-resumo do contrato. Conferimos os dois, calculamos o saldo e preparamos o distrato que libera a unidade para venda.", "Olá! Li o artigo sobre distrato de imóvel. Sou construtora e um comprador quer desistir."),
+            ("Minha obra vai passar dos 180 dias", "Cada mês além da tolerância custa 1% do que o comprador pagou, se ele quiser esperar. Estimamos o custo total e organizamos os acordos antes das ações.", "Olá! Li o artigo sobre distrato de imóvel. Minha obra vai atrasar e quero calcular o custo."),
+            ("Comprei e não consigo continuar pagando", "Antes de aceitar a multa, vale ver se cabe comprador substituto ou se o contrato tem falha. Verificamos os documentos e o valor que deve voltar.", "Olá! Li o artigo sobre distrato de imóvel. Comprei na planta e não consigo continuar pagando."),
+        ],
+        venda=dict(
+            h="Devolver R$ 60 mil ou R$ 40 mil: o que diz o seu contrato?",
+            abre="Os dois valores saem dos mesmos R$ 80 mil pagos. A diferença está no patrimônio de afetação e no texto que o comprador assinou. Uma conta apresentada sem isso vira processo e deixa a unidade parada. Nós resolvemos caso a caso ou em lote:",
+            faz=["conferimos matrícula, quadro-resumo e pagamentos;", "calculamos multa, corretagem, correção e data da devolução;", "redigimos o distrato e revisamos o contrato das próximas vendas."],
+            manda="Você manda o contrato, o total pago e o motivo do distrato.",
+            prazo="A devolução é feita em até 180 dias do distrato ou 30 dias do habite-se, conforme o caso.",
+            msg="Olá! Li o artigo sobre distrato de imóvel. Quero conferir o valor a devolver.",
+        ),
+    ),
+    "emolumentos-de-cartorio-credito-para-a-empresa": dict(
+        casos=[
+            ("Registramos garantias ou contratos todo mês", "O volume transforma um crédito pequeno em valor relevante no ano. Levantamos os atos, conferimos em nome de quem saem as notas e acertamos a rotina com o financeiro.", "Olá! Li o artigo sobre crédito dos emolumentos. Minha empresa registra muitos atos por mês."),
+            ("Vamos comprar um imóvel para a empresa", "Escritura, registro e garantia somam custos que podem gerar crédito. Calculamos o total da operação e deixamos os dados da nota certos antes do dia da assinatura.", "Olá! Li o artigo sobre crédito dos emolumentos. A empresa vai comprar um imóvel em 2027."),
+            ("Sou titular de cartório", "As empresas vão pedir nota com CNPJ e destaque do tributo. Organizamos cadastro, emissão e orientação do balcão para atender sem retrabalho.", "Olá! Li o artigo sobre crédito dos emolumentos. Sou titular de cartório e quero preparar a emissão."),
+        ],
+        venda=dict(
+            h="O mesmo ato custa R$ 3.315 para uma empresa e R$ 3.000 para outra",
+            abre="A diferença é o crédito de R$ 315, que depende do regime, do motivo do ato e do CNPJ na nota. Um recibo tirado no CPF do funcionário já basta para perder o desconto. Nós ajustamos isso antes de março:",
+            faz=["listamos os atos de cartório do ano e o crédito de cada tipo;", "separamos o que é da empresa e o que é de interesse dos sócios;", "definimos com o contador quem pede a nota e como ela é conferida."],
+            manda="Você manda o regime da empresa, os tipos de ato mais comuns e quanto gasta com cartório por mês.",
+            prazo="O crédito começa com a cobrança, em 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre crédito dos emolumentos. Quero saber se a minha empresa pode descontar esse valor.",
+        ),
+    ),
+    "empresa-que-vende-imovel-quanto-paga-de-imposto": dict(
+        casos=[
+            ("Vou vender a sede ou um galpão", "Imóvel de uso paga imposto sobre o ganho inteiro. Calculamos IRPJ, CSLL, CBS e IBS na data prevista e mostramos o preço líquido antes de você aceitar a proposta.", "Olá! Li o artigo sobre venda de imóvel pela empresa. Vou vender a sede ou um galpão."),
+            ("Tenho holding com imóveis alugados", "O imóvel que já esteve no imobilizado continua gerando ganho de capital, segundo a Receita. Verificamos o histórico de cada um e o risco de seguir outro caminho.", "Olá! Li o artigo sobre venda de imóvel pela empresa. Tenho holding e quero vender um imóvel."),
+            ("Compro imóveis para revender", "O registro como estoque e o custo documentado definem a conta. Revisamos contrato social, contabilidade e o abatimento que passa a valer com a CBS e o IBS.", "Olá! Li o artigo sobre venda de imóvel pela empresa. Minha empresa compra e revende imóveis."),
+        ],
+        venda=dict(
+            h="R$ 170 mil ou R$ 36.960 na venda do mesmo imóvel",
+            abre="No exemplo, os dois galpões foram vendidos por R$ 1,2 milhão, e o que muda é a função que o imóvel teve na empresa. Quem calcula depois de assinar já não consegue escolher a data nem a forma de pagamento. Nós fazemos a conta antes da proposta:",
+            faz=["levantamos valor contábil, uso do imóvel e regime da empresa;", "calculamos o imposto da venda antes e depois de março;", "preparamos o contrato, com preço, prazo e quem paga cada custo."],
+            manda="Você manda o preço previsto, o valor que está no balanço e o uso que o imóvel teve.",
+            prazo="As vendas a partir de 1º de março de 2027 passam a pagar também CBS e IBS.",
+            msg="Olá! Li o artigo sobre venda de imóvel pela empresa. Quero saber quanto vou pagar de imposto.",
+        ),
+    ),
+    "escala-5x2-o-que-muda-na-empresa": dict(
+        casos=[
+            ("Minha escala tem turno descoberto", "A solução pode ser uma pessoa em tempo parcial ou menos gente no dia fraco. Refazemos a escala com o movimento de cada dia e o custo de cada saída.", "Olá! Li o artigo sobre a escala 5x2. Minha escala ficou com turnos descobertos."),
+            ("Ainda não mudei contratos e ponto", "A regra vale desde 16 de dezembro, e o divisor da hora extra também mudou. Conferimos ponto, folha e contratos e indicamos o que corrigir primeiro.", "Olá! Li o artigo sobre a escala 5x2. Ainda não ajustei contratos e ponto."),
+            ("Preciso de dias com horários diferentes", "Nove horas em um dia e menos em outro dependem de negociação com o sindicato. Lemos a convenção da categoria e preparamos a proposta de acordo.", "Olá! Li o artigo sobre a escala 5x2. Preciso de horários diferentes em alguns dias."),
+        ],
+        venda=dict(
+            h="Cobrir a escala por R$ 2.900, por R$ 1.740 ou sem gasto novo?",
+            abre="As três saídas resolvem os mesmos três turnos da loja do exemplo. Contratar por reflexo pode criar um custo fixo que a venda daquele dia não paga. Deixar como está gera hora extra e passivo. Nós montamos a escala com você:",
+            faz=["calculamos quantas pessoas cada dia precisa, pelo movimento real;", "comparamos tempo integral, tempo parcial e redução de equipe;", "ajustamos contratos, ponto e acordo com o sindicato, se for necessário."],
+            manda="Você manda os dias e horários de funcionamento, quantas pessoas tem e a escala atual.",
+            prazo="Em 16 de dezembro de 2027, o limite cai de 42 para 40 horas por semana.",
+            msg="Olá! Li o artigo sobre a escala 5x2. Quero montar uma escala que feche com a minha equipe.",
+        ),
+    ),
+    "execucao-fiscal-quando-o-socio-responde": dict(
+        casos=[
+            ("Recebi cobrança no meu nome", "Não pagar o tributo da empresa, sozinho, não basta para cobrar do sócio. Verificamos a certidão, o motivo do pedido e o prazo e preparamos a defesa com os documentos da época.", "Olá! Li o artigo sobre execução fiscal. Recebi cobrança no meu nome por dívida da empresa."),
+            ("Já tinha saído da sociedade", "Quem saiu antes, com registro na junta, fica em regra fora da cobrança. Reunimos a alteração registrada e pedimos a sua exclusão do processo.", "Olá! Li o artigo sobre execução fiscal. Já tinha saído da empresa e estou sendo cobrado."),
+            ("Quero fechar a empresa que tem tributos", "Fechar sem comunicar é o que mais leva a cobrança ao administrador. Organizamos o encerramento, a negociação da dívida e as provas que protegem os sócios.", "Olá! Li o artigo sobre execução fiscal. Quero encerrar a empresa e há tributos em aberto."),
+        ],
+        venda=dict(
+            h="R$ 180 mil em 2018, R$ 420,8 mil em 2026",
+            abre="É o crescimento de um tributo parado, no exemplo do artigo. Enquanto ele cresce, a discussão pode passar da empresa para os bens de quem administrava. Pagar, negociar ou se defender têm custos diferentes, e a escolha depende do papel de cada sócio. Nós analisamos o processo:",
+            faz=["conferimos certidão, datas, prescrição e quem foi incluído;", "indicamos a defesa que cabe para a empresa e para cada sócio;", "comparamos parcelamento e transação com a chance de vencer a discussão."],
+            manda="Você manda o número do processo ou a notificação e diz se era administrador e em que período.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre execução fiscal. Quero saber se respondo pela dívida da empresa.",
+        ),
+    ),
+    "financiamento-ou-capital-de-giro-custo-total": dict(
+        casos=[
+            ("Tenho uma proposta para assinar", "A taxa anunciada pode esconder tarifa, seguro e garantia. Refazemos o custo total, lemos o contrato e apontamos o que pedir ao banco antes da assinatura.", "Olá! Li o artigo sobre custo do crédito. Tenho uma proposta do banco e quero conferir."),
+            ("Falta caixa todo mês", "Quando o empréstimo vira rotina, o problema costuma estar no prazo de recebimento ou no preço. Olhamos o ciclo de caixa antes de escolher a linha de crédito.", "Olá! Li o artigo sobre custo do crédito. Falta caixa todo mês e quero entender o motivo."),
+            ("Vou comprar máquina, veículo ou imóvel", "Prazo curto para bem de vida longa aperta o caixa. Comparamos as linhas pelo custo efetivo e testamos a parcela nos três meses mais fracos do ano.", "Olá! Li o artigo sobre custo do crédito. Vou financiar um investimento e quero comparar."),
+        ],
+        venda=dict(
+            h="1,69% ao mês pode custar mais do que 1,89%",
+            abre="No exemplo, a taxa menor sai por 27,93% ao ano, contra 25,19% da outra, por causa de tarifa e seguro. Além do custo, há a garantia, que pode colocar os bens dos sócios no contrato. Nós comparamos as propostas antes da sua assinatura:",
+            faz=["calculamos o custo efetivo de cada proposta, no mesmo valor e prazo;", "revisamos garantias, vencimento antecipado e custo de quitar antes;", "preparamos a contraproposta com os pontos que dá para negociar."],
+            manda="Você manda as propostas, a finalidade do dinheiro e o faturamento médio por mês.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre custo do crédito. Quero comparar propostas antes de assinar com o banco.",
+        ),
+    ),
+    "holding-familiar-o-que-e-como-funciona": dict(
+        casos=[
+            ("Temos imóveis e filhos adultos", "A holding pode evitar o inventário das quotas doadas, com um custo de entrada. Somamos ITCMD, cartório, contador e imposto do aluguel e comparamos com doar ou fazer testamento.", "Olá! Li o artigo sobre holding familiar. Temos imóveis e filhos e quero saber se compensa."),
+            ("A família tem uma empresa em funcionamento", "Aqui o que mais importa é quem vai comandar. Desenhamos a holding com regras de voto, trabalho de familiares, lucro e saída, para a empresa não parar na sucessão.", "Olá! Li o artigo sobre holding familiar. Nossa família tem uma empresa e quero planejar a sucessão."),
+            ("Já me ofereceram uma holding pronta", "Promessa de imposto zero ou de blindagem não combina com as regras de 2026. Lemos a proposta e dizemos o que ela entrega, o que custa e o que falta.", "Olá! Li o artigo sobre holding familiar. Recebi uma proposta de holding e quero uma segunda opinião."),
+        ],
+        venda=dict(
+            h="Holding, doação ou testamento: qual serve para os seus bens?",
+            abre="Desde a LC 227/2026, a holding não reduz a base do imposto de doação, e muitas propostas ainda prometem isso. Ela continua útil para organizar comando, renda e sucessão. Para uma família com poucos bens, outro caminho pode custar menos. Nós comparamos antes de abrir empresa:",
+            faz=["levantamos bens, dívidas, herdeiros e regime de casamento;", "calculamos o custo de entrada e o custo anual de cada alternativa;", "redigimos contrato social, doação e acordo de sócios, se a holding compensar."],
+            manda="Você manda a lista de bens, o Estado, o número de filhos e o que a família quer resolver.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre holding familiar. Quero saber se ela compensa para a minha família.",
+        ),
+    ),
+    "locacao-comercial-prazo-renovacao-multa": dict(
+        casos=[
+            ("Meu contrato vence em até dois anos", "O pedido de renovação só cabe entre um ano e seis meses antes do fim. Conferimos se os seus contratos somam cinco anos e marcamos a data da ação ou da proposta.", "Olá! Li o artigo sobre locação comercial. Meu contrato vence em até dois anos e quero garantir a renovação."),
+            ("Vou alugar e fazer obra", "O valor da obra e o prazo do contrato precisam conversar. Calculamos em quanto tempo ela se paga e negociamos carência, multa, reajuste e direito de ficar.", "Olá! Li o artigo sobre locação comercial. Vou alugar um ponto e fazer obra."),
+            ("Quero sair antes ou reduzir o aluguel", "A multa costuma diminuir com o tempo cumprido, e a revisão a preço de mercado pode ser pedida depois de três anos. Fazemos as duas contas e indicamos a mais vantajosa.", "Olá! Li o artigo sobre locação comercial. Quero sair do imóvel ou rever o aluguel."),
+        ],
+        venda=dict(
+            h="R$ 180 mil de obra em um ponto que você pode perder?",
+            abre="No exemplo, o contrato de cinco anos compensa quando a chance de o dono pedir a loja no terceiro ano passa de 30%. Quem assina prazo curto para economizar no aluguel arrisca o investimento inteiro. Nós revisamos o contrato antes da obra ou do vencimento:",
+            faz=["verificamos o direito à renovação e a janela para pedir;", "calculamos prazo, multa e reajuste com o valor do investimento;", "negociamos com o proprietário ou entramos com a ação no prazo."],
+            manda="Você manda o contrato, os anteriores, se houver, e quanto pretende investir no ponto.",
+            prazo="A ação de renovação só pode ser proposta entre um ano e seis meses antes do fim do contrato.",
+            msg="Olá! Li o artigo sobre locação comercial. Quero saber se tenho direito à renovação do meu ponto.",
+        ),
+    ),
+    "multa-contratual-quanto-pode-cobrar": dict(
+        casos=[
+            ("O cliente saiu antes do prazo", "A multa cheia pode ser reduzida se parte do contrato foi cumprida. Calculamos o valor com mais chance de ser mantido e preparamos a cobrança com a cláusula e as provas.", "Olá! Li o artigo sobre multa contratual. O cliente saiu antes do prazo e quero cobrar a multa."),
+            ("Estão me cobrando uma multa alta", "Entre empresas há teto e há redução pelo juiz. Conferimos se cobraram multa, mensalidades e prejuízo pelo mesmo fato e respondemos com a conta correta.", "Olá! Li o artigo sobre multa contratual. Estão me cobrando uma multa e quero contestar."),
+            ("Quero corrigir o meu modelo de contrato", "Multa que diminui com o tempo cumprido resiste melhor a uma discussão. Reescrevemos as cláusulas de atraso e de saída para o tipo de cliente que você atende.", "Olá! Li o artigo sobre multa contratual. Quero revisar a multa do meu modelo de contrato."),
+        ],
+        venda=dict(
+            h="A sua multa seria mantida ou cortada pelo juiz?",
+            abre="Seis mensalidades no segundo mês e seis no vigésimo segundo são o mesmo texto e resultados bem diferentes. A cláusula copiada de outro contrato costuma falhar justamente quando alguém precisa dela. Nós calculamos o valor que se sustenta:",
+            faz=["lemos a cláusula e verificamos teto, redução e indenização extra;", "calculamos a multa proporcional ao que foi cumprido;", "negociamos ou conduzimos a cobrança, ou a defesa, com as provas do contrato."],
+            manda="Você manda o contrato, a data em que ele foi quebrado e o valor em discussão.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre multa contratual. Quero saber quanto dá para cobrar no meu caso.",
+        ),
+    ),
+    "planejamento-tributario-2027-empresas": dict(
+        casos=[
+            ("Faturo mais de R$ 5 milhões no presumido", "A presunção sobe 20% na parte que passa desse valor. Refazemos a comparação com o lucro real usando a sua margem, a folha e as compras que dão crédito.", "Olá! Li o artigo sobre planejamento tributário. Faturo mais de R$ 5 milhões no presumido."),
+            ("Estou no Simples e vendo para empresas", "Há três caminhos: tudo no DAS, CBS e IBS por fora ou sair do regime. Colocamos os três lado a lado, com o imposto, o lucro e o custo para o cliente.", "Olá! Li o artigo sobre planejamento tributário. Estou no Simples e quero comparar os caminhos."),
+            ("Os sócios retiram lucro todo mês", "Acima de R$ 50 mil por mês há retenção de 10%. Combinamos pró-labore, lucro e datas de pagamento com o regime da empresa, porque uma escolha afeta a outra.", "Olá! Li o artigo sobre planejamento tributário. Quero planejar a retirada dos sócios junto com o regime."),
+        ],
+        venda=dict(
+            h="A mesma empresa, quatro caminhos, lucro de R$ 16 mil a R$ 27 mil",
+            abre="É a diferença por mês entre o lucro presumido e o Simples com CBS e IBS por fora, no exemplo do artigo. Outra empresa, com margem e folha diferentes, teria a ordem invertida. O planejamento de 2026 já não serve. Nós refazemos com o seu contador:",
+            faz=["simulamos os regimes com a sua receita, folha e compras;", "revisamos preço, contratos e retirada dos sócios em conjunto;", "entregamos o calendário das escolhas do ano, com o responsável por cada uma."],
+            manda="Você manda o regime atual, o faturamento, a folha e as principais despesas.",
+            prazo="As principais escolhas do ano vencem entre janeiro e abril.",
+            msg="Olá! Li o artigo sobre planejamento tributário. Quero comparar os caminhos para a minha empresa em 2027.",
+        ),
+    ),
+    "quanto-custa-demitir-um-funcionario": dict(
+        casos=[
+            ("Vou desligar uma pessoa este mês", "O pagamento deve sair em até dez dias, e o atraso custa um salário. Calculamos a rescisão, conferimos férias, FGTS e estabilidade e revisamos os documentos antes do aviso.", "Olá! Li o artigo sobre custo de demissão. Vou desligar um funcionário este mês."),
+            ("Preciso reduzir a equipe", "A economia só aparece depois que o custo das rescisões volta. Fazemos a conta por pessoa e em conjunto e mostramos em quantos meses o caixa melhora.", "Olá! Li o artigo sobre custo de demissão. Preciso reduzir a equipe e quero planejar."),
+            ("O funcionário quer fazer acordo", "O acordo previsto em lei reduz o custo, mas tem forma certa. O combinado por fora vira processo. Preparamos o documento e o cálculo do que cada lado recebe.", "Olá! Li o artigo sobre custo de demissão. O funcionário propôs um acordo e quero fazer certo."),
+        ],
+        venda=dict(
+            h="R$ 14,3 mil na rescisão, mas só R$ 8,6 mil são da decisão",
+            abre="O restante já era devido, mesmo que o empregado pedisse para sair. Separar os dois valores muda a decisão, e no acordo essa parcela cai para R$ 4,6 mil no exemplo. O risco maior está no erro, que volta como processo. Nós conferimos antes do aviso:",
+            faz=["calculamos a rescisão nas formas possíveis e o tempo para recuperar o custo;", "verificamos estabilidade, banco de horas, férias e depósitos de FGTS;", "preparamos aviso, acordo e recibos com o seu contador."],
+            manda="Você manda o salário, a data de admissão, as férias pendentes e o motivo do desligamento.",
+            prazo="As verbas devem ser pagas em até dez dias do término do contrato.",
+            msg="Olá! Li o artigo sobre custo de demissão. Quero calcular uma rescisão antes de dar o aviso.",
+        ),
+    ),
+    "recuperacao-judicial-o-que-e-como-funciona": dict(
+        casos=[
+            ("As parcelas não cabem mais no caixa", "Muitas vezes a negociação direta com banco e fornecedores resolve sem processo. Montamos o quadro das dívidas e a proposta que a operação consegue pagar.", "Olá! Li o artigo sobre recuperação judicial. As parcelas não cabem no caixa da empresa."),
+            ("Já há execução, bloqueio ou protesto", "A recuperação suspende cobranças por 180 dias, mas não alcança todas as dívidas. Separamos o que entra e o que fica de fora e dizemos se ela protegeria a sua empresa.", "Olá! Li o artigo sobre recuperação judicial. A empresa já tem execução ou bloqueio."),
+            ("Um cliente meu entrou em recuperação", "O credor tem prazo para conferir o valor e votar o plano. Verificamos o seu crédito na lista, a classe dele e o que a proposta de pagamento representa em dinheiro.", "Olá! Li o artigo sobre recuperação judicial. Um cliente meu entrou com o pedido e me deve."),
+        ],
+        venda=dict(
+            h="Negociar agora ou pedir 180 dias de suspensão?",
+            abre="A recuperação só serve para a empresa que dá resultado na operação, e tributos e dívidas com alienação fiduciária ficam de fora. Pedida com a folha atrasada e o estoque vazio, ela salva pouco. Vista cedo, talvez nem seja necessária. Nós fazemos esse diagnóstico:",
+            faz=["separamos as dívidas por garantia, credor e urgência;", "calculamos quanto a operação consegue pagar por mês;", "conduzimos a negociação e, se for o caminho, preparamos o pedido e o plano."],
+            manda="Você manda o total das dívidas, os principais credores e o faturamento dos últimos meses.",
+            prazo="Depois que o juiz aceita o pedido, o plano precisa ser apresentado em 60 dias, sem prorrogação.",
+            msg="Olá! Li o artigo sobre recuperação judicial. Quero saber qual é a melhor saída para as dívidas da empresa.",
+        ),
+    ),
+    "reforma-tributaria-simples-nacional-o-que-muda": dict(
+        casos=[
+            ("Vendo para o consumidor final", "Em geral, vale ficar no DAS. Conferimos se é o seu caso, revisamos o anexo e preparamos a nota, que passa a exigir os campos novos em 1º de março.", "Olá! Li o artigo sobre o Simples na reforma. Vendo para o consumidor e quero conferir se fico no DAS."),
+            ("Vendo para empresas de fora do Simples", "O cliente recebe menos crédito de você do que de um concorrente do regime regular. Calculamos essa diferença e o preço que mantém a venda, dentro ou fora do DAS.", "Olá! Li o artigo sobre o Simples na reforma. Vendo para empresas e quero saber se perco cliente."),
+            ("Já me pediram crédito ou desconto", "A resposta depende do que a sua guia recolhe de CBS e IBS. Fazemos a conta e escrevemos a proposta que você envia ao cliente, com o número certo.", "Olá! Li o artigo sobre o Simples na reforma. Um cliente me pediu crédito ou desconto."),
+        ],
+        venda=dict(
+            h="O seu cliente vai comparar crédito. Quanto a sua nota dá?",
+            abre="No DAS, ele aproveita só a parte pequena que a empresa recolheu de CBS e IBS. Por fora, aproveita o valor cheio, e a sua empresa assume mais imposto e mais controle. A escolha certa depende de quem compra de você. Nós simulamos os dois lados:",
+            faz=["separamos as vendas por tipo de cliente;", "calculamos imposto, crédito e preço nas duas opções;", "preparamos nota, sistema e o pedido no portal, se a mudança compensar."],
+            manda="Você manda o faturamento, a atividade e a parte das vendas que vai para empresas.",
+            prazo="A escolha para o segundo semestre vai de 1º a 31 de março de 2027.",
+            msg="Olá! Li o artigo sobre o Simples na reforma. Quero simular as duas opções para a minha empresa.",
+        ),
+    ),
+    "renegociar-divida-com-banco-como-ler-a-proposta": dict(
+        casos=[
+            ("Recebi a proposta e preciso responder", "Parcela menor pode vir com total maior, saldo sem detalhe e garantia nova. Lemos o documento inteiro e devolvemos os pontos a negociar antes da assinatura.", "Olá! Li o artigo sobre renegociação com banco. Recebi uma proposta e preciso responder."),
+            ("Uso o limite da conta todo mês", "É uma das linhas mais caras, e trocar por prazo longo pode reduzir muito o juro. Comparamos as alternativas e o que muda na garantia de cada uma.", "Olá! Li o artigo sobre renegociação com banco. Vivo no limite da conta e quero trocar a dívida."),
+            ("Já assinei e a parcela voltou a pesar", "A confissão não impede discutir o que veio antes. Pedimos a planilha da dívida, conferimos juros e tarifas e avaliamos nova negociação ou revisão.", "Olá! Li o artigo sobre renegociação com banco. Já renegociei e a parcela voltou a pesar."),
+        ],
+        venda=dict(
+            h="Parcela R$ 2.124 menor, dívida R$ 54 mil maior",
+            abre="É o efeito de passar de 36 para 60 meses no exemplo de R$ 200 mil. Pode valer a pena, se a empresa precisar do fôlego e souber o que entregou em troca. O problema é assinar olhando só a parcela. Nós lemos a proposta com você:",
+            faz=["conferimos o saldo confessado, com principal, juros, tarifas e seguros;", "comparamos o custo total de cada prazo e de outras linhas;", "negociamos garantias, vencimento antecipado e o que acontece no atraso."],
+            manda="Você manda a proposta, o extrato da dívida e a parcela que cabe no caixa.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre renegociação com banco. Quero que vocês leiam a proposta antes de eu assinar.",
+        ),
+    ),
+    "representacao-comercial-comissao-e-rescisao": dict(
+        casos=[
+            ("Minha empresa quer encerrar o contrato", "A indenização soma todas as comissões desde o primeiro mês. Calculamos o valor, verificamos se há justo motivo e preparamos o aviso e a quitação.", "Olá! Li o artigo sobre representação comercial. Minha empresa quer encerrar um contrato."),
+            ("Sou representante e fui dispensado", "A conta inclui comissões pagas, pendentes e o aviso. Reunimos notas e pedidos, conferimos se houve corte de comissão ou de zona e apresentamos a cobrança.", "Olá! Li o artigo sobre representação comercial. Sou representante e perdi a representação."),
+            ("Pago 1/12 junto com a comissão", "O STJ anulou essa forma de pagamento, e a empresa pode ter de pagar de novo. Estimamos o passivo por representante e corrigimos o contrato daqui para a frente.", "Olá! Li o artigo sobre representação comercial. Pago a indenização por mês e quero corrigir."),
+        ],
+        venda=dict(
+            h="Cinco anos de comissão, R$ 60 mil para encerrar",
+            abre="O valor do exemplo cresceu sem aparecer em nenhum relatório, com comissão média de R$ 10 mil por mês. Para a empresa, é um passivo que precisa entrar na decisão. Para o representante, é um direito que depende de documentos. Nós fazemos a conta dos dois lados:",
+            faz=["levantamos as comissões desde o início e calculamos indenização e aviso;", "verificamos o motivo da saída e as mudanças feitas durante o contrato;", "redigimos o acordo de encerramento ou o contrato novo, sem as cláusulas que a lei proíbe."],
+            manda="Você manda o contrato, a data de início e a comissão média por mês.",
+            prazo=None,
+            msg="Olá! Li o artigo sobre representação comercial. Quero calcular a indenização do meu contrato.",
+        ),
+    ),
+    "saida-de-socio-como-calcular-haveres": dict(
+        casos=[
+            ("Sou o sócio que quer sair", "O aviso por escrito fixa a data em que a empresa é avaliada. Preparamos esse aviso, conferimos o balanço e cuidamos dos avais e senhas que ainda estão no seu nome.", "Olá! Li o artigo sobre saída de sócio. Quero sair da sociedade e receber a minha parte."),
+            ("Meu sócio quer sair e o caixa não aguenta", "Sem acordo, a lei fala em dinheiro e em 90 dias. Calculamos o valor real e negociamos parcelas, garantia e correção que a empresa consiga cumprir.", "Olá! Li o artigo sobre saída de sócio. Meu sócio quer sair e preciso negociar o pagamento."),
+            ("Não concordamos com o preço", "Imóvel, marca e processos em andamento costumam explicar a diferença. Fazemos o balanço especial com critério aceito pelos dois e mostramos de onde vem cada número.", "Olá! Li o artigo sobre saída de sócio. Os sócios não concordam com o valor da parte."),
+        ],
+        venda=dict(
+            h="25% da empresa: R$ 150 mil ou R$ 250 mil?",
+            abre="O primeiro valor sai do balanço comum. O segundo, do balanço feito para a saída, com imóvel a preço de mercado, marca e processos. Quem fecha pelo número errado perde dinheiro ou tira do caixa o que a empresa não tem. Nós chegamos ao valor com documentos:",
+            faz=["lemos o contrato social e definimos o critério e a data da saída;", "preparamos o balanço especial com o contador e, se preciso, um avaliador;", "redigimos o acordo com valor, parcelas, garantia e quitação e registramos na junta."],
+            manda="Você manda o contrato social, o último balanço e o percentual de quem sai.",
+            prazo="Sem outro combinado, o pagamento é em dinheiro, em 90 dias depois de apurado o valor.",
+            msg="Olá! Li o artigo sobre saída de sócio. Quero calcular o valor da parte de quem sai.",
+        ),
+    ),
+    "usado-na-troca-pelo-novo-conta-da-concessionaria": dict(
+        casos=[
+            ("Avalio o usado acima do mercado para vender o novo", "Esse agrado não reduz o imposto do novo, e o desconto reduz. Refazemos a regra de avaliação com os seus números e deixamos uma tabela simples para o vendedor.", "Olá! Li o artigo sobre usado na troca. Quero rever a forma de avaliar o usado na concessionária."),
+            ("Tenho muitos usados parados no pátio", "O crédito fica preso ao carro até a revenda. Calculamos o custo de cada mês parado e o preço em que vale vender, repassar a lojista ou nem receber na troca.", "Olá! Li o artigo sobre usado na troca. Tenho muitos usados parados e quero fazer a conta."),
+            ("Sou empresa e vou trocar a frota", "O preço escrito na nota define o crédito da sua empresa. Comparamos as propostas da concessionária pelo custo final, com o imposto da entrega dos carros atuais.", "Olá! Li o artigo sobre usado na troca. Minha empresa vai trocar a frota e quero comparar propostas."),
+        ],
+        venda=dict(
+            h="R$ 450 por troca, com o mesmo dinheiro do cliente",
+            abre="É quanto custa a mais, no exemplo, avaliar o usado em R$ 50 mil em vez de dar o desconto no novo. O cliente paga os mesmos R$ 70 mil. Multiplicado pelas trocas do mês, o valor já justifica mudar a rotina da mesa. Nós ajustamos com a sua equipe:",
+            faz=["simulamos as propostas mais comuns da loja com CBS e IBS;", "revisamos nota do novo, nota de entrada do usado e declaração do vendedor;", "escrevemos a política de avaliação e treinamos quem fecha a venda."],
+            manda="Você manda quantas trocas faz por mês, o valor médio dos usados e um exemplo recente de proposta.",
+            prazo="A diferença passa a existir com a cobrança, em 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre usado na troca. Quero rever as trocas da minha concessionária.",
+        ),
+    ),
+    "venda-de-carro-em-consignacao-contrato-nota-e-responsabilidade": dict(
+        casos=[
+            ("Tenho loja e vendo carro de terceiros", "Comissão e venda em nome próprio pedem contratos e notas diferentes. Vemos como a sua loja trabalha hoje e escrevemos o modelo que combina com o negócio real.", "Olá! Li o artigo sobre consignação de veículos. Tenho loja e vendo carros de terceiros."),
+            ("Deixei meu carro na loja e não recebi", "O dono tem proteção na lei, mas precisa provar que o carro era dele e o preço combinado. Reunimos recibo, conversas e anúncio e cobramos a loja.", "Olá! Li o artigo sobre consignação de veículos. Deixei meu carro na loja e tive problema."),
+            ("O comprador reclamou de defeito", "A responsabilidade depende de quem vendeu e do que foi informado. Conferimos contrato, laudo e nota e preparamos a resposta ao cliente antes que vire processo.", "Olá! Li o artigo sobre consignação de veículos. O comprador reclamou de defeito no carro."),
+        ],
+        venda=dict(
+            h="R$ 760 ou até R$ 7.602 de imposto no mesmo carro",
+            abre="O carro é de R$ 80 mil, e a loja fica com R$ 8 mil nos dois casos. O que muda é o contrato: na comissão, o imposto parte do que a loja ganhou; na venda em nome próprio, pode partir do preço inteiro. Nós acertamos contrato, nota e seguro:",
+            faz=["definimos, por tipo de negócio, se a loja vende ou intermedeia;", "redigimos o contrato com placa, preço, prazo e quem responde por multa e defeito;", "conferimos a nota com o seu contador e a cobertura do seguro do pátio."],
+            manda="Você manda o contrato ou recibo que usa hoje, quantos carros de terceiros tem e como emite a nota.",
+            prazo="A CBS e o IBS começam a ser cobrados em 1º de março de 2027.",
+            msg="Olá! Li o artigo sobre consignação de veículos. Quero revisar o contrato e a nota da minha loja.",
+        ),
+    ),
+})

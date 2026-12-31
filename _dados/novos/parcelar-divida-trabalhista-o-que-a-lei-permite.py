@@ -1,0 +1,92 @@
+# -*- coding: utf-8 -*-
+# contas: mapa_mil/B042/contas.py, bloco 7. 540 mil, 9 ações, faturamento 450 mil. Art. 916: 162 mil + 6 x 63 mil. Plano do TRT-4: 1% = 4.500; 9 x 1.743 = 15.687 (34,4 meses); 540/72 = 7.500. Recuperação: 45 mil x 12 ou 15 mil x 36
+ARTIGO = dict(slug="parcelar-divida-trabalhista-o-que-a-lei-permite", data="2027-02-05", chip=("consult", "Dívidas e crédito"), crumb="Parcelar dívida trabalhista",
+ title="Parcelar dívida trabalhista: prazos, parcelas e limites",
+ h1="Parcelar dívida trabalhista: o que dá para dividir, em quantas vezes e o que precisa ser pago primeiro",
+ desc="R$ 540 mil em nove processos custam R$ 63 mil ou R$ 15 mil por mês, conforme o caminho. Veja o que a lei deixa parcelar e a verba que vence em dez dias.",
+ alt="Calendário de parcelas ao lado da carteira de trabalho e de moedas",
+ llms="como parcelar dívida trabalhista de empresa: acordo na execução, parcelamento do art. 916 do CPC e a divergência no processo do trabalho (IN 39 do TST; TRT-18, AP 0010826-93.2022.5.18.0291), plano especial de pagamento do TRT-4 (Provimento 295/2025), recuperação judicial (Lei 11.101/2005, art. 54; STJ, REsp 1.924.164 e 2.203.551), verbas rescisórias em dez dias (CLT, art. 477), ordem de pagamento na falência e fundo espanhol FOGASA.",
+ curta="processos já julgados podem ser parcelados por acordo, por plano no tribunal, em regiões que o oferecem, ou na recuperação judicial, que dá um ano e, com garantias, até três. A rescisão de quem sai agora não entra nessa lista: vence em dez dias. Salário do mês e verbas recentes vêm antes de qualquer parcela antiga.",
+ corpo="""
+## Nove processos e uma conta bloqueada
+Uma rede de três padarias em Porto Alegre fechou uma unidade há dois anos e ficou com nove processos trabalhistas, já julgados, que somam R$ 540 mil. Fatura R$ 450 mil por mês. Na terça-feira, a Justiça bloqueou o dinheiro da folha para pagar um dos processos, e os outros oito estão na fila.
+
+O que é possível parcelar, e em quantas vezes? A pergunta tem uma resposta para o processo antigo, outra para o empregado demitido ontem e uma terceira para quem está em recuperação judicial. Misturar as três é o que leva a empresa a oferecer dez parcelas para uma verba que não aceita nem duas.
+
+## Dívida velha, dívida nova
+**Verbas rescisórias** são o que se paga na saída do empregado: saldo de salário, férias, décimo terceiro, aviso. Vencem em até dez dias do fim do contrato, e o atraso custa uma multa igual a um salário (Brasil, 1943, art. 477). **Dívida em execução** é a que já passou por sentença e está em cobrança: a empresa tem 48 horas para pagar ou apresentar garantia (art. 880).
+
+Para as primeiras, o acordo individual de parcelamento costuma cair. Em um caso de Minas Gerais, o juiz tratou o prazo como direito de que o empregado não pode abrir mão e aplicou a multa, apesar das dificuldades da empresa (AASP, 2017). O Tribunal Superior do Trabalho aceitou uma exceção em 2022: um acordo coletivo, com o sindicato, que permitia parcelar durante a pandemia, com a concordância de cada trabalhador (Lex, 2022). Houve votos contrários, e a pandemia pesou na decisão. Use o caminho com o sindicato, nunca com um recibo particular.
+
+Para as segundas, existem quatro portas.
+
+## Quatro portas para R$ 540 mil
+TAB|A mesma dívida trabalhista em cada caminho|elaboração própria, com base em Brasil (2005; 2015), TRT-4 (2025) e valores do exemplo. Parcelas sem correção.
+| Caminho | Entrada | Por mês | Meses | Depende de |
+| Parcelamento do Código de Processo Civil | R$ 162.000 | R$ 63.000 mais 1% ao mês | 6 | Juiz; há tribunais que exigem o aceite do credor |
+| Plano especial no tribunal gaúcho | Não há | R$ 15.687 | 35 | Aprovação do tribunal e fiança ou seguro |
+| Recuperação judicial, regra geral | Não há | R$ 45.000 | 12 | Plano aprovado |
+| Recuperação judicial, prazo estendido | Não há | R$ 15.000 | 36 | Garantias, voto da classe e pagamento integral |
+
+A quinta porta não cabe em tabela, porque os termos são livres: o **acordo em cada processo**. Dez parcelas com desconto para quem recebe antes, ou o contrário, prazo maior com valor cheio. É a primeira a tentar, por não depender de autorização de ninguém além do credor e da homologação do juiz. Quem deve a nove pessoas fecha nove acordos, e o risco é o sétimo não aceitar e bloquear o dinheiro dos outros seis.
+
+GRAF|Gráfico 1 – Quanto sai do caixa por mês em cada caminho|em milhares de reais, sem contar a entrada|elaboração própria, com os valores da Tabela 1.
+: Código de Processo Civil, 6 meses = 63 | R$ 63 mil
+: Recuperação judicial, 12 meses = 45 | R$ 45 mil
+: Plano no tribunal, 35 meses = 15.687 | R$ 15,7 mil | *
+: Recuperação com garantias, 36 meses = 15 | R$ 15 mil
+
+AD
+
+## Os 30% de entrada: um direito em disputa
+O Código de Processo Civil permite pagar 30% de entrada e o resto em seis vezes, com juros de 1% ao mês, e avisa que a regra não vale para o cumprimento de sentença (Brasil, 2015, art. 916, § 7º). No processo do trabalho, a instrução do TST manda aplicar o artigo (TST, 2016). Os tribunais regionais se dividem. Em março de 2026, uma turma de Goiás negou o parcelamento de uma sentença sem a concordância do credor (TRT-18, 2026).
+
+Há um custo pouco comentado. Quem pede esse parcelamento reconhece a dívida e perde o direito de discutir o cálculo. Se atrasar uma parcela, todas vencem, com multa de 10% sobre o que falta. Para a padaria, R$ 162 mil de entrada equivalem a mais de um terço do faturamento do mês, e depois vêm seis parcelas de R$ 63.000, com juros. O caminho serve para uma ação isolada, com caixa separado.
+
+## O número de credores define a parcela mínima
+Alguns tribunais reúnem os processos da mesma empresa em um plano único, com um só pagamento mensal. No Rio Grande do Sul, o prazo vai até 72 meses. A parcela precisa atingir ao menos 1% do faturamento bruto médio e ao menos um salário mínimo por reclamante, e a empresa apresenta fiança bancária ou seguro (TRT-4, 2025, arts. 15, 18 e 24). Aprovado o plano, as penhoras desses processos param.
+
+Para a rede de padarias, 1% do faturamento dá R$ 4.500. Nove reclamantes a R$ 1.743 dão R$ 15.687, e é este o piso que vale. A dívida termina em 35 meses, bem antes do limite de 72.
+
+Agora mude só uma coisa: os mesmos R$ 540 mil devidos a duas pessoas. O piso por reclamante cai para R$ 3.486, e quem passa a mandar é o prazo: R$ 540 mil em 72 meses pedem R$ 7.500. A parcela diminui pela metade com a mesma dívida. Conte os credores antes de escolher o caminho.
+
+O plano exige a obrigação corrente em dia. Quem atrasa salário ou FGTS dos atuais empregados arrisca perdê-lo e ficar dois anos sem poder pedir outro. Se a pendência é com o fundo, veja [como negociar o FGTS](/artigos/divida-de-fgts-como-negociar/). E confirme a regra do seu tribunal, porque cada região tem a sua.
+
+## Na recuperação judicial, a ordem vem na lei
+A recuperação alcança a dívida trabalhista anterior ao pedido e impõe três prazos. Salários dos três meses anteriores, até cinco salários mínimos por pessoa (R$ 8.715 em 2027), são pagos em trinta dias. O restante, em um ano, contado da concessão, segundo o STJ (2021). Com garantias aceitas pelo juiz, aprovação dos trabalhadores e pagamento integral, o prazo ganha mais dois anos (Brasil, 2005, art. 54).
+
+O desconto depende do prazo escolhido. Em dezembro de 2026, uma ministra do STJ validou corte de 70% em um plano que pagava em até um ano, e lembrou que quem estica para três precisa pagar tudo (STJ, 2026). Para a rede, seriam doze parcelas de R$ 13.500, menos do que em qualquer outra porta, desde que a classe dos trabalhadores aprove.
+
+Se nada der certo e a empresa quebrar, os empregados vêm cedo na fila: aqueles salários recentes assim que houver caixa, e o resto até 150 salários mínimos por pessoa, antes de bancos e tributos antigos (arts. 83 e 151).
+
+## O que a demora custa para quem espera
+Do outro lado da mesa há alguém que também paga contas. Um estudo com trabalhadores dos Estados Unidos mostrou que a renda cai 10% no ano em que o empregador pede falência, e que a perda acumulada em sete anos chega a 67%, em valor presente (Graham et al., 2023). As empresas mais endividadas acabam pagando salários maiores para atrair empregados. O dado ajuda a entender por que uma oferta com primeira parcela rápida vence outra, maior e distante.
+
+A Espanha resolveu parte do problema com um fundo público, pago pelas empresas. O FOGASA cobre até 120 dias de salário e tem teto de € 11.373,60 em 2026, e depois cobra o empregador (Espanha, 2026). O Brasil não tem um fundo assim para salários atrasados; aqui o trabalhador espera a empresa. Por isso o juiz bloqueia conta, e por isso o acordo proposto antes do bloqueio é melhor recebido.
+
+## A sequência que funciona
+Dá para parcelar o que já virou processo. O prazo sai do caminho: seis meses, um ano, três anos ou mais. A verba de quem sai hoje fica fora, salvo negociação com o sindicato.
+
+Pague nesta ordem: salário do mês, rescisões novas, salários atrasados recentes, acordos assinados e, por fim, os processos antigos. Monte nesta semana uma planilha com nome, valor atualizado e fase de cada processo, e a sobra mensal do caixa. Se a sobra cobre um salário mínimo por reclamante, procure o setor de execuções do tribunal e pergunte pelo plano. Se não cobre nem isso, o problema passou da área trabalhista: vender uma [unidade sem levar as dívidas](/artigos/venda-de-unidade-produtiva-isolada-comprador-herda-divida/) pode levantar o dinheiro, e a conversa é sobre [todos os credores](/artigos/plano-de-pagamento-a-credores-tabela-classes-prazo-desconto/) ou sobre [recuperação](/artigos/recuperacao-judicial-o-que-e-como-funciona/).
+""",
+ refs=["AASP. ASSOCIAÇÃO DOS ADVOGADOS DE SÃO PAULO. **TRT-3**: parcelas rescisórias não podem ser parceladas nem por acordo entre patrão e empregado. São Paulo, 4 jul. 2017. Disponível em: <https://www.aasp.org.br/?p=37334>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 11.101, de 9 de fevereiro de 2005**. Regula a recuperação judicial, a extrajudicial e a falência. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 13.105, de 16 de março de 2015**. Código de Processo Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Decreto-Lei nº 5.452, de 1º de maio de 1943**. Aprova a Consolidação das Leis do Trabalho. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm>. Acesso em: 31 dez. 2026.", "ESPANHA. Ministerio de Trabajo y Economía Social. **FOGASA**: preguntas frecuentes. Madri, 2026. Disponível em: <https://www.mites.gob.es/fogasa/faqs.html>. Acesso em: 31 dez. 2026.", "GRAHAM, J. R. et al. Employee costs of corporate bankruptcy. **The Journal of Finance**, v. 78, n. 4, p. 2087-2137, 2023. Resumo da versão de trabalho disponível em: <https://www.nber.org/papers/w25922>. Acesso em: 31 dez. 2026.", "LEX. **TST restabelece acordo para parcelar verbas rescisórias durante a pandemia**: ROT-303-04.2020.5.14.0000. Porto Alegre, 7 out. 2022. Disponível em: <https://www.lex.com.br/tst-restabelece-acordo-para-parcelar-verbas-rescisorias-durante-a-pandemia/>. Acesso em: 31 dez. 2026.", "STJ. SUPERIOR TRIBUNAL DE JUSTIÇA. REsp 1.924.164. Terceira Turma. Relatora: Nancy Andrighi. 2021. Notícia: **Prazo para pagar credores trabalhistas começa na concessão da recuperação**. Consultor Jurídico, 2 ago. 2021. Disponível em: <https://www.conjur.com.br/2021-ago-02/prazo-pagar-credores-trabalhistas-comeca-concessao-rj/>. Acesso em: 31 dez. 2026.", "STJ. SUPERIOR TRIBUNAL DE JUSTIÇA. REsp 2.203.551. Relatora: Isabel Gallotti. 2026. Notícia: **Gallotti valida deságio de 70% sobre créditos trabalhistas de empresa em recuperação judicial**. Migalhas, 29 dez. 2026. Disponível em: <https://www.migalhas.com.br/quentes/471284>. Acesso em: 31 dez. 2026.", "TRT-18. TRIBUNAL REGIONAL DO TRABALHO DA 18ª REGIÃO. AP 0010826-93.2022.5.18.0291. Terceira Turma. Julgado em 23 mar. 2026. Notícia no portal **Rota Jurídica**, 2026. Disponível em: <https://www.rotajuridica.com.br/?p=171313>. Acesso em: 31 dez. 2026.", "TRT-4. TRIBUNAL REGIONAL DO TRABALHO DA 4ª REGIÃO. **Provimento nº 295, de 2025**. Dispõe sobre o Plano Especial de Pagamento Trabalhista. Porto Alegre, 2025. Disponível em: <https://www.trt4.jus.br/portais/documento-ato/1065113/Provimento%20295%20de%202025.pdf>. Acesso em: 31 dez. 2026.", "TST. TRIBUNAL SUPERIOR DO TRABALHO. **Instrução Normativa nº 39, de 15 de março de 2016**. Dispõe sobre as normas do Código de Processo Civil aplicáveis ao processo do trabalho. Disponível em: <https://www.legisweb.com.br/legislacao/?id=325291>. Acesso em: 31 dez. 2026."], pitch="", msg="", chamada="",
+ faq=[("A empresa pode parcelar a rescisão se o empregado concordar?", "O acordo individual, em recibo ou mensagem, não afasta o prazo de dez dias nem a multa de um salário. A Justiça trata esse prazo como direito do trabalhador. Um acordo coletivo com o sindicato, com a concordância de quem sai, já foi aceito pelo TST em um caso da pandemia. Há também o acordo extrajudicial levado ao juiz, com advogado para cada lado, mas a lei avisa que ele não suspende o prazo nem dispensa a multa (Brasil, 1943, art. 855-C). Se faltar dinheiro, pague no prazo tudo o que puder e registre o que ficou, porque isso reduz a discussão."),
+      ("Em quantas vezes dá para pagar um acordo na Justiça do Trabalho?", "A lei não fixa um máximo para o acordo entre as partes. O número sai da negociação, e o juiz avalia antes de homologar. Quanto maior o prazo, maior a exigência de cláusula penal, que costuma ser um percentual sobre o saldo em caso de atraso. Prefira uma parcela que caiba no pior mês do ano. Um acordo de doze vezes cumprido vale mais do que um de seis que quebra na terceira, porque o atraso devolve a dívida inteira com multa. Verifique também os encargos: a contribuição previdenciária sobre as verbas salariais é paga à parte."),
+      ("O bloqueio da conta para quando a empresa pede o parcelamento?", "Não de forma automática. No parcelamento do Código de Processo Civil, os atos de cobrança param quando o juiz defere o pedido; até lá, a empresa deposita as parcelas que forem vencendo. No plano do tribunal gaúcho, as penhoras param com a aprovação ou com uma decisão antecipada. Na recuperação judicial, a suspensão das cobranças começa com a decisão que aceita o processamento e dura 180 dias, com possível prorrogação. Quem precisa do dinheiro da folha deve mostrar ao juiz, com documentos, que o valor bloqueado se destina a salários e oferecer outra garantia no lugar."),
+      ("Sócio responde pela dívida trabalhista da empresa?", "Pode responder, quando a empresa não paga e o juiz aceita o pedido de incluir o sócio, com direito de defesa. A Justiça do Trabalho costuma ser menos exigente do que a comum nesse ponto. O sócio que saiu ainda pode ser cobrado por ações propostas em até dois anos do registro da saída, relativas ao período em que era sócio, depois da empresa e dos sócios atuais (Brasil, 1943, art. 10-A). Um plano em dia afasta o motivo do pedido. Por isso, inclua no cálculo da parcela o que está em jogo no patrimônio pessoal, e não apenas na conta da empresa."),
+      ("Vale a pena oferecer desconto para pagar à vista?", "Vale quando há dinheiro que não faz falta à folha. O credor compara a oferta com a espera, e uma quantia menor agora pode ser melhor para ele do que o valor cheio em anos de execução. Atualize o cálculo antes de propor, porque juros e correção mudam o ponto de partida. Comece pelos processos em que a conta está mais perto do bloqueio. Peça ao advogado que o acordo dê quitação do contrato inteiro, e não só do processo. Evite usar o dinheiro reservado para tributos ou para o FGTS dos empregados atuais, porque você troca uma dívida por outra.")],
+ fontes=[], leia=["divida-de-fgts-como-negociar", "plano-de-pagamento-a-credores-tabela-classes-prazo-desconto", "comprar-empresa-dividas-trabalhistas-de-quem-sao"],
+ casos=[("Tenho vários processos trabalhistas e a conta bloqueada", "Montamos a lista por credor e fase, calculamos a parcela em cada caminho e preparamos os números para o pedido ao tribunal.", "Olá! Li o artigo sobre dívida trabalhista. Tenho vários processos e a conta foi bloqueada."),
+  ("Preciso demitir e não tenho dinheiro para as rescisões", "Projetamos o caixa, ordenamos as saídas por custo e data e mostramos o que negociar com o sindicato antes das demissões.", "Olá! Li o artigo sobre dívida trabalhista. Preciso demitir e o caixa não cobre as rescisões."),
+  ("Um acordo trabalhista atrasou", "Calculamos quanto a multa acrescenta, o que ainda dá para salvar e a proposta que cabe no caixa sem atrasar a folha.", "Olá! Li o artigo sobre dívida trabalhista. Atrasei um acordo e quero evitar o vencimento do saldo.")],
+ venda=dict(h="R$ 63.000 ou R$ 15.687 por mês: a mesma dívida, outro caminho", abre="A rede de padarias do exemplo descobriu o plano do tribunal depois do primeiro bloqueio. O advogado acompanha cada processo; falta quem some os nove, compare com o caixa e diga qual parcela a empresa aguenta no pior mês. Nós fazemos essa parte e levamos a conta pronta ao seu advogado:",
+  faz=["reunimos processos, valores atualizados e fase em uma planilha única;", "calculamos entrada, parcela e prazo em cada caminho, com o caixa de 13 semanas;", "ordenamos os pagamentos para manter salários, FGTS e rescisões em dia."],
+  manda="Envie primeiro a relação de processos com valor e o faturamento mensal. Depois do contato, mostramos qual parcela cabe e por onde começar.", prazo=None,
+  msg="Olá! Li o artigo sobre dívida trabalhista. Quero saber em quantas vezes a minha empresa pode pagar."))
+TEMA = "caixa-credito-e-dividas"
+OUTROS_TEMAS = ["equipe-e-trabalho"]
+SUBTEMA = "caixa-e-negociacao"
+AREA = "reestruturacao-e-credito"
+ANCORA = "Dívida trabalhista: o que dá para parcelar"
+CONVITE = ("Quantos processos a empresa tem e quanto sobra por mês? Com os dois números, mostramos a parcela possível.", None)
+CAPA = ("consult", lambda c: f'{c._cal(190, 170, "MESES", "36")}{c.doc(520, 160, 230, 320, 7)}<g filter="url(#sh)">{c._pilha(920, 470, 7, c.GOLD)}</g>')

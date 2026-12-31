@@ -322,3 +322,7 @@ def indice(a):
 
 for _a in AREAS:
     _a["indice"] = indice(_a)
+
+from novos_artigos import junta_areas  # noqa: E402
+
+junta_areas(AREAS)

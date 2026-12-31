@@ -92,6 +92,8 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.t
 const foto=(f,m)=>{const i=el('img');i.src='/img/menu/'+f+(m?'-m':'')+'.webp';i.alt='';i.width=m?184:640;i.height=m?124:427;i.decoding='async';return i};
 const ev=(g,t,o)=>{if(window.gtag)gtag('event','menu_clique',{menu_grupo:g,menu_item:t,menu_origem:o})};
 const aqui=(a,h)=>{if(h===location.pathname)a.setAttribute('aria-current','page')};
+/* grupo da página aberta: o endereço igual ou, na falta, a seção mais próxima (artigo em Artigos, setor em Meu setor) */
+const P=location.pathname;let GA=-1,mx=1;G.forEach((g,i)=>[g[3],...g[4].map(k=>k[2])].forEach(h=>{if(P.startsWith(h)&&h.length>mx){mx=h.length;GA=i}}));
 /* faixa do topo, no computador */
 const mg=document.querySelector('.mg14');
 if(mg){const as=[...mg.querySelectorAll('a[data-g]')];let ab=-1,tm;
@@ -100,7 +102,7 @@ if(j===i&&!p){const g=G[i];p=el('div','pn14');p.id='pn14-'+i;const w=el('div'),f
 for(const [ft,t,h] of g[4]){const k=el('a');k.href=h;k.append(foto(ft,1),el('span','',t));aqui(k,h);k.onclick=()=>{ev(g[0],t,'faixa');abre(-1)};l.append(k)}
 w.append(f,l);p.append(w);a.after(p)}
 if(p)p.hidden=j!==i})};
-as.forEach((a,i)=>{a.setAttribute('role','button');a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls','pn14-'+i);if(G[i][3]===location.pathname||G[i][4].some(k=>k[2]===location.pathname))a.classList.add('on');
+as.forEach((a,i)=>{a.setAttribute('role','button');a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls','pn14-'+i);if(i===GA)a.classList.add('on');
 a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();abre(e.detail||ab!==i?i:-1)};
 a.onkeydown=e=>{if(e.key===' '){e.preventDefault();a.click()}};
 a.onpointerenter=e=>{if(e.pointerType==='mouse'){clearTimeout(tm);tm=setTimeout(()=>abre(i),130)}}});
@@ -121,7 +123,7 @@ for(const [n,ft,x,u0,ls] of G){const g=el('details');const s=el('summary');s.app
 const z=el('a','fc14','Fale conosco');z.href='__WA__';z.target='_blank';z.rel='noopener';d.append(z);
 d.addEventListener('click',e=>{if(e.target===d)fecha()});d.addEventListener('close',()=>bs.forEach(b=>b.setAttribute('aria-expanded','false')));document.body.append(d)}
 bs.forEach(b=>{if(b.dataset.abre!=null){b.setAttribute('role','button');b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false')}
-b.addEventListener('click',e=>{e.preventDefault();if(!d)monta();const k=b.dataset.abre?+b.dataset.abre:G.findIndex(g=>g[4].some(l=>l[2]===location.pathname));d.querySelectorAll('details').forEach((x,j)=>x.open=j===k);d.showModal();d.scrollTop=0;if(b.dataset.abre)d.querySelectorAll('details')[k].scrollIntoView({block:'center'});b.setAttribute('aria-expanded','true')})})})();
+b.addEventListener('click',e=>{e.preventDefault();if(!d)monta();const k=b.dataset.abre?+b.dataset.abre:GA;d.querySelectorAll('details').forEach((x,j)=>x.open=j===k);d.showModal();d.scrollTop=0;if(b.dataset.abre)d.querySelectorAll('details')[k].scrollIntoView({block:'center'});b.setAttribute('aria-expanded','true')})})})();
 """
 
 CSS = """/* Portal: menus com fotos, barra do celular, menu lateral e capa de /artigos/. Gerado por _ferramentas/portal.py. */

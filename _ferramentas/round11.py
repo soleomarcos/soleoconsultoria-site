@@ -140,6 +140,8 @@ def catalogo():
                 g.temas = [REFORMA]
             if u in PRINCIPAL:
                 g.temas = list(dict.fromkeys([PRINCIPAL[u], *SECUNDARIOS.get(u, []), *g.temas]))
+            elif g.temas and u in SECUNDARIOS:
+                g.temas = list(dict.fromkeys([g.temas[0], *SECUNDARIOS[u], *g.temas]))
             if g.tipo == "artigo":  # um tema principal e até dois secundários
                 g.temas = g.temas[:3]
                 g.sub = arvore.sub_de(g.temas[0], u.split("/")[2], g.titulo)
@@ -198,8 +200,10 @@ def sugestoes(g, C, fora, n):
 ROT = {"artigo": "Artigo", "area": "Área de atuação", "setor": "Setor", "boletim": "Boletim", "pagina": "Ferramenta", "tema": "Tema"}
 
 
-def etiquetas(g, n=9):
-    return "".join(f'<a href="/temas/{s}/">{esc(TEMA[s]["curto"])}</a>' for s in g.temas[:n])
+def etiquetas(g, n=9, C=None):
+    """Temas da página e, no artigo, o subassunto que já tem página."""
+    sb = next((f'<a href="{u}">{esc(m)}</a>' for u, m, ks in subs_de(g.temas[0], C) if g in ks), "") if C and g.tipo == "artigo" else ""
+    return sb + "".join(f'<a href="/temas/{s}/">{esc(TEMA[s]["curto"])}</a>' for s in g.temas[:n])
 
 
 def perguntas(g):
@@ -233,7 +237,7 @@ def continuar(g, C):
             u, p = plink(i)
             h += f'<li><a href="{u}" data-c11="duvida">{esc(p[1])}</a></li>'
         h += "</ul>"
-    h += f'<p class="tags11"><span>Temas desta página:</span> {etiquetas(g)}<a class="td11" href="/temas/">Todos os temas</a></p></div></section>'
+    h += f'<p class="tags11"><span>Temas desta página:</span> {etiquetas(g, C=C)}<a class="td11" href="/temas/">Todos os temas</a></p></div></section>'
     return bl(h)
 
 
@@ -299,7 +303,7 @@ def lateral(g, C, itens):
     lat = (
         '<aside class="lat11 dir15" aria-label="Boletim, busca e notícias"><div class="st11">' + barra.boletim("pt", "artigo", setor_de(g)) +
         '<form class="bus11" action="/mapa-do-site/" method="get" role="search"><label for="q11">Buscar no site</label><div><input id="q11" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal" autocomplete="off"><button type="submit" aria-label="Buscar">Buscar</button></div></form>'
-        f'{barra.NOTICIAS}<div class="tags11">{etiquetas(g, 4)}</div>{barra.contato("pt")}</div></aside>'
+        f'{barra.NOTICIAS}<div class="tags11"><b>Assuntos desta página</b>{etiquetas(g, 4, C)}</div>{barra.contato("pt")}</div></aside>'
         '<aside class="lat11 esq15" aria-label="Índices, sugestões e mapa do site"><div class="st11">'
         '<div class="sug11"><b>Leia também</b><ul>' + "".join(f'<li><a href="{k.url}" data-c11="lateral">{th(k)}<span>{esc(k.titulo)}</span></a></li>' for k in sug) + "</ul></div>"
         f'<nav class="map11" aria-label="Mapa do site"><b>Explore o site</b>{MAPA}</nav>'
@@ -387,7 +391,7 @@ def grava(caminho, pri, **k):
         f.write_text(monta(caminho, data=data, **k), encoding="utf-8")
         r8.patch(f)
         t = ler(f)
-        t = t.replace(' m8">', ' m8 wide">', 1) if caminho in ("/problemas-da-empresa/", "/mapa-do-site/", "/temas/") else t
+        t = t.replace(' m8">', ' m8 wide">', 1) if caminho in ("/problemas-da-empresa/", "/mapa-do-site/") or caminho.startswith("/temas/") else t
         t = comum(t, "pt", k["h1"])
         nu = lambda s: re.sub(r"\s+", " ", re.sub(r"\?v=\w+", "", re.search(r"<main.*?</main>", s, re.S)[0])) if s else ""
         if nu(antes) == nu(t) or data == HOJE:
@@ -437,6 +441,10 @@ def subs_de(s, C):
     return [x for x in out if len(x[2]) >= arvore.MIN_SUB]
 
 
+_sp = importlib.util.spec_from_file_location("dados_estudos", ROOT / "_dados/estudos.py")  # há outro estudos.py em _ferramentas
+_md = importlib.util.module_from_spec(_sp)
+_sp.loader.exec_module(_md)
+EST11 = {f"/artigos/{e['slug']}/" for e in _md.ESTUDOS}
 NOMES = {"/negocios-em-dados/": "Negócios em Dados", "/reforma-tributaria-por-setor/": "Os 100 setores na reforma"}
 
 
@@ -482,10 +490,34 @@ def ligados(s, C):
         f'<a href="{u}" data-c11="ligado"><img src="{capa_de(u)}" width="640" height="336" alt="" loading="lazy" decoding="async"><span class="tx11"><em>{k}</em><b>{esc(n)}</b></span></a>' for k, n, u in v) + "</div>")
 
 
+def painel_temas(C):
+    """Página /temas/: cada editoria com os seus temas; cada tema com a frase, os subassuntos e os artigos mais novos."""
+    h = '<nav class="ir11" aria-label="Ir para o grupo">' + "".join(f'<a href="#{slug(n)}">{esc(n)}</a>' for n, _ in arvore.EDITORIAS) + "</nav>"
+    for nome, us in arvore.EDITORIAS:
+        h += f'<section class="ed11"><h2 id="{slug(nome)}">{esc(nome)}</h2><div class="gt11">'
+        for u in us:
+            if u in TEMA:
+                t, ks, ss = TEMA[u], do_tema(u, C), subs_de(u, C)
+                url, tit, tx, fim = f"/temas/{u}/", t["nome"], t["desc"], f"Ver os {len(ks)} artigos"
+                if ss:
+                    tx_s = '<p class="sb11">' + "".join(f'<a href="{v}">{esc(n)} <i>{len(x)}</i></a>' for v, n, x in ss) + "</p>"
+            elif u.startswith("/"):
+                ss, url, tit = [], u, NOMES[u]
+                ks = sorted((k for k in C.values() if k.url in EST11), key=lambda k: k.data, reverse=True) if "dados" in u else []
+                tx, fim = ("O que as pesquisas mostram sobre preço, equipe, crédito e gestão, com a conta em reais.", "Ver todos os estudos") if ks else ("O efeito da reforma em cada atividade, com a conta de um mês e as regras do setor.", "Ver os 100 setores")
+            else:
+                continue
+            li = "".join(f'<li><a href="{k.url}">{esc(k.titulo)}</a></li>' for k in ks[:3])
+            h += (f'<article class="bl tc11"><div class="tt11"><img src="{capa_de(url)}" width="640" height="336" alt="" loading="lazy" decoding="async"><h3><a href="{url}">{esc(tit)}</a></h3></div><p>{esc(tx)}</p>'
+                  + (tx_s if ss else "") + (f"<ul>{li}</ul>" if li else "") + f'<a class="mais11" href="{url}" aria-label="{fim}: {esc(tit)}">{fim} →</a></article>')
+        h += "</div></section>"
+    return h
+
+
 def pg_temas(C):
-    c = arvore_html(C) + '<h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá! Estou lendo os temas do site e quero falar sobre a minha empresa.")
+    c = painel_temas(C) + '<h2>Prefere começar pelo problema?</h2><p>A <a href="/problemas-da-empresa/">central de problemas da empresa</a> tem 84 respostas diretas. Se você quer saber o que resolver primeiro, faça o <a href="/diagnostico-empresarial/">diagnóstico de 16 perguntas</a>.</p>' + cta("Olá! Estou lendo os temas do site e quero falar sobre a minha empresa.")
     grava("/temas/", "0.8", title="Temas para empresários: artigos por assunto", desc="Artigos para empresários separados por assunto: Reforma Tributária, contratos, sócios, equipe, caixa, marca, imóveis, preço e gestão.",
-          h1="Temas: escolha por onde começar", lead="Cada assunto tem a própria página, só com os artigos ligados a ele.", corpo=c, crumbs=[("Início", "/")],
+          h1="Temas: escolha por onde começar", lead="Os artigos do site em sete grupos. Cada assunto tem a própria página, com os textos mais novos primeiro.", corpo=c, crumbs=[("Início", "/")],
           ld_extra=lista_ld([(f'/temas/{t["slug"]}/', t["nome"]) for t in TEMAS]))
     trilha = [("Início", "/"), ("Artigos", "/artigos/")]
     for t in TEMAS:
@@ -520,16 +552,18 @@ def pg_mapa(C):
     sec = [("Comece por aqui", [("/", "Início"), ("/problemas-da-empresa/", "Problemas da empresa"), ("/temas/", "Temas"), ("/diagnostico-empresarial/", "Diagnóstico empresarial"), ("/servicos/", "Serviços"), ("/pre-atendimento/", "Pré-atendimento"), ("/servicos/adequacao-escala-5x2/", "Adequação à escala 5x2"), ("/indices-economicos/", "Índices econômicos"), ("/oportunidades/", "Oportunidades e leilões"), ("/licitacoes-abertas/", "Licitações abertas"), ("/parceiros/", "Seu contador e parceiros"), ("/para-contadores/", "Para contadores"), ("/para-contadores/servicos/", "Serviços para contadores"), ("/aulas/", "Aulas gratuitas"), ("/boletim/", "Boletim diário"), ("/monte-seu-pacote/", "Monte seu pacote"), ("/sobre/", "Sobre")]),
            ("Temas", [x for t in TEMAS for x in [(f'/temas/{t["slug"]}/', t["nome"])] + [(u, f'{t["curto"]}: {n}') for u, n, _ in subs_de(t["slug"], C)]]),
            ("Áreas de atuação", [("/areas-de-atuacao/", "Todas as áreas")] + [(f'/areas-de-atuacao/{a["slug"]}/', a["nome"]) for a in r7.ORD]),
-           ("Artigos", [("/artigos/", "Todos os artigos")] + sorted(((k.url, k.titulo) for k in pt if k.tipo == "artigo"), key=lambda x: ascii_(x[1]))),
-           ("Ferramentas e referência", FERRAMENTAS[1:3] + [FERRAMENTAS[4], ("/politica-de-privacidade/", "Política de privacidade")]),
+           ("Ferramentas e referência", FERRAMENTAS + [("/calculadora-custo-funcionario/", "Custo de um funcionário"), ("/calendario-empresarial-2027/", "Calendário empresarial 2027"), ("/decisoes-e-economia/", "Decisões da Justiça"), ("/negocios-em-dados/", "Negócios em Dados"), ("/politica-de-privacidade/", "Política de privacidade")]),
+           ("Materiais para baixar", [(k.url, k.titulo) for k in pt if k.url.startswith("/materiais/") and k.url != "/materiais/"]),
            ("Boletim: edições", [(k.url, k.titulo) for k in sorted((k for k in pt if k.tipo == "boletim"), key=lambda k: k.url, reverse=True)]),
            ("Outros idiomas", [("/en/", "English"), ("/es/", "Español"), ("/pt-pt/", "Português (Portugal)")])]
     c = ('<div class="bs11"><form role="search" action="/mapa-do-site/" method="get"><label for="bq11">O que você procura?</label><div><input id="bq11" type="search" name="q" placeholder="Ex.: sócio, multa, nota fiscal, restaurante" autocomplete="off"><button type="submit">Buscar</button></div></form><p class="ct11" role="status"></p><ol id="res11"></ol></div>'
          '<div class="mp11">' + "".join(f"<section><h2>{esc(t)}</h2>{ul(x)}</section>" for t, x in sec) + "</div>"
+         '<h2>Artigos por assunto</h2><p><a href="/artigos/">Ver todos os artigos, do mais novo para o mais antigo →</a></p><div class="ma11">'
+         + "".join(f'<details><summary>{esc(t["nome"])} <i>{len(xs)}</i></summary>{ul((k.url, k.titulo) for k in xs)}</details>' for t in TEMAS for xs in [[k for k in do_tema(t["slug"], C) if k.temas[0] == t["slug"]]] if xs) + "</div>"
          '<h2>Setores</h2><p><a href="/reforma-tributaria-por-setor/">Ver o ranking dos 100 setores mais afetados pela reforma →</a></p><div class="mp11">'
          + "".join(f"<section><h3>{esc(nm)}</h3>" + ul(sorted(((f'/reforma-tributaria-por-setor/{n["slug"]}/', n["nome"]) for n in NICHOS if n["grupo"] == g), key=lambda x: ascii_(x[1]))) + "</section>" for g, nm in GRUPOS.items()) + "</div>")
     grava("/mapa-do-site/", "0.5", title="Mapa do site e busca | Soléo Consultoria Empresarial", desc="Encontre qualquer página da Soléo Consultoria Empresarial: busca por palavra, temas, áreas de atuação, artigos, setores, ferramentas e boletim.",
-          h1="Mapa do site", lead="Busque por palavra ou navegue por seção. São mais de 170 páginas e 84 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
+          h1="Mapa do site", lead=f"Busque por palavra ou navegue por seção. São {len(pt)} páginas e 84 respostas rápidas.", corpo=c, crumbs=[("Início", "/")], ld_extra={})
 
 
 def pg_404():

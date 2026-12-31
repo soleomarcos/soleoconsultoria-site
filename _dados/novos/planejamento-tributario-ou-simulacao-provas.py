@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 4. Ganho 5 mi: 34% = 1.700.000; 15% = 750.000; dif 950.000; 1.700.000 x 1,75 = 2.975.000
-ARTIGO = dict(slug="planejamento-tributario-ou-simulacao-provas", data="2027-02-08", chip=("consult", "Tributário"), crumb="Planejamento ou simulação",
+ARTIGO = dict(slug="planejamento-tributario-ou-simulacao-provas", data="2027-02-10", chip=("consult", "Tributário"), crumb="Planejamento ou simulação",
  title="Elisão ou evasão fiscal: que provas mostram a diferença",
  h1="Planejamento tributário ou simulação? O que duas decisões de 2026 examinaram",
  desc="Uma venda de R$ 18 milhões foi aceita e um grupo de móveis foi autuado. Veja, lado a lado, as provas que separaram a economia lícita da simulação fiscal.",

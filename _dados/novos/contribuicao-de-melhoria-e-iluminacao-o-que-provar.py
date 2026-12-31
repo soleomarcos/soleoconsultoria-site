@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 8. Obra 2 mi, 40 de 1.000 m de frente = 80.000; valorização 900 para 960 mil = 60.000; teto anual 3% x 960 mil = 28.800; 2,08 anos, três parcelas
-ARTIGO = dict(slug="contribuicao-de-melhoria-e-iluminacao-o-que-provar", data="2027-02-08", chip=("consult", "Tributário"), crumb="Contribuição de melhoria e iluminação",
+ARTIGO = dict(slug="contribuicao-de-melhoria-e-iluminacao-o-que-provar", data="2027-02-10", chip=("consult", "Tributário"), crumb="Contribuição de melhoria e iluminação",
  title="Contribuição de melhoria e iluminação: o que se prova",
  h1="Asfalto, iluminação e obra na rua: o que a prefeitura precisa provar para cobrar",
  desc="A cota de R$ 80 mil por uma obra na rua só vale até o que o imóvel valorizou. Veja o limite por ano, o prazo do edital e o que muda na conta de iluminação.",

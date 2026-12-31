@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 2. 4,2 mi x 1,5% = 63.000; área 1.500 para 1.200 m² = -480 mil (7.200); padrão 1.600 para 1.000/m² = -720 mil (10.800); 3,0 mi x 1,5% = 45.000
-ARTIGO = dict(slug="iptu-da-empresa-como-contestar-valor-venal", data="2027-02-08", chip=("consult", "Tributário"), crumb="IPTU e IPVA da empresa",
+ARTIGO = dict(slug="iptu-da-empresa-como-contestar-valor-venal", data="2027-02-10", chip=("consult", "Tributário"), crumb="IPTU e IPVA da empresa",
  title="IPTU da empresa: como contestar o valor venal do imóvel",
  h1="O IPTU do galpão está alto demais? Como a empresa discute o valor venal",
  desc="Área maior que a real e padrão de escritório em depósito encarecem o carnê. Veja a conta que levou o IPTU de R$ 63 mil a R$ 45 mil e o que serve de prova.",

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 3. Dívida de 800 mil: 220 previdenciária, 150 de uma venda conjunta, 430 dos demais
-ARTIGO = dict(slug="grupo-economico-responsabilidade-tributaria-mesmo-socio", data="2027-02-08", chip=("consult", "Tributário"), crumb="Grupo econômico e tributos",
+ARTIGO = dict(slug="grupo-economico-responsabilidade-tributaria-mesmo-socio", data="2027-02-10", chip=("consult", "Tributário"), crumb="Grupo econômico e tributos",
  title="Grupo econômico: uma empresa paga o tributo da outra?",
  h1="Tenho duas empresas. Uma responde pelo tributo que a outra deve?",
  desc="Mesmo sócio, contador e endereço bastam? Veja o que se decidiu em 2026 e quanto de uma dívida de R$ 800 mil pode passar de um CNPJ ao outro.",

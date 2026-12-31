@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 6. 11,33% (4,8 + 2,88 + 0,65 + 3); 60.000 = 6.798; 25.000 = 2.832,50; 80.000 x 1,5% = 1.200; recuperar 4.032,50; saldo 2.765,50
 # juros: PIS/Cofins 2.190 venc. 25/09 (4 meses de Selic a 1,079% + 1% = 5,32%) e IRPJ/CSLL 4.608 venc. 30/10 (3 meses + 1% = 4,24%) = 116,4 + 195,2 = 311,6
-ARTIGO = dict(slug="erro-no-imposto-do-ano-passado-retificar-prazo", data="2027-02-08", chip=("consult", "Tributário"), crumb="Erro no imposto do ano passado",
+ARTIGO = dict(slug="erro-no-imposto-do-ano-passado-retificar-prazo", data="2027-02-10", chip=("consult", "Tributário"), crumb="Erro no imposto do ano passado",
  title="Erro no imposto do ano passado: retificar, e até quando",
  h1="Achei um erro no imposto de 2026. Corrijo agora ou espero?",
  desc="Nota esquecida, retenção não abatida, venda cancelada: cada erro pede uma ordem. Veja o prazo de cada declaração e a conta de uma empresa com quatro erros.",

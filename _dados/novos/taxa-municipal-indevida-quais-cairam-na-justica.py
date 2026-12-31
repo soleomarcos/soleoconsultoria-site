@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 5. Por ano: incêndio 3.600; limpeza 2.400; expediente 24 x 8,90 = 213,60; lixo 1.800; fiscalização 4.200; soma 12.213,60. Cinco anos: 61.068; voltam 31.068
-ARTIGO = dict(slug="taxa-municipal-indevida-quais-cairam-na-justica", data="2027-02-08", chip=("consult", "Tributário"), crumb="Taxa municipal indevida",
+ARTIGO = dict(slug="taxa-municipal-indevida-quais-cairam-na-justica", data="2027-02-10", chip=("consult", "Tributário"), crumb="Taxa municipal indevida",
  title="Taxa municipal indevida: quais já caíram na Justiça",
  h1="Taxa da prefeitura: quais a Justiça já derrubou e quais continuam valendo",
  desc="Incêndio, expediente, limpeza de rua, lixo, alvará por empregado: veja o que caiu, o que ficou e a conta de uma indústria que pode pedir R$ 31 mil de volta.",

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: contas.py, bloco 7. 120 mil vencidos em 25/08/2026, pagos em 25/02/2027 (184 dias, mora no teto de 20%); juros 6,40% = 7.676; 24.000; 45.000; 90.000
-ARTIGO = dict(slug="denuncia-espontanea-quando-afasta-a-multa", data="2027-02-08", chip=("consult", "Tributário"), crumb="Denúncia espontânea",
+ARTIGO = dict(slug="denuncia-espontanea-quando-afasta-a-multa", data="2027-02-10", chip=("consult", "Tributário"), crumb="Denúncia espontânea",
  title="Denúncia espontânea: quando pagar antes afasta a multa",
  h1="Denúncia espontânea: pagar antes da fiscalização elimina a multa?",
  desc="O mesmo tributo de R$ 120 mil pode custar R$ 127,7 mil ou R$ 217,7 mil. Veja os quatro requisitos, por que parcelar não serve e o que mudou na lei em 2026.",

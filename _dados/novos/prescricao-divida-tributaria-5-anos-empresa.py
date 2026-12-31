@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # contas: mapa_mil/B045/contas.py, bloco 1. Fato em 31/03/2021; auto 31/12/2026 (69 meses); defesa 36; ajuizar 60; soma 165 meses = 13 anos e 9 meses
-ARTIGO = dict(slug="prescricao-divida-tributaria-5-anos-empresa", data="2027-02-08", chip=("consult", "Tributário"), crumb="Prescrição de dívida tributária",
+ARTIGO = dict(slug="prescricao-divida-tributaria-5-anos-empresa", data="2027-02-10", chip=("consult", "Tributário"), crumb="Prescrição de dívida tributária",
  title="Prescrição de dívida tributária: 5 anos contados de quando?",
  h1="Até quando o Fisco pode cobrar a empresa? Os cinco anos contados mês a mês",
  desc="O prazo de cinco anos existe, mas começa em datas diferentes. Veja que meses de 2021 e 2022 já caducaram e como um tributo de 2021 pode ser cobrado até 2034.",
@@ -23,8 +23,8 @@ A maior parte dos tributos da empresa segue o sistema em que ela mesma calcula, 
 ## O que a lei escolhe como primeiro dia
 O prazo tem cinco anos em todos os casos. O que varia é o ponto de partida (Brasil, 1966, arts. 150, 173 e 174).
 
-TAB|O que já não pode ser exigido em 08/02/2027, conforme a conduta da empresa|elaboração própria, com os arts. 150, 173 e 174 do CTN. Tributos de apuração mensal, sem causa de suspensão ou interrupção.
-| A empresa | Os cinco anos contam de | Fora de alcance em 08/02/2027 | Próximo limite |
+TAB|O que já não pode ser exigido em 10/02/2027, conforme a conduta da empresa|elaboração própria, com os arts. 150, 173 e 174 do CTN. Tributos de apuração mensal, sem causa de suspensão ou interrupção.
+| A empresa | Os cinco anos contam de | Fora de alcance em 10/02/2027 | Próximo limite |
 | Declarou e não pagou | Vencimento ou entrega da declaração, o que vier depois | Declarações entregues até janeiro de 2022, sem ação nem outro ato de cobrança | Mês a mês |
 | Declarou a menos e pagou parte | Mês do fato | Diferenças até janeiro de 2022 | Fevereiro de 2022 cai em 28/02/2027 |
 | Não declarou nem pagou | 1º de janeiro do ano seguinte àquele em que cabia lançar | Fatos até novembro de 2021 | De dezembro de 2021 a novembro de 2022, em 31/12/2027 |

@@ -190,9 +190,9 @@
 
   /* ---- convite de contato: um só, quando o texto termina ----
      Artigos, setores, serviços, áreas e problemas, em português. Quatro saídas (WhatsApp, agenda, material do tema, boletim
-     por e-mail), cada uma medida em convite_fim (method = saída). Aparece quando as perguntas frequentes entram na tela.
+     por e-mail), cada uma medida em convite_fim (method = saída). Aparece quando as perguntas frequentes (ou a caixa de contato final) entram na tela.
      Fechou: 7 dias sem repetir. Já chamou no WhatsApp ou na agenda: nunca mais. */
-  var fim = lg === "pt" && pag && art && /^\/(artigos|reforma-tributaria-por-setor|servicos|areas-de-atuacao|problemas-da-empresa)\/.+/.test(P) && ($(".faq", art) || art.lastElementChild), cf = null;
+  var fim = lg === "pt" && pag && /^\/(artigos\/.|reforma-tributaria-por-setor\/|servicos\/|areas-de-atuacao\/|problemas-da-empresa\/)/.test(P) && ($("main .faq") || $("main .cta6") || $("main").lastElementChild), cf = null;
   /* material pelo assunto do endereço; link para um material dentro do texto tem preferência */
   var MAT = [
     [/5x2|6x1|escala|domingo|feriado|hora-extra|jornada/, "planilha-escala-5x2", "Planilha de escala"],
@@ -204,9 +204,9 @@
     [/./, "planilha-fluxo-de-caixa-13-semanas", "Planilha de caixa"]
   ];
   function abreFim() {
-    var l = $('a[href*="/materiais/"]:not([href$="/materiais/"])', art);
+    var l = $('a[href*="/materiais/"]:not([href$="/materiais/"])', $("main"));
     var m = MAT.filter(function (x) { return l ? l.href.indexOf(x[1]) > -1 : x[0].test(P); })[0] || [0, "", "Material para baixar"];
-    var setor = /^\/reforma-tributaria-por-setor\//.test(P);
+    var setor = /^\/reforma-tributaria-por-setor\/.+/.test(P);
     cf = d.createElement("div"); cf.className = "nl11 fim17"; cf.setAttribute("role", "dialog"); cf.setAttribute("aria-labelledby", "fim17-t");
     cf.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="fim17-t">' + (tmQ || (setor ? "Quer fazer esta conta com os números da sua empresa?" : "Quer analisar este assunto no caso da sua empresa?")) + '</h2><p>A triagem e a primeira reunião não têm custo.</p>' +
       '<a class="ev11" data-m="whatsapp" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><div class="op17"><a data-m="agenda" href="https://calendar.app.google/mGPh5BEN2R7zxZkr6" target="_blank" rel="noopener">Agendar reunião</a><a data-m="material">' + m[2] + '</a><button type="button" data-m="email"><span>Boletim por <span style="white-space:nowrap">e-mail</span></span></button></div>';

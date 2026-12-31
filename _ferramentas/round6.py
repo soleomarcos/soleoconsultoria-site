@@ -33,11 +33,13 @@ RELEASE = "dezembro de 2026"
 # data da última revisão de conteúdo dos setores: mudar só quando o texto for revisado de verdade
 REV, PUB = "2026-12-25", "2026-12-22"
 REV_BR = "25/12/2026"
+# setores sem texto completo, revisados depois da data geral
+REVS = {s: "2026-12-31" for s in ("industria-de-bebidas", "distribuidoras-de-bebidas", "industria-automotiva", "mineracao")}
 
 
 def rev(n):
     """Data da última revisão do setor: campo rev de texto_setor.py ou a data geral."""
-    return TEXTO.get(n["slug"], {}).get("rev", REV)
+    return TEXTO.get(n["slug"], {}).get("rev", REVS.get(n["slug"], REV))
 ALIQ = 0.105  # CBS 10,4% + IBS 0,1% em 2027
 UF_NOME = {
     "AC": "Acre",

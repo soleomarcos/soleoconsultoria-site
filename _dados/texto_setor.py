@@ -11,7 +11,7 @@ cada uma com nome, classe (l = cheia, r = tracejada), pontos da reta e pontos ro
 
 TEXTO = {
     "bares": {
-        "rev": "2026-12-28",
+        "rev": "2026-12-31",
         "resumo": "Em 2027, o bar que está fora do Simples paga 10,5% de CBS e IBS no chope e 6,3% na porção feita na casa. No nosso exemplo, quem vende R$ 100.000 por mês recolhe R$ 4.557, porque desconta o imposto que veio nas compras. Entre os fatores testados, o que mais altera esse valor é a distância entre o custo e o preço da bebida alcoólica. A conta supõe compra com nota e imposto somado ao preço, e você pode refazê-la com os seus números.",
         "partes": [
             ("Quanto o seu bar vai pagar em 2027", [
@@ -39,7 +39,7 @@ TEXTO = {
                 "{grafico}",
                 "O preço é a segunda premissa. Se o cliente continuar pagando R$ 100.000 com o imposto incluído, o recolhimento cai para R$ 3.747, mas a receita do bar cai para R$ 91.570. O imposto menor, nesse caso, acompanha uma margem menor.",
                 "A regra brasileira tem paralelo no exterior. Em janeiro de 2026, Portugal cobrava 13% sobre a comida de restaurante e 23% sobre a bebida alcoólica; na França, eram 10% e 20%. A Itália aparece na mesma tabela com 10% para as duas (Hotrec, 2026). São impostos sobre o valor acrescentado, como a CBS e o IBS, embora com alíquotas e transição próprias. A experiência francesa ajuda na decisão de preço: quando o imposto dos restaurantes caiu de 19,6% para 5,5%, em 2009, os donos ficaram com 41% do benefício, e os preços recuaram pouco (Benzarti; Carloni, 2019). O estudo trata de uma redução, em outro país, e por isso indica apenas que o repasse ao preço não é automático.",
-                "Há exceções. O aluguel só gera crédito se o locador for contribuinte, e o fornecedor do Simples transfere crédito limitado ao que pagou nesse regime (Brasil, 2025, art. 47, § 9º). As alíquotas do Imposto Seletivo dependem de lei ordinária (Brasil, 2025, art. 422) e podem alterar o custo da bebida.",
+                "Há exceções. O aluguel só gera crédito se o locador for contribuinte, e o fornecedor do Simples transfere crédito limitado ao que pagou nesse regime (Brasil, 2025, art. 47, § 9º). O Imposto Seletivo, pago pela indústria ou pelo importador, também chega no custo: em 2027, no produto nacional, é de 4,2% na cerveja de malte, 8% na maior parte dos vinhos e até 24% nos destilados (Brasil, 2026, art. 19 e Anexo IV). As alíquotas de 2028 dependem de nova lei (Brasil, 2026, art. 31).",
             ]),
             ("O que decidir antes de 1º de março", [
                 "No exemplo, o bar recolhe R$ 4.557 por mês, e, entre os fatores testados, o que mais altera esse valor é a diferença entre o custo e o preço da bebida alcoólica. A alíquota define o débito, e o crédito das compras determina quanto dele será recolhido.",
@@ -59,6 +59,7 @@ TEXTO = {
             "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
             "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
             "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 15.588, de 15 de dezembro de 2026**. Brasília, DF: Senado Federal. Disponível em: <https://legis.senado.leg.br/norma/44661902/publicacao/44668630>. Acesso em: 31 dez. 2026.",
             "HOTREC. **VAT rates in the hospitality sector**. [Tabela de alíquotas em 1º jan. 2026]. Disponível em: <https://www.wko.at/tourismus-freizeitwirtschaft/gastronomie/hotrec-table-rates.pdf>. Acesso em: 25 dez. 2026.",
         ],
     },

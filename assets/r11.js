@@ -32,11 +32,30 @@
   if (lg === "pt" && pag) $$('a[href*="wa.me/"]').forEach(function (a) {
     if (decodeURIComponent(a.href).slice(-GER.length) === GER) a.href += encodeURIComponent(' (página "' + pag + '")');
   });
+  /* pergunta do tema (.ctam): vale também para a barra lateral, o convite automático e as mensagens genéricas */
+  var tm = lg === "pt" && $("main .ctam"), tmQ = "", tmT = "", tmH = "";
+  if (tm) {
+    var tx = $("p", tm).textContent, q = tx.indexOf("?") + 1; tmH = $("a", tm).href;
+    if (q > 0) { tmQ = tx.slice(0, q).trim(); tmT = tx.slice(q).trim(); }
+    if (tmQ && $(".ct15 b")) { $(".ct15 b").textContent = tmQ; if (tmT) $(".ct15 p").textContent = tmT; }
+    $$('a[href*="wa.me/"]').forEach(function (a) { if (a.closest(".ct15") || decodeURIComponent(a.href).indexOf(GER) > -1) a.href = tmH; });
+  }
   d.addEventListener("click", function (e) {
     var a = e.target.closest("a[href]"); if (!a) return;
     if (a.href.indexOf("wa.me/55") > -1) set("s11_ct", "ok");
     if (a.dataset.ev === "wa_meio") ev("contato_meio", { page_path: P });
     if (a.href.indexOf("calendar.app.google") > -1) ev("agenda_click", { page_path: P });
+    /* medição única das chamadas: method = tipo, section = lugar na página */
+    var h = a.href, tp = /wa\.me\/|\/pre-atendimento\//.test(h) ? "contato" : /calendar\.app\.google/.test(h) ? "agenda" : /simulador|calculadora|diagnostico|monte-seu-pacote/.test(h) ? "simulador" : /\/(materiais|baixar)\//.test(h) ? "material" : "";
+    if (tp && h.split("#")[0] !== location.href.split("#")[0]) ev("chamada", { method: tp, section: lugar(a), link_text: a.textContent.trim().slice(0, 40), page_path: P });
+  });
+  function lugar(a) {
+    var r = { ".caso": "caso", ".vend": "topico", ".ctam": "meio", ".ct16": "convite", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
+    for (k in r) if (a.closest(k)) return r[k];
+    return "fixo";
+  }
+  $$(".caso details").forEach(function (x) {
+    x.addEventListener("toggle", function () { if (x.open) ev("chamada", { method: "caso", section: "caso", link_text: $("summary", x).textContent.slice(0, 40), page_path: P }); });
   });
 
   /* ---- anúncio bloqueado pelo navegador: não deixa espaço vazio ---- */
@@ -176,7 +195,7 @@
   function abreCt() {
     var setor = /^\/reforma-tributaria-por-setor\/.+/.test(P);
     ct = d.createElement("div"); ct.className = "nl11 ct16"; ct.setAttribute("role", "dialog"); ct.setAttribute("aria-labelledby", "ct16-t");
-    ct.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="ct16-t">' + (setor ? "Quer fazer esta conta com os números da sua empresa?" : "Quer analisar este assunto no caso da sua empresa?") + '</h2><p>Conte o caso em poucas linhas. A triagem e a primeira reunião não têm custo.</p>' +
+    ct.innerHTML = '<button type="button" class="x11" aria-label="Fechar convite">×</button><h2 id="ct16-t">' + (tmQ || (setor ? "Quer fazer esta conta com os números da sua empresa?" : "Quer analisar este assunto no caso da sua empresa?")) + '</h2><p>Conte o caso em poucas linhas. A triagem e a primeira reunião não têm custo.</p>' +
       '<a class="ev11" target="_blank" rel="noopener">Fale conosco no WhatsApp</a><a class="ev11 ol16">Responder ao formulário</a><button type="button" class="nao11">Prefiro só receber o boletim</button>';
     var a = $$("a", ct); a[0].href = $("a", bal).href; a[1].href = "/pre-atendimento/?pauta=" + encodeURIComponent(pag);
     var sai = function () { ct.classList.remove("v"); if (get("s11_ct") !== "ok") set("s11_ct", Date.now()); };

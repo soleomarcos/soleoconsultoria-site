@@ -110,3 +110,17 @@ main .ctam{display:flex;gap:18px;align-items:center;justify-content:space-betwee
 main .ctam p{margin:0;color:var(--tf);font-weight:600;text-align:left;line-height:1.5}main .ctam a{flex:none;background:var(--az);color:#fff!important;text-decoration:none;font-weight:700;border-radius:6px;padding:13px 20px}main .ctam a:hover{background:var(--az2)}
 main .ctam a:focus-visible{outline:3px solid var(--to);outline-offset:2px}
 @media(max-width:640px){main .ctam{flex-direction:column;align-items:stretch}main .ctam a{text-align:center}}
+/* chamadas dos artigos: casos (logo após a resposta) e tópico comercial (antes das perguntas) */
+main .caso{background:var(--sup3);border:1px solid var(--lin);border-left:4px solid var(--to);border-radius:8px;padding:20px 20px 8px;margin:26px 0;box-shadow:var(--bs)}
+main .caso>p{margin:0 0 12px;font-weight:700;font-size:1.08em;color:var(--tf);text-align:left}
+main .caso details{background:var(--sup);border:1px solid var(--lin);border-radius:6px;margin:0 0 12px;padding:0}
+main .caso summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--tf);line-height:1.4;text-align:left}
+main .caso details>p{margin:0;padding:0 16px 14px;text-align:left}
+main .caso details>a,main .vend .btn{display:inline-block;background:#c89f54;color:#0b1d40!important;text-decoration:none;font-weight:700;border-radius:6px;padding:13px 20px;box-shadow:var(--bb)}
+main .caso details>a{margin:0 16px 16px}main .caso details>a:hover,main .vend .btn:hover{filter:brightness(1.08)}
+main .vend{border:1px solid var(--lin);border-top:4px solid var(--to);border-radius:8px;background:var(--sup3);padding:8px 24px 24px;margin:34px 0;box-shadow:var(--bs)}
+main .vend h2{margin-top:18px}main .vend h3{margin:20px 0 8px}main .vend li{margin-bottom:8px}main .vend p,main .vend li{text-align:left}
+main .vend .bt{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:20px}main .vend .bt a:not(.btn){font-weight:700;padding:12px 0}
+main .vend .peq{font-size:.92em;margin:12px 0 0}
+main .caso :is(summary,a):focus-visible,main .vend a:focus-visible{outline:3px solid var(--to);outline-offset:2px}
+@media(max-width:640px){main .vend{padding:4px 18px 20px}main .caso details>a,main .vend .btn{display:block;text-align:center}main .vend .btn{width:100%}}

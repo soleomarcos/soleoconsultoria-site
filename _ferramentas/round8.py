@@ -3,7 +3,7 @@
 
 Em todas as páginas internas em português (artigos, boletim, setores, áreas, aulas,
 serviços, pacote, glossário, simulador, sobre etc.):
-  - cabeçalho igual ao da home: brasão, menu, botão "Agendar atendimento" e menu
+  - cabeçalho igual ao da home: brasão, menu, botão "Fale conosco" e menu
     sanduíche no celular, com a faixa verde da próxima aula logo abaixo;
   - topo de página (hero) em faixa creme: trilha, sobretítulo, título em Playfair,
     linha do autor, resumo e dois botões; à direita, a próxima aula (em /aulas/),
@@ -118,9 +118,9 @@ def header(rel):
     return (
         '<header class="hd8" data-r8><div class="w8">'
         '<a class="brand8" href="/"><img src="/brasao-104.webp" alt="Brasão da Soléo Consultoria Empresarial" width="44" height="44"><span>Soléo Consultoria Empresarial</span></a>'
-        f'<div class="right8"><a class="btn8 sm cta8m" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a>'
+        f'<div class="right8"><a class="btn8 sm cta8m" href="{w}" target="_blank" rel="noopener">Fale conosco</a>'
         '<button class="tog8" type="button" aria-expanded="false" aria-controls="nav8" aria-label="Abrir menu"><span></span></button>'
-        f'<nav id="nav8" aria-label="Menu principal">{links}<a class="btn8 sm" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a></nav></div>'
+        f'<nav id="nav8" aria-label="Menu principal">{links}<a class="btn8 sm" href="{w}" target="_blank" rel="noopener">Fale conosco</a></nav></div>'
         f"</div></header>"
     )
 
@@ -188,9 +188,11 @@ def hero(rel, m):
                 f'<a class="btn8" href="{esc(r5.insc(a))}" target="_blank" rel="noopener">{esc(a["botao"])}</a></div></div>')
         ctas = f'<a class="btn8" href="{esc(r5.insc(a))}" target="_blank" rel="noopener">Inscrever-se na aula de {d:%d/%m}</a><a class="btn8 ol" href="#proximas">Ver a agenda</a>'
     else:
-        ctas = (f'<a class="btn8" href="{w}" target="_blank" rel="noopener">Agendar atendimento</a>'
+        setor = re.fullmatch(r"reforma-tributaria-por-setor/([^/]+)/index\.html", rel)
+        segundo = f'<a class="btn8 ol" href="/simulador-cbs-ibs/#conta-{setor[1]}">Fazer a conta</a>' if setor else '<a class="btn8 ol" href="/pre-atendimento/">Agendar reunião</a>'
+        ctas = (f'<a class="btn8" href="{w}" target="_blank" rel="noopener">{WA_ICO}Fale conosco no WhatsApp</a>'
                 + ('<a class="btn8 ol" href="/areas-de-atuacao/">Ver áreas de atuação</a>' if sec in ("/servicos/", "/aulas/") else
-                   f'<a class="btn8 wa" href="{w}" target="_blank" rel="noopener">{WA_ICO}Fale conosco no WhatsApp</a>'))
+                   segundo))
         if m.group("cover"):
             side = f'<div class="side8 cov">{m.group("cover")}</div>'
     if sec == "/materiais/" and rel != "materiais/index.html":

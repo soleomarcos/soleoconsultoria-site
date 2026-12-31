@@ -817,7 +817,7 @@ def edition_page(e, prev, nxt, cfg, parts):
             if fontes and not e.get("referencias")
             else ""
         )
-        + f'<div class="cta"><h2>Quer avaliar o efeito na sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Quer avaliar o efeito na sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div>'
         + nav
         + "</article></main>"
     )
@@ -952,7 +952,7 @@ def index_page(eds, cfg, parts):
         + lastcard
         + f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><h2 class="t reveal">Todas as edições</h2><p class="st reveal">Arquivo completo, da mais recente para a mais antiga. Também disponível em <a href="{url}feed.xml">RSS</a>.</p><ul class="nl-arch reveal">{arch}</ul></div></section>'
         f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><div class="faq nl-faq"><h2 class="t">Perguntas frequentes</h2>{faq_html}</div></div></section>'
-        f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><div class="cta" style="max-width:760px"><h2>Quer avaliar um tema com a sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Agendar triagem pelo WhatsApp</a></div></div></section>'
+        f'<section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><div class="cta" style="max-width:760px"><h2>Quer avaliar um tema com a sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div></div></section>'
         "</main>"
     )
     return page(

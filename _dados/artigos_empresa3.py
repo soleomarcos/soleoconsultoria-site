@@ -3171,6 +3171,738 @@ Até fevereiro de 2027, liste os contratos que passam de março e verifique se o
   ("Empresa do Simples Nacional segue esse cronograma?", "Em parte. Quem permanece no documento único de arrecadação, o DAS, continua com uma guia mensal, e a mudança mais próxima está na nota: a de serviço passa a informar CBS e IBS em 1º de março de 2027. A empresa também pode recolher os dois tributos pelo regime regular e manter os demais no DAS, para que o cliente aproveite o crédito integral. Essa escolha vale por semestre e é feita em setembro ou em março, antes de cada período (Brasil, 2025, art. 517). Para julho a dezembro de 2027, o prazo é março de 2027. A opção tende a interessar a quem vende para outras empresas."),
  ],
  fontes=[], leia=["adiamento-reforma-tributaria-cbs-ibs-marco-2027", "contratos-longo-prazo-reforma-tributaria-clausulas", "como-precificar-com-cbs-e-ibs"]),
+dict(slug="aval-e-fianca-o-que-o-socio-poe-em-risco", data="2026-12-31", chip=("credito", "Dívidas"), crumb="Aval e fiança do sócio",
+ title="Aval e fiança: o que o sócio põe em risco ao assinar",
+ h1="Aval e fiança: o que o sócio põe em risco ao assinar pela empresa",
+ desc="No aval e na fiança, o banco pode cobrar do sócio a dívida da empresa. Veja as diferenças, a assinatura do cônjuge e o que fazer ao sair da sociedade.",
+ alt="Contrato assinado ligado por uma seta à casa do sócio",
+ llms="aval e fiança prestados por sócio em dívida da empresa: diferenças entre as duas garantias, benefício de ordem e renúncia, autorização do cônjuge (Código Civil, art. 1.647), saída do sócio, renegociação e recuperação judicial, divisão da conta entre garantidores de uma dívida de R$ 300 mil e comparação com o Reino Unido.",
+ curta="quem assina aval ou fiança responde com o próprio patrimônio pela dívida da empresa, e o banco pode cobrar o valor inteiro de um só garantidor. A fiança admite mais defesas, embora os contratos bancários costumem afastá-las. Sair da sociedade não encerra nenhuma das duas: é preciso obter a liberação do credor por escrito ou, na fiança sem prazo, notificá-lo.",
+ corpo="""
+## A segunda assinatura no contrato
+Em um empréstimo para a empresa, o sócio costuma assinar duas vezes. A primeira assinatura é da empresa, que recebe o dinheiro. A segunda é dele, como avalista ou fiador, e muda quem responde se a parcela não for paga.
+
+O que o sócio põe em risco ao assinar um aval ou uma fiança pela empresa? A pergunta interessa a quem está para contratar crédito, a quem vai vender sua participação e a quem negocia a entrada de um novo sócio. Nos três casos, a garantia dada hoje pode durar mais do que a presença na sociedade.
+
+## O que separa a dívida da empresa da dívida do sócio
+Em uma sociedade limitada, a empresa tem patrimônio próprio, e o sócio, em regra, não paga as dívidas dela. A garantia pessoal é a exceção que ele mesmo cria. Ao assiná-la, o sócio passa a responder com bens seus por uma dívida que era só da empresa.
+
+Aval é a garantia dada em um título de crédito, como a nota promissória ou a cédula de crédito bancário, que é o documento usado na maior parte dos empréstimos a empresas. Fiança é a garantia dada em contrato, como o de locação ou o de fornecimento. As duas servem ao credor, mas obedecem a regras diferentes, e a diferença aparece quando a dívida é cobrada, alterada ou transferida.
+
+## As diferenças que aparecem na cobrança
+O avalista ocupa a mesma posição do devedor que garantiu (Brasil, 2002, art. 899). O banco não precisa procurar antes os bens da empresa. O aval também continua valendo se a obrigação garantida for nula, salvo defeito de forma do título (art. 899, § 2º). A razão é proteger quem recebe o título, que precisa confiar no que está escrito nele.
+
+O fiador tem, pela lei, o direito de pedir que os bens do devedor sejam usados primeiro (art. 827). É o chamado benefício de ordem. Ele desaparece se o fiador renunciar ou se obrigar como devedor solidário (art. 828), e os contratos empresariais costumam trazer essa renúncia impressa. Por isso, a proteção prevista na lei só existe para quem leu a cláusula e conseguiu retirá-la.
+
+TAB|Aval e fiança: o que muda para o sócio que assina|elaboração própria, com base em Brasil (2002).
+| Ponto | Aval | Fiança |
+| Onde é dado | Título de crédito | Contrato |
+| Ordem de cobrança | Direto do avalista | Empresa primeiro, salvo renúncia |
+| Garantia de só uma parte da dívida | Vedada pelo Código Civil (art. 897) | Permitida (art. 823) |
+| Alteração da dívida sem o garantidor | Depende do título e do que foi assinado | Novação ou moratória exonera (arts. 366 e 838) |
+| Saída sem prazo definido | Sem regra equivalente | Notificação, com 60 dias de responsabilidade (art. 835) |
+
+A tabela explica por que a mesma negociação produz efeitos opostos. Moratória é a concessão de prazo ao devedor, e novação é a troca da dívida antiga por uma nova. Na fiança, qualquer das duas, feita sem o fiador, pode liberá-lo. No aval, essa saída é estreita, porque a obrigação está no título.
+
+## A assinatura do marido ou da esposa
+A lei exige autorização do cônjuge para prestar fiança ou aval, exceto no regime de separação absoluta (Brasil, 2002, art. 1.647, III). Sem ela, o outro cônjuge pode pedir a anulação em até dois anos depois do fim do casamento (art. 1.649).
+
+No aval, o alcance dessa regra é discutido. A Terceira Turma do Superior Tribunal de Justiça decidiu, em 2017, que a exigência vale só para títulos sem lei própria, e não para os que têm regulação especial, como a nota promissória (Cavalcante, 2017). Fernandes ([s.d.]) sustenta uma posição intermediária: o aval seria válido, mas não atingiria a parte do cônjuge que não assinou. Para o sócio, a conclusão prática é não contar com a falta da assinatura como defesa. Para a família, é saber da garantia antes de ela ser dada.
+
+## A conta entre dois ou mais garantidores
+Suponha um empréstimo de R$ 300 mil com três sócios avalistas. O banco pode cobrar os R$ 300 mil de qualquer um, porque cada um responde pelo todo. Quem paga pode cobrar da empresa o valor inteiro. Se a empresa não tiver como devolver, em nossa leitura aplica-se a regra geral das dívidas solidárias: divisão em partes iguais entre os garantidores (Brasil, 2002, art. 283). São R$ 100 mil para cada um, e quem pagou tem R$ 200 mil a receber dos outros dois.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra que acrescentar garantidores não reduz o que o banco pode exigir de cada um. Reduz apenas a parte final, e só se os demais tiverem patrimônio para reembolsar. A participação no capital também não entra nessa conta por si só: o sócio com 10% das quotas e o sócio com 80% são cobrados pelo mesmo valor. Se a intenção for dividir a perda conforme as quotas, isso precisa estar em um acordo assinado entre eles.
+
+## Vender as quotas mantém a garantia
+A alteração do contrato social informa quem é sócio. Ela não altera o contrato com o banco. O Tribunal de Justiça de São Paulo manteve, em 2025, a cobrança contra um ex-sócio avalista, mesmo com parte do crédito coberta por fundo garantidor (Migalhas, 2025). Na fiança, o Superior Tribunal de Justiça também decidiu que a saída do sócio, sozinha, não o exonera (Barbosa, 2025).
+
+A renegociação feita depois da saída merece leitura própria. Se houver novação sem o fiador, ele fica liberado. Se o documento disser que as garantias continuam e trouxer a assinatura dele, a obrigação segue. Coutinho (2026) observa que o aval do sócio costuma sobreviver à renegociação bancária, inclusive quando a empresa entra em recuperação judicial. A lei confirma esse último ponto: os credores conservam seus direitos contra fiadores e coobrigados (Brasil, 2005, art. 49, § 1º).
+
+## Como o Reino Unido trata a garantia do sócio
+No Reino Unido, a garantia pessoal também é comum. Em março de 2024, a autoridade de conduta financeira respondeu a uma reclamação formal da federação de pequenas empresas e informou que a maioria das garantias dadas por sócios de sociedades limitadas está fora da sua supervisão (Financial Conduct Authority, 2024). As queixas ao serviço de solução de conflitos eram poucas, mas subiram de 9 para 42 entre 2019/20 e 2022/23.
+
+A semelhança está no contrato como principal proteção. A diferença é que o Código Civil brasileiro oferece defesas escritas ao fiador, como a exoneração por novação e a autorização do cônjuge, que podem ser verificadas no documento antes da assinatura.
+
+## O que negociar antes de assinar ou de sair
+Aval e fiança colocam o patrimônio do sócio ao lado do da empresa, pelo valor inteiro. Quem vai assinar pode pedir ao banco limite de valor e prazo na fiança, substituição por garantia de bem da empresa e a liberação automática em caso de venda das quotas. Entre os sócios, um acordo escrito define a divisão da perda.
+
+Quem vai sair deve listar as garantias em vigor e tornar a liberação pelo credor uma condição do fechamento da venda. Se o banco não aceitar, o comprador pode dar contragarantia, isto é, um bem que responda ao ex-sócio caso ele seja cobrado. O documento que decide é a carta de liberação do credor, e o momento de pedi-la é antes de assinar a alteração do contrato social.
+""",
+ # 300.000/3 = 100.000; a receber = 200.000; 300/2=150; 300/4=75; 300/5=60
+ graficos=[{
+  "titulo": "Quanto o banco pode cobrar de cada garantidor e quanto cabe a ele no fim", "sub": "Em milhares de R$, dívida de R$ 300 mil não paga pela empresa",
+  "x": "Número de garantidores", "eixo_x": [1, 2, 3, 4, 5], "eixo_y": [0, 50, 100, 150, 200, 250, 300, 350],
+  "rot": ("{} garantidores", "R$ {} mil"), "fonte": "elaboração própria, com divisão em partes iguais (Brasil, 2002, art. 283).",
+  "linhas": [
+   ("Cobrança possível contra cada um", "l", [(1, 300), (5, 300)], [(3, 300, (0, -12, "middle")), (5, 300, (-4, -12, "end"))]),
+   ("Parte final de cada um, se todos reembolsarem", "r", [(1, 300), (2, 150), (3, 100), (4, 75), (5, 60)], [(2, 150, (8, -8, "start")), (3, 100, (4, -12, "start")), (5, 60, (-4, -12, "end"))]),
+  ]}],
+ refs=["BARBOSA, R. **STJ esclarece regras para exoneração de fiador em contratos empresariais**. Contábeis, 25 mar. 2025. Disponível em: <https://www.contabeis.com.br/artigos/70008/stj-esclarece-regras-para-exoneracao-de-fiador-em-contratos-empresariais/>. Acesso em: 31 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 11.101, de 9 de fevereiro de 2005**. Regula a recuperação judicial e a falência. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm>. Acesso em: 31 dez. 2026.",
+  "CAVALCANTE, M. A. L. **Não é necessária prévia autorização do cônjuge para aval em títulos de crédito típicos**: comentário ao REsp 1.526.560/MG. Dizer o Direito, ago. 2017. Disponível em: <https://www.dizerodireito.com.br/2017/08/nao-e-necessaria-previa-autorizacao-do.html>. Acesso em: 31 dez. 2026.",
+  "COUTINHO, E. S. **Renegociou a dívida bancária? O aval do sócio continua de pé**. Migalhas, 21 dez. 2026. Disponível em: <https://www.migalhas.com.br/depeso/469909/renegociou-a-divida-bancaria-o-aval-do-socio-continua-de-pe>. Acesso em: 31 dez. 2026.",
+  "FERNANDES, J. C. A ineficácia parcial do aval prestado sem outorga conjugal. **Revista de Direito Mercantil**, São Paulo, n. 153/154, p. 222-239, [s.d.]. Disponível em: <https://revistas.usp.br/rdm/article/download/243168/219005/796602>. Acesso em: 31 dez. 2026.",
+  "FINANCIAL CONDUCT AUTHORITY. **FCA response to FSB's super-complaint on requiring personal guarantees for business loans**. Londres, 5 mar. 2024. Disponível em: <https://www.fca.org.uk/publications/corporate-documents/fca-response-fsbs-super-complaint-requiring-personal-guarantees-business-loans>. Acesso em: 31 dez. 2026.",
+  "MIGALHAS. **TJ/SP**: avalista que deixou empresa responde mesmo com crédito coberto. 24 set. 2025. Disponível em: <https://www.migalhas.com.br/quentes/440834/tjsp-avalista-que-deixou-empresa-responde-mesmo-com-credito-coberto>. Acesso em: 31 dez. 2026."],
+ pitch="Levantamos as garantias que os sócios já deram, lemos cada contrato e indicamos quais podem ser reduzidas, substituídas ou encerradas. Na entrada ou na saída de sócios, preparamos o acordo sobre a divisão da perda e a negociação da liberação com o credor.",
+ msg="Olá! Quero revisar os avais e as fianças que dei pela empresa.",
+ chamada="Informe quais garantias foram assinadas, para quais credores e se há mudança de sócios prevista.",
+ faq=[("O banco pode cobrar do avalista antes da empresa?", "Pode. O avalista se equipara ao devedor que garantiu (Brasil, 2002, art. 899), de modo que o banco escolhe contra quem executar o título: a empresa, um dos avalistas ou todos ao mesmo tempo. Na fiança, a lei permite ao fiador exigir que os bens da empresa sejam usados primeiro, mas essa ordem desaparece se ele renunciou a ela ou se declarou devedor solidário (art. 828). Procure no contrato as expressões “renúncia ao benefício de ordem”, “devedor solidário” e “principal pagador”, porque são elas que definem a ordem da cobrança."),
+      ("Posso dar aval só de uma parte da dívida?", "O Código Civil veda o aval parcial (Brasil, 2002, art. 897, parágrafo único). Alguns títulos têm lei própria, com regra diferente, e a resposta depende do documento que o banco apresentar. A fiança pode ser menor do que a dívida (art. 823), o que a torna mais fácil de limitar. Para o sócio minoritário, uma fiança com valor máximo e prazo definidos se aproxima mais da participação dele no negócio do que um aval no título inteiro. A limitação deve constar do próprio contrato, com valor em reais, e não de uma conversa com o gerente."),
+      ("Vendi minhas quotas. Continuo avalista?", "Continua, até que o credor o libere ou a dívida seja paga. A venda das quotas é um negócio entre os sócios, e o banco não participou dela. Peça a relação de contratos em que seu nome aparece e proponha a substituição da garantia pelo novo sócio. Se a garantia for fiança sem prazo, há ainda a exoneração por notificação, com responsabilidade por mais 60 dias (Brasil, 2002, art. 835). Na locação de imóvel, esse prazo é de 120 dias (Barbosa, 2025). As dívidas contraídas antes do fim do prazo continuam garantidas."),
+      ("A recuperação judicial da empresa protege o avalista?", "Não protege. A lei diz que os credores conservam seus direitos contra coobrigados, fiadores e obrigados de regresso (Brasil, 2005, art. 49, § 1º). A empresa pode obter prazo e desconto no plano, enquanto o banco segue com a cobrança contra o sócio pelo valor original. Por isso, a preparação do pedido precisa incluir um mapa das garantias pessoais e uma negociação paralela com os credores que as têm. O funcionamento do processo está no artigo sobre [recuperação judicial](/artigos/recuperacao-judicial-o-que-e-como-funciona/)."),
+      ("Quem paga a dívida consegue o dinheiro de volta?", "Tem direito de cobrar. O avalista que paga pode agir contra o avalizado e os coobrigados anteriores (Brasil, 2002, art. 899, § 1º), e o fiador assume o lugar do credor contra a empresa (art. 831). A dificuldade é prática, porque uma empresa que não pagou o banco raramente consegue reembolsar o sócio. Contra os demais garantidores, a cobrança se limita à parte de cada um. Guarde o comprovante, o título quitado e a planilha do banco, pois são os documentos que sustentam o pedido de reembolso.")],
+ fontes=[],
+ leia=["renegociar-divida-com-banco-como-ler-a-proposta", "saida-de-socio-como-calcular-haveres", "conta-da-empresa-bloqueada-judicialmente"]),
+dict(slug="renegociar-divida-com-banco-como-ler-a-proposta", data="2026-12-31", chip=("credito", "Dívidas"), crumb="Renegociar dívida com banco",
+ title="Renegociar dívida com banco: como ler a proposta",
+ h1="Renegociar dívida da empresa com banco: como ler a proposta antes de assinar",
+ desc="Parcela menor pode custar mais. Compare prazo, juros, garantias e a confissão da dívida, com a conta de uma renegociação de R$ 200 mil em quatro prazos.",
+ alt="Proposta de renegociação com calendário e moedas em pilhas",
+ llms="como ler a proposta de renegociação de dívida bancária da empresa: confissão de dívida e novação no Código Civil, Súmulas 286 e 300 do STJ, taxas médias do Banco Central em novembro de 2026, conta de R$ 200 mil em 12, 36 e 60 meses e com carência, garantias novas, classificação do crédito reestruturado e comparação com Portugal.",
+ curta="compare o total a pagar, e não só a parcela. Em uma dívida de R$ 200 mil a 23,26% ao ano, passar de 36 para 60 meses reduz a parcela de R$ 7.545 para R$ 5.421 e acrescenta cerca de R$ 54 mil ao total. Antes de assinar, confira também o saldo confessado, as garantias novas e o que acontece se uma parcela atrasar.",
+ corpo="""
+## Uma parcela que cabe no mês
+A empresa usa o limite da conta para pagar fornecedores, os juros do mês consomem o caixa e o banco oferece uma renegociação. A proposta chega com uma parcela menor em destaque, e o restante ocupa várias páginas.
+
+Como ler uma proposta de renegociação com o banco e saber se ela melhora a situação da empresa? A pergunta interessa a quem está com a conta garantida no limite, a quem já atrasou parcelas e ao contador que ajuda a decidir. A parcela responde se a empresa consegue pagar no próximo mês. O custo total, a garantia e a confissão da dívida respondem o que ela está entregando em troca.
+
+## Renegociar, reestruturar e confessar
+Renegociar é mudar as condições de uma dívida que já existe. O Banco Central separa duas situações: a renegociação em geral e a reestruturação, em que o banco faz concessões relevantes porque o devedor está com dificuldade de pagar (Conselho Monetário Nacional, 2021, art. 2º). A segunda é um dos sinais que podem levar o banco a tratar a operação como problemática (art. 3º). Convém perguntar em qual delas a proposta será registrada, pois isso pode influir nos próximos pedidos de crédito.
+
+Quase toda proposta traz uma confissão de dívida, documento em que a empresa declara dever determinado valor. Também pode haver novação, que é a substituição da dívida antiga por uma nova, com extinção da primeira (Brasil, 2002, art. 360). Sem intenção clara de novar, a segunda obrigação apenas confirma a primeira (art. 361).
+
+## O que a assinatura muda na discussão da dívida
+O instrumento de confissão de dívida permite ao banco executar, isto é, cobrar em juízo sem um processo prévio para provar o crédito, ainda que a origem seja um limite em conta (Superior Tribunal de Justiça, 2004b). Um limite em conta, sozinho, depende dos extratos do banco. Com a confissão, a empresa reconhece o valor, e a cobrança fica mais simples.
+
+Isso não impede discutir o passado. A renegociação ou a confissão não afasta o exame de ilegalidades dos contratos anteriores (Superior Tribunal de Justiça, 2004a). A consequência é de ordem prática: a discussão continua possível, mas começa com um documento assinado contra a empresa. Por isso o saldo deve ser conferido antes, com a planilha que mostra principal, juros, tarifas e seguros em linhas separadas.
+
+A novação também alcança as garantias. Ela extingue os acessórios da dívida antiga, salvo se o contrato disser o contrário (Brasil, 2002, art. 364), e libera o fiador que não concordou (art. 366). É por essa razão que as propostas trazem a frase de que não há novação e pedem nova assinatura dos sócios.
+
+## A conta de R$ 200 mil em quatro propostas
+Em novembro de 2026, a taxa média da conta garantida de empresas era de 58,12% ao ano, e a do capital de giro com prazo acima de 365 dias, de 23,26% (Banco Central do Brasil, 2026a, 2026b). Uma dívida de R$ 200 mil na conta garantida gera, a essa taxa, cerca de R$ 7.784 de juros por mês, sem reduzir o saldo.
+
+Suponha que o banco ofereça a troca pela taxa de 23,26%, com parcelas iguais. A Tabela 1 muda somente o prazo, para mostrar o efeito dele. Não incluímos IOF, tarifas e seguros, que devem ser somados na comparação real.
+
+TAB|Renegociação de R$ 200 mil a 23,26% ao ano, conforme o prazo (em R$)|elaboração própria, com taxa média do Banco Central do Brasil (2026b). Valores arredondados.
+| Proposta | Parcela | Total pago | Juros |
+| 12 parcelas | 18.632 | 223.583 | 23.583 |
+| 36 parcelas | 7.545 | 271.615 | 71.615 |
+| 60 parcelas | 5.421 | 325.288 | 125.288 |
+| 6 meses sem pagar e 54 parcelas | 6.401 | 345.678 | 145.678 |
+
+A proposta de 36 parcelas custa menos por mês do que os juros atuais da conta garantida e quita a dívida em três anos. Nesse exemplo, trocar compensa. Entre 36 e 60 parcelas, a empresa ganha R$ 2.124 por mês e paga R$ 53,7 mil a mais ao final. A carência, período inicial sem pagamento, é a opção mais cara das quatro, porque os juros dos seis meses entram no saldo.
+
+A escolha depende do uso da folga. Se os R$ 2.124 evitarem o retorno ao limite de 58% ao ano, o prazo longo pode se justificar. Se a folga for absorvida por despesas correntes, a empresa terá a dívida por mais dois anos.
+
+## Quando a taxa pesa mais do que o prazo
+O Gráfico 1 compara o total pago a 23,26% e a 30% ao ano.
+
+{grafico}
+
+AD
+
+As linhas começam próximas e se afastam. Em 12 meses, a diferença entre as taxas é de cerca de R$ 6 mil. Em 60 meses, chega perto de R$ 38 mil. Quanto maior o prazo pedido, portanto, mais vale negociar a taxa. O gráfico mostra ainda que 48 parcelas a 30% somam R$ 326,5 mil, um pouco mais do que 60 parcelas a 23,26%: um ano a menos de contrato pode sair pelo mesmo preço.
+
+## O que os dados mostram sobre o momento de negociar
+Um estudo do Banco Central acompanhou 13 milhões de empréstimos com atraso superior a 60 dias e encontrou renegociação em 8,8% deles. Quando ela ocorreu, 82% foram fechadas em até quatro meses e 92% em até seis (Mourad et al., 2020). A chance também cresce com o tamanho da dívida. A maior parte dos acordos, portanto, acontece cedo, e esperar uma oferta melhor tem um custo.
+
+Em empresas de capital aberto, os credores costumam pedir algo em troca: mais garantias, novas obrigações no contrato ou juros maiores (Fundação Getulio Vargas, 2024). A amostra é de companhias grandes, e o resultado não pode ser transportado inteiro para uma pequena empresa. Serve para saber o que esperar da outra parte.
+
+Os programas públicos também mudam. A medida provisória que ampliava condições do Pronampe, linha para pequenas empresas, perdeu a validade em 31 de agosto de 2026, e o prazo máximo voltou a 72 meses, com carência de até 12 (Alves, 2026). Confirme a regra vigente na data da proposta.
+
+## Como Portugal organiza essa conversa
+Em Portugal, o banco é obrigado a integrar o cliente em um procedimento de regularização entre o 31º e o 60º dia de atraso, apresentar proposta em 30 dias, quando viável, e não pode entrar com ação judicial enquanto o procedimento durar (Banco de Portugal, 2026). A regra protege consumidores, e as empresas ficam fora.
+
+No Brasil, a empresa também negocia sem calendário obrigatório. A diferença orienta a conduta: como a lei não fixa prazo para o banco responder, cabe à empresa pedir a proposta por escrito e registrar as datas.
+
+## O que conferir antes de assinar
+A renegociação melhora a situação quando reduz o custo total ou evita uma dívida mais cara, sem entregar uma garantia desproporcional. No exemplo, o prazo de 36 meses cumpre essas condições e o de 60 depende do uso da folga.
+
+Peça ao banco quatro documentos: a planilha do saldo, o custo efetivo total, que reúne juros e encargos, a minuta completa e a lista de garantias. Compare a parcela com o caixa dos próximos doze meses, incluído o mês mais fraco. Se houver nova assinatura de sócio, leia antes o que muda no [aval e na fiança](/artigos/aval-e-fianca-o-que-o-socio-poe-em-risco/). O melhor momento para pedir a proposta é antes do primeiro atraso, quando a empresa ainda pode comparar bancos.
+""",
+ graficos=[{
+  "titulo": "Total pago em uma dívida de R$ 200 mil, conforme o prazo e a taxa", "sub": "Em milhares de R$, parcelas mensais iguais, sem tarifas",
+  "x": "Número de parcelas", "eixo_x": [12, 24, 36, 48, 60], "eixo_y": [200, 250, 300, 350, 400],
+  "rot": ("{} parcelas", "R$ {} mil"), "fonte": "elaboração própria. A taxa de 23,26% ao ano é a média do Banco Central do Brasil (2026b); a de 30% é hipótese.",
+  "linhas": [
+   ("30% ao ano", "r", [(12, 229.9), (24, 259.9), (36, 292.1), (48, 326.5), (60, 363.0)], [(36, 292.1, (-6, -10, "end")), (60, 363.0, (-4, -10, "end"))]),
+   ("23,26% ao ano", "l", [(12, 223.6), (24, 246.9), (36, 271.6), (48, 297.8), (60, 325.3)], [(36, 271.6, (6, 18, "start")), (60, 325.3, (0, 28, "end"))]),
+  ]}],
+ refs=["ALVES, F. F. de C. **Mudanças no Pronampe**: o que a MP 1.355/26 trouxe e perdeu. Migalhas, 15 out. 2026. Disponível em: <https://www.migalhas.com.br/depeso/465867/mudancas-no-pronampe-o-que-a-mp-1-355-26-trouxe-e-perdeu>. Acesso em: 31 dez. 2026.",
+  "BANCO CENTRAL DO BRASIL. **Taxa média de juros das operações de crédito com recursos livres**: pessoas jurídicas, conta garantida. Série 20726, nov. 2026a. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.20726/dados/ultimos/3?formato=json>. Acesso em: 31 dez. 2026.",
+  "BANCO CENTRAL DO BRASIL. **Taxa média de juros das operações de crédito com recursos livres**: pessoas jurídicas, capital de giro com prazo superior a 365 dias. Série 20723, nov. 2026b. Disponível em: <https://api.bcb.gov.br/dados/serie/bcdata.sgs.20723/dados/ultimos/3?formato=json>. Acesso em: 31 dez. 2026.",
+  "BANCO DE PORTUGAL. **Incumprimento de contratos de crédito**. Lisboa, 2026. Disponível em: <https://clientebancario.bportugal.pt/sites/default/files/2026-06/BrochuraIncumprimentoA4.pdf>. Acesso em: 31 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.",
+  "CONSELHO MONETÁRIO NACIONAL. **Resolução CMN nº 4.966, de 25 de novembro de 2021**. Disponível em: <https://www.normasbrasil.com.br/norma/resolucao-4966-2021_423489.html>. Acesso em: 31 dez. 2026.",
+  "FUNDAÇÃO GETULIO VARGAS. **Quais fatores afetam a renegociação de dívidas no Brasil?** São Paulo: FGV EAESP, 31 jul. 2024. Disponível em: <https://eaesp.fgv.br/administracao-de-empresas/contabilidade-e-financas/quais-fatores-afetam-a-renegociacao-de-dividas-no-brasil>. Acesso em: 31 dez. 2026.",
+  "MOURAD, F. A.; SCHIOZER, R. F.; SANTOS, T. R. E. dos. **Bank loan forbearance**: evidence from a million restructured loans. Working Paper 541. Brasília, DF: Banco Central do Brasil, 2020. Disponível em: <https://www.bcb.gov.br/pec/wps/ingl/wps541.pdf>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Súmula 286**. Brasília, DF, 2004a. Disponível em: <https://arquivocidadao.stj.jus.br/index.php/sumula-286?sf_culture=pt_BR>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Súmula 300**. Brasília, DF, 2004b. Disponível em: <https://www.stj.jus.br/docs_internet/revista/eletronica/stj-revista-sumulas-2011_23_capSumula300.pdf>. Acesso em: 31 dez. 2026."],
+ pitch="Lemos a proposta do banco, refazemos a planilha do saldo e comparamos o custo total com as alternativas da empresa. Depois conduzimos a negociação de prazo, taxa e garantias, junto com o seu contador ou gestor financeiro.",
+ msg="Olá! Recebi uma proposta de renegociação do banco e quero uma leitura antes de assinar.",
+ chamada="Informe o valor da dívida, o tipo de contrato, a parcela proposta e se há garantia dos sócios.",
+ faq=[("Vale a pena trocar a conta garantida por parcelas fixas?", "Na média do mercado, sim. Em novembro de 2026, a conta garantida custava 58,12% ao ano, e o capital de giro acima de 365 dias, 23,26% (Banco Central do Brasil, 2026a, 2026b). A troca só funciona se o limite for reduzido ou encerrado junto. Quando ele permanece aberto e volta a ser usado, a empresa passa a ter a parcela nova e os juros antigos ao mesmo tempo. Peça que o contrato mencione a quitação do saldo da conta garantida e decida, antes de assinar, qual limite ainda faz sentido manter para imprevistos."),
+      ("Posso discutir juros antigos depois de assinar?", "Pode. O Superior Tribunal de Justiça entende que a renegociação ou a confissão de dívida não impede a discussão de eventuais ilegalidades dos contratos anteriores (Superior Tribunal de Justiça, 2004a). A discussão, porém, exige prova: contratos, extratos e a evolução do saldo. Peça esses documentos ao banco antes da assinatura, enquanto as duas partes ainda querem fechar o acordo. Se a proposta contiver renúncia ampla a questionamentos, avalie o que se ganha em troca, porque a cláusula pode gerar uma disputa própria sobre a sua validade e seu alcance."),
+      ("A carência ajuda a empresa?", "Ajuda o caixa dos primeiros meses e encarece o total. No exemplo de R$ 200 mil, seis meses sem pagar seguidos de 54 parcelas somam R$ 345.678, contra R$ 325.288 em 60 parcelas sem carência, no mesmo prazo de cinco anos. A diferença, de R$ 20.390, é o preço da espera. Ela se justifica quando há uma entrada de dinheiro previsível, como a safra, uma obra a receber ou a venda de um bem. Sem essa previsão, a parcela maior começará depois da carência com o mesmo caixa de hoje."),
+      ("O banco pode exigir garantia nova para renegociar?", "Pode propor, e a empresa pode recusar ou oferecer outra. A renegociação é um contrato, e as duas partes precisam concordar. Antes de aceitar, compare o valor do bem com o saldo da dívida, verifique se ele é necessário para a operação e peça a liberação gradual conforme os pagamentos. A alienação fiduciária merece atenção especial, porque transfere a propriedade do bem ao credor até a quitação e dá a ele um caminho mais rápido de retomada. O aval dos sócios também é uma garantia nova quando não existia no contrato anterior."),
+      ("O que acontece se eu atrasar uma parcela da renegociação?", "Depende da cláusula de vencimento antecipado, que permite ao banco cobrar o saldo inteiro após um atraso. Verifique quantas parcelas em atraso a acionam, se há prazo para regularizar e se o desconto concedido é perdido. Como o banco já terá a confissão de dívida, poderá executar o contrato sem uma etapa prévia para provar o crédito (Superior Tribunal de Justiça, 2004b). Negocie um prazo de correção de alguns dias úteis e aviso por escrito. São pontos simples de incluir antes da assinatura e difíceis de obter depois do primeiro atraso.")],
+ fontes=[],
+ leia=["aval-e-fianca-o-que-o-socio-poe-em-risco", "financiamento-ou-capital-de-giro-custo-total", "conta-da-empresa-bloqueada-judicialmente"]),
+dict(slug="multa-contratual-quanto-pode-cobrar", data="2026-12-31", chip=("contratos", "Contratos"), crumb="Multa contratual",
+ title="Multa contratual: quanto pode cobrar no contrato?",
+ h1="Multa contratual: quanto a empresa pode cobrar e quando o juiz reduz",
+ desc="O limite muda conforme o contrato: 2% com o consumidor, até o valor da obrigação entre empresas. Veja como calcular a multa de saída e evitar a redução.",
+ alt="Contrato com cláusula de multa e moeda com o símbolo de porcentagem",
+ llms="limites da multa contratual no Brasil: Código Civil, arts. 408 a 416, 2% ao consumidor (CDC, art. 52), diferença entre multa por atraso e multa por rescisão, redução pelo juiz, decisões do STJ, conta de um contrato de 24 meses de R$ 10 mil e comparação com a Inglaterra.",
+ curta="entre empresas, a multa pode ir até o valor da obrigação principal, mas o juiz deve reduzi-la se parte do contrato foi cumprida ou se o valor for manifestamente excessivo. Com consumidor que compra a prazo, a multa por atraso é de no máximo 2%. Na rescisão, a multa que diminui conforme o tempo cumprido tem mais chance de ser mantida.",
+ corpo="""
+## O número que ninguém discute na assinatura
+A multa costuma ser copiada de um contrato anterior: 10% por atraso, três mensalidades por rescisão. Ela só volta a ser lida quando alguém descumpre o combinado, e então surgem duas dúvidas ao mesmo tempo: quem recebe quer saber se consegue cobrar, e quem paga quer saber se precisa aceitar.
+
+Quanto uma empresa pode cobrar de multa contratual, e em que situação esse valor é reduzido? A pergunta interessa a quem presta serviços por prazo fixo, aluga equipamentos, fornece com exclusividade ou financia o próprio cliente. A resposta depende de para que a multa serve e de quem está do outro lado.
+
+## Multa por atraso e multa por descumprimento
+Cláusula penal é o nome que a lei dá à multa combinada em contrato. Ela tem duas funções: estimula o cumprimento e define com antecedência o valor da indenização, o que dispensa provar cada prejuízo (Brasil, 2002, art. 416).
+
+Existem dois tipos. A multa moratória pune o atraso, e quem a recebe continua com direito à prestação: o cliente paga a mensalidade e a multa (art. 411). A multa compensatória cobre o descumprimento total ou a saída antecipada e, em geral, substitui a indenização (art. 410). Confundir os dois leva a cobranças duplicadas, em que a empresa pede a multa de rescisão, as mensalidades restantes e os prejuízos pelo mesmo fato.
+
+## Os limites que a lei fixa
+Entre empresas, a multa não pode exceder o valor da obrigação principal (Brasil, 2002, art. 412). Dentro desse teto, o juiz deve reduzi-la em duas hipóteses: quando parte da obrigação foi cumprida ou quando o valor é manifestamente excessivo, considerada a natureza do negócio (art. 413). Teixeira (2022) descreve esse sistema como um controle em duas etapas, uma pelo teto e outra pela equidade, e as duas podem atuar sobre o mesmo contrato.
+
+A lei também presume que contratos empresariais são equilibrados e que a divisão de riscos deve ser respeitada (art. 421-A). Essa presunção explica por que uma multa alta entre empresas grandes pode ser mantida, enquanto a mesma cláusula contra um consumidor cai.
+
+TAB|Limite da multa conforme o contrato|elaboração própria, com base em Brasil (1933, 1990, 2002).
+| Situação | Limite | Onde está |
+| Atraso do consumidor em compra a prazo | 2% da prestação | CDC, art. 52, § 1º |
+| Atraso em empréstimo entre particulares | 10% da dívida | Decreto 22.626, art. 9º |
+| Atraso ou rescisão entre empresas | Valor da obrigação, com redução pelo juiz | Código Civil, arts. 412 e 413 |
+| Prejuízo maior do que a multa | Só se o contrato previr | Código Civil, art. 416 |
+
+A última linha costuma ser esquecida. Sem uma frase que autorize indenização suplementar, a multa é também o máximo que a empresa receberá, mesmo que prove uma perda maior.
+
+## A conta de uma saída antes do prazo
+Suponha um contrato de manutenção de 24 meses, a R$ 10 mil por mês. A cláusula prevê multa de seis mensalidades, ou R$ 60 mil, para quem sair antes do fim. Se o cliente rescindir no segundo mês, o fornecedor perde 22 meses de receita, e a multa parece compatível. Se rescindir no vigésimo segundo mês, a perda é de dois meses, R$ 20 mil, e a multa é três vezes maior do que ela.
+
+Uma alternativa é a multa que diminui com o tempo: seis mensalidades multiplicadas pela parte do prazo que falta. No décimo segundo mês, falta metade, e a multa é de R$ 30 mil. No décimo oitavo, falta um quarto, e ela cai para R$ 15 mil.
+
+{grafico}
+
+AD
+
+A área entre as linhas do Gráfico 1 é a parte da multa fixa mais exposta à redução. Ela cresce a cada mês cumprido. A partir do décimo oitavo mês, a multa fixa supera a própria receita que faltava, que é de R$ 60 mil nesse ponto e diminui daí em diante.
+
+## O que os tribunais fizeram com multas reais
+A redução não é uma regra de três. Em um contrato de locação de loja em shopping, de 36 meses, encerrado no 14º, a multa era de seis aluguéis. O tribunal paulista a reduziu pela proporção exata, para 2,34 aluguéis. O Superior Tribunal de Justiça elevou o valor para quatro, porque equidade permite considerar outros elementos além do tempo (Superior Tribunal de Justiça, 2018).
+
+Em outro caso, um devedor renegociou uma dívida de R$ 50 mil por R$ 32 mil e atrasou duas parcelas. A penalidade pedida foi reduzida a 20% do valor pago com atraso (Superior Tribunal de Justiça, 2021a). O pagamento havia ocorrido, e retomar a dívida cheia por alguns dias seria desproporcional.
+
+No sentido oposto, uma multa de 10% foi mantida em contrato entre empresas de grande porte, assistidas e em posição de igualdade (Superior Tribunal de Justiça, 2021b). A comparação dos três casos sugere um critério: pesa menos o percentual isolado e mais a relação entre a multa, o que já foi cumprido e a condição de quem assinou.
+
+## Quando a resposta muda
+Se o contrato é de adesão, isto é, redigido por uma parte sem negociação, a presunção de equilíbrio perde força. Se a multa vale só para um lado, a cláusula fica mais fácil de contestar. Setores com lei própria, como locação, representação comercial e imóvel na planta, têm regras que prevalecem sobre a conta geral; os artigos sobre [locação comercial](/artigos/locacao-comercial-prazo-renovacao-multa/) e [distrato de imóvel](/artigos/distrato-imovel-na-planta-quanto-devolver/) tratam delas.
+
+Há também um ponto tributário novo. Multas cobradas como parte do valor da operação entram na base de CBS e IBS (Brasil, 2025, art. 12, § 1º, II). Isso alcança com clareza a multa por atraso. Para a multa de rescisão, que não paga serviço algum, a aplicação é discutível, e convém prever no contrato se o valor é informado com ou sem tributos.
+
+## Como a Inglaterra decide
+A Suprema Corte do Reino Unido mudou o critério em 2015. A pergunta deixou de ser se a multa estimava bem o prejuízo e passou a ser se ela é desproporcional a qualquer interesse legítimo de quem a cobra. Por esse critério, manteve uma cobrança de 85 libras de um motorista que excedeu o tempo gratuito de um estacionamento, porque havia interesse em fazer a vaga girar (CMS, 2015).
+
+A diferença está na consequência. Na Inglaterra, a cláusula reprovada não é aplicada. No Brasil, o juiz a reduz e mantém a parte razoável. Aqui, portanto, uma multa exagerada ainda rende algum valor, mas depois de um processo cujo custo pode consumir a diferença.
+
+## Como escrever uma multa que se sustenta
+A empresa pode cobrar até o valor da obrigação, e o que decide o resultado é a relação entre a multa e o que faltava cumprir. No exemplo, a cláusula decrescente evita a maior parte da discussão.
+
+Na revisão do modelo, separe a multa por atraso da multa por rescisão, faça a segunda diminuir com o tempo e registre o motivo do valor, como o investimento inicial ou o custo de mobilizar a equipe. Diga se o prejuízo maior poderá ser cobrado. Guarde a troca de versões da minuta, porque ela mostra que houve negociação. A hora de fazer isso é na próxima renovação, antes de existir um conflito.
+""",
+ # 6x10.000=60.000; mes 12: 30.000; 18: 15.000; receita faltante no mes 18: 6 x 10.000 = 60.000; 2/24 -> 55.000
+ graficos=[{
+  "titulo": "Multa de saída fixa e multa decrescente em um contrato de 24 meses", "sub": "Em milhares de R$, mensalidade de R$ 10 mil",
+  "x": "Mês em que o cliente sai", "eixo_x": [0, 6, 12, 18, 24], "eixo_y": [0, 10, 20, 30, 40, 50, 60, 70],
+  "rot": ("mês {}", "R$ {} mil"), "fonte": "elaboração própria, com multa de seis mensalidades.",
+  "linhas": [
+   ("Multa fixa", "r", [(0, 60), (24, 60)], [(12, 60, (0, -12, "middle"))]),
+   ("Multa decrescente", "l", [(0, 60), (24, 0)], [(6, 45, (8, -8, "start")), (12, 30, (8, -8, "start")), (18, 15, (8, -8, "start"))]),
+  ]}],
+ refs=["BRASIL. **Decreto nº 22.626, de 7 de abril de 1933**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto/d22626.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Código de Defesa do Consumidor. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 31 dez. 2026.",
+  "CMS. **Supreme Court clarifies the position on penalty clauses**. Londres, 4 nov. 2015. Disponível em: <https://cms.law/en/gbr/legal-updates/supreme-court-clarifies-the-position-on-penalty-clauses>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Quarta Turma adota equidade para fixar cláusula penal por descumprimento de contrato de locação em shopping**. REsp 1.353.927. Brasília, DF, 28 maio 2018. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2018/2018-05-28_06-59_Quarta-Turma-adota-equidade-para-fixar-clausula-penal-por-descumprimento-de-contrato-de-locacao-em-shopping.aspx>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Redução da cláusula penal por pagamento tardio deve ser proporcional e equitativa**. REsp 1.898.738. Brasília, DF, 24 maio 2021a. Disponível em: <https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/24052021-Reducao-da-clausula-penal-por-pagamento-tardio-deve-ser-proporcional-e-equitativa-.aspx>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 1.867.551/RJ**. Relator: Min. Ricardo Villas Bôas Cueva. Terceira Turma, 5 out. 2021b. Disponível em: <https://www.conjur.com.br/wp-content/uploads/2023/09/clausula-solidariedade-obrigacoes.pdf>. Acesso em: 31 dez. 2026.",
+  "TEIXEIRA, B. V. F. Limites à cumulação da cláusula penal com outros institutos da responsabilidade contratual. **Revista da Faculdade de Direito da Universidade de São Paulo**, São Paulo, v. 117, p. 399-417, 2022. Disponível em: <https://revistas.usp.br/rfdusp/pt_BR/article/download/218289/199521/659941>. Acesso em: 31 dez. 2026."],
+ pitch="Revisamos os modelos de contrato da sua empresa, calculamos multas compatíveis com o investimento de cada tipo de serviço e redigimos a cláusula com o motivo registrado. Se já existe uma cobrança, avaliamos o valor defensável antes de você propor ou aceitar um acordo.",
+ msg="Olá! Quero revisar a multa dos contratos da minha empresa.",
+ chamada="Informe o tipo de contrato, o prazo, o valor mensal e a multa prevista hoje.",
+ faq=[("Posso cobrar multa de 10% por atraso?", "Entre empresas, sim, desde que o contrato preveja e o valor não seja excessivo para o caso. Em venda a prazo ou financiamento a consumidor, o limite é de 2% da prestação (Brasil, 1990, art. 52, § 1º). A distinção depende de quem compra e para quê: a empresa que adquire um bem como destinatária final pode, em algumas situações, ser tratada como consumidora. Quando a carteira mistura os dois públicos, é mais seguro ter dois modelos de contrato do que aplicar 10% a todos e discutir a devolução depois."),
+      ("A multa pode ser maior do que o valor do contrato?", "Não. A lei limita a penalidade ao valor da obrigação principal (Brasil, 2002, art. 412). A dúvida é qual obrigação serve de medida. Na multa por atraso de uma parcela, a referência é a parcela, e não o contrato inteiro. Na rescisão, a referência é o que faltava cumprir. Multas diárias merecem cuidado, porque crescem sem parar. Coloque um teto no próprio contrato, como 10% ou 20% da prestação atrasada, e diga a partir de que dia a empresa poderá tratar o atraso como rescisão."),
+      ("Preciso provar prejuízo para cobrar a multa?", "Não. A lei dispensa o credor de alegar prejuízo (Brasil, 2002, art. 416). Basta mostrar o contrato, o descumprimento e a culpa de quem descumpriu, que é a regra do artigo 408. Ainda assim, guardar documentos do prejuízo é útil por outro motivo: se a parte contrária pedir a redução, serão eles que mostrarão que o valor era razoável. Notas de compra de material, contratação de equipe e proposta recusada para reservar a agenda ajudam a explicar a origem da multa e sustentam o valor escolhido."),
+      ("Posso cobrar a multa e também uma indenização?", "Só quando o contrato permitir de forma expressa. Sem essa previsão, a multa é o valor máximo, ainda que a perda tenha sido maior. Com a previsão, a multa funciona como mínimo, e a empresa precisa provar o prejuízo que passou dela (Brasil, 2002, art. 416, parágrafo único). A cláusula pode ser curta, com uma linha que autorize indenização suplementar e indique quais prejuízos são considerados. Em contratos com investimento alto do fornecedor, essa linha costuma valer mais do que um percentual maior de multa."),
+      ("O juiz pode reduzir a multa mesmo sem pedido?", "A lei usa o verbo “deve”: a penalidade deve ser reduzida quando houver cumprimento parcial ou excesso manifesto (Brasil, 2002, art. 413). Por isso, uma cláusula que proíba a redução oferece pouca segurança. O que a empresa controla é a qualidade do valor. Uma multa que diminui com o tempo já traz a redução dentro do contrato e deixa menos espaço para outra conta. Quem é cobrado deve apresentar a sua própria planilha, com o que foi cumprido e o que faltava, em vez de apenas afirmar que o valor é alto.")],
+ fontes=[],
+ leia=["contrato-de-prestacao-de-servicos-modelo-e-clausulas", "locacao-comercial-prazo-renovacao-multa", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
+dict(slug="empresa-que-vende-imovel-quanto-paga-de-imposto", data="2026-12-31", chip=("preco", "Imobiliário"), crumb="Empresa que vende imóvel",
+ title="Empresa que vende imóvel: quanto paga de imposto",
+ h1="Empresa que vende imóvel: quanto paga de imposto em 2027",
+ desc="Um galpão vendido por R$ 1,2 milhão pode gerar R$ 37 mil ou R$ 170 mil de IRPJ e CSLL. Veja o que define a conta e como entram CBS e IBS a partir de março.",
+ alt="Prédio comercial, documento de venda e pilhas de moedas",
+ llms="impostos na venda de imóvel por pessoa jurídica em 2027: imóvel do imobilizado e imóvel de estoque, IRPJ e CSLL no lucro presumido, ganho de capital no Simples Nacional, SC Cosit 95/2026, CBS e IBS de 5,25% com redutor de ajuste (LC 214, arts. 257, 258 e 261), conta de um imóvel de R$ 1,2 milhão e comparação com o Reino Unido.",
+ curta="depende de como o imóvel está na contabilidade. No lucro presumido, um imóvel de uso da empresa vendido por R$ 1,2 milhão, com valor contábil de R$ 700 mil, pode pagar até R$ 170 mil de IRPJ e CSLL sobre o ganho. Se for estoque de quem vende imóveis, são cerca de R$ 37 mil. A partir de março de 2027 somam-se CBS e IBS de 5,25%, calculados depois de um abatimento.",
+ corpo="""
+## O mesmo galpão, duas contas
+Uma indústria e uma imobiliária vendem galpões vizinhos pelo mesmo preço. A indústria usava o dela como depósito. A imobiliária comprou o seu para revender. O comprador vê dois imóveis iguais, e a Receita Federal vê duas operações diferentes.
+
+Quanto uma empresa paga de imposto ao vender um imóvel? A pergunta interessa a quem pretende vender a sede, um terreno ou uma sala para fazer caixa, a holdings patrimoniais e a quem compra para revender. O valor depende da função que o imóvel teve na empresa, do regime tributário e, a partir de março de 2027, de um abatimento que precisa ser calculado agora.
+
+## Imobilizado, estoque e valor contábil
+Imobilizado é o bem que a empresa usa ou aluga e não pretende vender no dia a dia. Estoque é o imóvel comprado ou construído para venda. Valor contábil é o custo registrado, menos a depreciação, que é a perda de valor lançada a cada ano. Ganho de capital é a diferença entre o preço de venda e esse valor.
+
+A função do imóvel escolhe a regra. O estoque gera receita da atividade, e o imposto incide sobre uma parcela presumida dela. O imobilizado gera ganho de capital, e o imposto incide sobre o ganho inteiro.
+
+## O que vale para imposto de renda e contribuição
+No lucro presumido, a venda de estoque é tributada sobre 8% da receita no IRPJ e 12% na CSLL (Brasil, 1995, arts. 15 e 20). O ganho de capital fica fora dessa presunção e é somado por inteiro à base (Brasil, 1996, art. 25). Com IRPJ de 15%, adicional de 10% sobre a parte do lucro que passa de R$ 60 mil no trimestre e CSLL de 9%, a carga sobre o ganho pode chegar a 34%.
+
+No Simples Nacional, o ganho na venda do imobilizado é pago fora da guia única (Brasil, 2006, art. 13, § 1º, VI). As alíquotas começam em 15%, para ganhos de até R$ 5 milhões, e chegam a 22,5% nas faixas mais altas (Brasil, 2016).
+
+Mudar o registro contábil antes da venda não resolve. Em junho de 2026, a Receita Federal respondeu que o imóvel que já esteve no imobilizado gera ganho de capital mesmo depois de reclassificado para o estoque (Receita Federal do Brasil, 2026). Vaintraub e Sperb (2026) criticam a conclusão, por entenderem que ela ignora empresas cuja atividade inclui a compra e venda de imóveis. A resposta orienta a fiscalização, e quem pretende seguir outro caminho precisa saber que haverá discussão.
+
+## A conta de um imóvel de R$ 1,2 milhão
+O imóvel custou, já descontada a depreciação, R$ 700 mil. O ganho é de R$ 500 mil. Supomos que a empresa do presumido já usou a faixa do adicional com outras receitas, de modo que a alíquota sobre o ganho é de 34%.
+
+TAB|IRPJ e CSLL na venda de um imóvel por R$ 1,2 milhão (em R$)|elaboração própria, com base em Brasil (1995, 1996, 2006).
+| Situação da vendedora | Base do IRPJ | Base da CSLL | IRPJ e CSLL |
+| Presumido, imóvel de uso | 500.000 | 500.000 | 170.000 |
+| Presumido, imóvel de estoque | 96.000 | 144.000 | 36.960 |
+| Simples, imóvel de uso | 500.000 | 0 | 75.000 |
+
+A diferença entre as duas primeiras linhas é de R$ 133 mil, com preço e custo iguais. A explicação está na base: a presunção trata 8% da venda como lucro, e aqui o ganho efetivo foi de quase 42% do preço. Quem vende um imóvel de uso com valorização alta paga sobre a valorização inteira.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra que a regra do ganho nem sempre é pior. Até um preço próximo de R$ 770 mil, o imóvel de uso paga menos, porque quase não houve ganho, enquanto o estoque paga sobre a receita mesmo quando a margem é pequena. Acima desse ponto, cada R$ 100 mil a mais no preço acrescentam R$ 34 mil de imposto no imobilizado e cerca de R$ 3 mil no estoque.
+
+## CBS e IBS a partir de março de 2027
+A venda de imóvel feita por empresa do regime regular, que apura débito e crédito, terá CBS e IBS com alíquota reduzida à metade (Brasil, 2025, art. 261). Com os 10,5% previstos para 2027, são 5,25%. A cobrança começa em 1º de março, conforme o acordo homologado no Supremo e ainda sujeito ao plenário (Advocacia-Geral da União, 2026). Até lá, a venda de estoque segue com PIS e Cofins, de 3,65% no presumido cumulativo. A venda de imobilizado não paga essas duas contribuições (Brasil, 1998, art. 3º, § 2º, IV), de modo que, para a indústria do exemplo, a CBS é um custo novo.
+
+A lei prevê um abatimento, chamado redutor de ajuste. Para imóveis que a empresa já tinha em 31 de dezembro de 2026, ele corresponde ao valor de aquisição corrigido pela inflação ou, por opção, ao valor de referência apurado pelo Fisco (art. 258). O imposto incide apenas sobre o que passa desse valor. Se o redutor do galpão for de R$ 900 mil, a base será de R$ 300 mil, e os tributos, de R$ 15.750. Sem redutor, seriam R$ 63 mil.
+
+Quando o valor de referência não estiver disponível, a empresa pode usar uma estimativa de mercado com data de 31 de dezembro de 2026. Nasrallah (2026) explica que o documento pode ser produzido depois, desde que se refira a essa data, e que a escolha feita na primeira nota da venda não pode ser desfeita.
+
+## Situações que mudam o resultado
+A data relevante para CBS e IBS é a do ato de alienação, e a lei inclui a promessa de compra e venda (Brasil, 2025, art. 254, § 1º). Um contrato assinado em fevereiro e quitado em maio exige, portanto, leitura cuidadosa.
+
+A permuta entre imóveis não é tributada por CBS e IBS, exceto na parte paga em dinheiro (art. 252, § 2º, I). Já a empresa do presumido com receita anual acima de R$ 5 milhões deve verificar o acréscimo de 20% nos percentuais de presunção, que aumenta a conta do estoque. A venda pelo sócio, como pessoa física, segue outras regras e não pode ser comparada antes de incluir o custo de tirar o imóvel da empresa.
+
+## Como o Reino Unido tributa a venda
+No Reino Unido, a venda de prédio comercial novo, com menos de três anos, paga o imposto sobre valor agregado. O prédio antigo é isento, mas o vendedor pode optar pela tributação para manter o crédito dos seus gastos (Pinsent Masons, 2023).
+
+O critério britânico é a idade do prédio e a escolha do vendedor. O brasileiro alcança imóveis novos e antigos e usa o redutor para excluir o valor acumulado antes da reforma. Por isso, aqui a prova do custo histórico tem um peso que lá não tem.
+
+## O que levantar antes de anunciar o imóvel
+A conta começa pela função do imóvel e pelo valor contábil. No exemplo, ela vai de R$ 37 mil a R$ 170 mil de IRPJ e CSLL, e CBS e IBS acrescentam R$ 15.750 a partir de março.
+
+Reúna a escritura, a matrícula, o razão contábil com a depreciação, os comprovantes de ITBI e as provas de uso. Peça ao contador o cálculo com venda antes e depois de 1º de março, porque o ato de alienação define a regra. Se a empresa vai manter o imóvel, a tarefa é outra: documentar o redutor com data-base de 31 de dezembro de 2026, enquanto as informações de mercado estão disponíveis. Os efeitos sobre aluguel estão no artigo sobre [aluguel e venda de imóveis](/artigos/reforma-tributaria-aluguel-venda-imoveis/).
+""",
+ # 500.000 x 34% = 170.000; 1,2 mi x 8% x 25% = 24.000 + 1,2 mi x 12% x 9% = 12.960 = 36.960; 500.000 x 15% = 75.000; cruzamento 0,34(V-700)=0,0308V -> 769,7; CBS/IBS 300.000 x 5,25% = 15.750; 1,2 mi x 5,25% = 63.000; ganho/preço = 41,7%
+ graficos=[{
+  "titulo": "IRPJ e CSLL na venda, conforme o preço e a função do imóvel", "sub": "Em milhares de R$, lucro presumido, valor contábil de R$ 700 mil",
+  "x": "Preço de venda, em milhares de R$", "eixo_x": [700, 900, 1100, 1300, 1500], "eixo_y": [0, 50, 100, 150, 200, 250, 300],
+  "rot": ("venda por R$ {} mil", "R$ {} mil"), "fonte": "elaboração própria, com adicional do IRPJ sobre toda a base (Brasil, 1995, 1996).",
+  "linhas": [
+   ("Imóvel de uso (ganho de capital)", "r", [(700, 0), (1500, 272)], [(1200, 170, (-6, -10, "end")), (1500, 272, (-4, -10, "end"))]),
+   ("Imóvel de estoque", "l", [(700, 21.56), (1500, 46.2)], [(1200, 36.96, (0, -12, "middle")), (1500, 46.2, (-4, -12, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 9.249, de 26 de dezembro de 1995**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9249.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 9.430, de 27 de dezembro de 1996**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9430.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 9.718, de 27 de novembro de 1998**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 31 dez. 2026.",
+  "BRASIL. **Lei nº 13.259, de 16 de março de 2016**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13259.htm>. Acesso em: 31 dez. 2026.",
+  "NASRALLAH, A. **Venda de imóveis em 2027**: como pagar menos IBS, CBS e IR. Tributário nos Bastidores, 16 dez. 2026. Disponível em: <https://tributarionosbastidores.com.br/2026/12/venda-de-imoveis-em-2027-como-pagar-menos-ibs-cbs-e-ir/>. Acesso em: 31 dez. 2026.",
+  "PINSENT MASONS. **VAT on property transactions**. Londres, 8 nov. 2023. Disponível em: <https://www.pinsentmasons.com/en-gb/out-law/guides/vat-on-property-transactions>. Acesso em: 31 dez. 2026.",
+  "RECEITA FEDERAL DO BRASIL. **Solução de Consulta Cosit nº 95, de 24 de junho de 2026**. Disponível em: <https://fenacon.org.br/wp-content/uploads/2026/07/SC-Cosit-no-95-2026.pdf>. Acesso em: 31 dez. 2026.",
+  "VAINTRAUB; SPERB. **Solução Cosit 95/26 altera venda de imóveis no lucro presumido**. Migalhas, 21 jul. 2026. Disponível em: <https://www.migalhas.com.br/depeso/460639/solucao-cosit-95-26-altera-venda-de-imoveis-no-lucro-presumido>. Acesso em: 31 dez. 2026."],
+ pitch="Calculamos a venda com a contabilidade da sua empresa, comparamos datas e formas de contrato e organizamos os documentos do redutor de ajuste. O trabalho é feito com o seu contador, que confirma os saldos e a escrituração.",
+ msg="Olá! Minha empresa pretende vender um imóvel e quero calcular os impostos.",
+ chamada="Informe o regime tributário, o uso do imóvel, o valor contábil e o preço pretendido.",
+ faq=[("Posso passar o imóvel para o estoque e pagar menos?", "A Receita Federal entende que não. Pela Solução de Consulta Cosit nº 95, de 2026, o imóvel que já integrou o imobilizado gera ganho de capital, ainda que tenha sido reclassificado antes da venda. Há críticas técnicas a essa posição, sobretudo para empresas que têm a compra e venda de imóveis como atividade (Vaintraub; Sperb, 2026). Quem estiver nesse caso deve reunir contrato social, histórico de compras e vendas e contabilidade antes de decidir. Uma reclassificação feita às vésperas da venda, sem outra explicação, é a situação com menos apoio."),
+      ("Empresa do Simples paga quanto ao vender a sede?", "O ganho de capital é pago separadamente da guia do Simples, com alíquota de 15% sobre ganhos de até R$ 5 milhões. Em um ganho de R$ 500 mil, são R$ 75 mil. A base é o preço menos o custo contábil, e por isso a escrituração tem valor em dinheiro: sem registro do custo e das benfeitorias, o Fisco pode questionar a dedução. O preço da venda do imóvel usado na atividade não compõe a receita da atividade, mas confirme com o contador se a operação foi registrada dessa forma, para que não aumente a faixa do Simples."),
+      ("O que é o redutor de ajuste e quando preciso dele?", "É o valor que diminui a base de CBS e IBS na venda do imóvel. Para bens que a empresa possuía em 31 de dezembro de 2026, corresponde ao custo de aquisição corrigido pela inflação ou ao valor de referência (Brasil, 2025, art. 258). Ele também recebe o ITBI pago na compra. Só tem uso na venda feita por contribuinte do regime regular, mas a informação é da data da virada. No exemplo do texto, um redutor de R$ 900 mil reduz o tributo de R$ 63 mil para R$ 15.750, o que justifica documentá-lo mesmo sem venda prevista."),
+      ("Vender antes de março de 2027 compensa?", "Depende da função do imóvel. Para o imóvel de uso, a venda até 28 de fevereiro não tem PIS, Cofins, CBS nem IBS, enquanto a de março em diante terá 5,25% sobre o que passar do redutor. Para o estoque do presumido, a comparação é entre 3,65% sobre o preço inteiro e 5,25% sobre a parte acima do redutor, e a segunda pode ser menor. Se o comprador for empresa do regime regular, ele aproveitará o crédito e poderá aceitar um preço maior. A pressa só se justifica com essas contas feitas."),
+      ("A holding familiar segue a mesma regra?", "Segue a mesma lógica. O imóvel que a holding aluga costuma estar no imobilizado ou em investimentos, e a venda tende a gerar ganho de capital. Se a holding compra e vende com habitualidade e registra os bens em estoque desde a aquisição, a receita pode ser da atividade. A resposta da Receita de 2026 torna o histórico de cada imóvel mais importante do que a descrição no contrato social. Antes de vender, vale comparar também o custo de distribuir o dinheiro aos sócios, tema do artigo sobre [holding familiar](/artigos/holding-familiar-o-que-e-como-funciona/).")],
+ fontes=[],
+ leia=["reforma-tributaria-aluguel-venda-imoveis", "holding-familiar-o-que-e-como-funciona", "lucro-presumido-ou-lucro-real-2027"]),
+dict(slug="usado-na-troca-pelo-novo-conta-da-concessionaria", data="2026-12-31", chip=("credito", "Tributário"), crumb="Usado na troca pelo novo",
+ title="Usado na troca pelo novo: a conta da concessionária",
+ h1="Usado na troca pelo novo: a conta da concessionária com CBS e IBS",
+ desc="Avaliar o usado acima do mercado ou dar desconto no novo parece igual, mas muda o imposto. Veja a conta de uma troca com R$ 70 mil em dinheiro.",
+ alt="Carro usado e carro novo ligados por uma seta, com documento de compra",
+ llms="troca de carro usado por novo na concessionária com CBS e IBS em 2027: duas operações, crédito presumido na entrada do usado (LC 214, art. 171), débito sobre o preço cheio do novo, comparação entre avaliação maior do usado e desconto no novo, troca feita por empresa e comparação com o Texas.",
+ curta="a troca são duas operações: a concessionária vende o novo pelo preço cheio e compra o usado. O imposto do novo não diminui com a entrada do usado, mas a compra gera crédito para a revenda dele. Com R$ 70 mil em dinheiro nos dois casos, avaliar o usado em R$ 50 mil, quando ele vale R$ 45 mil, custa cerca de R$ 450 a mais em CBS e IBS do que dar o desconto no novo.",
+ corpo="""
+## Duas propostas que parecem iguais
+O cliente quer um carro novo e oferece o seu na troca. O vendedor pode elogiar o usado e avaliá-lo em R$ 50 mil, ou avaliá-lo em R$ 45 mil e dar R$ 5 mil de desconto no novo. Para o cliente, o valor a pagar em dinheiro é o mesmo.
+
+Para a concessionária, as duas propostas têm o mesmo resultado? A pergunta interessa a quem define a política de avaliação, ao gerente de seminovos e ao contador que fecha o mês. Também interessa à empresa que troca a frota, pois o preço escrito na nota define o crédito dela. Com a CBS e o IBS, que em 2027 somam 10,5% e serão cobrados a partir de 1º de março (Advocacia-Geral da União, 2026), a forma da proposta passa a ter um preço.
+
+## Troca, entrada e troco
+No comércio de veículos, chama-se troca a venda em que parte do pagamento é um carro. Em termos fiscais, há duas operações: a concessionária fornece o novo e adquire o usado. O valor dado ao usado é parte do pagamento do novo. O troco é a diferença em dinheiro, paga por uma das partes.
+
+Débito é o imposto sobre o que a loja vende. Crédito é o valor que ela pode descontar. Há aqui um crédito especial, o presumido, que a lei concede na compra de um bem usado de pessoa física, embora ela não cobre imposto ao vender (Brasil, 2025, art. 171).
+
+## A regra de cada ponta
+Na venda do novo, a base é o valor da operação inteiro, pago em dinheiro ou em bens. Quando parte do pagamento não é em dinheiro, a lei manda usar o valor de mercado (Brasil, 2025, art. 12, § 4º, III). O desconto que aparece na nota e não depende de evento futuro fica fora da base (art. 12, §§ 2º e 3º). Em nossa leitura, isso significa que o desconto dado no novo reduz o imposto, e a avaliação generosa do usado não reduz.
+
+Na compra do usado, o crédito é de 10,5% do valor pago à pessoa física, desde que o carro se destine à revenda. A concessionária precisa emitir um documento de entrada com os dados do vendedor, o valor e a declaração de que ele não é contribuinte (Brasil, 2026, art. 258, § 2º). O crédito fica preso ao veículo pelo Renavam, que é o número de registro do carro, e só abate o imposto da revenda dele.
+
+Essa última condição liga as duas pontas. Um valor maior no usado aumenta o crédito, mas o excesso se perde se a revenda não gerar imposto suficiente para absorvê-lo.
+
+## A conta de uma troca com R$ 70 mil em dinheiro
+O usado vale R$ 45 mil no mercado e, depois de preparado, será revendido por R$ 50 mil. Nas duas propostas, o cliente entrega o carro e R$ 70 mil. Os preços ao consumidor já incluem o tributo e por isso são divididos por 1,105. Deixamos fora da conta o ICMS, o Imposto Seletivo e o crédito da compra do novo na montadora, que são iguais ou próximos nas duas propostas.
+
+TAB|CBS e IBS da concessionária em duas propostas de troca (em R$)|elaboração própria, com alíquotas de 2027 (Brasil, 2025). Valores arredondados.
+| Etapa | Usado a 50 mil | Desconto no novo |
+| Preço do novo na nota | 120.000 | 115.000 |
+| Valor dado ao usado | 50.000 | 45.000 |
+| Débito do novo | 11.403 | 10.928 |
+| Débito na revenda do usado | 4.751 | 4.751 |
+| Crédito presumido do usado | 5.250 | 4.725 |
+| Crédito aproveitado | 4.751 | 4.725 |
+= CBS e IBS das duas vendas | 11.403 | 10.954 |
+
+A avaliação maior aumenta o débito do novo em R$ 475 e o crédito do usado em R$ 525. À primeira vista, compensaria. O problema está na revenda: ela gera R$ 4.751 de imposto, e os R$ 499 de crédito que passam disso não servem para outro carro. O resultado é um custo de R$ 449 a mais para o mesmo dinheiro recebido.
+
+## O ponto em que a avaliação começa a custar
+O Gráfico 1 mantém os R$ 70 mil em dinheiro e a revenda por R$ 50 mil, e varia apenas o valor atribuído ao usado.
+
+{grafico}
+
+AD
+
+As linhas andam juntas até R$ 45,2 mil, com queda pequena, e depois se separam. A distância entre elas é o crédito perdido. O ponto de virada é o preço de revenda dividido por 1,105, isto é, o valor da revenda sem o tributo. Abaixo dele, todo o crédito é aproveitado. Acima, cada R$ 1 mil a mais na avaliação custa R$ 95 de imposto.
+
+O gráfico oferece uma referência simples para a mesa de vendas: o valor do usado, somado ao que se vai gastar para prepará-lo, deve ficar abaixo do preço esperado de revenda sem imposto. A regra também protege a margem, porque pagar mais do que isso indica prejuízo no seminovo, com ou sem tributo.
+
+## Quando a resposta muda
+Se quem entrega o usado é uma empresa do regime regular, o crédito presumido não se aplica. Ela emite nota de venda, com o tributo que couber, e a concessionária usa o crédito comum. Um carro que ficou mais de doze meses no patrimônio dessa empresa e foi comprado até 2026 pode ter alíquota zero de CBS sobre a parte do preço que não supere o custo líquido de aquisição, se a compra pagou PIS e Cofins com alíquota positiva (Brasil, 2025, art. 406). Carros comprados com alíquota zero na revenda, situação comum em veículos, precisam de análise à parte.
+
+Se o comprador do novo é empresa do regime regular, ele aproveita o crédito do novo, e um preço de nota mais alto o favorece. A proposta com avaliação maior pode então interessar às duas partes, desde que o valor do usado corresponda ao mercado. A escolha da forma não autoriza escrever um valor que ninguém praticaria: a lei manda usar o preço de mercado, e o Fisco pode pedir laudos e recibos.
+
+Se o carro não for revendido, por ir para desmanche ou ficar para uso da loja, o crédito presumido deixa de ter função.
+
+## Como o Texas trata a mesma troca
+No Texas, o imposto estadual incide sobre a diferença. Em um carro de 25 mil dólares, com usado avaliado em 10 mil, a base é de 15 mil (Texas, [2026]). O usado reduz diretamente o imposto do novo. Nem todos os Estados americanos fazem isso: Califórnia, Havaí e Virgínia, além do Distrito de Colúmbia, tributam o preço cheio (Pescow, 2026).
+
+A comparação ajuda a entender a proposta brasileira. No Texas, avaliar bem o usado diminui o tributo do comprador. Aqui, o novo é tributado por inteiro, e o usado gera um crédito que pertence à loja e aparece apenas na revenda. Quem calcula o preço pela diferença, como lá, subestima o débito.
+
+## Como organizar a mesa de avaliação
+A troca reúne uma venda e uma compra, e a conta mais baixa surge quando cada uma traz o valor de mercado. No exemplo, isso economiza R$ 449 por carro. Em uma loja com 40 trocas parecidas por mês, seriam cerca de R$ 18 mil mensais.
+
+A concessionária pode adotar uma ficha de avaliação com três campos: preço esperado de revenda, custo de preparação e valor máximo do usado. Quando a negociação exigir mais, a diferença deve sair como desconto na nota do novo. A nota de entrada precisa ser emitida no dia da troca, com o Renavam. Teste a rotina no sistema antes de 1º de março de 2027. Os demais efeitos no setor estão na página das [concessionárias de veículos](/reforma-tributaria-por-setor/concessionarias-de-veiculos/).
+""",
+ # 120.000 x 10,5/110,5 = 11.402,71; 115.000 -> 10.927,60; 50.000 -> 4.751,13; 5.250; 4.725; 10.927,60+26,13 = 10.953,73; dif 448,98; virada 50.000/1,105 = 45.249; 449 x 40 = 17.960
+ graficos=[{
+  "titulo": "CBS e IBS das duas vendas, conforme o valor dado ao usado", "sub": "Em R$, com R$ 70 mil em dinheiro e revenda do usado por R$ 50 mil",
+  "x": "Valor atribuído ao usado, em milhares de R$", "eixo_x": [40, 45, 50, 55, 60], "eixo_y": [10000, 10500, 11000, 11500, 12000, 12500, 13000],
+  "rot": ("usado a R$ {} mil", "R$ {}"), "fonte": "elaboração própria, com alíquota de 10,5% e as regras de Brasil (2025, arts. 12 e 171).",
+  "linhas": [
+   ("Imposto total das duas vendas", "r", [(40, 11004), (45.249, 10951), (60, 12353)], [(45.249, 10951, (0, -12, "middle")), (50, 11403, (-6, -10, "end")), (60, 12353, (-4, -12, "end"))]),
+   ("Se todo o crédito fosse aproveitado", "l", [(40, 11004), (60, 10804)], [(50, 10904, (0, 20, "middle")), (60, 10804, (-4, 20, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Decreto nº 12.955, de 29 de abril de 2026**. Regulamenta a CBS. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html>. Acesso em: 31 dez. 2026.",
+  "PESCOW. **Does a trade-in reduce sales tax?**. NerdWallet, 30 nov. 2026. Disponível em: <https://www.nerdwallet.com/auto-loans/learn/does-a-trade-in-reduce-sales-tax>. Acesso em: 31 dez. 2026.",
+  "TEXAS. Comptroller of Public Accounts. **Motor vehicle sales tax guide**: trade-ins. Austin, [2026]. Disponível em: <https://comptroller.texas.gov/taxes/publications/96-254/trade-ins.php>. Acesso em: 31 dez. 2026."],
+ pitch="Montamos a política de avaliação do usado, a rotina da nota de entrada e a simulação das duas propostas para a equipe de vendas. A implantação é feita com o contador e com o responsável pelo sistema da concessionária.",
+ msg="Olá! Quero calcular o efeito da CBS e do IBS nas trocas da concessionária.",
+ chamada="Informe quantos carros usados entram por mês, o regime tributário e como a avaliação é feita hoje.",
+ faq=[("O imposto do carro novo incide só sobre a diferença em dinheiro?", "Não. A concessionária vende o novo pelo preço inteiro, e o usado é uma forma de pagamento. Em um carro de R$ 120 mil, com R$ 70 mil em dinheiro e um usado de R$ 50 mil, o débito é calculado sobre os R$ 120 mil, já com o tributo incluído: R$ 11.403. O usado entra na conta por outro caminho, o crédito presumido, que só é aproveitado quando ele for revendido. Entre a troca e a revenda, portanto, a loja paga o imposto do novo sem esse desconto, o que afeta o caixa quando o seminovo demora no pátio."),
+      ("O cliente precisa emitir nota do carro que entrega?", "A pessoa física que não é contribuinte não emite. Quem emite o documento de aquisição é a concessionária, com a identificação do cliente, o valor, a descrição do carro, a data, a natureza da operação e a declaração de que ele não é contribuinte ou é MEI (Brasil, 2026, art. 258, § 2º). Peça a assinatura dessa declaração no contrato da troca. Se o cliente for uma empresa, a situação se inverte, e ela deve emitir a sua própria nota de venda. Defina isso antes de fechar o preço, porque o crédito da loja muda."),
+      ("Posso avaliar o usado acima da tabela para fechar a venda?", "A loja pode pagar o que decidir pelo carro, mas o valor escrito deve ser o efetivamente negociado e ter explicação. Um usado acima da média pode valer mais por baixa quilometragem, versão ou opcionais, e o laudo registra isso. Quando a diferença é apenas uma forma de dar desconto, o caminho mais simples é lançar o desconto no novo. Além de custar menos imposto no exemplo deste texto, ele mantém o estoque de seminovos com custo realista, o que facilita a decisão de reduzir o preço quando o carro não sai."),
+      ("E se o usado ainda estiver financiado?", "A concessionária costuma quitar o saldo com o banco e abater esse valor da avaliação. O valor da aquisição continua a ser o preço combinado pelo carro, pago em parte ao banco em nome do cliente. Registre as duas parcelas no contrato e guarde o comprovante da quitação e a baixa da restrição no documento. Sem esses papéis, a loja pode ter dificuldade para demonstrar quanto pagou, e o crédito é calculado sobre o valor comprovado. A revenda também depende da baixa, porque o novo comprador precisa receber o carro livre para transferência."),
+      ("A regra vale para trocas feitas antes de março de 2027?", "Para o usado adquirido até 31 de dezembro de 2026, a lei prevê o crédito de CBS com a alíquota da data da revenda. Para o adquirido a partir de 1º de janeiro de 2027, vale a alíquota da data da compra (Brasil, 2025, art. 171, § 1º, II). Em janeiro e fevereiro de 2027 a cobrança estará adiada, e não encontramos orientação sobre o crédito das trocas feitas nesse intervalo. Até haver resposta, emita o documento de entrada em todas elas, com data, valor e Renavam, para não perder a prova.")],
+ fontes=[],
+ leia=["carro-comprado-de-pessoa-fisica-credito-cbs-ibs", "impostos-revenda-de-veiculos-usados", "venda-de-carro-em-consignacao-contrato-nota-e-responsabilidade"]),
+dict(slug="contrato-com-distribuidora-multa-galonagem-e-saida-do-posto", data="2026-12-31", chip=("contratos", "Contratos"), crumb="Contrato do posto com a distribuidora",
+ title="Contrato com a distribuidora: multa, galonagem e saída",
+ h1="Contrato com a distribuidora: multa, galonagem e saída do posto",
+ desc="O volume mínimo pode gerar multa mesmo sem quebra da exclusividade. Veja a conta de um contrato de cinco anos e o que levantar antes de trocar de bandeira.",
+ alt="Posto de combustível, contrato e calendário de cinco anos",
+ llms="contrato entre posto revendedor e distribuidora de combustíveis: exclusividade, galonagem mínima, bonificação antecipada, multa, Resolução ANP 948/2023, REsp 2.198.617/PR, redução pelo art. 413 do Código Civil, conta de um contrato de 9 milhões de litros e comparação com a União Europeia.",
+ curta="o posto pode sair, mas o custo depende de três números: o volume que falta comprar, o bônus ainda não amortizado e o valor dos equipamentos cedidos. Em um contrato de 9 milhões de litros, com multa de R$ 0,10 por litro não comprado, sair no terceiro ano custa R$ 360 mil para quem cumpriu o volume e R$ 504 mil para quem comprou menos. O juiz pode reduzir a multa, e a prova é o histórico de compras.",
+ corpo="""
+## O contrato que continua depois que o preço muda
+O posto assina com a distribuidora em um bom momento: recebe um valor antecipado, a pintura da bandeira e as bombas. Alguns anos depois, um concorrente sem bandeira vende mais barato na mesma avenida, e o dono pergunta se pode comprar de outro fornecedor.
+
+Quanto custa sair do contrato com a distribuidora, e o que acontece se o posto não atingir o volume combinado? A pergunta interessa a quem pretende trocar de bandeira, a quem está comprando um posto e a quem vai renovar. A resposta está menos na regra da agência reguladora e mais no contrato, que precisa ser lido junto com as notas de compra.
+
+## Bandeira, exclusividade e galonagem
+Bandeira é a marca da distribuidora exibida no posto. Exclusividade é a promessa de comprar só dela. Galonagem é o volume mínimo que o posto se compromete a adquirir, por mês ou no total do contrato. Bonificação é o dinheiro ou desconto que a distribuidora entrega no início, esperando recuperá-lo com as vendas.
+
+As quatro peças formam um financiamento. A distribuidora investe no ponto, e o volume é a forma de pagamento. Isso explica por que a multa costuma ser calculada em litros: cada litro não comprado é uma parte do investimento que não voltou.
+
+## O que a ANP regula e o que ela deixa ao contrato
+Pela norma da Agência Nacional do Petróleo, o posto que exibe uma marca pode vender combustível de outro fornecedor, desde que informe a origem na bomba (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, 2023, arts. 20, § 2º, e 27). Essa permissão é regulatória. Ela evita a punição da agência e não cancela a exclusividade assinada, de modo que a compra de terceiros ainda pode ser descumprimento do contrato (Moreira, 2026).
+
+A regra pode mudar. Uma nota técnica da própria agência, de setembro de 2026, propõe revogar essa permissão. O documento registra que, entre janeiro de 2025 e abril de 2026, poucos postos a usaram: no pico, 5,3% deles (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, 2026).
+
+No Judiciário, a Terceira Turma do Superior Tribunal de Justiça decidiu, em dezembro de 2025, que o Código de Defesa do Consumidor não se aplica a essa relação e que a exclusividade é válida (Consultor Jurídico, 2026). O contrato é tratado como empresarial, com presunção de equilíbrio e respeito à divisão de riscos (Brasil, 2002, art. 421-A). O posto que quiser discutir uma cláusula precisa mostrar fatos, e não apenas o tamanho da distribuidora.
+
+## A conta de um contrato de cinco anos
+Suponha um contrato de 60 meses com galonagem de 150 mil litros por mês, ou 9 milhões no total. A multa é de R$ 0,10 por litro não comprado. O valor é uma hipótese para o cálculo; cada contrato tem o seu.
+
+O posto A compra os 150 mil litros todos os meses. O posto B compra 110 mil, porque um concorrente abriu na região. A Tabela 1 mostra a multa se cada um sair em momentos diferentes.
+
+TAB|Litros que faltam (em milhares) e multa (em milhares de R$), conforme o mês de saída|elaboração própria, com multa de R$ 0,10 por litro.
+| Saída | Litros, posto A | Multa, posto A | Litros, posto B | Multa, posto B |
+| Mês 24 | 5.400 | 540 | 6.360 | 636 |
+| Mês 36 | 3.600 | 360 | 5.040 | 504 |
+| Mês 48 | 1.800 | 180 | 3.720 | 372 |
+| Mês 60 | 0 | 0 | 2.400 | 240 |
+
+A última linha merece atenção. O posto B chega ao fim do prazo, nunca comprou de outro fornecedor e ainda deve 2,4 milhões de litros. Muitos contratos preveem que, nesse caso, o prazo se estende até completar o volume. O posto acredita que está livre no mês 60 e continua vinculado por quase 22 meses, no ritmo em que compra.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra a distância entre os dois postos crescer com o tempo. No mês 12, ela é de R$ 48 mil; no fim, de R$ 240 mil. O custo de um volume mal dimensionado aparece pouco no primeiro ano, quando ainda seria mais simples renegociar.
+
+## Quando a multa pode ser reduzida
+O juiz deve reduzir a penalidade se o contrato foi cumprido em parte ou se o valor for manifestamente excessivo (Brasil, 2002, art. 413). A cláusula por litro já desconta o que foi comprado e, por isso, tende a resistir melhor do que uma multa fixa.
+
+As decisões olham para os volumes reais. Em um processo paulista, a cláusula de galonagem foi considerada válida, mas a multa foi afastada porque o total comprado no contrato superou a soma dos mínimos (Migalhas, 2020). Em Goiás, a Justiça manteve o volume mínimo em um contrato de 23,4 milhões de litros, que os sócios queriam reduzir para 14,42 milhões. A juíza entendeu que o volume era o meio de recuperar o investimento e que cabia ao posto avaliar sua capacidade ao assinar (Migalhas, 2023).
+
+O Conselho Administrativo de Defesa Econômica apontou outro limite. Em nota técnica de 2018, observou que a galonagem pode ser abusiva quando supera a demanda possível da região e que multa alta e prazo longo, juntos, podem prender o posto na prática (Conselho Administrativo de Defesa Econômica, 2018). O texto não obriga o juiz, mas indica a prova relevante: dados de demanda do município, número de postos e histórico de vendas.
+
+## O que mais entra na saída
+A multa por litro raramente vem sozinha. O contrato pode exigir a devolução do bônus não amortizado, a entrega de tanques e bombas e a retirada da marca. Pela norma da agência, depois de alterar o cadastro o posto tem até 15 dias para remover a identificação anterior (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis, 2023, art. 11). Somar bônus proporcional e multa pelo mesmo volume pode significar cobrar duas vezes o mesmo investimento, e essa é uma das primeiras contas a refazer.
+
+Quando a distribuidora é dona do terreno, ou o aluga e subloca ao posto, a saída envolve também o contrato de locação. E, se foi ela quem descumpriu o combinado, por exemplo no fornecimento, a parte prejudicada pode pedir o fim do contrato por culpa da outra (Brasil, 2002, art. 475).
+
+## Como a União Europeia limita a exclusividade
+Na União Europeia, a obrigação de comprar mais de 80% de um fornecedor é tratada como exclusividade. Para se beneficiar da isenção automática das regras de concorrência, ela não pode passar de cinco anos. Há uma exceção que lembra os postos: se o ponto pertence ao fornecedor, o prazo pode durar enquanto o revendedor ocupar o imóvel (União Europeia, 2022, arts. 1º e 5º).
+
+O Brasil não tem um teto geral equivalente. A duração é a que as partes assinaram, e a discussão ocorre depois, caso a caso. Para o posto brasileiro, os cinco anos servem como referência de negociação, sem força de regra.
+
+## O que fazer antes de notificar a distribuidora
+O custo da saída nasce do volume que falta, do bônus e dos equipamentos. No exemplo, o mesmo contrato custa R$ 360 mil ou R$ 504 mil no terceiro ano, conforme o histórico de compras.
+
+Antes de qualquer aviso, reúna o contrato com todos os aditivos, as notas de compra mês a mês, o livro de movimentação de combustíveis, os comprovantes do bônus e a lista de equipamentos. Com esses dados, compare três caminhos: cumprir até o fim, renegociar o volume ou sair com o valor calculado. Quem está para assinar pode propor volume pelo total do contrato, revisão se abrir concorrente próximo e bônus que se amortiza por mês. A mudança dos tributos sobre combustíveis está no artigo sobre [postos na reforma tributária](/artigos/reforma-tributaria-postos-de-combustiveis/).
+""",
+ # 9.000 mil; A: 9.000-150m; B: 9.000-110m. m24: 5.400/6.360; m36: 3.600/5.040; m48: 1.800/3.720; m60: 0/2.400; 2.400/110 = 21,8 meses; m12: 7.200 x 7.680 -> 48 mil
+ graficos=[{
+  "titulo": "Multa de saída, conforme o mês e o volume comprado", "sub": "Em milhares de R$, contrato de 9 milhões de litros e multa de R$ 0,10 por litro",
+  "x": "Mês da saída", "eixo_x": [0, 12, 24, 36, 48, 60], "eixo_y": [0, 200, 400, 600, 800, 1000],
+  "rot": ("mês {}", "R$ {} mil"), "fonte": "elaboração própria, com os dados da Tabela 1.",
+  "linhas": [
+   ("Compra 110 mil litros por mês", "r", [(0, 900), (60, 240)], [(36, 504, (8, -10, "start")), (60, 240, (0, 22, "end"))]),
+   ("Compra os 150 mil combinados", "l", [(0, 900), (60, 0)], [(24, 540, (-8, 18, "end")), (36, 360, (-8, 18, "end"))]),
+  ]}],
+ refs=["AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS. **Resolução ANP nº 948, de 5 de outubro de 2023**. Disponível em: <https://www.lex.com.br/resolucao-anp-no-948-de-5-de-outubro-de-2023>. Acesso em: 31 dez. 2026.",
+  "AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS. **Nota Técnica nº 5/2026/SDL-CMOV**. Rio de Janeiro, set. 2026. Disponível em: <https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/arquivos/cp-ap-31-2026/nota-tecnica-5.pdf>. Acesso em: 31 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.",
+  "CONSELHO ADMINISTRATIVO DE DEFESA ECONÔMICA. **Nota Técnica nº 36/2018/DEE/CADE**. Brasília, DF, 19 nov. 2018. Disponível em: <https://cdn.cade.gov.br/Portal/centrais-de-conteudo/publicacoes/estudos-economicos/advocacy/QIP-2018/SEI_CADE%20-%200549357%20-%20Nota%20T%C3%A9cnica%2036%20-%20ANEXO%20-%2008700002021-2013-15.pdf>. Acesso em: 31 dez. 2026.",
+  "CONSULTOR JURÍDICO. **CDC não se aplica a contratos entre postos e distribuidoras de combustíveis**. 16 jan. 2026. Disponível em: <https://www.conjur.com.br/2026-jan-16/cdc-nao-se-aplica-a-contratos-entre-postos-e-distribuidoras-de-combustiveis/>. Acesso em: 31 dez. 2026.",
+  "MIGALHAS. **Posto revendedor consegue afastar multa de distribuidora de combustível**. 13 ago. 2020. Disponível em: <https://www.migalhas.com.br/quentes/331980/posto-revendedor-consegue-afastar-multa-de-distribuidora-de-combustivel>. Acesso em: 31 dez. 2026.",
+  "MIGALHAS. **Juíza valida cláusula de volume mínimo de compra de combustível**. 3 nov. 2023. Disponível em: <https://www.migalhas.com.br/quentes/396394/juiza-valida-clausula-de-volume-minimo-de-compra-de-combustivel>. Acesso em: 31 dez. 2026.",
+  "MOREIRA, D. O. da C. **Fidelidade de bandeira e direito regulatório**. Migalhas, 16 nov. 2026. Disponível em: <https://www.migalhas.com.br/depeso/468648/fidelidade-de-bandeira-e-direito-regulatorio>. Acesso em: 31 dez. 2026.",
+  "UNIÃO EUROPEIA. **Regulamento (UE) 2022/720 da Comissão, de 10 de maio de 2022**. Disponível em: <https://lawplayer.com/eu/act/32022R0720>. Acesso em: 31 dez. 2026."],
+ pitch="Lemos o contrato e os aditivos, conferimos o volume com as notas de compra e calculamos o custo de cumprir, renegociar ou sair. Depois preparamos a proposta e conduzimos a conversa com a distribuidora, com os números documentados.",
+ msg="Olá! Quero entender o custo de sair do contrato com a distribuidora.",
+ chamada="Informe o prazo do contrato, o volume mínimo, o volume comprado e se houve bônus antecipado.",
+ faq=[("Posso comprar de outra distribuidora com a bandeira atual?", "A norma da ANP em vigor admite, desde que a origem do combustível esteja identificada na bomba, e há proposta de revogar essa permissão. O contrato, porém, pode exigir compra exclusiva, e então a operação permitida pela agência gera multa contratual (Moreira, 2026). As duas leituras precisam ser feitas separadamente. Verifique a cláusula de exclusividade, a penalidade prevista e se há tolerância registrada em e-mails. Uma compra isolada por falta de entrega da distribuidora é uma situação diferente e deve ser documentada no mesmo dia, com o pedido não atendido."),
+      ("Não atingi a galonagem. A multa é automática?", "Depende do texto do contrato. Alguns cobram mês a mês, outros comparam o total no fim, e outros estendem o prazo até completar o volume. No processo paulista citado, a multa foi afastada porque a soma das compras superou a soma dos mínimos (Migalhas, 2020). Por isso, o primeiro passo é montar uma planilha com o volume contratado e o comprado, mês a mês, e identificar os períodos de falta de produto ou de obra. Se a distribuidora aceitou volumes menores durante anos sem cobrar, reúna essa correspondência, porque ela pode influir na interpretação do contrato."),
+      ("Quem compra o posto assume o contrato da distribuidora?", "Pode assumir, conforme a forma do negócio. Na compra das quotas, a empresa é a mesma, e o contrato continua com ela. Na compra só do ponto ou dos equipamentos, é preciso verificar se há cláusula de transferência obrigatória e o que a distribuidora exige. Peça, antes de pagar, uma declaração dela com o volume pendente, o saldo do bônus e a relação de equipamentos cedidos. Um passivo de galonagem de R$ 500 mil muda o preço do posto. O vendedor também deve cuidar da liberação das garantias pessoais que deu."),
+      ("A distribuidora pode cobrar o bônus de volta?", "Pode, se o contrato previr e o posto sair antes do prazo. A cobrança deve considerar a parte já amortizada pelas compras feitas. Se o bônus de R$ 300 mil correspondia a 60 meses e o posto cumpriu 36, uma amortização mensal deixaria R$ 120 mil em aberto. Confira se a multa por litro já inclui a recuperação desse valor. Quando as duas cobranças têm a mesma finalidade, há argumento para afastar uma delas ou pedir a redução pelo juiz (Brasil, 2002, art. 413). O recibo do bônus e a cláusula que o criou são os documentos centrais."),
+      ("Vale a pena virar bandeira branca?", "A resposta exige comparar a diferença de preço de compra com o custo da saída e com a perda possível de clientes que preferem a marca. Se a economia for de R$ 0,08 por litro em 150 mil litros mensais, são R$ 12 mil por mês, e uma multa de R$ 360 mil levaria 30 meses para ser recuperada. No quarto ano do contrato, a multa menor muda o resultado. Faça a conta com o preço efetivamente oferecido por escrito, incluindo frete, prazo de pagamento e garantia de entrega, e não com o preço do dia anunciado por telefone.")],
+ fontes=[],
+ leia=["reforma-tributaria-postos-de-combustiveis", "multa-contratual-quanto-pode-cobrar", "contratos-longo-prazo-reforma-tributaria-clausulas"]),
+dict(slug="venda-de-carro-em-consignacao-contrato-nota-e-responsabilidade", data="2026-12-31", chip=("contratos", "Contratos"), crumb="Carro em consignação",
+ title="Venda de carro em consignação: contrato, nota e quem responde",
+ h1="Venda de carro em consignação: contrato, nota e quem responde",
+ desc="Consignação pode ser venda pela loja ou só intermediação, e isso muda a nota, o imposto e a responsabilidade. Veja a conta de um carro de R$ 80 mil.",
+ alt="Carro em exposição, contrato e chave ligados por uma seta",
+ llms="venda de carro usado em consignação: contrato estimatório (Código Civil, arts. 534 a 537) e intermediação com comissão, quem emite a nota, responsabilidade perante o comprador, transferência do veículo, CBS e IBS em 2027 na conta de um carro de R$ 80 mil, risco do dono se a loja quebrar e comparação com os Estados Unidos.",
+ curta="há dois contratos com o mesmo nome. No estimatório, a loja recebe o carro, vende em nome próprio e deve ao dono o preço combinado. Na intermediação, quem vende é o dono, e a loja recebe comissão. Em um carro de R$ 80 mil com R$ 8 mil para a loja, CBS e IBS são de R$ 760 na comissão e podem chegar a R$ 7.602 na venda pela loja, se o crédito não for admitido.",
+ corpo="""
+## O carro está na loja, mas de quem é a venda?
+O dono deixa o carro no pátio, combina receber R$ 72 mil e vai embora com um recibo. A loja anuncia por R$ 80 mil, encontra um comprador e entrega as chaves. Se o câmbio quebrar em um mês, se a multa antiga aparecer ou se a loja não repassar o dinheiro, cada um dirá que a venda era do outro.
+
+Na consignação de um carro, quem vende, quem emite a nota e quem responde pelo problema? A pergunta interessa ao lojista, ao dono que entrega o veículo e ao comprador. A palavra “consignação” não basta para responder, porque é usada para dois contratos com efeitos diferentes.
+
+## Dois contratos com o mesmo nome
+No contrato estimatório, que é a consignação do Código Civil, o dono entrega o bem à loja, que fica autorizada a vendê-lo. No prazo combinado, ela paga o preço ajustado ou devolve o carro (Brasil, 2002, art. 534). O que conseguir acima do preço é ganho dela.
+
+Na intermediação, a loja aproxima as partes e recebe comissão. O dono é o vendedor e assina a venda com o comprador. A remuneração é devida quando o negócio combinado se realiza (art. 725).
+
+Em ambos, o carro continua do dono enquanto não é vendido. A diferença está em quem assume a posição de vendedor, e dela decorrem a nota, o imposto e boa parte da responsabilidade.
+
+## O que o Código Civil atribui a cada parte
+No estimatório, a loja responde pelo preço mesmo que o carro seja furtado ou destruído sem culpa dela (Brasil, 2002, art. 535). Rigamonti e Oliveira (2022) apontam que essa é uma exceção à regra segundo a qual a coisa se perde para o dono. A consequência é direta: a loja que recebe carros em consignação precisa de seguro do pátio, com cobertura para veículos de terceiros.
+
+A lei também protege o dono. Os credores da loja não podem penhorar o carro enquanto o preço não for pago por inteiro (art. 536). Em troca, ele não pode vendê-lo por fora antes da devolução (art. 537). Sem um contrato com data, placa, preço e prazo, o dono terá dificuldade de provar que aquele carro no pátio não era estoque.
+
+TAB|Consignação de veículo: o que muda conforme o contrato|elaboração própria, com base em Brasil (1990, 2002, 2025). A coluna de tributos traz a nossa leitura.
+| Ponto | Loja vende (estimatório) | Loja intermedeia |
+| Quem é o vendedor | A loja | O dono do carro |
+| Nota da loja | De venda do veículo | De serviço, sobre a comissão |
+| Base de CBS e IBS | Preço de venda | Comissão |
+| Furto do carro no pátio | Loja paga o preço ao dono | Depende da culpa e do contrato |
+| Ganho da loja | Diferença entre os preços | Comissão combinada |
+
+## Quem responde diante do comprador
+Quando a loja vende em nome próprio a um consumidor, responde como fornecedora pelos defeitos do veículo (Brasil, 1990, art. 18). Na intermediação, ela costuma alegar que apenas apresentou as partes. Essa defesa é limitada: a lei prevê responsabilidade solidária de todos os que participam da ofensa ao consumidor (art. 7º, parágrafo único), e o comprador que escolheu, negociou e pagou na loja tende a vê-la como vendedora.
+
+Os casos julgados pelo Superior Tribunal de Justiça mostram os dois lados. Em um deles, uma revendedora foi condenada, junto com o comprador, por não transferir o veículo que comprou de um particular, o que deixou débitos em nome do antigo dono (Migalhas, 2021). Em outro, o carro estava em consignação e foi bloqueado por ordem judicial depois da venda. O tribunal reconheceu que o dono, como vendedor, devia assegurar a transferência livre (Superior Tribunal de Justiça, 2018).
+
+A leitura conjunta é útil para o contrato. O dono responde pela situação do carro, como dívidas, bloqueios e origem. A loja responde pelo que prometeu ao comprador e pela condução do negócio, incluídos o repasse e a transferência.
+
+## A conta de um carro de R$ 80 mil
+O comprador paga R$ 80 mil, o dono recebe R$ 72 mil e a loja fica com R$ 8 mil. Usamos os 10,5% de CBS e IBS previstos para 2027, com cobrança a partir de 1º de março (Advocacia-Geral da União, 2026), e uma loja do regime regular, que apura débito e crédito.
+
+Na intermediação, o tributo incide sobre a comissão. Dividindo R$ 8 mil por 1,105, a base é de R$ 7.240, e o imposto, de R$ 760. Na venda pela loja, a base é o preço: R$ 7.602 de débito. A lei concede crédito presumido na aquisição, para revenda, de bem usado de pessoa física (Brasil, 2025, art. 171). Sobre R$ 72 mil, seriam R$ 7.560, e restariam R$ 42 a pagar.
+
+Aqui há uma dúvida que precisa ficar clara. O crédito depende de aquisição documentada. No estimatório, em nossa leitura, a loja só adquire o carro quando decide ficar com ele ou o vende, e o regulamento não explica como emitir a nota de entrada nesse caso. Até haver orientação, há risco de o Fisco não aceitar o crédito.
+
+{grafico}
+
+AD
+
+O Gráfico 1 mostra o tamanho desse risco. Sem crédito, a venda pela loja paga perto de R$ 7 mil em qualquer preço da faixa, e o imposto consome quase todo o ganho de R$ 8 mil. Com a comissão, ele acompanha o ganho. Vender por R$ 76 mil um carro consignado por R$ 72 mil renderia R$ 4 mil à loja e geraria R$ 7.222 de tributo na hipótese sem crédito.
+
+## O que ainda pode mudar a resposta
+Hoje, a legislação federal permite que lojas de veículos tratem a revenda de usados como consignação para fins tributários, com imposto sobre a diferença (Brasil, 1998, art. 5º). Essa equiparação alcança PIS e Cofins, que a CBS substitui, e não encontramos regra igual na lei nova. A loja do Simples segue a tabela própria e deve verificar com o contador como a comissão é enquadrada.
+
+Se a consignante for uma empresa, ela emite a sua nota, e o crédito presumido não se aplica. Artigo recente sobre consignação em geral sustenta que a simples remessa do bem à loja não deve gerar CBS e IBS, que incidiriam na venda (Consultor Jurídico, 2026).
+
+E se a loja quebrar? O Superior Tribunal de Justiça já decidiu que o crédito do consignante entra na recuperação judicial quando a entrega do bem ocorreu antes do pedido. Mondini (2026) defende que o bem ainda não vendido deveria ser devolvido ao dono, e trata o tema como aberto. Para o dono, é uma razão para preferir prazos curtos e pagamento no ato da venda.
+
+## Como os Estados Unidos protegem o dono
+Nos Estados Unidos, quem deixa bens em consignação comercial pode perdê-los para os credores da loja se não registrar a operação em um cadastro público de garantias. Há exceções, entre elas os bens que eram de consumo pessoal antes da entrega (Morgan Lewis, [s.d.]). Assim, o particular que consigna o próprio carro tende a ficar fora dessa exigência, enquanto a empresa que consigna estoque precisa do registro.
+
+O Código Civil brasileiro protege o bem sem exigir cadastro. A facilidade tem um custo: a prova depende inteiramente do contrato que as partes guardaram.
+
+## O que deve estar no contrato antes de o carro entrar no pátio
+A consignação funciona quando o papel diz qual dos dois contratos foi escolhido e a nota segue o papel. No exemplo, a intermediação deixa o imposto em R$ 760 e evita a dúvida do crédito, enquanto a venda pela loja permite preço livre e exige mais documentos.
+
+O contrato deve trazer placa, Renavam, quilometragem e laudo de entrada, valor do dono, comissão ou margem, prazo de devolução, data do repasse, seguro, responsabilidade por multas e quem fará a transferência. O dinheiro deve seguir o mesmo desenho: na intermediação, o comprador paga ao dono, e a comissão, à loja. A loja pode revisar o modelo e testar as notas até 28 de fevereiro de 2027. Os demais tributos do setor estão no artigo sobre [revenda de veículos usados](/artigos/impostos-revenda-de-veiculos-usados/).
+""",
+ # 8.000 x 10,5/110,5 = 760,18 (base 7.239,82); 80.000 -> 7.601,81; 72.000 x 10,5% = 7.560; saldo 41,81; 76.000 -> 7.221,72; comissao 4.000 -> 380
+ graficos=[{
+  "titulo": "CBS e IBS da loja na consignação, conforme o contrato", "sub": "Em R$, com R$ 72 mil para o dono do carro",
+  "x": "Preço pago pelo comprador, em milhares de R$", "eixo_x": [72, 76, 80, 84, 88], "eixo_y": [0, 2000, 4000, 6000, 8000, 10000],
+  "rot": ("venda por R$ {} mil", "R$ {}"), "fonte": "elaboração própria, com alíquota de 10,5% (Brasil, 2025).",
+  "linhas": [
+   ("Loja vende, sem crédito admitido", "r", [(72, 6842), (88, 8362)], [(76, 7222, (0, -12, "middle")), (80, 7602, (0, -12, "middle")), (88, 8362, (-4, -12, "end"))]),
+   ("Loja intermedeia e recebe comissão", "l", [(72, 0), (88, 1520)], [(80, 760, (0, -12, "middle")), (88, 1520, (-4, -12, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Código de Defesa do Consumidor. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 9.716, de 26 de novembro de 1998**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9716.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 31 dez. 2026.",
+  "CONSULTOR JURÍDICO. **Fim da tributação na remessa?** Impactos da reforma tributária nas operações de consignação. 4 jul. 2026. Disponível em: <https://conjur.com.br/conjur-pdf/1909038/>. Acesso em: 31 dez. 2026.",
+  "MIGALHAS. **STJ**: revendedora é condenada por não transferir propriedade de veículo. 29 jun. 2021. Disponível em: <https://www.migalhas.com.br/quentes/347826/stj-revendedora-e-condenada-por-nao-transferir-propriedade-de-veiculo>. Acesso em: 31 dez. 2026.",
+  "MONDINI, J. G. **Contratos estimatórios e as recuperações judiciais**. Migalhas, 11 set. 2026. Disponível em: <https://www.migalhas.com.br/depeso/464034/contratos-estimatorios-e-as-recuperacoes-judiciais>. Acesso em: 31 dez. 2026.",
+  "MORGAN LEWIS. **Understanding consignments in retail bankruptcies**. [S. l.], [s.d.]. Disponível em: <https://www.morganlewis.com/pubs/understanding-consignments-in-retail-bankruptcies>. Acesso em: 31 dez. 2026.",
+  "RIGAMONTI, T. R. A.; OLIVEIRA, G. H. de. O contrato estimatório no Código Civil de 2002: origens e aplicabilidade. **Scientia Iuris**, Londrina, v. 26, n. 3, p. 122-144, nov. 2022. Disponível em: <https://ojs.uel.br/revistas/uel/index.php/iuris/article/download/44309/48345/245726>. Acesso em: 31 dez. 2026.",
+  "SUPERIOR TRIBUNAL DE JUSTIÇA. **Recurso Especial nº 1.713.096/SP**: compra e venda de veículo com intermediação. Relatora: Min. Nancy Andrighi. Terceira Turma, 20 fev. 2018. Informativo 621. Disponível em: <https://juris.damasio.com.br/jurisprudencia/julgado/621/compra-e-venda-de-veiculo-com-intermediacao>. Acesso em: 31 dez. 2026."],
+ pitch="Preparamos os dois modelos de contrato, o de venda pela loja e o de intermediação, com laudo de entrada, repasse e transferência. Com o contador da loja, definimos a nota de cada operação e simulamos o imposto por faixa de preço.",
+ msg="Olá! Quero revisar o contrato de consignação de veículos da minha loja.",
+ chamada="Informe quantos carros a loja recebe em consignação, como paga os donos e qual nota emite hoje.",
+ faq=[("Qual contrato é melhor para a loja?", "Depende do que a loja quer controlar. A venda em nome próprio permite escolher o preço e ficar com a diferença, mas traz a responsabilidade de vendedora e, em 2027, a dúvida sobre o crédito presumido. A intermediação tem imposto sobre a comissão e ganho conhecido, e exige que o dono assine a venda e receba do comprador. Para carros de valor alto e margem pequena, a segunda tende a ser mais segura no aspecto tributário. O que não funciona é assinar um modelo e operar como se fosse o outro, com pagamento e nota em nomes trocados."),
+      ("A loja pode vender por mais do que combinou com o dono?", "No contrato estimatório, sim. O dono recebe o preço ajustado, e a diferença remunera a loja (Brasil, 2002, art. 534). Na intermediação, o preço é do dono, e a loja recebe a comissão combinada. Se ela obtiver valor maior e não informar, abre espaço para cobrança da diferença. Para evitar o conflito, escreva se a remuneração é percentual, fixa ou a diferença acima de um valor mínimo e entregue ao dono uma cópia da proposta aceita. A transparência também ajuda a explicar a nota emitida."),
+      ("E se o carro for furtado ou batido na loja?", "No estimatório, a loja continua obrigada a pagar o preço, mesmo sem culpa (Brasil, 2002, art. 535). Na intermediação, a resposta depende de quem tinha a guarda, das condições do pátio e do contrato. Nas duas situações, o seguro resolve mais do que a discussão. Confira se a apólice cobre veículos de terceiros, test drive e deslocamentos e se há limite por carro. O laudo de entrada, com fotos e quilometragem, define o estado do veículo no momento em que a loja o recebeu e evita a disputa sobre riscos e avarias antigos."),
+      ("Quem deve fazer a transferência do veículo?", "O contrato deve nomear um responsável e um prazo. O dono precisa entregar o documento de transferência preenchido e comunicar a venda ao órgão de trânsito, e o comprador precisa registrar o carro em seu nome. Uma loja que deixou o registro no nome antigo foi condenada, junto com o comprador, a regularizar o registro e a indenizar o antigo dono (Migalhas, 2021). Uma medida simples é liberar o repasse final ou a entrega das chaves apenas com o comprovante da comunicação de venda, arquivado na pasta do veículo."),
+      ("O dono pode retirar o carro antes do prazo?", "Pode pedir a devolução, mas não vender por conta própria enquanto a loja estiver com o bem (Brasil, 2002, art. 537). O contrato deve dizer com quantos dias de aviso a retirada ocorre e se há reembolso de despesas, como preparação, anúncio e vistoria. Quando a loja já tem um comprador com sinal pago, a retirada pode gerar prejuízo, e convém prever essa situação. Um prazo de 30 a 60 dias, com renovação por escrito, costuma equilibrar a necessidade de exposição da loja e a do dono de receber.")],
+ fontes=[],
+ leia=["impostos-revenda-de-veiculos-usados", "carro-comprado-de-pessoa-fisica-credito-cbs-ibs", "usado-na-troca-pelo-novo-conta-da-concessionaria"]),
+dict(slug="emolumentos-de-cartorio-credito-para-a-empresa", data="2026-12-31", chip=("credito", "Tributário"), crumb="Crédito dos emolumentos",
+ title="Cartório: a empresa toma crédito dos emolumentos?",
+ h1="Cartório: a empresa cliente toma crédito de CBS e IBS dos emolumentos?",
+ desc="Sim, no regime regular, com nota em nome da empresa e tributo pago. Veja o custo líquido de um registro de R$ 3 mil e quais atos ficam sem crédito.",
+ alt="Fachada de cartório, nota fiscal e moeda com o símbolo de porcentagem",
+ llms="crédito de CBS e IBS sobre emolumentos de cartório para empresa cliente em 2027: regime regular, documento fiscal, extinção do débito, uso pessoal, Simples Nacional, nota por atendimento conforme a Anoreg/BR, custo líquido de um registro de R$ 3 mil com e sem repasse e decisão alemã sobre notas de notário emitidas à pessoa errada.",
+ curta="toma, se estiver no regime regular, se o ato servir à atividade e se a nota sair no nome e no CNPJ dela. Em um registro de R$ 3 mil com o tributo somado à tabela, a empresa paga R$ 3.315 e desconta R$ 315. A empresa do Simples paga os mesmos R$ 3.315 sem desconto. Atos no interesse pessoal dos sócios e notas emitidas para outra pessoa ficam sem crédito.",
+ corpo="""
+## O recibo que vai para a pasta errada
+A empresa registra a garantia de um empréstimo, lavra a escritura da nova sede e autentica documentos para uma licitação. O funcionário paga no balcão, muitas vezes com o próprio CPF no cadastro, e entrega o recibo ao financeiro como despesa. Até 2026, isso pouco importava. A partir de 1º de março de 2027, o papel pode valer dinheiro.
+
+A empresa que usa o cartório toma crédito de CBS e IBS sobre os emolumentos? A pergunta interessa a incorporadoras, bancos, indústrias que registram garantias e a qualquer empresa que compre um imóvel. Também interessa ao cartório, que passará a receber pedidos de nota com dados precisos. Quem suporta o tributo em cada Estado foi tema do artigo sobre [emolumentos de cartório](/artigos/emolumento-de-cartorio-quem-paga-cbs-e-ibs/); aqui tratamos do que a empresa recupera.
+
+## Emolumento, crédito e regime regular
+Emolumento é o preço tabelado do ato de cartório. CBS e IBS são os tributos que incidem sobre ele e somam 10,5% em 2027. Crédito é o direito de descontar, do imposto que a empresa deve sobre as suas vendas, o imposto cobrado nas suas compras.
+
+Só tem crédito quem está no regime regular, isto é, quem apura débito e crédito todo mês. A ideia é que o tributo não se acumule no custo de quem produz: ele passa de empresa em empresa e termina no consumidor final. O serviço do cartório entra nessa cadeia como qualquer outro serviço contratado.
+
+## As três condições para descontar
+A primeira é que o tributo do cartório tenha sido pago, por qualquer das formas previstas (Brasil, 2025, art. 47). A nota mostra o valor, e o crédito se confirma com a quitação. A segunda é o documento fiscal eletrônico válido (art. 47, § 1º, II). Recibo de balcão e selo digital provam o ato, mas não substituem a nota.
+
+A terceira é o destino. Não gera crédito o que a lei considera de uso pessoal, como o serviço contratado pela empresa e fornecido sem cobrança, ou abaixo do preço de mercado, aos sócios, empregados ou parentes (art. 57). O inventário do fundador pago pela empresa é o exemplo mais claro. O ato pode ter passado pelo caixa dela, e o interesse é da família.
+
+O valor do crédito corresponde ao tributo destacado. A associação nacional dos cartórios recomenda, por cautela, calcular CBS e IBS sobre tudo o que é cobrado do usuário, incluídas as parcelas destinadas a fundos e tribunais (Associação dos Notários e Registradores do Brasil, 2026b). Para a empresa cliente, isso eleva o imposto na nota e o crédito na mesma medida.
+
+## O custo líquido de um registro de R$ 3 mil
+O Estado define se o tributo é somado à tabela ou se precisa caber nela. A Tabela 1 combina essa regra com o regime da empresa cliente.
+
+TAB|Custo de um ato de R$ 3 mil para a empresa, após o crédito (em R$)|elaboração própria, com alíquotas de 2027 (Brasil, 2025).
+| Situação | Valor pago | Crédito | Custo líquido |
+| Tributo somado, regime regular | 3.315 | 315 | 3.000 |
+| Tributo somado, Simples na guia única | 3.315 | 0 | 3.315 |
+| Tributo dentro da tabela, regime regular | 3.000 | 285 | 2.715 |
+| Tributo dentro da tabela, Simples na guia única | 3.000 | 0 | 3.000 |
+
+Para a empresa do regime regular, a soma do tributo não aumenta o custo: ela paga R$ 315 a mais e desconta R$ 315. Onde o tributo cabe na tabela, o ato fica mais barato do que em 2026, porque parte do preço passou a ser imposto recuperável. Dividindo R$ 3 mil por 1,105, a base é de R$ 2.715, e o crédito, de R$ 285.
+
+A empresa do Simples não desconta (art. 47, § 9º, I), a não ser que opte por recolher CBS e IBS fora da guia. Um ato isolado não justifica essa opção, que depende do conjunto de compras e clientes.
+
+## O efeito para quem usa muito o cartório
+O Gráfico 1 mostra o custo líquido conforme o valor da tabela, nos dois extremos.
+
+{grafico}
+
+AD
+
+Em atos que somam R$ 5 mil, a distância entre as linhas é de R$ 1 mil. Uma incorporadora com 200 registros por ano de R$ 3 mil, em Estado que soma o tributo, teria R$ 63 mil de crédito anual. Se as notas saírem no CPF de quem foi ao balcão, esse valor vira custo. O gráfico mostra o benefício possível, e o cadastro no balcão decide se ele acontece.
+
+## Quem deve aparecer na nota
+A associação dos cartórios recomenda uma nota de serviço para cada atendimento e admite reunir em um só documento vários atos para o mesmo cliente (Associação dos Notários e Registradores do Brasil, 2026a). As recomendações que consultamos não dizem quem é o cliente quando o ato envolve várias partes.
+
+Em nossa leitura, a nota deve identificar quem contratou o serviço e responde pelo pagamento. Na compra de imóvel, sem cláusula diferente, escritura e registro ficam por conta do comprador (Brasil, 2002, art. 490). Se o vendedor assumir a despesa no contrato, a nota deve sair para ele. Quando um despachante ou advogado apresenta os papéis, ele age em nome da empresa, e os dados devem ser os dela. O reembolso ao despachante, sem nota em nome da empresa, deixa o crédito sem prova.
+
+Há ainda atos anteriores a 1º de março. Como a cobrança estará adiada em janeiro e fevereiro, conforme acordo que depende do plenário do Supremo (Advocacia-Geral da União, 2026), não haverá tributo pago nem crédito, mesmo que os valores apareçam na nota.
+
+## Um caso alemão sobre a pessoa errada na nota
+Na Alemanha, os honorários do notário têm imposto sobre valor agregado, e a empresa pode descontá-lo. Em 2014, o tribunal federal de finanças julgou o caso de sócios que venderam cerca de 94% das quotas de uma sociedade. O notário emitiu a nota para a sociedade, que descontou o imposto. O desconto foi negado, porque o serviço atendia aos sócios que vendiam, e não à atividade dela (Nieskoven, 2014).
+
+A lei brasileira tem texto próprio, e a decisão não vale aqui. O raciocínio, porém, ajuda a separar os atos. A alteração do contrato social por aumento de capital serve à empresa. A escritura de venda de quotas entre sócios serve aos sócios. Colocar o CNPJ na nota não muda o interessado no ato.
+
+## O que ajustar na rotina antes de março
+A empresa cliente do regime regular toma o crédito quando o ato é dela, a nota é dela e o tributo foi pago. No exemplo, isso vale R$ 315 por registro.
+
+A mudança de rotina é pequena. Envie ao cartório, com o pedido, a razão social, o CNPJ, o endereço e o e-mail para a nota. Oriente despachantes e funcionários a não usar o próprio CPF. No financeiro, crie uma conta separada para atos de interesse dos sócios e confira se cada pagamento tem nota com CBS e IBS destacados. Nos contratos de compra e venda e de financiamento, escreva quem paga as despesas e em nome de quem sairá a nota. O funcionamento geral está no artigo sobre [crédito de CBS e IBS](/artigos/credito-de-cbs-e-ibs-como-funciona/).
+""",
+ # 3.000 x 10,5% = 315; 3.000 x 10,5/110,5 = 285,07; liquido 2.714,93; 200 x 315 = 63.000; 5.000: 5.525 - 4.524,89 = 1.000,11
+ graficos=[{
+  "titulo": "Custo líquido do ato, conforme o Estado e o regime da empresa", "sub": "Em R$, após o crédito de CBS e IBS",
+  "x": "Valor da tabela para o ato, em R$", "eixo_x": [0, 1000, 2000, 3000, 4000, 5000], "eixo_y": [0, 1000, 2000, 3000, 4000, 5000, 6000],
+  "rot": ("ato de R$ {}", "R$ {}"), "fonte": "elaboração própria, com alíquota de 10,5%.",
+  "linhas": [
+   ("Simples, com tributo somado à tabela", "r", [(0, 0), (5000, 5525)], [(3000, 3315, (-6, -10, "end")), (5000, 5525, (-4, -12, "end"))]),
+   ("Regime regular, com tributo dentro da tabela", "l", [(0, 0), (5000, 4525)], [(3000, 2715, (6, 18, "start")), (5000, 4525, (0, 36, "end"))]),
+  ]}],
+ refs=["ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 31 dez. 2026.",
+  "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES DO BRASIL. **Recomendação Anoreg/BR nº 002/2026**. Brasília, DF, 7 out. 2026a. Disponível em: <https://www.anoreg.org.br/site/wp-content/uploads/2026/10/Recomendacao_ANOREG_BR_002_2026_.pdf>. Acesso em: 31 dez. 2026.",
+  "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES DO BRASIL. **Recomendação Anoreg/BR nº 004/2026**. Brasília, DF, 14 dez. 2026b. Disponível em: <https://www.irib.org.br/wp-content/uploads/2026/12/Recomendacao_004_2026_ANOREG_Brasil.pdf>. Acesso em: 31 dez. 2026.",
+  "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 31 dez. 2026.",
+  "NIESKOVEN, G. Verkauf von Kommanditanteilen: Gesellschaft selbst kann keine Vorsteuer aus Notarkosten ziehen. **GStB**, 24 out. 2014. Disponível em: <https://www.iww.de/gstb/steuerrecht-aktuell/vorsteuerabzug-verkauf-von-kommanditanteilen-gesellschaft-selbst-kann-keine-vorsteuer-aus-notarkosten-ziehen-f80239>. Acesso em: 31 dez. 2026."],
+ pitch="Mapeamos os atos de cartório da sua empresa, separamos os que geram crédito e ajustamos contratos, cadastro e rotina de notas. Para cartórios, revisamos o modelo de atendimento a clientes empresariais, junto com o contador da serventia.",
+ msg="Olá! Quero entender o crédito de CBS e IBS sobre as despesas de cartório.",
+ chamada="Informe o regime tributário, os atos mais frequentes e o gasto anual com cartório.",
+ faq=[("Recibo de cartório serve para tomar crédito?", "Não basta. A lei exige documento fiscal eletrônico idôneo (Brasil, 2025, art. 47, § 1º, II), e o recibo de emolumentos cumpre outra função, que é demonstrar a cobrança da tabela. Guarde os dois. Se o cartório entregar só o recibo, peça a nota de serviço com CBS e IBS em campos próprios e informe o CNPJ da empresa. A obrigação de emitir a nota no novo padrão começa em janeiro de 2027, segundo a associação do setor, mas o tributo só passa a ser cobrado em março. Notas de janeiro e fevereiro não geram valor a descontar."),
+      ("O protesto de um cliente devedor dá crédito?", "Em princípio, sim, quando a empresa credora paga os emolumentos e recebe a nota, pois a cobrança faz parte da atividade. Em muitos casos, porém, quem paga é o devedor, no momento de quitar ou cancelar o protesto. Então a despesa é dele, e o crédito, se couber, também. Verifique com o cartório ou com a central de protesto em nome de quem a nota será emitida em cada situação. Se a empresa antecipar valores e depois for reembolsada pelo devedor, registre as duas movimentações para não descontar um imposto que não suportou."),
+      ("Posso descontar o tributo da escritura de um imóvel da empresa?", "Pode, se o imóvel for usado na atividade e a nota estiver em nome da empresa compradora do regime regular. O crédito alcança CBS e IBS sobre os emolumentos. O ITBI, pago ao município, não gera esse crédito; ele tem outra utilidade, pois integra o redutor de ajuste que diminui o imposto em uma venda futura (Brasil, 2025, art. 258, § 6º). Se o imóvel for destinado à moradia de sócio, a despesa tende a ser considerada pessoal. Guarde a escritura, a nota e o comprovante do ITBI na mesma pasta do imóvel."),
+      ("Empresa do Simples pode recuperar esse imposto?", "Não, enquanto pagar CBS e IBS dentro da guia única (Brasil, 2025, art. 47, § 9º, I). O acréscimo no cartório será custo. A empresa pode optar por recolher os dois tributos fora da guia e, com isso, usar créditos, mas a decisão envolve todas as compras e vendas do semestre. O artigo sobre [CBS e IBS fora do DAS](/artigos/cbs-e-ibs-fora-do-das-simples-nacional/) traz a conta. Para atos grandes já previstos, como a escritura da sede, a empresa pode comparar o custo de concluí-los antes de março com o de esperar."),
+      ("A nota saiu no CPF do sócio. Dá para corrigir?", "Peça a correção logo, porque o caminho depende do sistema de notas do município ou do padrão nacional e pode ter prazo curto para cancelamento e nova emissão. Leve o pedido protocolado, o contrato que mostra a empresa como interessada e o comprovante de pagamento pela conta dela. Se o cartório não puder corrigir, a empresa ficará sem o documento que a lei pede, e o crédito terá pouca sustentação. Para evitar a repetição, inclua os dados fiscais no próprio requerimento do ato e confira a nota no balcão, antes de encerrar o atendimento.")],
+ fontes=[],
+ leia=["emolumento-de-cartorio-quem-paga-cbs-e-ibs", "credito-de-cbs-e-ibs-como-funciona", "alteracao-do-contrato-social-prazo-e-registro"]),
 ]
 
 # valor em reais não quebra de linha nas tabelas

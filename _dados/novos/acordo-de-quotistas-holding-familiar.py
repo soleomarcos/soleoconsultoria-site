@@ -5,7 +5,7 @@ ARTIGO = dict(slug="acordo-de-quotistas-holding-familiar", data="2027-01-05", ch
  desc="Se um irmão vende ao outro, quem fica de fora perde o controle. Veja quatro cláusulas prontas de preferência, preço, voto e impasse, com o motivo de cada uma.",
  alt="Figura de três pessoas ao lado de um contrato",
  llms="acordo de quotistas em holding familiar: Código Civil, arts. 1.010, 1.029, 1.031, 1.053, 1.057, 1.071 e 1.076; Lei 6.404, art. 118; CPC, arts. 501 e 861; exemplo de três irmãos com 33,3% cada, em que a venda de um a outro forma 66,7%; quatro cláusulas redigidas; estudo de oferta de compra e venda (Landeo e Spier).",
- curta="sem regra escrita, um irmão pode vender as quotas a outro sem consultar o terceiro, e quem comprar passa a mandar sozinho na holding. O acordo de quotistas evita isso com quatro cláusulas: preferência proporcional, critério de preço com parcelas, lista de votos que exigem todos e saída para o impasse. A preferência precisa constar também do contrato social.",
+ curta="sem regra escrita, um irmão pode vender as quotas a outro sem consultar o terceiro, e quem comprar passa a decidir sozinho na holding. O acordo de quotistas evita isso com quatro cláusulas: preferência proporcional, critério de preço com parcelas, lista de votos que exigem todos e saída para o impasse. A preferência precisa constar também do contrato social.",
  corpo="""
 ## O telefonema que mudou o controle
 Três irmãos herdaram partes iguais de uma holding que tem um galpão, quatro salas alugadas e 100% de uma distribuidora. Cada um tem 33,3%. Marta e Caio administram. Lúcio mora em outra cidade e precisa de dinheiro. Um dia ele vende tudo para Caio e avisa Marta por telefone, depois de assinado.
@@ -13,7 +13,7 @@ Três irmãos herdaram partes iguais de uma holding que tem um galpão, quatro s
 Marta pergunta se isso é permitido sem ouvi-la. Quase toda família com três ou mais filhos vai chegar a essa pergunta, em geral quando o pai já não está. A resposta está em uma regra curta do Código Civil, que só vale porque ninguém escreveu outra no lugar.
 
 ## O que são quota, contrato social e acordo de quotistas
-**Quota** é a fração da empresa que pertence a cada sócio; ela dá direito a lucro e a voto. **Contrato social** é o documento registrado na Junta, que obriga a sociedade e é visível a todos. **Acordo de quotistas** é o contrato assinado entre os donos das quotas, que pode ficar reservado, sobre como vender, votar e resolver brigas.
+**Quota** é a fração da empresa que pertence a cada sócio; ela dá direito a lucro e a voto. **Contrato social** é o documento registrado na Junta, que obriga a sociedade e é visível a todos. **Acordo de quotistas** é o contrato assinado entre os donos das quotas, que pode ficar reservado, sobre como vender, votar e resolver conflitos.
 
 Os dois se completam. O contrato social segura terceiros, e o acordo entra no detalhe que a família não quer tornar público. As regras para parentes que não são sócios ficam no [protocolo familiar](/artigos/protocolo-familiar-o-que-vale-como-contrato/). Aqui tratamos só das cláusulas de venda e de voto na holding. O conteúdo geral está em [acordo de sócios: o que incluir](/artigos/acordo-de-socios-o-que-incluir/).
 
@@ -53,7 +53,7 @@ A lista protege a minoria no que muda o patrimônio. Precisa ser curta. Se tudo 
 ### 4. Saída para o empate
 "Persistindo o impasse por 60 dias e após mediação, qualquer sócio poderá propor aos demais um preço por quota. Quem receber a proposta escolherá, em 30 dias, entre vender por esse preço ou comprar pelo mesmo preço."
 
-Quem propõe não sabe se vai comprar ou vender, o que o leva a dizer um preço que aceitaria dos dois lados. Sem cláusula, a lei manda prevalecer a decisão do maior número de sócios e, se o empate persistir, a do juiz (Brasil, 2002, art. 1.010, § 2º). Com dois sócios em 50%, sobra o juiz.
+Quem propõe não sabe se vai comprar ou vender, o que o leva a dizer um preço que aceitaria dos dois lados. Sem cláusula, a lei faz prevalecer a decisão do maior número de sócios e, se o empate persistir, a do juiz (Brasil, 2002, art. 1.010, § 2º). Com dois sócios em 50%, a decisão fica com o juiz.
 
 TAB|O que a lei faz no silêncio e onde escrever a regra|elaboração própria, com base em Brasil (1976; 2002; 2015).
 | Assunto | Se nada estiver escrito | Contrato social | Acordo |
@@ -64,7 +64,7 @@ TAB|O que a lei faz no silêncio e onde escrever a regra|elaboração própria, 
 
 AD
 
-## Quando a cláusula de compra e venda vira arma
+## Quando a cláusula de compra e venda favorece um dos lados
 A quarta cláusula é a mais elogiada e a que mais pede cuidado. Landeo e Spier (2013) testaram o mecanismo em experimentos e concluíram que o resultado fica mais equilibrado quando a oferta parte do sócio mais bem informado. Na holding dos irmãos, é quem administra. Se Marta, que está fora da gestão, for obrigada a propor o preço, tende a errar para o lado que a prejudica.
 
 O segundo cuidado é o caixa. Um irmão rico pode propor um preço baixo sabendo que o outro não tem dinheiro para comprar. Prazo de 30 dias, permissão para trazer um financiador e parcelas iguais às da segunda cláusula reduzem essa pressão. Sem isso, a regra premia quem tem mais dinheiro guardado.

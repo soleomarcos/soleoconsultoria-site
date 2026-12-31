@@ -10,14 +10,14 @@ ARTIGO = dict(slug="seguro-de-vida-entre-socios", data="2027-01-05", chip=("cred
 ## A viúva, o sócio e uma conta de R$ 1,5 milhão
 Paulo e Sérgio têm metade cada um de uma empresa de climatização que vale R$ 3 milhões. Paulo morre. A família dele não quer ser sócia e tem direito a receber a parte. Sérgio quer continuar e não tem R$ 1,5 milhão. A empresa também não.
 
-O corretor havia oferecido um seguro dois anos antes, e a conversa parou em uma pergunta que ninguém soube responder: quem contrata e quem recebe? Ela interessa a sociedades de dois ou três donos, sem herdeiro preparado e com pouco dinheiro parado. As demais regras entre eles estão em [acordo de sócios](/artigos/acordo-de-socios-o-que-incluir/). A resposta errada paga o prêmio por anos e deixa a dívida de pé.
+O corretor havia oferecido um seguro dois anos antes, e a conversa parou em uma pergunta que ninguém soube responder: quem contrata e quem recebe? Ela interessa a sociedades de dois ou três donos, sem herdeiro preparado e com pouco dinheiro parado. As demais regras entre eles estão em [acordo de sócios](/artigos/acordo-de-socios-o-que-incluir/). Com a resposta errada, a empresa paga o prêmio por anos e continua com a dívida.
 
 ## Haveres, capital segurado e beneficiário
 **Haveres** são o valor em dinheiro da participação de quem sai ou morre. **Capital segurado** é a quantia que a seguradora paga quando o fato acontece. **Proponente** é quem contrata, **segurado** é a pessoa cuja vida está coberta, e **beneficiário** é quem recebe.
 
 Os haveres são uma dívida da sociedade com a família. O capital é um crédito do beneficiário contra a seguradora. São dois caminhos independentes, e a lei não liga um ao outro. Se a família recebe o seguro e o contrato social não diz nada, ela pode receber também os haveres.
 
-## O que a lei manda fazer quando o sócio morre
+## O que a lei determina quando o sócio morre
 Com a morte, a quota é liquidada, salvo se o contrato dispuser de outra forma, se os sócios escolherem dissolver a empresa ou se houver acordo com os herdeiros (Brasil, 2002, art. 1.028). O valor sai de um balanço especial e é pago em dinheiro, em 90 dias, a não ser que o contrato preveja prazo diferente (art. 1.031, § 2º). Para R$ 1,5 milhão, isso dá R$ 500 mil por mês.
 
 O seguro tem lei nova. A Lei 15.040 trata dos seguros e traz três pontos para os sócios. Quem contrata sobre a vida de terceiro precisa declarar seu interesse, sob pena de nulidade, e o interesse só é presumido entre cônjuges, companheiros, pais e filhos (Brasil, 2024, art. 8º). Sócio não está na lista. O capital pago por morte não é herança (art. 116). E o seguro que garante direito patrimonial de terceiro segue, no que couber, as regras do seguro de dano: se o capital passar do valor garantido, a diferença vai para quem o segurado indicou (art. 97, parágrafo único).
@@ -37,7 +37,7 @@ Na primeira forma, Sérgio recebe R$ 1,5 milhão, compra as quotas da família e
 
 Na segunda, uma apólice por sócio basta. O imposto de renda da empresa no lucro real não alcança o capital recebido pela morte do sócio segurado (Brasil, 2018, art. 525). Para o lucro presumido, não localizamos regra igual, e a resposta deve ser confirmada antes da contratação.
 
-Na terceira, a família recebe direto, com isenção de imposto de renda na pessoa física (Brasil, 2018, art. 35, VII, "d") e sem o imposto estadual de herança (Brasil, 2026, art. 150, III). É a mais simples e a mais perigosa sem a cláusula. A família embolsa R$ 1,5 milhão e, no silêncio do contrato, ainda cobra R$ 1,5 milhão da empresa.
+Na terceira, a família recebe direto, com isenção de imposto de renda na pessoa física (Brasil, 2018, art. 35, VII, "d") e sem o imposto estadual de herança (Brasil, 2026, art. 150, III). É a mais simples de contratar e a que mais depende da cláusula. Sem ela, a família recebe R$ 1,5 milhão e ainda pode cobrar R$ 1,5 milhão da empresa.
 
 ## A cláusula que liga o seguro às quotas
 A redação abaixo é nossa e serve de base:
@@ -50,7 +50,7 @@ Ela resolve três discussões: o destino das quotas, a compensação do que a fa
 
 AD
 
-O Gráfico 1 mostra por que o "saldo" importa. Com capital fixo de R$ 1,5 milhão, a conta fecha só quando a empresa vale R$ 3 milhões. Se ela crescer para R$ 5 milhões, os haveres sobem para R$ 2,5 milhões, e falta R$ 1 milhão. Se cair para R$ 2,2 milhões, os haveres são de R$ 1,1 milhão, e sobram R$ 400 mil. Em nossa leitura do art. 97, a sobra vai para o beneficiário que o segurado indicou, e não para o sócio. O capital precisa acompanhar o valor da empresa, com revisão anual.
+O Gráfico 1 mostra por que o "saldo" importa. Com capital fixo de R$ 1,5 milhão, a conta fecha só quando a empresa vale R$ 3 milhões. Se ela crescer para R$ 5 milhões, os haveres sobem para R$ 2,5 milhões, e falta R$ 1 milhão. Se cair para R$ 2,2 milhões, os haveres são de R$ 1,1 milhão, e sobram R$ 400 mil. Em nossa leitura do art. 97, a sobra vai para o beneficiário que o segurado indicou. O capital precisa acompanhar o valor da empresa, com revisão anual.
 
 ## Quando a empresa recebe e vale mais por isso
 A segunda forma tem uma armadilha que chegou à Suprema Corte dos Estados Unidos. Dois irmãos tinham 77,18% e 22,82% de uma empresa de materiais. Ela contratou seguros de US$ 3,5 milhões sobre a vida de cada um e, com a morte do maior sócio, pagou US$ 3 milhões à família. O fisco sustentou que o seguro elevou o valor da empresa de US$ 3,86 milhões para US$ 6,86 milhões. A Corte concordou, e o imposto adicional foi de US$ 889.914 (Estados Unidos, 2024).

@@ -4,7 +4,7 @@ ARTIGO = dict(slug="intimacao-itr-valor-da-terra-nua-laudo", data="2027-01-18", 
  h1="Intimação do ITR: como defender o valor da terra nua, do primeiro aviso ao julgamento",
  desc="Fazenda de 800 hectares declarada a R$ 8 mil por hectare, e a Receita diz R$ 15 mil. Veja o prazo de cada fase, o que o laudo deve ter e quando vale pagar.",
  alt="Área plantada vista de cima com uma lupa e uma moeda",
- llms="intimação do ITR e valor da terra nua (VTN): Lei 9.393/1996, arts. 8º, 10, 14 e 19; Decreto 70.235/1972, art. 15 (impugnação em 20 dias úteis); Lei 8.218/1991, art. 6º; IN RFB 1.877/2019; Acórdão Carf 2102-004.316; Súmula Carf 200; exemplo de 800 hectares com diferença de R$ 8.400, multa de R$ 6.300 e risco de R$ 186.200 por ano se cair o grau de utilização.",
+ llms="intimação do ITR e valor da terra nua (VTN): Lei 9.393/1996, arts. 8º, 10, 14 e 19; Decreto 70.235/1972, art. 15 (impugnação em 20 dias úteis); Lei 8.218/1991, art. 6º; IN RFB 1.877/2019; Acórdão Carf 2102-004.316; Súmula Carf 200; exemplo de 800 hectares com diferença de R$ 8.400, multa de R$ 6.300 e risco de R$ 382.200 por ano se cair o grau de utilização.",
  curta="responda à primeira intimação com laudo de engenheiro habilitado, com registro de responsabilidade técnica, valor em 1º de janeiro do ano cobrado e preço por tipo de terra. Se vier a cobrança, a defesa tem 20 dias úteis e deve levar as provas junto. Antes de brigar, some a diferença de imposto, a multa e o efeito na venda futura.",
  corpo="""
 ## O envelope que o cliente deixou na gaveta
@@ -48,9 +48,9 @@ Pagar em até 30 dias da notificação reduz a multa pela metade; parcelar, redu
 GRAF|Gráfico 1 – O uso da terra custa mais do que o preço dela|Imposto e multa de um ano, em R$ mil, para 800 hectares|elaboração própria, com alíquotas de Brasil (1996). Exemplo, sem juros
 : Só o valor da terra muda = 14.7 | R$ 14,7 mil
 : Valor da terra, com pagamento em 30 dias = 11.6 | R$ 11,6 mil
-: Muda o valor e cai o uso para 50% a 65% = 186.2 | R$ 186,2 mil | *
+: Muda o valor e cai o uso para 50% a 65% = 382.2 | R$ 382,2 mil | *
 
-A terceira barra explica por que ler a carta inteira. Se a Receita também questionar a área usada, faltam R$ 106.400 de imposto e R$ 79.800 de multa por ano. Notas de insumos, de venda, contratos de parceria e a ficha de vacinação do gado provam o uso. Muitas vezes, a melhor aplicação do tempo está nelas, e não no laudo.
+A terceira barra explica por que ler a carta inteira. Se a Receita também questionar a área usada, faltam R$ 218.400 de imposto e R$ 163.800 de multa por ano. Notas de insumos, de venda, contratos de parceria e a ficha de vacinação do gado provam o uso. Muitas vezes, a melhor aplicação do tempo está nelas, e não no laudo.
 
 ## O valor baixo pode custar na venda da fazenda
 O VTN declarado também serve para o ganho de capital. A lei considera como custo e como preço de venda da terra os valores declarados no ITR dos anos da compra e da venda (Brasil, 1996, art. 19).
@@ -77,7 +77,7 @@ O escritório declara e guarda a prova. A resposta à intimação, a impugnaçã
   ("O laudo foi rejeitado", "Verificamos o motivo, a chance de completar a prova e os argumentos que não dependem do laudo, como a falta de aptidão agrícola no preço usado pela Receita.", "Olá! A Receita rejeitou o laudo da terra nua de um cliente."),
   ("O cliente vai vender a fazenda", "Calculamos com você o efeito do valor declarado na compra e na venda, antes do contrato. A data da assinatura pode mudar o imposto.", "Olá! Um cliente vai vender uma fazenda, e quero ver o efeito do valor declarado no ITR."),
  ],
- venda=dict(h="20 dias úteis para defender R$ 186,2 mil por ano",
+ venda=dict(h="20 dias úteis para defender R$ 382,2 mil por ano",
   abre="O imposto do valor da terra é pequeno, e o do uso da terra não é. A mesma carta pode trazer os dois, e a prova precisa chegar junto com a defesa. O escritório tem as notas, o engenheiro faz o laudo, e nós escrevemos a resposta. Cuidamos de:",
   faz=["resposta à intimação, com lista de provas por item;", "impugnação e recurso, com a conferência do preço usado;", "comparação entre pagar com desconto e discutir."],
   manda="Você envia a carta da Receita, a declaração do ano e o mapa da área.",

@@ -16,7 +16,7 @@ Dados: _dados/temas_site.py e _dados/problemas.py. Idempotente: remove os própr
 temas_site.py. Rodar depois do round10.
 """
 
-import hashlib, html, json, re, sys, unicodedata
+import hashlib, html, importlib.util, json, re, sys, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 
@@ -30,6 +30,11 @@ import barra  # noqa: E402
 from capas_icones import capa_de  # noqa: E402
 from problemas import LEIS, PROBLEMAS  # noqa: E402
 from temas_site import PRINCIPAL, REFORMA, SETOR_PADRAO, SETOR_TEMA, TEMAS  # noqa: E402
+
+# _ferramentas/chamadas.py tem o mesmo nome do arquivo de textos em _dados: carrega pelo caminho
+_m = importlib.util.spec_from_file_location("chamadas_html", HERE / "chamadas.py")
+chamadas = importlib.util.module_from_spec(_m)
+_m.loader.exec_module(chamadas)
 
 r5, r6 = r7.r5, r7.r6
 ROOT, SITE, HOJE, esc = Path(r5.ROOT).resolve(), r5.SITE, r5.HOJE, html.escape
@@ -422,7 +427,8 @@ def pg_temas(C):
         # páginas que a trilha não lista, mas cujo tema principal é este (entram sozinhas)
         novos = [k for k in C.values() if k.lang == "pt" and k.tipo in ("artigo", "boletim") and k.temas and k.temas[0] == t["slug"] and k not in tr and k not in mais]
         novos = sorted((k for k in novos if k.tipo == "artigo"), key=lambda k: k.url) + sorted((k for k in novos if k.tipo == "boletim"), key=lambda k: k.url, reverse=True)[:4]
-        c = "".join(f"<p>{esc(p)}</p>" for p in t["intro"])
+        ch = chamadas.saudada(chamadas.TEMAS_CH[t["slug"]], t["nome"])
+        c = "".join(f"<p>{esc(p)}</p>" for p in t["intro"]) + chamadas.bloco(ch)
         c += f'<h2>Leia nesta ordem</h2><p>{len(tr)} leituras, cerca de {sum(k.min for k in tr)} minutos no total.</p><ol class="tr11">' + "".join(item(k, n) for n, k in enumerate(tr, 1)) + "</ol>"
         c += '<h2>Respostas rápidas sobre o tema</h2><div class="gr11">'
         for i in t["problemas"]:
@@ -431,7 +437,7 @@ def pg_temas(C):
         c += "</div>"
         if mais or novos:
             c += '<h2>Aprofunde</h2><ul class="tr11 sm">' + "".join(item(k) for k in mais + novos) + "</ul>"
-        c += cta(f'Olá! Estou lendo sobre {t["nome"].lower()} no site e quero falar sobre a minha empresa.')
+        c += chamadas.topico(ch)
         prox = TEMAS[(x + 1) % len(TEMAS)]
         c += '<h2>Outros temas</h2><p class="tags11">' + "".join(f'<a href="/temas/{o["slug"]}/">{esc(o["curto"])}</a>' for o in TEMAS if o is not t) + f'</p><p><a href="/temas/{prox["slug"]}/">Próximo tema: {esc(prox["nome"])} →</a></p>'
         grava(f'/temas/{t["slug"]}/', "0.7", title=t["title"], desc=t["desc"], h1=t["nome"], lead=t["desc"], corpo=c, crumbs=[("Início", "/"), ("Temas", "/temas/")],

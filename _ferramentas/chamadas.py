@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Bloco "Qual é o caso da sua empresa?" e tópico comercial dos artigos (textos em _dados/chamadas.py
-e, nos artigos novos, nos campos casos e venda de _dados/artigos_empresa*.py). Páginas de setor: _dados/chamadas_setores.py.
+e, nos artigos novos, nos campos casos e venda de _dados/artigos_empresa*.py). Páginas de setor: _dados/chamadas_setores.py. Áreas e temas:
+_dados/chamadas_areas.py (os temas entram pelo round11, que monta a página).
 
 Uso: python3 _ferramentas/chamadas.py <repo> [--conferir]. Idempotente. Rodar depois do convite_meio e antes do round9.
 O bloco dos casos entra antes do primeiro subtítulo; o tópico ocupa o lugar de "Como podemos ajudar"
@@ -12,8 +13,10 @@ from urllib.parse import quote
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path.insert(0, str(ROOT / "_dados"))
+from areas import AREAS  # noqa: E402
 from artigos_empresa import ARTIGOS  # noqa: E402
 from chamadas import CHAMADAS  # noqa: E402
+from chamadas_areas import AREAS_CH, TEMAS_CH  # noqa: E402
 from chamadas_setores import SETORES_CH  # noqa: E402
 from novos_artigos import NOVOS  # noqa: E402
 
@@ -24,6 +27,8 @@ AJUDA = re.compile(r'(?:<!--vend-->.*?<!--/vend-->|<h2(?: id="como-podemos-ajuda
 CAIXA = re.compile(r'(?:<!--vend-->.*?<!--/vend-->|<section class="cta6">(?:(?!</section>).)*</section>)(?=<section class="faq")', re.S)
 AULA = re.compile(r' ?<a class="alt" href="[^"]*/aulas/#.*?</a>', re.S)
 SETOR = "reforma-tributaria-por-setor"
+AREA = "areas-de-atuacao"
+NOME = {a["slug"]: a["nome"] for a in AREAS}
 
 
 def confere(k, c):
@@ -73,6 +78,12 @@ def topico(c, aula=""):
     )
 
 
+def saudada(c, nome):
+    """As mensagens começam pelo nome da página de onde a pessoa veio."""
+    oi = f"Olá! Li a página de {nome}. "
+    return dict(casos=[(r, x, oi + m) for r, x, m in c["casos"]], venda={**c["venda"], "msg": oi + c["venda"]["msg"]})
+
+
 def poe(k, c, pasta="artigos"):
     p = ROOT / pasta / k / "index.html"
     if not p.exists():
@@ -80,15 +91,16 @@ def poe(k, c, pasta="artigos"):
     s = velho = p.read_text(encoding="utf-8")
     s = re.sub(r"<!--caso-->.*?<!--/caso-->", "", s, flags=re.S)
     if pasta == SETOR:  # a mensagem começa pelo nome do setor, tirado dos dados estruturados da página
-        oi = f'Olá! Li a página de {re.search(r"Consultoria em Reforma Tributária para ([^\"]+)", s)[1]}. '
-        c = dict(casos=[(r, x, oi + m) for r, x, m in c["casos"]], venda={**c["venda"], "msg": oi + c["venda"]["msg"]})
+        c = saudada(c, re.search(r"Consultoria em Reforma Tributária para ([^\"]+)", s)[1])
+    if pasta == AREA:
+        c = saudada(c, NOME[k])
     a = s.index("<article")
     h = re.search(r"(?:<!--ctm-->.*?<!--/ctm-->)?<h2[ >]", s[a:], re.S)
     i = a + h.start()
     s = s[:i] + bloco(c) + s[i:]
-    alvo = CAIXA if pasta == SETOR else AJUDA
+    alvo = CAIXA if pasta in (SETOR, AREA) else AJUDA
     s, n = alvo.subn(lambda m: topico(c, (AULA.search(m[0]) or [""])[0] if pasta == SETOR else ""), s, count=1)
-    if not n and pasta != SETOR and s.count('<section class="faq"') == 1:  # artigo sem "Como podemos ajudar": entra antes das perguntas e sai a caixa repetida depois delas
+    if not n and pasta == "artigos" and s.count('<section class="faq"') == 1:  # artigo sem "Como podemos ajudar": entra antes das perguntas e sai a caixa repetida depois delas
         s = re.sub(r'(<section class="faq".*?</section>)<div class="cta"><h2>Quer aplicar isso.*?</div>', r"\1", s, count=1, flags=re.S)
         s, n = s.replace('<section class="faq"', topico(c) + '<section class="faq"', 1), 1
     if not n:
@@ -99,11 +111,16 @@ def poe(k, c, pasta="artigos"):
         p.write_text(s, encoding="utf-8")
 
 
-erros = [f"{d['ARTIGO']['slug']}: faltam casos ou venda" for d in NOVOS if not (d["ARTIGO"].get("casos") and d["ARTIGO"].get("venda"))]
-CHAMADAS = {k: c for k, c in CHAMADAS.items() if c.get("casos")}
-erros += [x for k, c in CHAMADAS.items() for x in confere(k, c)] + [x for k, c in SETORES_CH.items() for x in confere(k, c)]
-if not erros and "--conferir" not in sys.argv:
-    erros = [x for x in [poe(k, c) for k, c in CHAMADAS.items()] + [poe(k, c, SETOR) for k, c in SETORES_CH.items()] if x]
-if erros:
-    sys.exit("\n".join(erros))
-print(f"chamadas: {len(CHAMADAS)} artigos e {len(SETORES_CH)} setores")
+def main():
+    erros = [f"{d['ARTIGO']['slug']}: faltam casos ou venda" for d in NOVOS if not (d["ARTIGO"].get("casos") and d["ARTIGO"].get("venda"))]
+    artigos = {k: c for k, c in CHAMADAS.items() if c.get("casos")}
+    erros += [x for k, c in artigos.items() for x in confere(k, c)] + [x for g in (SETORES_CH, AREAS_CH, TEMAS_CH) for k, c in g.items() for x in confere(k, c)]
+    if not erros and "--conferir" not in sys.argv:
+        erros = [x for x in [poe(k, c) for k, c in artigos.items()] + [poe(k, c, SETOR) for k, c in SETORES_CH.items()] + [poe(k, c, AREA) for k, c in AREAS_CH.items()] if x]
+    if erros:
+        sys.exit("\n".join(erros))
+    print(f"chamadas: {len(artigos)} artigos, {len(SETORES_CH)} setores, {len(AREAS_CH)} áreas e {len(TEMAS_CH)} temas")
+
+
+if __name__ == "__main__":
+    main()

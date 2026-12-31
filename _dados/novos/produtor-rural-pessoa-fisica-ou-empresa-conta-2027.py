@@ -32,7 +32,7 @@ TAB|Tributos em um ano, com receita de R$ 6 milhões|elaboração própria, com 
 
 Na primeira linha, há empate. Na segunda, a empresa com um sócio perde por pouco, e a empresa com dois sócios ganha R$ 113 mil, porque cada um recebe R$ 49,5 mil por mês, logo abaixo da retenção. Na terceira, os 20% protegem a pessoa física: o lucro sobe para R$ 2,4 milhões, mas a base continua em R$ 1,2 milhão.
 
-O porte também muda a resposta. Em uma fazenda de R$ 2 milhões de receita e R$ 600 mil de lucro, a empresa com um sócio paga menos, mesmo com margem de 30%. Ela recolhe R$ 93.800 pelas mesmas regras, e o lucro que sobra cabe em retiradas de cerca de R$ 42 mil por mês, abaixo da retenção. Na fazenda de R$ 6 milhões, a mesma margem passa desse limite. Por isso, olhe primeiro quanto cada sócio retira por mês e só depois a margem.
+O porte também muda a resposta. Em uma fazenda de R$ 2 milhões de receita e R$ 600 mil de lucro, a empresa com um sócio paga menos, mesmo com margem de 30%. Ela recolhe R$ 93.800: R$ 24.000 de imposto de renda, R$ 21.600 de CSLL e R$ 48.200 de Funrural. A pessoa física, já com a base limitada a 20%, recolhe R$ 134.295. A diferença vem da retirada: o lucro que sobra na empresa dá cerca de R$ 42 mil por mês, abaixo da retenção. Na fazenda de R$ 6 milhões, a mesma margem passa desse limite. Por isso, olhe primeiro quanto cada sócio retira por mês e só depois a margem.
 
 GRAF|Gráfico 1 – Com margem alta, a pessoa física para de subir|Tributos do ano com lucro de R$ 2,4 milhões, em R$ mil|elaboração própria, com os dados da Tabela 1. Exemplo
 : Pessoa física = 424.7 | R$ 424,7 mil

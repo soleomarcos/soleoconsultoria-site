@@ -27,9 +27,12 @@ FATOS = [
     ("Divisor da hora de trabalho", "210 desde 16/12/2026; 200 a partir de 16/12/2027", "Emenda Constitucional 141/2026 e Portaria MTE 2.041", "2026-12-25", "2027-12-01"),
     ("Salário mínimo de 2027", "R$ 1.743", "Decreto 13.219/2026", "2026-12-25", "2027-12-20"),
     ("Tabelas do INSS e do imposto de renda na folha", "tabelas de 2026", "Portaria interministerial e Receita Federal; as de 2027 saem em janeiro", "2026-12-25", "2027-01-12"),
+    ("Limites da Lei de Licitações em 2027", "dispensa abaixo de R$ 137.634,36 (obras) e de R$ 68.817,19 (demais); exclusiva de pequena empresa até R$ 137.634,36 por item; só para MEI até R$ 34.408,59; grande vulto R$ 275.268.741,15; compra verbal R$ 13.763,43", "Portaria MGI 10.379, DOU de 31/12/2026, lida em Atlas Público e O Fluminense (o DOU não abriu); LC 238/2026", "2026-12-31", "2027-01-04"),
 ]
 
 VENCIDAS = [
+    (r"130\.984,20|65\.492,11|261\.968\.421|13\.098,41|32\.746,05", r"2026", "limites de licitação de 2027: R$ 137.634,36 e R$ 68.817,19 (Portaria MGI 10.379/2026)"),
+    (r"80 mil por item", r"deixa de|deixou|antes|até 2026", "a licitação exclusiva de pequena empresa vai até R$ 137.634,36 por item em 2027 (LC 238/2026)"),
     (r"em 10% a presun[çc]", r"2026", "em 2027 o acréscimo do presumido é de 20% (LC 239/2026)"),
     (r"11,3%|11,2%", r"TCU|Tribunal de Cu?entas|estimad|estimat|10,5%", "a CBS de referência de 2027 é 10,5%, cobrada a 10,4%"),
     (r"(?:cobran[çc]a|cobrad[ao]s?|começam?|entram? em vigor|passam? a valer)[^.<]{0,50}\b(?:CBS|IBS)\b[^.<]{0,40}1º(?:/1/| de janeiro de )2027", r"adia|era |antes|previst|mar[çc]o", "a cobrança começa em 1º/3/2027"),

@@ -168,7 +168,7 @@
   "area": "reestruturacao-e-credito",
   "tema": "Aval e fiança: o que o sócio põe em risco",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "lote comercial"
  },
  {
@@ -176,7 +176,7 @@
   "area": "reestruturacao-e-credito",
   "tema": "Renegociar dívida com banco: como ler a proposta",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "lote comercial"
  },
  {
@@ -184,7 +184,7 @@
   "area": "negocios-imobiliarios",
   "tema": "Empresa que vende imóvel: quanto paga de imposto",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "lote comercial"
  },
  {
@@ -192,7 +192,7 @@
   "area": "contratos-empresariais",
   "tema": "Multa contratual: quanto pode cobrar",
   "base": "a conferir em lei, norma e decisão antes de escrever",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "lote comercial"
  },
  {
@@ -392,7 +392,7 @@
   "area": "consultoria-tributaria",
   "tema": "Usado na troca pelo novo: a conta da concessionária",
   "base": "LC 214, crédito presumido; dados do setor",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "artigo de setor",
   "setor": "concessionarias-de-veiculos"
  },
@@ -441,7 +441,7 @@
   "area": "contratos-empresariais",
   "tema": "Contrato com a distribuidora: multa, galonagem e saída do posto",
   "base": "Código Civil; decisões do STJ; ANP. Não repetir reforma-tributaria-postos-de-combustiveis",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "artigo de setor",
   "setor": "postos-de-combustiveis"
  },
@@ -466,7 +466,7 @@
   "area": "contratos-empresariais",
   "tema": "Venda de carro em consignação: contrato, nota e quem responde",
   "base": "Código Civil; CDC; regras de nota fiscal",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "artigo de setor",
   "setor": "comercio-de-veiculos-usados"
  },
@@ -507,7 +507,7 @@
   "area": "consultoria-tributaria",
   "tema": "Cartório: a empresa cliente toma crédito dos emolumentos?",
   "base": "LC 214; conferir a resposta curta que já está na página do setor",
-  "situacao": "pautado",
+  "situacao": "em revisão",
   "tipo": "artigo de setor",
   "setor": "cartorios"
  },

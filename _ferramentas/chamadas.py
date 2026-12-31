@@ -88,6 +88,9 @@ def poe(k, c, pasta="artigos"):
     s = s[:i] + bloco(c) + s[i:]
     alvo = CAIXA if pasta == SETOR else AJUDA
     s, n = alvo.subn(lambda m: topico(c, (AULA.search(m[0]) or [""])[0] if pasta == SETOR else ""), s, count=1)
+    if not n and pasta != SETOR and s.count('<section class="faq"') == 1:  # artigo sem "Como podemos ajudar": entra antes das perguntas e sai a caixa repetida depois delas
+        s = re.sub(r'(<section class="faq".*?</section>)<div class="cta"><h2>Quer aplicar isso.*?</div>', r"\1", s, count=1, flags=re.S)
+        s, n = s.replace('<section class="faq"', topico(c) + '<section class="faq"', 1), 1
     if not n:
         return f"{k}: não achei o tópico 'Como podemos ajudar' antes das perguntas frequentes"
     # sumário já montado (o round11 refaz quando a cadeia roda inteira)

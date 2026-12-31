@@ -4,7 +4,7 @@ Grupo: (nome, foto, frase da foto, página do grupo, [(foto, texto, endereço), 
 Item cuja página ou seção não existe não aparece. As fotos ficam em img/menu/ (640 px e "-m", 184 px) e saem
 de _ferramentas/fotos_menu.py. Só foto real e ligada ao assunto; origem de cada uma em FOTOS.
 """
-A, R, T = "/areas-de-atuacao/", "/reforma-tributaria-por-setor/", "/artigos/"
+A, R, T, M = "/areas-de-atuacao/", "/reforma-tributaria-por-setor/", "/artigos/", "/temas/"
 SETORES = [
     ("rural", "Produtor rural", "produtores-rurais-pj"), ("obra", "Construtora", "construtoras"),
     ("predios", "Imobiliária", "imobiliarias-e-corretores"), ("cozinha", "Restaurante", "restaurantes"),
@@ -13,9 +13,9 @@ SETORES = [
 ]
 GRUPOS = [
     ("Hoje", "feira", "Notícias, números e prazos do dia", "/boletim/", [
-        ("manchete", "Boletim diário", "/boletim/"), ("reais", "Economia hoje", "/#economia"),
+        ("manchete", "Boletim diário", "/boletim/"),
         ("congresso", "Tribunais e leis", "/decisoes-e-economia/"), ("dinheiro", "Painel de índices", "/indices-economicos/"),
-        ("lojista", "Agenda econômica", "/indices-economicos/#agenda"), ("notas", "Calendário empresarial 2027", "/calendario-empresarial-2027/"),
+        ("notas", "Calendário empresarial 2027", "/calendario-empresarial-2027/"),
         ("porto", "Bolsa e leilões públicos", "/oportunidades/"), ("obra", "Licitações abertas", "/licitacoes-abertas/")]),
     ("Meu setor", "lojista", "Os 100 setores, com conta de exemplo", R,
         [(f, n, f"{R}{s}/") for f, n, s in SETORES] + [("oficina", "Todos os 100 setores", R)]),
@@ -33,10 +33,11 @@ GRUPOS = [
         ("lojista", "Diagnóstico empresarial", "/diagnostico-empresarial/"), ("industria", "Custo de um funcionário", "/calculadora-custo-funcionario/"),
         ("dinheiro", "Simulador de CBS e IBS", "/simulador-cbs-ibs/"), ("contrato", "Materiais para baixar", "/materiais/"),
         ("notas", "Calendário empresarial 2027", "/calendario-empresarial-2027/"), ("socios", "Monte seu pacote", "/monte-seu-pacote/")]),
-    ("Artigos", "boi", "Estudos, história e economia", T, [
-        ("manchete", "Manchete e últimas", T), ("congresso", "Reforma Tributária", T + "#reforma"), ("contrato", "Contratos, sócios e clientes", T + "#contratos"),
-        ("socios", "Gestão, crédito e equipe", T + "#gestao"), ("predios", "Imóveis e campo", T + "#imoveis"), ("boi", "Negócios em Dados", "/negocios-em-dados/"),
-        ("notas", "Colunas", T + "#colunas"), ("feira", "Pessoas e empresas", T + "#pessoas"), ("dados", "Trilhas por tema", "/temas/")]),
+    ("Artigos", "boi", "Cada assunto na sua página", T, [  # um item por página; nada de âncora no meio de /artigos/
+        ("manchete", "Todos os artigos", T), ("congresso", "Reforma Tributária", M + "reforma-tributaria-2027/"), ("notas", "Simples e regimes", M + "simples-nacional-e-regimes/"),
+        ("dinheiro", "Preço e margem", M + "preco-e-margem/"), ("contrato", "Contratos", M + "contratos/"), ("socios", "Sócios e sucessão", M + "socios-e-sucessao/"),
+        ("industria", "Equipe", M + "equipe-e-trabalho/"), ("reais", "Caixa e dívidas", M + "caixa-credito-e-dividas/"), ("predios", "Imóveis", M + "imoveis/"),
+        ("boi", "Negócios em Dados", "/negocios-em-dados/"), ("feira", "Pessoas", M + "grandes-empresarios/"), ("dados", "Todos os assuntos", M)]),
     ("A consultoria", "socios", "Como trabalhamos com a sua empresa", "/servicos/", [
         ("contrato", "Serviços", "/servicos/"), ("congresso", "Áreas de atuação", A), ("notas", "Pré-atendimento", "/pre-atendimento/"),
         ("predios", "Aulas", "/aulas/"), ("lojista", "Parceiros", "/parceiros/"), ("reais", "Para contadores", "/para-contadores/"), ("manchete", "Exemplo de parecer", "/exemplo-de-parecer/"),

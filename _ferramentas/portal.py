@@ -16,7 +16,6 @@ from urllib.parse import quote
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
 sys.path[:0] = [str(ROOT / "_ferramentas"), str(ROOT / "_dados")]
 from menu import GRUPOS  # noqa: E402
-from secoes import FIXOS, PADRAO, SECOES  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
 ler = lambda p: (ROOT / p).read_text(encoding="utf-8")
@@ -29,7 +28,6 @@ data = lambda d: "/".join(reversed(d.split("-")))
 # ---------- artigos ----------
 def artigos():
     t = tira(ler("artigos/index.html"))
-    dados = set(re.findall(r"/artigos/([\w-]+)/", re.search(r"<main.*?</main>", ler("negocios-em-dados/index.html"), re.S)[0]))
     out = []
     for m in re.finditer(r'<a class="card[^>]*?/artigos/([\w-]+)/"[^>]*>(.*?)</a>', t, re.S):
         s, c = m[1], m[2]
@@ -38,8 +36,7 @@ def artigos():
         out.append(dict(
             slug=s, url=f"/artigos/{s}/", chip=chip[2], cls=chip[1],
             titulo=re.search(r"<h2>(.*?)</h2>", c, re.S)[1], desc=re.search(r'class="desc">(.*?)</span>', c, re.S)[1],
-            data=re.search(r'"datePublished": ?"(\d{4}-\d\d-\d\d)', p)[1],
-            sec=FIXOS.get(s) or ("dados" if s in dados else None) or next((i for i, _, e in SECOES if chip[2] in e), PADRAO)))
+            data=re.search(r'"datePublished": ?"(\d{4}-\d\d-\d\d)', p)[1]))
     return out
 
 
@@ -51,45 +48,17 @@ def img(s, tam, lazy=True):
 def capa(A):
     top = A[0]
     ord_ = sorted(A[1:], key=lambda a: a["data"], reverse=True)  # estável: em empate vale a ordem da lista
-    ult = ord_[:6]
+    ult = ord_[:4]
     li = lambda a: f'<li><a href="{a["url"]}"><b>{a["titulo"]}</b><span>{esc(a["chip"])} · {data(a["data"])}</span></a></li>'
     h = (f'<section class="cp14" aria-label="Destaques"><a class="mc14" href="{top["url"]}">{img(top["slug"], "(max-width:900px) 100vw, 720px", False)}'
          f'<span class="k14">{esc(top["chip"])}</span><h2>{top["titulo"]}</h2><p>{top["desc"]}</p><span class="d14">{data(top["data"])}</span></a>'
          f'<div class="ul14"><h2>Últimas</h2><ul>{"".join(map(li, ult))}</ul></div></section>')
-    # notícias: edições do boletim
-    b = ler("boletim/index.html")
-    ed = re.findall(r'<li><a href="(?:https://www\.soleoconsultoria\.com\.br)?(/boletim/[^"]+)"><time datetime="[^"]*">([^<]*)</time><b>(.*?)</b>', b, re.S)[:4]
-    h += ('<section class="nt14"><div class="hd14"><h2>Notícias</h2><a href="/boletim/">Todas as edições do boletim →</a></div><ul>'
-          + "".join(f'<li><a href="{u}"><span>{d}</span><b>{x}</b></a></li>' for u, d, x in ed) + "</ul></section>")
-    dc = re.findall(r'<article class="dec"[^>]*><p class="mt"><b>(.*?)</b>\s*([\d/]+)</p><h3[^>]*>(.*?)</h3>', ler("decisoes-e-economia/index.html"), re.S)
-    dc = sorted(dc, key=lambda x: x[1].split("/")[::-1], reverse=True)[:4]
-    h += ('<section class="nt14"><div class="hd14"><h2>Decisões dos tribunais</h2><a href="/decisoes-e-economia/">Todas as decisões →</a></div><ul>'
-          + "".join(f'<li><a href="/decisoes-e-economia/"><span>{o} · {d}</span><b>{x}</b></a></li>' for o, d, x in dc) + "</ul></section>")
-    vistos = {top["slug"]}
-    h += '<div class="sc14">'
-    for i, nome, _ in SECOES:
-        g = [a for a in ord_ if a["sec"] == i and a["slug"] not in vistos][:4]
-        if not g:
-            continue
-        p, *r = g
-        h += (f'<section id="{i}"><h2>{nome}</h2><a class="pr14" href="{p["url"]}">{img(p["slug"], "(max-width:700px) 100vw, 540px")}<b>{p["titulo"]}</b></a>'
-              + (f'<ul>{"".join(map(li, r))}</ul>' if r else "") + "</section>")
-    h = h.replace('<section id="dados"><h2>Negócios em Dados</h2>', '<section id="dados"><h2><a href="/negocios-em-dados/">Negócios em Dados</a></h2>')
-    return h + '</div><h2 class="td14" id="todos">Todos os artigos</h2>'
+    return h
 
 
 # ---------- menu ----------
-def menu(A):
-    sec = {a["sec"] for a in A}
-    eco = re.search(r'id="economia"', ler("index.html"))
-    ids = {i for i, _, _ in SECOES}
-
-    def ok(u):
-        a = u.partition("#")[2]
-        if u == "/#economia":
-            return bool(eco)
-        return existe(u) and (a not in ids or a in sec)
-
+def menu():
+    ok = existe  # página ainda sem texto (ex.: Pessoas) não entra no menu
     g = [[n, f, x, u, [i for i in its if ok(i[2])]] for n, f, x, u, its in GRUPOS]
     for f in {f for x in g for f in [x[1], *(i[0] for i in x[4])]}:
         assert (ROOT / f"img/menu/{f}-m.webp").exists(), f"foto do menu sem arquivo: {f}"
@@ -211,7 +180,7 @@ def main():
     t = re.sub(r'(<main class="idx[^>]*>)', lambda m: m[1] + bl(capa(A)), t, count=1)
     f.write_text(t, encoding="utf-8")
     from round8 import WA_MSG, wa
-    G = menu(A)
+    G = menu()
     js = JS.replace("__WA__", wa(WA_MSG)).replace("__G__", json.dumps(G, ensure_ascii=False, separators=(",", ":")))
     (ROOT / "assets/portal.js").write_text(js, encoding="utf-8")
     (ROOT / "assets/portal.css").write_text(CSS, encoding="utf-8")

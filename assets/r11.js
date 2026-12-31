@@ -112,6 +112,32 @@
   } catch (e) {}
   d.addEventListener("click", function (e) { var a = e.target.closest("[data-c11]"); if (a) ev("continuar_lendo", { origem: a.getAttribute("data-c11"), destino: a.getAttribute("href") }); });
 
+  /* ---- listas longas: 6 itens e o botão "Mostrar mais" ---- */
+  var velhos = { reforma: "reforma-tributaria-2027", contratos: "contratos", gestao: "caixa-credito-e-dividas", imoveis: "imoveis" };
+  if (location.pathname === "/artigos/" && velhos[location.hash.slice(1)]) location.replace("/temas/" + velhos[location.hash.slice(1)] + "/");
+  $$("main.idx .cards").forEach(function (c) { c.dataset.mais = 6; }); /* a lista de /artigos/ é marcada aqui: os geradores inserem artigo pelo texto exato da abertura dela */
+  $$("[data-mais]").forEach(function (cx) {
+    var ini = +cx.dataset.mais, lim = ini, its = [].slice.call(cx.children), nome = cx.dataset.nome || "artigos";
+    var capa = $$(".cp14 a").map(function (a) { return a.pathname; }), busca = false;
+    var pe = d.createElement("div"), st = d.createElement("p"), bt = d.createElement("button");
+    pe.className = ini < 6 ? "mm11 cur" : "mm11"; bt.type = "button"; bt.textContent = "Mostrar mais"; st.setAttribute("role", "status"); pe.append(bt, st); cx.after(pe); cx.classList.add("pr11");
+    var ap = function () {
+      var n = 0, v = 0;
+      its.forEach(function (i, x) {
+        var ok = !i._fora && (busca || capa.indexOf(i.pathname) < 0); /* o que já está nos destaques não se repete */
+        if (ok) n++; i.hidden = !ok || n > lim; if (!i.hidden) v++;
+      });
+      bt.hidden = v >= n; pe.hidden = n <= ini; st.textContent = "Mostrando " + v + " de " + n + " " + nome;
+    };
+    bt.addEventListener("click", function () {
+      var at = its.filter(function (i) { return !i.hidden; }).length; lim += 12; ap();
+      var p = its.filter(function (i) { return !i.hidden; })[at]; if (p) p.focus({ preventScroll: true });
+      ev("mostrar_mais", { visiveis: Math.min(lim, its.length) });
+    });
+    cx.filtra = function (b, tudo) { busca = b; lim = tudo ? 1e9 : ini; ap(); };
+    ap();
+  });
+
   /* ---- filtros (problemas e artigos) ---- */
   $$(".flt11").forEach(function (b) {
     var cx = $(b.dataset.lista), inp = $("input", b), bs = $$("button", b), st = $(".ct11", b), vz = $(".vz11"), f = "";
@@ -122,8 +148,10 @@
       its.forEach(function (i, x) {
         var g = i.dataset.r11m != null ? i.dataset.r11m.split(" ") : [i.closest("[data-g]").dataset.g];
         var ok = (!f || g.indexOf(f) > -1) && q.every(function (t) { return tx[x].indexOf(t) > -1; });
-        i.hidden = !ok; if (ok) n++;
+        i._fora = !ok; if (ok) n++;
       });
+      if (cx.filtra) cx.filtra(!!q.length); /* lista única: segue com 6 e o botão */
+      $$("[data-mais]", cx).forEach(function (l) { l.filtra(!!q.length, !!f || q.length > 0); }); /* várias listas: o filtro mostra tudo o que casa */
       $$("[data-g]", cx).forEach(function (s) { s.hidden = !$("[data-i]:not([hidden])", s); });
       st.textContent = f || q.length ? n + (n === 1 ? " resultado" : " resultados") : (cx.id === "prob11" ? its.length + " respostas" : "");
       if (vz) vz.hidden = n > 0;

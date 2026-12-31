@@ -22,6 +22,10 @@ Saídas (publicadas):
 import html, json, re, sys, unicodedata
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "_dados"))
+from chamadas_boletim import CHAMADAS_BOLETIM, PADRAO  # noqa: E402
 
 SITE = "https://www.soleoconsultoria.com.br"
 WA = "https://wa.me/5543991560185?text=Ol%C3%A1!%20Li%20o%20Boletim%20Empresarial%20e%20gostaria%20de%20agendar%20um%20atendimento."
@@ -692,6 +696,17 @@ def news_html(e, ad_slot):
     return '<div class="radar">' + "".join(out) + "</div>"
 
 
+def wa_edicao(e):
+    return "https://wa.me/5543991560185?text=" + quote(f'Olá! Li o boletim de {br(e["data"])}: "{e["titulo"]}". Quero falar sobre o efeito na minha empresa.')
+
+
+def chamada_html(e):
+    """Pergunta com convite depois da matéria principal (textos em _dados/chamadas_boletim.py ou no campo "chamada" da edição)."""
+    c = e.get("chamada")
+    p, x = (c["pergunta"], c["texto"]) if c else CHAMADAS_BOLETIM.get(e["data"], PADRAO)
+    return f'<div class="ctam"><p>{esc(p)} {esc(x)}</p><a href="{wa_edicao(e)}" target="_blank" rel="noopener" data-ev="wa_meio">Fale conosco</a></div>'
+
+
 def edition_page(e, prev, nxt, cfg, parts):
     head, header, footer = parts
     url = f"{SITE}/boletim/{e['slug']}/"
@@ -794,12 +809,12 @@ def edition_page(e, prev, nxt, cfg, parts):
         miolo = (
             (agenda_html(e) if domingo(e) else "") + numeros_html(e) + radar + opinioes_html(e)
             + f'<section class="an"><p class="ed-kick">{analise_rotulo(e)}</p><h2 id="analise">{esc(e["artigo"]["titulo"])}</h2>'
-            + re.sub(r"<(/?)h2", r"<\1h3", "".join(body_secs)) + "</section>"
+            + re.sub(r"<(/?)h2", r"<\1h3", "".join(body_secs)) + "</section>" + chamada_html(e)
             + (f'<h2 id="novos">Novo no site</h2><ul>{novos}</ul>' if novos else "")
             + historia_html(e) + ("" if domingo(e) else agenda_html(e))
         )
     else:
-        miolo = numeros_html(e) + semana_html(e) + "".join(body_secs) + radar + historia_html(e)
+        miolo = numeros_html(e) + semana_html(e) + "".join(body_secs) + chamada_html(e) + radar + historia_html(e)
     body = (
         f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › <a href="{SITE}/boletim/">Boletim</a> › {br(e["data"])}</nav><article>'
         f'<p class="ed-kick">{NOME} · {"Resumo da semana · " if semanal(e) else "A semana que começa · " if domingo(e) else ""}Edição nº {e["n"]} · {extenso(e["data"])}</p>'
@@ -817,7 +832,7 @@ def edition_page(e, prev, nxt, cfg, parts):
             if fontes and not e.get("referencias")
             else ""
         )
-        + f'<div class="cta"><h2>Quer avaliar o efeito na sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{WA}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div>'
+        + f'<div class="cta"><h2>Quer avaliar o efeito na sua empresa?</h2><p>Triagem de 5 minutos pelo WhatsApp, sem custo e sem compromisso.</p><a class="btn" href="{wa_edicao(e)}" target="_blank" rel="noopener">Fale conosco no WhatsApp</a></div>'
         + nav
         + "</article></main>"
     )

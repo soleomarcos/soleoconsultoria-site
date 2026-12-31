@@ -50,12 +50,29 @@
     if (tp && h.split("#")[0] !== location.href.split("#")[0]) ev("chamada", { method: tp, section: lugar(a), link_text: a.textContent.trim().slice(0, 40), page_path: P });
   });
   function lugar(a) {
-    var r = { ".caso": "caso", ".vend": "topico", ".ctam": "meio", ".fim17": "fim", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
+    var r = { ".caso": "caso", ".vend": "topico", ".rs11": "resultado", ".ctam": "meio", ".fim17": "fim", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
     for (k in r) if (a.closest(k)) return r[k];
     return "fixo";
   }
   $$(".caso details").forEach(function (x) {
     x.addEventListener("toggle", function () { if (x.open) ev("chamada", { method: "caso", section: "caso", link_text: $("summary", x).textContent.slice(0, 40), page_path: P }); });
+  });
+
+  /* ---- calculadoras: botão ao lado do resultado, com o valor calculado na mensagem ---- */
+  if (lg === "pt") [["form.sim #out", "o simulador de CBS e IBS"], ['form[data-calc="clt"] .r', "a calculadora de custo de um funcionário"], ['form[data-calc="cet"] .r', "a calculadora de custo do crédito"], ['form[data-calc="das"] .r', "a calculadora do Simples"]].forEach(function (x) {
+    var o = $(x[0]); if (!o) return;
+    var b = d.createElement("div"); b.className = "ctam rs11"; b.hidden = true;
+    b.innerHTML = '<p>Quer conferir este resultado com quem faz a conta e o contrato? Envie os valores e dizemos o que ajustar. A primeira reunião não tem custo.</p><a target="_blank" rel="noopener">Fale conosco</a>';
+    o.after(b);
+    var f = o.closest("form"), monta = function () {
+      var l = $("tr.hl", o), v = $(".v", o), c = l && $$("td", l), t = "", R = function (n) { return "R$ " + (+n || 0).toLocaleString("pt-BR"); };
+      if (c && x[0].indexOf("#out") > -1) t = +$("#rev").value > 0 ? "Vendas de " + R($("#rev").value) + " e compras de " + R($("#pur").value) + " no mês. " + c[0].textContent + ": " + c[1].textContent + "." : "";
+      else if (c && x[0].indexOf("clt") > -1) t = "Salário de " + R(f.elements.sal.value) + ". Custo médio por mês: " + c[1].textContent + ".";
+      else if (c && v) t = v.textContent.split(". ")[0].replace(/\.$/, "") + ".";
+      b.hidden = !t;
+      if (t) $("a", b).href = "https://wa.me/5543991560185?text=" + encodeURIComponent("Olá! Usei " + x[1] + " do site. " + t.replace(/\u00a0/g, " ") + " Quero conferir o resultado com vocês.");
+    };
+    new MutationObserver(monta).observe(o, { childList: true }); monta();
   });
 
   /* ---- anúncio bloqueado pelo navegador: não deixa espaço vazio ---- */

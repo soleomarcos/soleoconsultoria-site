@@ -14,6 +14,7 @@ FATOS = [
     ("Destaque de CBS e IBS na nota em janeiro e fevereiro de 2027", "10,4% e 0,1%, sem cobrança", "Comunicado conjunto da Receita Federal e do Comitê Gestor do IBS, 24/12/2026", "2026-12-25", "2027-01-11"),
     ("Programa de conformidade das notas", "será prorrogado até 28/2/2027; ato ainda não publicado", "Comunicado conjunto da Receita Federal e do Comitê Gestor do IBS, 24/12/2026", "2026-12-25", "2027-01-04"),
     ("NFS-e do Simples Nacional e da locação", "1º/3/2027", "Ato Conjunto RFB/CGIBS 27/2026", "2026-12-25", "2027-02-01"),
+    ("Imposto Seletivo de 2027, produto nacional", "refrigerante 2,6%, cerveja 4,2%, maior parte dos vinhos 8%, destilados até 24%, minério zero", "Lei 15.588/2026, arts. 19 e 22 e Anexo IV; projeto para 2028 até 31/5/2027 (art. 31)", "2026-12-31", "2027-06-01"),
     ("Locação de imóvel", "alíquota reduzida em 70% (3,15% em 2027)", "LC 214/2025, art. 261, parágrafo único", "2026-12-25", "2027-12-01"),
     ("Construção civil, corretagem e administração de imóvel", "alíquota reduzida em 50% (5,25% em 2027)", "LC 214/2025, arts. 252 e 261", "2026-12-25", "2027-12-01"),
     ("Saída do Simples Nacional por opção", "comunicada até 31/12 vale em 1º de janeiro seguinte; em janeiro já não retroage", "LC 123/2006, arts. 30 e 31, com o § 4º revogado pela LC 227/2026 em 30/11/2026; Resolução CGSN 190/2026", "2026-12-25", "2027-01-04"),
@@ -36,5 +37,6 @@ VENCIDAS = [
     (r"NFS-e[^.<]{0,60}1º(?:/1/| de janeiro de )2027", r"adiad|\bera\b", "NFS-e do Simples e da locação: 1º/3/2027"),
     (r"(?:janeiro e fevereiro|janeiro ou fevereiro) de 2027[^.<]{0,60}0,9%", None, "a nota de janeiro e fevereiro mostra 10,4% e 0,1%, sem cobrança"),
     (r"divisor (?:é |de )?220|(?:÷|/|por) 220\b(?! ?mil)", r"antes|até 15/12|anterior|antig|ficou|era |200|km|volts?|\bV\b", "o divisor é 210 desde 16/12/2026"),
+    (r"al[ií]quotas? (?:ainda )?depende[mr]? de lei ordin", None, "o Imposto Seletivo de 2027 tem alíquotas na Lei 15.588/2026"),
     (r"aluguel[^.<]{0,60}(?:crédito integral|crédito cheio)", r"\bnão\b|3,15|70%|só gera", "o aluguel gera crédito reduzido em 70%"),
 ]

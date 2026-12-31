@@ -39,7 +39,7 @@ GRUPOS = [
         ("notas", "Colunas", T + "#colunas"), ("feira", "Pessoas e empresas", T + "#pessoas"), ("dados", "Trilhas por tema", "/temas/")]),
     ("A consultoria", "socios", "Como trabalhamos com a sua empresa", "/servicos/", [
         ("contrato", "Serviços", "/servicos/"), ("congresso", "Áreas de atuação", A), ("notas", "Pré-atendimento", "/pre-atendimento/"),
-        ("predios", "Aulas", "/aulas/"), ("lojista", "Parceiros", "/parceiros/"), ("manchete", "Exemplo de parecer", "/exemplo-de-parecer/"),
+        ("predios", "Aulas", "/aulas/"), ("lojista", "Parceiros", "/parceiros/"), ("reais", "Para contadores", "/para-contadores/"), ("manchete", "Exemplo de parecer", "/exemplo-de-parecer/"),
         ("feira", "Sobre", "/sobre/"), ("dados", "Mapa do site", "/mapa-do-site/")]),
 ]
 # foto: número no Pexels (licença de uso comercial, sem exigência de crédito) e altura do corte, de 0 a 1

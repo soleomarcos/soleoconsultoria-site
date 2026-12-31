@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='clausula-de-limitacao-de-responsabilidade-ate-onde-vale',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Limite de responsabilidade',
     title='Cláusula de limitação de responsabilidade: até onde vale',

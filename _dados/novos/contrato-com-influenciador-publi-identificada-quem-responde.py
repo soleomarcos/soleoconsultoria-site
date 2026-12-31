@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='contrato-com-influenciador-publi-identificada-quem-responde',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Contrato com influenciador',
     title='Contrato com influenciador: quem responde pela publi',

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='exclusividade-do-fornecedor-lider-quando-fecha-o-mercado',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Exclusividade do líder',
     title='Exclusividade do fornecedor líder: quando fecha o mercado',

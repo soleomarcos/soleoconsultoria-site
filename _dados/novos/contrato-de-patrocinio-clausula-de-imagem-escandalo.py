@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='contrato-de-patrocinio-clausula-de-imagem-escandalo',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Contrato de patrocínio',
     title='Contrato de patrocínio: como sair quando há escândalo',

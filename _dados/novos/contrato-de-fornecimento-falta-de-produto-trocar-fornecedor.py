@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='contrato-de-fornecimento-falta-de-produto-trocar-fornecedor',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Falta de produto',
     title='Contrato de fornecimento: como não ficar sem mercadoria',

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='contrato-de-adesao-entre-empresas-clausula-abusiva',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Contrato de adesão',
     title='Contrato de adesão entre empresas: a cláusula abusiva cai?',

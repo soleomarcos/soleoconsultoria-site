@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='clausula-de-hardship-contrato-internacional-onerosidade-excessiva',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Cláusula de hardship',
     title='Cláusula de hardship: a saída para o contrato que encareceu',

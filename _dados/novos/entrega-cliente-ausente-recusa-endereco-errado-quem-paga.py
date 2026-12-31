@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='entrega-cliente-ausente-recusa-endereco-errado-quem-paga',
-    data='2027-02-09',
+    data='2027-02-11',
     chip=('contratos', 'Contratos'),
     crumb='Entrega que falhou',
     title='Cliente ausente na entrega: quem paga a segunda tentativa?',

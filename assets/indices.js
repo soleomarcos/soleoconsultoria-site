@@ -26,7 +26,7 @@
       if (q) q.textContent = dia(x.data, l, q.textContent);
     });
     d.dispatchEvent(new CustomEvent("indices", { detail: J.indices }));
-    $$("[data-g]").forEach(function (g) { var x = J.indices[g.getAttribute("data-g")]; if (x && x.serie.length > 2) grafico(g, x.serie); });
+    $$("div[data-g]").forEach(function (g) { var x = J.indices[g.getAttribute("data-g")]; if (x && x.serie.length > 2) grafico(g, x.serie); });
   }
 
   /* gráfico de linha com leitura ao passar o mouse, tocar ou usar as setas */
@@ -55,7 +55,7 @@
     sv.addEventListener("pointerleave", sai); sv.addEventListener("blur", sai);
     sv.addEventListener("keydown", function (e) { var k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); vai(Math.max(0, Math.min(u, at + k))); } });
   }
-  if ($("[data-ix],[data-g]")) fetch("/dados/indices.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(preenche).catch(function () {});
+  if ($("[data-ix],div[data-g]")) fetch("/dados/indices.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(preenche).catch(function () {});
 
 
   /* widgets do TradingView: só carregam quando chegam perto da tela */

@@ -195,7 +195,7 @@ for _m in _MAT:
 
 # árvore de conteúdos e artigos de _dados/novos/
 from novos_artigos import junta_temas  # noqa: E402
-from arvore import MIN_TEMA, PESSOAS, RESERVA, TROCA  # noqa: E402
+from arvore import MIN_TEMA, OUTROS, PESSOAS, RESERVA, TROCA  # noqa: E402
 from temas_novos import TEMAS_NOVOS  # noqa: E402
 SECUNDARIOS = {}  # /artigos/<slug>/: temas secundários declarados no arquivo do artigo
 _NOVO = {t["slug"]: t for t in TEMAS_NOVOS}
@@ -218,8 +218,11 @@ def _liga_arvore():
         for u in us:  # ainda sem página: o artigo fica no tema antigo ou no de reserva
             PRINCIPAL[u] = velho[u] if velho.get(u) not in (None, slug) else RESERVA[slug]
     ok = {t["slug"] for t in TEMAS}
+    for s, xs in OUTROS.items():  # o que está declarado no arquivo do artigo vale mais
+        if not SECUNDARIOS.get(f"/artigos/{s}/"):
+            SECUNDARIOS[f"/artigos/{s}/"] = xs.split()
     for u, xs in SECUNDARIOS.items():
-        SECUNDARIOS[u] = [x for x in xs if x in ok and x != PRINCIPAL[u]]
+        SECUNDARIOS[u] = [x for x in xs if x in ok and x != PRINCIPAL.get(u)]
 
 
 _liga_arvore()

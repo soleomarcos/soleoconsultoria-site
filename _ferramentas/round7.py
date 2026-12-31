@@ -112,7 +112,7 @@ def page_area(a):
     )
     body = (
         f'<main class="wrap"><nav class="crumbs" aria-label="Trilha"><a href="{SITE}/">Início</a> › <a href="{HUB_URL}">Áreas de atuação</a> › {esc(nm)}</nav>'
-        f'<article><p><span class="reg">Área de atuação · {a["pos"]}ª prioridade</span></p><h1>{esc(a["h1"])}</h1>'
+        f'<article><p><span class="reg">Área de atuação</span></p><h1>{esc(a["h1"])}</h1>'
         f'<p class="meta">Por Marcos Soléo e Mariana Ehlers Pinto · Atualizado em {r6.REV_BR}</p>'
         f'<p class="lead">{esc(a["lead"])}</p>' + kpis(a)
         + "<h2>O cenário</h2>" + "".join(f"<p>{esc(p)}</p>" for p in a["contexto"])
@@ -162,7 +162,6 @@ def page_hub():
     desc = "Consultoria jurídica, contábil e administrativa para empresas em 14 áreas: tributário, trabalhista, contratos, imobiliário, rural, societário e mais."
     faq = [
         ("O que a Soléo Consultoria Empresarial faz além da Reforma Tributária?", "Atende empresas em catorze áreas: tributário, trabalhista, contratos, responsabilidade civil, negócios imobiliários, atividade rural, licitações, contabilidade consultiva, holding e sucessão, societário, gestão e regularização, reestruturação, LGPD e compliance, e marcas. Todas com o jurídico, o contábil e o administrativo juntos."),
-        ("Como foi definida a ordem das áreas?", "Por um índice de 0 a 100 que soma demanda (30%), urgência até 2027 (20%), espaço competitivo nas buscas (15%), aderência à consultoria integrada (20%) e potencial de acompanhamento mensal (15%). Os dados de demanda vêm da Receita Federal, do CNJ, da Serasa, do INPI e da ANPD."),
         ("Preciso contratar todas as áreas?", "Não. O atendimento começa pelo problema mais urgente. Você pode montar um pacote com as áreas e os formatos que fazem sentido para a empresa."),
         ("Como começar?", f"Pelo WhatsApp {r5.WA_TXT}. Em uma triagem rápida, indicamos a área e o primeiro passo."),
     ]
@@ -181,7 +180,7 @@ def page_hub():
         ],
     }
     cards = "".join(
-        f'<li><p class="meta">{a["pos"]}ª prioridade · índice {str(a["indice"]).replace(".", ",")}</p><h3><a href="{a["url"]}">{esc(a["nome"])}</a></h3>'
+        f'<li><h3><a href="{a["url"]}">{esc(a["nome"])}</a></h3>'
         f'<p class="dado">{esc(a["kpis"][0][0])}: {esc(a["kpis"][0][1])}</p><p>{esc(a["desc"])}</p><a href="{a["url"]}">Ver a área →</a></li>'
         for a in ORD
     )
@@ -207,7 +206,7 @@ def page_hub():
         "</div>"
         "<h2>Por onde começar: o seu problema e a área que resolve</h2>"
         f'<div class="rk-wrap"><table class="rk"><thead><tr><th scope="col">Se a sua empresa precisa…</th><th scope="col">Área</th></tr></thead><tbody>{dores}</tbody></table></div>'
-        "<h2>As catorze áreas, em ordem de prioridade</h2>"
+        "<h2>As catorze áreas</h2>"
         f'<ul class="ag">{cards}</ul>'
         + r5.ad("2386684593")
         + "<h2>Por que jurídico, contábil e administrativo juntos</h2>"
@@ -218,12 +217,6 @@ def page_hub():
         f'<section class="cta6"><h2>Não sabe qual área é a sua?</h2><p>Conte o problema em uma mensagem, com as suas palavras. Respondemos com a área certa e o que fazer primeiro.</p>'
         f'<a class="btn" href="{wa(msg)}" target="_blank" rel="noopener" data-ev="wa_areas">Fale conosco no WhatsApp</a>'
         f' <a class="alt" href="{SITE}/diagnostico-empresarial/">Ou responda ao diagnóstico de 16 perguntas →</a></section>'
-        "<h2>Como a prioridade foi calculada</h2>"
-        "<p>Cada área recebeu cinco notas de 0 a 10: <b>demanda</b> (empresas atingidas e volume de buscas no Google), <b>urgência</b> (prazo ou norma nova até 2027), "
-        "<b>espaço</b> (quanto os resultados de busca ainda não são dominados por grandes marcas), <b>aderência</b> (quanto a área ganha com o atendimento integrado) e "
-        "<b>recorrência</b> (potencial de acompanhamento mensal). O índice pondera 30%, 20%, 15%, 20% e 15%.</p>"
-        '<div class="rk-wrap"><table class="rk"><thead><tr><th scope="col">Área</th><th class="n" scope="col">Demanda</th><th class="n" scope="col">Urgência</th>'
-        f'<th class="n" scope="col">Espaço</th><th class="n" scope="col">Aderência</th><th class="n" scope="col">Recorrência</th><th class="n" scope="col">Índice</th></tr></thead><tbody>{met}</tbody></table></div>'
         + r5.faq_html(faq)
         + r5.ad("6022356477")
         + f'<p><a href="{SITE}/servicos/">Serviços e formatos</a> · <a href="{SITE}/reforma-tributaria-por-setor/">Reforma Tributária por setor</a> · <a href="{SITE}/aulas/">Aulas</a></p>'
@@ -364,7 +357,7 @@ def patch_llms():
     t = p.read_text(encoding="utf-8")
     t = re.sub(r"\n## Áreas de atuação.*?(?=\n## |\Z)", "", t, flags=re.S)
     t = t.rstrip("\n") + (
-        f"\n\n## Áreas de atuação\n- [Áreas de atuação]({HUB_URL}): consultoria jurídica, contábil e administrativa para empresas em catorze áreas, ordenadas por um índice de demanda, urgência, espaço, aderência e recorrência.\n"
+        f"\n\n## Áreas de atuação\n- [Áreas de atuação]({HUB_URL}): consultoria jurídica, contábil e administrativa para empresas em catorze áreas.\n"
         + "\n".join(f"- [{a['nome']}]({a['url']}): {a['desc']}" for a in ORD)
         + "\n"
     )

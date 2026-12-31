@@ -171,6 +171,7 @@ CSS = """<style id="nl-css">
 @keyframes nlgrid{to{background-position:56px 56px,56px 56px}}
 @keyframes nlsweep{0%{left:-30%}60%,100%{left:110%}}
 .nl-hero .nl-wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.nl-tr{font-size:14px;margin:0 0 16px;color:#d8b371}.nl-tr a{color:#d8b371}
 .nl-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#d8b371;margin:0 0 14px}
 .nl-dot{width:8px;height:8px;border-radius:50%;background:#c89f54;box-shadow:0 0 0 0 rgba(200,159,84,.6);animation:nlpulse 2.4s infinite}
 @keyframes nlpulse{0%{box-shadow:0 0 0 0 rgba(200,159,84,.55)}70%{box-shadow:0 0 0 10px rgba(200,159,84,0)}100%{box-shadow:0 0 0 0 rgba(200,159,84,0)}}
@@ -951,6 +952,7 @@ def index_page(eds, cfg, parts):
     }
     body = (
         '<section class="nl-hero"><div class="nl-wrap"><div>'
+        f'<nav class="crumbs nl-tr" aria-label="Trilha"><a href="{SITE}/">Início</a> › Boletim</nav>'
         f'<p class="nl-eyebrow"><span class="nl-dot" aria-hidden="true"></span>Newsletter gratuita · todos os dias, às {HORA}</p>'
         f'<h1>{NOME.replace("Diário", "<em>Diário</em>")}</h1>'
         '<p class="sub">As principais notícias de economia, mercados, campo e tribunais, explicadas para quem decide na empresa. Leitura de 5 minutos.</p>'

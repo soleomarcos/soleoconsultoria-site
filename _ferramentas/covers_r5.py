@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from types import SimpleNamespace
 
 from PIL import Image
 
@@ -419,6 +420,13 @@ S["calendario-empresarial-2027"] = ("rt", "Calendário de 2027 com datas marcada
 <rect x="380" y="138" width="18" height="50" rx="9" fill="{INK}"/><rect x="682" y="138" width="18" height="50" rx="9" fill="{INK}"/>
 {''.join(f'<rect x="{330 + (i % 7) * 62}" y="{270 + (i // 7) * 58}" width="46" height="40" rx="7" fill="{GOLD if i in (4, 15, 19) else INK}" opacity="{1 if i in (4, 15, 19) else .14}"/>' for i in range(28))}</g>
 <g filter="url(#sh)"><circle cx="890" cy="340" r="84" fill="url(#cream)"/><path d="M850 370 q12 -14 12 -50 a28 28 0 0 1 56 0 q0 36 12 50 z" fill="{INK}"/><circle cx="890" cy="384" r="10" fill="{GOLD}"/></g>""")
+
+
+# capas de _dados/novos/
+sys.path.insert(0, str(AQUI.parent / "_dados"))
+from novos_artigos import junta_capas  # noqa: E402
+
+junta_capas(S, SimpleNamespace(**globals()))
 
 
 def main():

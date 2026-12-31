@@ -28,7 +28,7 @@ FATOS = [
     ("Salário mínimo de 2027", "R$ 1.743", "Decreto 13.219/2026", "2026-12-25", "2027-12-20"),
     ("Tabelas do INSS e do imposto de renda na folha", "tabelas de 2026", "Portaria interministerial e Receita Federal; as de 2027 saem em janeiro", "2026-12-25", "2027-01-12"),
     ("Limites da Lei de Licitações em 2027", "dispensa abaixo de R$ 137.634,36 (obras) e de R$ 68.817,19 (demais); exclusiva de pequena empresa até R$ 137.634,36 por item; só para MEI até R$ 34.408,59; grande vulto R$ 275.268.741,15; compra verbal R$ 13.763,43", "Portaria MGI 10.379, DOU de 31/12/2026, lida em Atlas Público e O Fluminense (o DOU não abriu); LC 238/2026", "2026-12-31", "2027-01-04"),
-    ("Tempo dos processos na Justiça", "até a sentença, no primeiro grau: 1 ano e 3 meses (conhecimento) e 4 anos e 11 meses (execução); idade dos processos pendentes: 2 anos e 5 meses e 4 anos e 9 meses", "CNJ, Justiça em Números 2026 (dados de 2025); os tempos até a sentença foram lidos na reprodução da Projuris", "2026-12-31", "2027-07-01"),
+    ("Tempo dos processos na Justiça", "até a sentença, no primeiro grau: 1 ano e 3 meses (conhecimento) e 4 anos e 11 meses (execução); idade dos processos pendentes: 2 anos e 5 meses e 4 anos e 9 meses", "CNJ, Justiça em Números 2026 (dados de 2025), p. 24, 243 e 246", "2026-12-31", "2027-07-01"),
 ]
 
 VENCIDAS = [

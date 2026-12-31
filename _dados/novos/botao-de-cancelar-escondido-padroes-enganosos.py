@@ -40,12 +40,16 @@ A primeira linha tem uma consequência direta no caixa: o que foi entregue sem p
 
 Estoque baixo de verdade pode ser anunciado. Data final verdadeira também. A infração está no dado falso ou no obstáculo, e a persuasão honesta continua livre.
 
+Para anunciar "restam 2 unidades", guarde o registro do estoque daquele momento. A lei exige que o anunciante mantenha os dados que sustentam a publicidade (Brasil, 1990, art. 36, parágrafo único), e um relatório diário exportado do sistema costuma bastar. No cronômetro, guarde o preço de antes e o de depois da data final. Se ele continuou igual quando o relógio zerou, o prazo era falso.
+
 AD
 
 ## Quanto um item pré-marcado devolve
 Suponha uma loja com 2.000 pedidos por mês e um seguro de R$ 14,90 que já vem marcado. Se 40% dos clientes concluem sem desmarcar, entram R$ 11.920 por mês. Parece receita boa.
 
 Agora inverta a premissa. Se a caixa viesse vazia, talvez 10% escolhessem o seguro, o que daria R$ 2.980. Os outros R$ 8.940 vieram de gente que não pediu nada. Em doze meses, são R$ 107.280 sujeitos à devolução, que pode ser em dobro quando não há engano justificável (Brasil, 1990, art. 42, parágrafo único). Os percentuais são hipóteses. Troque-os pelos da sua loja, comparando uma semana com a caixa marcada e outra com a caixa vazia. A diferença entre as duas é a sua exposição.
+
+Retirar a marca custa R$ 8.940 de receita por mês. Mantê-la soma o mesmo valor a uma dívida possível, que na devolução em dobro chegaria a R$ 214.560 em um ano. Os 200 clientes que querem o seguro continuam pagando os R$ 2.980, sem risco para a loja.
 
 ## O que o governo brasileiro já cobrou
 Em novembro de 2026, antes da Black Friday, a Secretaria Nacional do Consumidor notificou Amazon, Mercado Livre, Shopee, Temu e TikTok Shop. Pediu explicações sobre cronômetro que reinicia, escassez sem comprovação e adicional incluído no carrinho, com 72 horas para resposta. A medida foi preventiva e não declarou infração (Jusconsulta, 2026).
@@ -63,7 +67,7 @@ Se a sua cobrança se repete todo mês, veja também o que torna válida a [reno
  refs=["BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Código de Defesa do Consumidor. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Decreto nº 2.181, de 20 de março de 1997**. Dispõe sobre o Sistema Nacional de Defesa do Consumidor e as sanções administrativas. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/decreto/d2181.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Decreto nº 7.962, de 15 de março de 2013**. Regulamenta a contratação no comércio eletrônico. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm>. Acesso em: 31 dez. 2026.", "BRASIL. **Lei nº 15.211, de 17 de setembro de 2025**. Estatuto Digital da Criança e do Adolescente. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm>. Acesso em: 31 dez. 2026.",
   "JUSCONSULTA. **Senacon notifica grandes plataformas antes da Black Friday de 2026**. 24 nov. 2026. Disponível em: <https://www.jusconsulta.com.br/noticias/senacon-notifica-grandes-plataformas-antes-da-black-friday-de-2026>. Acesso em: 31 dez. 2026.",
   "LUGURI, J.; STRAHILEVITZ, L. J. Shining a light on dark patterns. **Journal of Legal Analysis**, v. 13, n. 1, p. 43-109, 2021. Disponível em: <https://academic.oup.com/jla/article/13/1/43/6180579>. Acesso em: 31 dez. 2026.",
-  "MATHUR, A. *et al.* Dark patterns at scale: findings from a crawl of 11K shopping websites. **Proceedings of the ACM on Human-Computer Interaction**, v. 3, CSCW, art. 81, 2019. Disponível em: <https://arxiv.org/abs/1907.07032v2>. Acesso em: 31 dez. 2026.",
+  "MATHUR, A. et al. Dark patterns at scale: findings from a crawl of 11K shopping websites. **Proceedings of the ACM on Human-Computer Interaction**, v. 3, CSCW, art. 81, 2019. Disponível em: <https://arxiv.org/abs/1907.07032v2>. Acesso em: 31 dez. 2026.",
   "PBS. **Amazon to pay $2.5 billion to settle FTC allegations it duped customers into enrolling in Prime**. 25 set. 2025. Disponível em: <https://www.pbs.org/newshour/economy/amazon-to-pay-2-5-billion-to-settle-ftc-allegations-it-duped-customers-into-enrolling-in-prime>. Acesso em: 31 dez. 2026."],
  pitch="Percorremos a sua loja como cliente, apontamos as telas que geram devolução ou multa e entregamos o texto corrigido.",
  msg="Olá! Quero que vocês confiram as telas de compra e cancelamento da minha loja virtual.",

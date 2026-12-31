@@ -54,6 +54,8 @@ GRAF|Gráfico 1 – O custo de honrar é bem menor do que o saldo que aparece no
 
 A conta muda com duas premissas. Se o aviso de encerramento fizer 80% resgatarem, o custo sobe para R$ 54.720. E, se cada cliente comprar além do saldo, a margem dessa venda abate parte do gasto. Teste os dois números com o histórico da sua loja.
 
+Vale dividir o custo pelo número de clientes. Com 45% de resgate, honrar sai por R$ 10,26 por pessoa cadastrada; com 80%, por R$ 18,24. Compare com o que a loja paga em anúncio para conquistar um comprador novo, número que aparece no painel da campanha. Se a conquista custa mais, encerrar o programa com aviso e prazo sai mais barato do que perder quem já compra.
+
 ## A data de validade pode vender mais, com um limite
 Breugelmans e Liu-Thompkins (2017) estudaram a adoção de prazo de expiração em um programa de fidelidade de várias lojas. O prazo elevou as compras, mas só entre clientes que conseguiam se adaptar, por usarem o programa em mais de um lugar. Para os demais, o efeito não apareceu.
 

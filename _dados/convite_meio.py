@@ -3,6 +3,7 @@
 Mensagem None: usa a do botão do fim do próprio artigo. Os artigos de Negócios em Dados têm a deles em estudos.py (CTAM)."""
 _O = "Olá! Li o artigo sobre "
 CONVITES = {
+    "cursos-gratuitos-reforma-tributaria-gestao": ("Já estudou o assunto e a dúvida é sobre a sua empresa? Conte o caso, e vemos com você o que decidir primeiro.", _O + "os cursos gratuitos e tenho uma dúvida sobre a minha empresa."),
     "aval-e-fianca-o-que-o-socio-poe-em-risco": ("O banco pediu a sua assinatura como garantia? Envie o contrato antes de assinar e mostramos o que você coloca em risco.", None),
     "contrato-com-distribuidora-multa-galonagem-e-saida-do-posto": ("Quer trocar de bandeira ou não atinge a galonagem? Envie o contrato e calculamos o custo da saída.", None),
     "emolumentos-de-cartorio-credito-para-a-empresa": ("Sua empresa paga cartório todo mês? Verificamos quais atos vão gerar crédito e em nome de quem a nota deve sair.", None),

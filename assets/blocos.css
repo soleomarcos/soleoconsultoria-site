@@ -130,3 +130,6 @@ html .ad:not(:has(ins[data-ad-status="filled"])){min-height:0;height:0;margin:0;
 @media(max-width:620px){:root{--bg:14px}html #sobre .duo>.about{padding:18px}html #sobre .duo .about>img{width:84px;height:84px;margin:2px 16px 10px 0}html .formats{display:grid!important;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}html .formats .fmt{min-width:0;width:auto;max-width:none}
 html section.pk>article,html main section.ofr,html div.ypanel,html .in9>form,html form.sim{padding:18px}html .bl,html .prb11>article,html .gr11>article,html article.dec,html .radar>article.nw,html .vant>div,html .who>div{padding:16px}}
 @media print{html .bl,html .prb11>article{box-shadow:none}}
+
+/* 7. linha sobre o uso de IA, no fim das fontes (transparencia.py) */
+html p.ia17{font:12.5px/1.5 "Source Sans 3",system-ui,sans-serif!important;color:var(--t2);margin:10px 0 0;text-align:left;hyphens:manual;-webkit-hyphens:manual}

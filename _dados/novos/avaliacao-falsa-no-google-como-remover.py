@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="avaliacao-falsa-no-google-como-remover", data="2027-01-08", chip=("contratos", "Reputação"), crumb="Avaliação falsa",
+ARTIGO = dict(slug="avaliacao-falsa-no-google-como-remover", data="2027-01-18", chip=("contratos", "Reputação"), crumb="Avaliação falsa",
  title="Avaliação falsa no Google: como remover e quando processar",
  h1="Avaliação falsa no Google: como pedir a remoção, guardar a prova e decidir se vale processar",
  desc="Três notas falsas derrubam a média de 4,5 para 4,15. Veja o que o Google remove, a prova a guardar em seis meses e quando a Justiça manda identificar o autor.",

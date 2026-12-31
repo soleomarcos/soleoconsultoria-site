@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="funcionario-satisfeito-vende-mais-estudo", data="2027-01-08", chip=("rt", "Equipe"), crumb="Satisfação e vendas",
+ARTIGO = dict(slug="funcionario-satisfeito-vende-mais-estudo", data="2027-01-18", chip=("rt", "Equipe"), crumb="Satisfação e vendas",
  title="Funcionário satisfeito vende mais? O teste em 11 centrais",
  h1="Funcionário satisfeito vende mais? O que mostrou um teste em 11 centrais de atendimento",
  desc="Um ponto a mais de satisfação rendeu 12% de vendas na British Telecom. Veja a conta para dez vendedores e quando o investimento no clima não se paga.",

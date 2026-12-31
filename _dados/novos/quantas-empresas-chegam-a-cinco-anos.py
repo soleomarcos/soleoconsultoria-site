@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="quantas-empresas-chegam-a-cinco-anos", data="2027-01-08", chip=("tool", "Economia e números"), crumb="Empresas em cinco anos",
+ARTIGO = dict(slug="quantas-empresas-chegam-a-cinco-anos", data="2027-01-18", chip=("tool", "Economia e números"), crumb="Empresas em cinco anos",
  title="Quantas empresas chegam a cinco anos no Brasil?",
  h1="Quantas empresas chegam a cinco anos no Brasil, e quando decidir se a sua continua",
  desc="De cada 100 empresas abertas, 53 completam cinco anos. No MEI são 42; na microempresa, 76. Veja o risco por ano e a conta do prazo para decidir.",

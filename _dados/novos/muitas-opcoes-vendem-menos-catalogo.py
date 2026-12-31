@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="muitas-opcoes-vendem-menos-catalogo", data="2027-01-08", chip=("preco", "Catálogo"), crumb="Muitas opções",
+ARTIGO = dict(slug="muitas-opcoes-vendem-menos-catalogo", data="2027-01-18", chip=("preco", "Catálogo"), crumb="Muitas opções",
  title="Muitas opções vendem menos? Quando cortar o catálogo",
  h1="Muitas opções vendem menos? O que os estudos mostram e quando cortar o catálogo",
  desc="Com 6 geleias, 30% compraram; com 24, só 3%. Mas 50 testes depois, o efeito médio foi quase zero. Veja a conta para saber se cortar itens dá lucro.",

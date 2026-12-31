@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="idade-ideal-para-abrir-empresa-estudo", data="2027-01-08", chip=("consult", "Abrir empresa"), crumb="Idade para empreender",
+ARTIGO = dict(slug="idade-ideal-para-abrir-empresa-estudo", data="2027-01-18", chip=("consult", "Abrir empresa"), crumb="Idade para empreender",
  title="Qual a melhor idade para abrir empresa? O que dizem os dados",
  h1="Qual a melhor idade para abrir uma empresa? O que mostram 2,7 milhões de fundadores",
  desc="Nas empresas que mais cresceram nos Estados Unidos, o fundador tinha 45 anos em média. Veja o peso da experiência e quanto lucro substitui o seu salário.",

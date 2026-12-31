@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="copiaram-minha-marca-o-que-fazer-indenizacao", data="2027-01-08", chip=("contratos", "Marca"), crumb="Marca copiada",
+ARTIGO = dict(slug="copiaram-minha-marca-o-que-fazer-indenizacao", data="2027-01-18", chip=("contratos", "Marca"), crumb="Marca copiada",
  title="Copiaram minha marca: o que fazer e quanto dá para cobrar",
  h1="Copiaram minha marca: o que fazer primeiro e quanto dá para cobrar",
  desc="A lei oferece três formas de calcular a indenização, e vale a mais favorável a você. No exemplo, elas dão R$ 8 mil, R$ 21 mil e R$ 40 mil. Veja a conta.",

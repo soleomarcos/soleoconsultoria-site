@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="quanto-vale-uma-estrela-na-avaliacao-do-google", data="2027-01-08", chip=("preco", "Clientes"), crumb="Quanto vale uma estrela",
+ARTIGO = dict(slug="quanto-vale-uma-estrela-na-avaliacao-do-google", data="2027-01-18", chip=("preco", "Clientes"), crumb="Quanto vale uma estrela",
  title="Quanto vale uma estrela a mais na avaliação da empresa?",
  h1="Quanto vale uma estrela a mais na avaliação da empresa: a conta em reais",
  desc="Um estudo de Harvard achou de 5% a 9% de receita por estrela a mais. Em R$ 120 mil por mês, até R$ 10.800. Veja quantas notas 5 mudam a sua média.",

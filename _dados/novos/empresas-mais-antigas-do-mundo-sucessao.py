@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-ARTIGO = dict(slug="empresas-mais-antigas-do-mundo-sucessao", data="2027-01-08", chip=("consult", "Sucessão"), crumb="Empresas centenárias",
+ARTIGO = dict(slug="empresas-mais-antigas-do-mundo-sucessao", data="2027-01-18", chip=("consult", "Sucessão"), crumb="Empresas centenárias",
  title="Empresas mais antigas do mundo: a regra que fez durar",
  h1="Empresas mais antigas do mundo: o que o Japão ensina sobre passar o negócio adiante",
  desc="O Japão tem 46.708 empresas com mais de cem anos, e parte delas escolheu o sucessor fora do sangue. Veja como separar salário, lucro e comando na sua.",

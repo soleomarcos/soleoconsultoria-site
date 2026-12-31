@@ -184,7 +184,7 @@ JSL = ("<script id=\"cont17-js\">(function(){var q=document.getElementById('s-q'
 def lista():
     def item(x):
         fora = f'<p><b>Depende de profissional de fora:</b> {esc(x["fora"])}.</p>' if x["fora"] else ""
-        return (f'<details class="sv17" data-q="{esc(x["quem"])}" data-n="{esc(x["nivel"])}"><summary>{esc(x["nome"])}</summary><div><p><b>Quando usar:</b> {esc(x["dor"][0].lower() + x["dor"][1:] if not x["dor"].split()[0].isupper() and x["dor"].split()[0] not in PROPRIOS else x["dor"])}.</p><p><b>Inclui:</b> {esc(x["inclui"][0].lower() + x["inclui"][1:])}.</p>'
+        return (f'<details class="sv17" data-q="{esc(x["quem"])}" data-n="{esc(x["nivel"])}"><summary>{esc(x["nome"])}</summary><div><p><b>Situação:</b> {esc(x["dor"][0].lower() + x["dor"][1:] if (len(x["dor"].split()[0]) == 1 or not x["dor"].split()[0].isupper()) and x["dor"].split()[0] not in PROPRIOS else x["dor"])}.</p><p><b>Inclui:</b> {esc(x["inclui"][0].lower() + x["inclui"][1:])}.</p>'
                 f'<p><b>Não inclui:</b> {esc(x["nao"] if x["nao"].split()[0].isupper() or x["nao"].startswith("eSocial") else x["nao"][0].lower() + x["nao"][1:])}.</p>{fora}<p><b>Entrega:</b> {esc(x["entrega"].lower())}. <b>Quem costuma contratar:</b> {esc(x["quem"].lower())}. <b>Nível:</b> {esc(x["nivel"])}.</p>'
                 f'<label><input type="checkbox" name="sv" value="1">Incluir no meu pedido</label></div></details>')
     ld = {"@type": "OfferCatalog", "name": TITLES, "url": URLS, "itemListElement": [{"@type": "OfferCatalog", "name": a, "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": x["nome"]}} for x in v]} for a, v in AREAS.items()]}

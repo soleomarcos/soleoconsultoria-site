@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='comprar-lista-de-contatos-lgpd-risco',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Comprar lista de contatos',
     title='Comprar lista de contatos: a conta do risco na LGPD',

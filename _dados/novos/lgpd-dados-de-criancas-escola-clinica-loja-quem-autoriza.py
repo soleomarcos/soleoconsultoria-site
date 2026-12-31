@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='lgpd-dados-de-criancas-escola-clinica-loja-quem-autoriza',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Dados de crianças',
     title='LGPD e dados de crianças: quem autoriza e o que não pedir',

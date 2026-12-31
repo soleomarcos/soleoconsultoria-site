@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='funcionario-copiou-dados-da-empresa-na-saida-o-que-fazer',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('consult', 'LGPD'),
     crumb='Funcionário que copia dados',
     title='Funcionário copiou dados da empresa: o que fazer',

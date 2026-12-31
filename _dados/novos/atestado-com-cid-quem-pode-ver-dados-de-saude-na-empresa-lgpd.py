@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='atestado-com-cid-quem-pode-ver-dados-de-saude-na-empresa-lgpd',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Quem pode ver dados de saúde',
     title='Atestado com CID: quem pode ver na empresa, pela LGPD',

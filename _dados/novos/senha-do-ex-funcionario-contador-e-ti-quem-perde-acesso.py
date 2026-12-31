@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='senha-do-ex-funcionario-contador-e-ti-quem-perde-acesso',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Quem deve perder o acesso',
     title='Senha do ex-funcionário, contador e TI: quem perde acesso',

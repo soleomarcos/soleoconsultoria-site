@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='dados-de-socios-e-cnpj-sao-protegidos-pela-lgpd',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Dados de sócios e CNPJ',
     title='Dados de sócios e CNPJ são protegidos pela LGPD?',

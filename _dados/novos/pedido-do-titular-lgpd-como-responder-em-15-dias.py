@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ARTIGO = dict(
     slug='pedido-do-titular-lgpd-como-responder-em-15-dias',
-    data='2027-02-08',
+    data='2027-02-10',
     chip=('contratos', 'LGPD'),
     crumb='Pedido do titular em 15 dias',
     title='Pedido do titular na LGPD: como responder em 15 dias',

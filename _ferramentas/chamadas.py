@@ -74,7 +74,7 @@ def topico(c, aula=""):
         + f'<div class="bt"><a class="btn" href="{wa(v["msg"])}" target="_blank" rel="noopener" data-ev="wa_topico">Fale conosco no WhatsApp</a>'
         '<a href="https://www.soleoconsultoria.com.br/pre-atendimento/">Prefiro escrever pelo formulário</a></div>'
         '<p class="peq">O parecer escrito é contratado por proposta e sai em até 3 dias úteis. É contador? '
-        f'<a href="https://www.soleoconsultoria.com.br/servicos/">Conheça a retaguarda técnica para escritórios</a>.{aula}</p></section><!--/vend-->'
+        f'<a href="https://www.soleoconsultoria.com.br/para-contadores/">Conheça a área para escritórios de contabilidade</a>.{aula}</p></section><!--/vend-->'
     )
 
 

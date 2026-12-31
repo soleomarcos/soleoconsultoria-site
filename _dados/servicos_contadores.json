@@ -1,0 +1,2264 @@
+{
+ "Reforma Tributária na carteira": [
+  {
+   "nome": "Mapa da carteira por efeito da reforma",
+   "dor": "O escritório não sabe quais clientes precisam decidir primeiro",
+   "inclui": "Classificação dos clientes por regime, tipo de comprador e margem, com ordem de atendimento",
+   "nao": "Apuração mensal",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Simples dentro ou fora do DAS, por cliente",
+   "dor": "O cliente pergunta se deve recolher CBS e IBS por fora e o prazo é curto",
+   "inclui": "Conta das duas opções com os números do cliente e recomendação escrita",
+   "nao": "Registro da opção no portal",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Preço de venda com CBS e IBS",
+   "dor": "O cliente repassa o imposto errado e perde margem ou venda",
+   "inclui": "Planilha com preço atual, preço novo e margem por item",
+   "nao": "Cadastro no sistema de vendas",
+   "entrega": "Planilha com orientação",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Mapa de créditos nas compras",
+   "dor": "O cliente não sabe quais despesas geram crédito",
+   "inclui": "Lista das despesas com direito a crédito e do documento exigido",
+   "nao": "Lançamento fiscal",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão da classificação fiscal dos itens",
+   "dor": "Nota rejeitada ou imposto destacado a maior",
+   "inclui": "Conferência dos códigos de tributação dos itens de maior venda",
+   "nao": "Alteração no emissor de notas",
+   "entrega": "Revisão escrita",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Efeito do split payment no caixa",
+   "dor": "O cliente conta com um dinheiro que deixará de passar pela conta",
+   "inclui": "Projeção de caixa com o recolhimento separado e medidas de prazo",
+   "nao": "Integração com banco",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Cláusula de imposto em contratos longos",
+   "dor": "Contrato assinado antes da reforma sem regra de reajuste",
+   "inclui": "Leitura do contrato e minuta de aditivo com a regra de preço",
+   "nao": "Negociação presencial com a outra parte",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Decisão por estabelecimento e filial",
+   "dor": "O grupo tem filiais com fornecedores e clientes diferentes",
+   "inclui": "Comparação do efeito por unidade e do fluxo entre elas",
+   "nao": "Abertura ou baixa de filial",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de benefício fiscal na transição",
+   "dor": "O cliente depende de incentivo de ICMS que vai diminuir",
+   "inclui": "Leitura do ato concessivo e calendário da redução",
+   "nao": "Pedido ao Estado",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Atendimento a clientes com alíquota reduzida",
+   "dor": "Atividade com redução depende de condição que ninguém conferiu",
+   "inclui": "Lista de condições, documentos e riscos de perder a redução",
+   "nao": "Mudança do contrato social",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Lista de decisões da carteira para março",
+   "dor": "A equipe pode perder a janela de escolha do Simples",
+   "inclui": "Calendário por cliente, responsável e modelo de registro da decisão",
+   "nao": "Contato direto com cada cliente",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Plantão da janela do Simples",
+   "dor": "As perguntas chegam juntas nas duas últimas semanas",
+   "inclui": "Horário reservado e fila de respostas para a equipe",
+   "nao": "Cálculo de clientes fora da lista combinada",
+   "entrega": "Plantão",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Comunicado da reforma para os clientes",
+   "dor": "O cliente ouve a notícia por fora e cobra o escritório",
+   "inclui": "Texto por setor com o que muda e o que enviar ao contador",
+   "nao": "Disparo aos contatos",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Conferência da primeira apuração da CBS",
+   "dor": "Receio de errar no primeiro mês de cobrança",
+   "inclui": "Revisão por amostra de débitos, créditos e documentos",
+   "nao": "Entrega da declaração",
+   "entrega": "Revisão escrita",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Reforma para quem vende a consumidor final",
+   "dor": "O varejo não sabe se vale sair do DAS",
+   "inclui": "Conta de margem e teste de preço para três produtos",
+   "nao": "Pesquisa de mercado",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Tributos do dia a dia": [
+  {
+   "nome": "Comparação entre Simples, presumido e real",
+   "dor": "O cliente paga imposto pelo regime errado e não percebe",
+   "inclui": "Simulação anual dos regimes e recomendação",
+   "nao": "Mudança de regime no sistema da Receita",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Defesa contra exclusão do Simples",
+   "dor": "Termo de exclusão chega e o prazo corre",
+   "inclui": "Leitura do termo, causa, regularização ou minuta da contestação",
+   "nao": "Pagamento do débito",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Resposta a comunicado da Receita",
+   "dor": "Mensagem na caixa postal com divergência que a equipe não sabe responder",
+   "inclui": "Análise da divergência, documentos e minuta da resposta",
+   "nao": "Retificação das declarações",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Defesa administrativa de auto de infração",
+   "dor": "O cliente recebeu autuação e quer saber se vale recorrer",
+   "inclui": "Leitura do auto, chances, prazos e minuta da defesa",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de PIS e Cofins",
+   "dor": "Crédito não tomado ou tomado sem base",
+   "inclui": "Relatório por tipo de despesa e memória de cálculo",
+   "nao": "Transmissão do pedido de ressarcimento",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Compensação com prova documental",
+   "dor": "O cliente recebeu oferta de crédito fácil e o contador teme assinar",
+   "inclui": "Exame da origem do crédito e parecer sobre o uso",
+   "nao": "Compra de crédito de terceiros",
+   "entrega": "Parecer",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Uso de prejuízo fiscal",
+   "dor": "Prejuízo compensado sem controle",
+   "inclui": "Conferência do saldo, do limite e dos livros",
+   "nao": "Refazer a contabilidade",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Juros sobre capital próprio",
+   "dor": "O sócio quer reduzir imposto e o contador precisa de base",
+   "inclui": "Cálculo, limites e minuta da deliberação",
+   "nao": "Pagamento e retenção",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Pró-labore e distribuição de lucros",
+   "dor": "Retirada definida pelo saldo da conta",
+   "inclui": "Quanto retirar de cada forma, imposto e documento de suporte",
+   "nao": "Folha de pagamento",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Retenções na fonte por tipo de serviço",
+   "dor": "A empresa retém errado e é cobrada",
+   "inclui": "Tabela por serviço, regra e exceção",
+   "nao": "Recolhimento",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "ISS devido em mais de um município",
+   "dor": "Dois municípios cobram o mesmo serviço",
+   "inclui": "Definição do local do imposto e resposta ao município",
+   "nao": "Cadastro na prefeitura",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "ICMS na venda para outro Estado",
+   "dor": "Diferencial cobrado sem que o cliente entenda",
+   "inclui": "Regra por operação e conferência das guias",
+   "nao": "Emissão das guias",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Substituição tributária: valor pago a maior",
+   "dor": "Venda abaixo da base presumida",
+   "inclui": "Levantamento, documentos e minuta do pedido",
+   "nao": "Protocolo no Estado",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Benefício do Perse e devolução cobrada",
+   "dor": "O cliente usou o programa e recebeu questionamento",
+   "inclui": "Verificação de requisitos, período e resposta",
+   "nao": "Ação judicial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Incentivo à inovação para lucro real",
+   "dor": "O cliente inova e não registra",
+   "inclui": "Critérios, documentação e conta do benefício",
+   "nao": "Laudo técnico de engenharia",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "laudo técnico"
+  },
+  {
+   "nome": "Tributação de receita em moeda estrangeira",
+   "dor": "Exportador de serviço não sabe o que incide",
+   "inclui": "Regra por contrato, câmbio e documento",
+   "nao": "Fechamento de câmbio",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Dívidas, crédito e recuperação": [
+  {
+   "nome": "Transação de dívida com a PGFN",
+   "dor": "O cliente deve e não sabe que desconto pode ter",
+   "inclui": "Comparação das modalidades, total, parcela e documentos",
+   "nao": "Pagamento da entrada",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão da capacidade de pagamento",
+   "dor": "A classificação da PGFN não reflete a situação da empresa",
+   "inclui": "Pedido de revisão com balanço, extratos e fluxo",
+   "nao": "Auditoria do balanço",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Troca de parcelamento antigo",
+   "dor": "O cliente perde ao desistir do plano atual",
+   "inclui": "Comparação do saldo e do risco antes da troca",
+   "nao": "Adesão no portal",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Plano de pagamento a fornecedores",
+   "dor": "Todos cobram ao mesmo tempo",
+   "inclui": "Ordem de pagamento, proposta e minuta de acordo",
+   "nao": "Pagamento das parcelas",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Renegociação com banco",
+   "dor": "A parcela não cabe no caixa",
+   "inclui": "Leitura dos contratos, garantias e proposta ao banco",
+   "nao": "Aprovação do crédito",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de contrato bancário",
+   "dor": "Tarifa ou seguro que o cliente não pediu",
+   "inclui": "Planilha de encargos e carta ao banco",
+   "nao": "Perícia contábil judicial",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "perito, se houver ação"
+  },
+  {
+   "nome": "Comparação de linhas de crédito",
+   "dor": "O sócio decide só pela parcela",
+   "inclui": "Custo total, garantia e efeito no caixa",
+   "nao": "Intermediação do empréstimo",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Aval e fiança dos sócios",
+   "dor": "O sócio não sabe quanto do patrimônio está exposto",
+   "inclui": "Mapa das garantias e plano para reduzi-las",
+   "nao": "Baixa no cartório",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Diagnóstico de recuperação extrajudicial",
+   "dor": "A empresa deve a poucos credores grandes",
+   "inclui": "Lista de credores, quórum e viabilidade",
+   "nao": "Processo judicial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Diagnóstico de recuperação judicial",
+   "dor": "O contador vê a crise e não sabe quando orientar",
+   "inclui": "Requisitos, custo, prazos e alternativas",
+   "nao": "Processo judicial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Encerramento de empresa com dívida",
+   "dor": "O sócio quer fechar e teme responder com bens próprios",
+   "inclui": "Ordem das baixas, riscos e registro das decisões",
+   "nao": "Protocolo das baixas",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Projeção de caixa de 13 semanas",
+   "dor": "Falta dinheiro sem aviso",
+   "inclui": "Planilha com entradas, saídas e medidas por semana",
+   "nao": "Rotina de contas a pagar",
+   "entrega": "Planilha com orientação",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Antecipação de recebíveis",
+   "dor": "A taxa parece baixa e corrói a margem",
+   "inclui": "Custo efetivo e limite por mês",
+   "nao": "Operação financeira",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Baixa indevida em cadastro de inadimplentes",
+   "dor": "Nome da empresa negativado por erro",
+   "inclui": "Notificação, prova e estratégia",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  }
+ ],
+ "Cobrança e clientes": [
+  {
+   "nome": "Régua de cobrança",
+   "dor": "O cliente vende e não recebe",
+   "inclui": "Passos, datas, mensagens e responsável",
+   "nao": "Ligação de cobrança",
+   "entrega": "Material",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Notificação de cobrança",
+   "dor": "Atraso que passou da conversa",
+   "inclui": "Conta atualizada e notificação pronta",
+   "nao": "Envio por cartório",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Acordo de pagamento com garantia",
+   "dor": "Acordo verbal que não é cumprido",
+   "inclui": "Confissão de dívida, garantia e vencimento antecipado",
+   "nao": "Registro da garantia",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Triagem da carteira de devedores",
+   "dor": "Todos são cobrados do mesmo jeito",
+   "inclui": "Divisão por valor, idade e documento",
+   "nao": "Localização de bens",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Protesto de título",
+   "dor": "O cliente não sabe se o documento serve",
+   "inclui": "Conferência do título e roteiro do protesto",
+   "nao": "Custas de cartório",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Política de crédito para vendas a prazo",
+   "dor": "Venda para quem já deve no mercado",
+   "inclui": "Limites, consulta, contrato e bloqueio",
+   "nao": "Consulta a cadastros",
+   "entrega": "Material",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Caminho judicial da cobrança",
+   "dor": "Dúvida entre execução, monitória e juizado",
+   "inclui": "Comparação de prova, custo e prazo",
+   "nao": "Condução da ação",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Contrato de venda parcelada",
+   "dor": "Venda grande sem garantia",
+   "inclui": "Minuta com reserva, multa e retomada",
+   "nao": "Registro",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Resposta a reclamação no Procon",
+   "dor": "Prazo curto e resposta improvisada",
+   "inclui": "Análise do caso e minuta da resposta",
+   "nao": "Audiência presencial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Política de troca e cancelamento",
+   "dor": "Regras diferentes a cada atendimento",
+   "inclui": "Texto para loja e site e roteiro da equipe",
+   "nao": "Atendimento ao público",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de cobrança recorrente",
+   "dor": "Assinatura contestada pelo consumidor",
+   "inclui": "Fluxo de aceite, aviso e cancelamento",
+   "nao": "Programação do site",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contestação de compra no cartão",
+   "dor": "Loja perde a venda e o produto",
+   "inclui": "Provas exigidas, resposta e prevenção",
+   "nao": "Negociação com a operadora",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Devolução de cheque ou Pix por engano",
+   "dor": "Valor recebido sem saber de quem",
+   "inclui": "Passos seguros e recibo de devolução",
+   "nao": "Contato com banco",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  }
+ ],
+ "Sociedades e sócios": [
+  {
+   "nome": "Revisão do contrato social",
+   "dor": "Modelo padrão que não trata de saída nem de lucro",
+   "inclui": "Leitura, lista de lacunas e nova minuta",
+   "nao": "Registro na junta",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Acordo de sócios",
+   "dor": "Sócios sem regra para divergência",
+   "inclui": "Reunião, matriz de decisões e minuta",
+   "nao": "Mediação de conflito em curso",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Entrada de sócio",
+   "dor": "Investidor ou funcionário vira sócio sem regra",
+   "inclui": "Valor da quota, direitos, metas e minuta",
+   "nao": "Avaliação pericial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Saída de sócio",
+   "dor": "Apuração de haveres feita no improviso",
+   "inclui": "Critério de cálculo, prazo e distrato",
+   "nao": "Laudo de avaliação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "avaliador"
+  },
+  {
+   "nome": "Exclusão de sócio",
+   "dor": "Sócio que não cumpre e não sai",
+   "inclui": "Requisitos, provas, ata e riscos",
+   "nao": "Ação judicial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Venda de quotas",
+   "dor": "O preço é acertado sem olhar as dívidas",
+   "inclui": "Condições, garantias, imposto e minuta",
+   "nao": "Busca de comprador",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Compra de empresa pequena",
+   "dor": "O comprador herda dívida que não viu",
+   "inclui": "Lista de documentos, riscos e ajuste de preço",
+   "nao": "Auditoria contábil completa",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Transformação de MEI em microempresa",
+   "dor": "O cliente passou do limite e segue como MEI",
+   "inclui": "Roteiro, datas, imposto novo e contrato social",
+   "nao": "Protocolo nos órgãos",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Transformação de tipo societário",
+   "dor": "A empresa cresceu e o tipo não atende",
+   "inclui": "Comparação dos tipos e minuta",
+   "nao": "Registro na junta",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Separação de atividades em duas empresas",
+   "dor": "Atividades com imposto diferente no mesmo CNPJ",
+   "inclui": "Motivo econômico, custo, contratos e risco",
+   "nao": "Abertura da empresa",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Reorganização de grupo familiar",
+   "dor": "Empresas do mesmo dono sem contrato entre si",
+   "inclui": "Mapa do grupo, contratos e fluxo de dinheiro",
+   "nao": "Consolidação contábil",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Atas e deliberações anuais",
+   "dor": "A empresa não registra a aprovação das contas",
+   "inclui": "Calendário, minutas e lista de assinaturas",
+   "nao": "Registro na junta",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Empréstimo entre sócio e empresa",
+   "dor": "Dinheiro entra e sai sem documento",
+   "inclui": "Contrato, juros, imposto e registro",
+   "nao": "Lançamento contábil",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Sócio administrador: limites e responsabilidade",
+   "dor": "O sócio assina sem saber pelo que responde",
+   "inclui": "Regras de poderes, procuração e prevenção",
+   "nao": "Seguro",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Conflito entre sócios",
+   "dor": "A empresa para enquanto os sócios discutem",
+   "inclui": "Reuniões separadas, opções e proposta escrita",
+   "nao": "Mediação formal em câmara",
+   "entrega": "Reunião",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "mediador, se preciso"
+  }
+ ],
+ "Holding, família e sucessão": [
+  {
+   "nome": "Viabilidade de holding",
+   "dor": "O cliente viu um vídeo e quer abrir holding",
+   "inclui": "Conta com e sem holding, custos e riscos",
+   "nao": "Constituição",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Constituição de holding familiar",
+   "dor": "Bens em nome da pessoa física sem regra",
+   "inclui": "Desenho, contrato social e ordem dos registros",
+   "nao": "Custas de cartório",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de holding já constituída",
+   "dor": "Holding aberta e sem uso correto",
+   "inclui": "Contratos, imposto e efeito da reforma",
+   "nao": "Refazer a contabilidade",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Doação de quotas aos filhos",
+   "dor": "O pai quer passar a empresa sem perder o comando",
+   "inclui": "Imposto por filho, cláusulas e minuta",
+   "nao": "Pagamento do imposto",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Doação de imóveis",
+   "dor": "A família quer antecipar a herança",
+   "inclui": "Comparação de caminhos, imposto e cláusulas",
+   "nao": "Escritura",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Plano de sucessão no comando",
+   "dor": "Não há quem assuma a empresa",
+   "inclui": "Funções, prazo, avaliação e acordo familiar",
+   "nao": "Recrutamento",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Protocolo familiar",
+   "dor": "Parentes na empresa sem regra de entrada",
+   "inclui": "Regras de trabalho, salário e decisão",
+   "nao": "Terapia ou mediação familiar",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Falecimento de sócio",
+   "dor": "A empresa fica sem quem assine",
+   "inclui": "Primeiras medidas, contrato social e espólio",
+   "nao": "Inventário",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do inventário"
+  },
+  {
+   "nome": "Regime de casamento e quotas",
+   "dor": "Divórcio pode atingir a empresa",
+   "inclui": "Efeito de cada regime e cláusulas de proteção",
+   "nao": "Ação de família",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Testamento do empresário",
+   "dor": "O dono quer definir quem fica com o quê",
+   "inclui": "Opções, limites e roteiro para o cartório",
+   "nao": "Lavratura",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Locação de imóvel da família para a empresa",
+   "dor": "Imóvel usado sem contrato",
+   "inclui": "Contrato, valor e imposto",
+   "nao": "Avaliação do imóvel",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Integralização de imóvel na empresa",
+   "dor": "Dúvida sobre ITBI e ganho de capital",
+   "inclui": "Comparação de valores e documentos",
+   "nao": "Registro no cartório",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Inventário das participações do cliente",
+   "dor": "O contador não sabe quantas empresas o cliente tem",
+   "inclui": "Mapa de quotas, cargos e garantias",
+   "nao": "Busca de bens no exterior",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Contratos empresariais": [
+  {
+   "nome": "Revisão de contrato antes da assinatura",
+   "dor": "O cliente recebe a minuta pronta e tem um dia",
+   "inclui": "Leitura, riscos por cláusula e texto de troca",
+   "nao": "Negociação direta",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de prestação de serviços",
+   "dor": "Serviço vendido por mensagem",
+   "inclui": "Minuta com escopo, preço, prazo e rescisão",
+   "nao": "Assinatura digital",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de fornecimento",
+   "dor": "Fornecedor atrasa e nada acontece",
+   "inclui": "Minuta com prazo, multa e imposto",
+   "nao": "Gestão de compras",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de representação comercial",
+   "dor": "Rescisão com indenização inesperada",
+   "inclui": "Minuta, base da comissão e regra de saída",
+   "nao": "Cálculo de ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de distribuição",
+   "dor": "Exclusividade sem meta",
+   "inclui": "Território, metas, estoque e saída",
+   "nao": "Estudo de mercado",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de software e assinatura",
+   "dor": "Cliente de tecnologia sem termo de uso",
+   "inclui": "Licença, suporte, dados e reajuste",
+   "nao": "Desenvolvimento",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de parceria entre empresas",
+   "dor": "Projeto comum sem divisão escrita",
+   "inclui": "Papéis, receita, imposto e saída",
+   "nao": "Abertura de empresa",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Termo de confidencialidade",
+   "dor": "Cliente vai mostrar números a terceiro",
+   "inclui": "Minuta e lista do que proteger",
+   "nao": "Investigação de vazamento",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Rescisão de contrato",
+   "dor": "O cliente quer sair sem pagar multa cheia",
+   "inclui": "Leitura, notificação e proposta",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Reajuste e reequilíbrio",
+   "dor": "O custo subiu e o preço não",
+   "inclui": "Memória de cálculo e carta",
+   "nao": "Negociação presencial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Modelos de contrato por setor",
+   "dor": "Cada venda usa um texto diferente",
+   "inclui": "Conjunto de modelos e guia de preenchimento",
+   "nao": "Casos fora do padrão",
+   "entrega": "Material",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Calendário de vencimentos e renovações",
+   "dor": "Contrato renova sozinho",
+   "inclui": "Planilha com datas, reajustes e avisos",
+   "nao": "Acompanhamento diário",
+   "entrega": "Planilha com orientação",
+   "quem": "O cliente do escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato com influenciador ou agência",
+   "dor": "Campanha paga sem entrega",
+   "inclui": "Escopo, uso de imagem e responsabilidade",
+   "nao": "Produção da campanha",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de transporte",
+   "dor": "Carga perdida sem responsável definido",
+   "inclui": "Seguro, prazo, avaria e frete",
+   "nao": "Contratação do seguro",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Trabalho e equipe": [
+  {
+   "nome": "Cálculo do risco trabalhista",
+   "dor": "O cliente não sabe quanto pode dever",
+   "inclui": "Estimativa por tema e plano de correção",
+   "nao": "Perícia",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Escala 5x2 e jornada de 42 horas",
+   "dor": "Turnos antigos não cabem na regra nova",
+   "inclui": "Escala, custo por opção e aditivo",
+   "nao": "Controle de ponto",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Horas extras e banco de horas",
+   "dor": "Banco de horas sem acordo válido",
+   "inclui": "Conferência, regra e minuta do acordo",
+   "nao": "Fechamento da folha",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Insalubridade e periculosidade",
+   "dor": "Adicional pago ou negado sem laudo",
+   "inclui": "Leitura da atividade e plano",
+   "nao": "Laudo",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "engenheiro ou médico do trabalho"
+  },
+  {
+   "nome": "Rescisão sem erro",
+   "dor": "Multa por prazo ou verba esquecida",
+   "inclui": "Lista de verbas, prazos e documentos",
+   "nao": "Cálculo na folha",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Acordo de rescisão",
+   "dor": "As partes querem encerrar com custo menor",
+   "inclui": "Requisitos, conta e minuta",
+   "nao": "Homologação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Prestador PJ",
+   "dor": "Contrato PJ com rotina de empregado",
+   "inclui": "Pontuação de risco, ajuste de contrato e rotina",
+   "nao": "Contratação",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Terceirização de serviços",
+   "dor": "A empresa responde pela dívida da terceirizada",
+   "inclui": "Contrato, documentos mensais e retenções",
+   "nao": "Fiscalização no local",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "NR-1 e riscos psicossociais",
+   "dor": "A norma mudou e o cliente não tem inventário",
+   "inclui": "Inventário, entrevistas e plano de ação",
+   "nao": "Laudos de saúde e segurança",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "técnico de segurança"
+  },
+  {
+   "nome": "Canal de denúncias e assédio",
+   "dor": "Denúncia sem quem receba",
+   "inclui": "Regras, fluxo e apuração",
+   "nao": "Investigação criminal",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Regulamento interno",
+   "dor": "Cada chefe aplica uma regra",
+   "inclui": "Texto, assinatura e treinamento curto",
+   "nao": "Acordo coletivo",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Advertência e justa causa",
+   "dor": "Demissão revertida por falta de prova",
+   "inclui": "Avaliação da falta, prova e documento",
+   "nao": "Defesa em ação",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Afastamento por doença ou acidente",
+   "dor": "O empregado volta e ninguém sabe o que fazer",
+   "inclui": "Prazos, estabilidade e documentos",
+   "nao": "Perícia médica",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": "médico do trabalho"
+  },
+  {
+   "nome": "Leitura da convenção coletiva",
+   "dor": "O escritório aplica a convenção errada",
+   "inclui": "Enquadramento e quadro de regras",
+   "nao": "Negociação com sindicato",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Comissões e prêmios",
+   "dor": "Prêmio vira salário na Justiça",
+   "inclui": "Política, metas e minuta",
+   "nao": "Cálculo mensal",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Trabalho remoto",
+   "dor": "Funcionário em casa sem regra de custo",
+   "inclui": "Aditivo, equipamentos e jornada",
+   "nao": "Suporte de tecnologia",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Domésticos do cliente empresário",
+   "dor": "O sócio pede ajuda com a casa",
+   "inclui": "Contrato, jornada e rescisão",
+   "nao": "eSocial doméstico",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Defesa em fiscalização do trabalho",
+   "dor": "Notificação com lista de documentos",
+   "inclui": "Organização, resposta e defesa",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Imóveis e construção": [
+  {
+   "nome": "Tributação da locação por pessoa jurídica",
+   "dor": "Locador não sabe quanto pagará com a reforma",
+   "inclui": "Conta dos regimes e recomendação",
+   "nao": "Administração do imóvel",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Locação por pessoa física",
+   "dor": "O proprietário não sabe se vira contribuinte",
+   "inclui": "Limites, conta e cadastro",
+   "nao": "Declaração anual",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revisão de contrato de aluguel comercial",
+   "dor": "Reajuste e reforma sem cláusula",
+   "inclui": "Aditivo com imposto, reajuste e garantia",
+   "nao": "Cobrança do aluguel",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Renovatória de locação",
+   "dor": "O comércio perde o ponto por prazo",
+   "inclui": "Requisitos, datas e proposta",
+   "nao": "Ação judicial",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Despejo e acordo com inquilino",
+   "dor": "Aluguel atrasado e garantia vencida",
+   "inclui": "Notificação, acordo e caminho",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Compra de imóvel pela empresa",
+   "dor": "O sócio não sabe em que nome comprar",
+   "inclui": "Comparação de imposto, risco e uso",
+   "nao": "Escritura",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Análise de documentos do imóvel",
+   "dor": "Compra com dívida escondida",
+   "inclui": "Lista, leitura das certidões e parecer",
+   "nao": "Vistoria",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "engenheiro, se houver obra"
+  },
+  {
+   "nome": "Regime da incorporação",
+   "dor": "A incorporadora compara regimes na planilha errada",
+   "inclui": "Conta do empreendimento e do patrimônio separado",
+   "nao": "Contabilidade da obra",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de empreitada",
+   "dor": "Obra atrasa e o preço muda",
+   "inclui": "Etapas, medição, retenção e multa",
+   "nao": "Fiscalização da obra",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Permuta de terreno",
+   "dor": "Dono do terreno e construtora sem regra de imposto",
+   "inclui": "Imposto de cada lado e minuta",
+   "nao": "Avaliação",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Distrato de compra e venda",
+   "dor": "Comprador desiste e pede tudo de volta",
+   "inclui": "Conta da devolução e acordo",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contratos da imobiliária",
+   "dor": "Corretor associado sem documento",
+   "inclui": "Contrato de administração, corretagem e associado",
+   "nao": "Registro no conselho",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Loteamento: contratos e imposto",
+   "dor": "Venda parcelada com reajuste mal escrito",
+   "inclui": "Contrato, reajuste e regime",
+   "nao": "Aprovação na prefeitura",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Aluguel por temporada",
+   "dor": "Anfitrião sem regra de imposto e condomínio",
+   "inclui": "Regras, imposto e contrato",
+   "nao": "Gestão do anúncio",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Campo e agronegócio": [
+  {
+   "nome": "Produtor rural: pessoa física ou CNPJ",
+   "dor": "O produtor cresceu e a dúvida voltou",
+   "inclui": "Conta das duas formas e efeitos no crédito",
+   "nao": "Abertura do CNPJ",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Produtor contribuinte da CBS e do IBS",
+   "dor": "O limite de receita não está claro",
+   "inclui": "Verificação da receita e opção",
+   "nao": "Emissão de notas",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de arrendamento",
+   "dor": "Preço em produto sem regra",
+   "inclui": "Minuta, preço e imposto",
+   "nao": "Medição da área",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de parceria rural",
+   "dor": "Parceria que o Fisco trata como aluguel",
+   "inclui": "Divisão de risco, percentuais e minuta",
+   "nao": "Acompanhamento da safra",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Dívida rural e prorrogação",
+   "dor": "Quebra de safra e parcela vencendo",
+   "inclui": "Requisitos, prova e pedido ao banco",
+   "nao": "Laudo agronômico",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "agrônomo"
+  },
+  {
+   "nome": "Recuperação do produtor rural",
+   "dor": "Produtor sem saber se pode pedir",
+   "inclui": "Requisitos, documentos e alternativas",
+   "nao": "Processo judicial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Sucessão da propriedade rural",
+   "dor": "Filhos na terra sem divisão definida",
+   "inclui": "Opções, imposto e acordo",
+   "nao": "Georreferenciamento",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "agrimensor"
+  },
+  {
+   "nome": "Venda futura de safra",
+   "dor": "Preço travado sem limite de perda",
+   "inclui": "Leitura do contrato e riscos",
+   "nao": "Operação em bolsa",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Imposto sobre a propriedade rural",
+   "dor": "Valor declarado diferente do município",
+   "inclui": "Conferência e resposta à intimação",
+   "nao": "Laudo de avaliação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "avaliador"
+  },
+  {
+   "nome": "Trabalhador rural e safrista",
+   "dor": "Contratação por safra sem documento",
+   "inclui": "Contrato, alojamento e jornada",
+   "nao": "Fiscalização no local",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Compra de produção com crédito",
+   "dor": "O comprador não sabe o crédito da nota do produtor",
+   "inclui": "Regra, documento e efeito no preço",
+   "nao": "Classificação do grão",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Cooperativa e associado",
+   "dor": "Sobras e atos com imposto diferente",
+   "inclui": "Separação das operações e nota",
+   "nao": "Assembleia",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Dados, marca e tecnologia": [
+  {
+   "nome": "Programa mínimo de LGPD",
+   "dor": "O cliente guarda dados e não tem registro",
+   "inclui": "Inventário, avisos e responsável",
+   "nao": "Segurança de rede",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "técnico de segurança da informação"
+  },
+  {
+   "nome": "LGPD do escritório contábil",
+   "dor": "O escritório guarda folha e documentos de todos os clientes",
+   "inclui": "Inventário, contratos e acesso por função",
+   "nao": "Troca de sistemas",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": "técnico de segurança da informação"
+  },
+  {
+   "nome": "Resposta a vazamento de dados",
+   "dor": "Arquivo enviado à pessoa errada",
+   "inclui": "Primeiras horas, avaliação e comunicados",
+   "nao": "Perícia digital",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "perito digital"
+  },
+  {
+   "nome": "Contrato com fornecedor de sistema",
+   "dor": "Dados presos no sistema antigo",
+   "inclui": "Cláusulas de dados, saída e suporte",
+   "nao": "Migração",
+   "entrega": "Revisão escrita",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Registro de marca",
+   "dor": "O nome já pode ser de outra empresa",
+   "inclui": "Busca, classes e pedido",
+   "nao": "Taxas do INPI",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Oposição a pedido de marca",
+   "dor": "Concorrente pediu nome parecido",
+   "inclui": "Prazo, prova e petição",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato de licença de marca",
+   "dor": "Uso do nome por terceiro sem regra",
+   "inclui": "Território, padrão e pagamento",
+   "nao": "Fiscalização do uso",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Uso de inteligência artificial na empresa",
+   "dor": "Equipe envia dados do cliente a ferramentas abertas",
+   "inclui": "Política, lista de ferramentas e treinamento",
+   "nao": "Programação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Política de IA do escritório contábil",
+   "dor": "A equipe usa IA sem regra de conferência",
+   "inclui": "O que pode, o que revisa e registro",
+   "nao": "Compra de ferramenta",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Documentos do site ou loja virtual",
+   "dor": "Loja no ar sem termos nem aviso",
+   "inclui": "Termos, privacidade e trocas",
+   "nao": "Programação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Golpe do boleto ou do Pix",
+   "dor": "A empresa pagou a conta errada",
+   "inclui": "Ações das primeiras horas e pedido ao banco",
+   "nao": "Investigação policial",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Direitos sobre software criado por equipe",
+   "dor": "Programador sai e leva o código",
+   "inclui": "Cessão, contrato e registro",
+   "nao": "Auditoria do código",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Exterior e comércio internacional": [
+  {
+   "nome": "Exportação de serviços",
+   "dor": "O cliente cobra em dólar sem contrato",
+   "inclui": "Contrato, imposto e documento de câmbio",
+   "nao": "Fechamento de câmbio",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Primeira exportação de produto",
+   "dor": "Pequena empresa sem roteiro",
+   "inclui": "Cadastros, responsabilidades e contrato",
+   "nao": "Despacho aduaneiro",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "despachante"
+  },
+  {
+   "nome": "Contrato em dois idiomas",
+   "dor": "Minuta em inglês sem revisão",
+   "inclui": "Revisão, lei aplicável e versão em português",
+   "nao": "Tradução juramentada",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "tradutor juramentado"
+  },
+  {
+   "nome": "Empresa estrangeira que abre no Brasil",
+   "dor": "O contador recebe cliente do exterior",
+   "inclui": "Tipo de empresa, procurador e etapas",
+   "nao": "Conta bancária",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Sócio que mora no exterior",
+   "dor": "Quota de não residente sem procurador",
+   "inclui": "Procuração, imposto e lucros",
+   "nao": "Visto",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Pagamento a fornecedor estrangeiro",
+   "dor": "Imposto na remessa que ninguém previu",
+   "inclui": "Tributos por tipo de serviço e contrato",
+   "nao": "Remessa",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Saída fiscal do país",
+   "dor": "Cliente mudou e segue declarando aqui",
+   "inclui": "Datas, comunicações e bens",
+   "nao": "Entrega das declarações",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Investimento do sócio no exterior",
+   "dor": "Conta fora sem controle de imposto",
+   "inclui": "Regras, documentos e calendário",
+   "nao": "Escolha de investimento",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Importação: tributos e custo final",
+   "dor": "O preço de venda não cobre a carga",
+   "inclui": "Custo por item e efeito da reforma",
+   "nao": "Despacho aduaneiro",
+   "entrega": "Planilha com orientação",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "despachante"
+  },
+  {
+   "nome": "Compra internacional por loja virtual",
+   "dor": "Venda de produto importado sem regra",
+   "inclui": "Responsabilidade, trocas e imposto",
+   "nao": "Operação logística",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Licitações e setor público": [
+  {
+   "nome": "Cadastro e documentos para licitar",
+   "dor": "O cliente quer vender ao governo e não sabe começar",
+   "inclui": "Lista, certidões e calendário",
+   "nao": "Lances",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Leitura de edital",
+   "dor": "Exigência descoberta depois do lance",
+   "inclui": "Resumo, riscos e perguntas ao órgão",
+   "nao": "Montagem da proposta",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Impugnação de edital",
+   "dor": "Exigência que afasta a empresa",
+   "inclui": "Prazo, fundamento e minuta",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Recurso em licitação",
+   "dor": "Empresa desclassificada",
+   "inclui": "Análise da ata e minuta",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Reequilíbrio de contrato público",
+   "dor": "Custo subiu e o órgão não corrige",
+   "inclui": "Memória, prova e pedido",
+   "nao": "Perícia",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Efeito da reforma em contrato público",
+   "dor": "Preço fechado antes da CBS",
+   "inclui": "Conta da diferença e minuta",
+   "nao": "Negociação com o órgão",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Defesa contra multa contratual",
+   "dor": "O órgão abriu processo e corre prazo",
+   "inclui": "Defesa, prova e proposta",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Atraso de pagamento do órgão",
+   "dor": "Nota entregue e sem data",
+   "inclui": "Cobrança, correção e medidas",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Benefícios da pequena empresa em licitação",
+   "dor": "A empresa não usa preferência a que tem direito",
+   "inclui": "Requisitos, limites e declaração",
+   "nao": "Lances",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Programa de integridade enxuto",
+   "dor": "Edital exige regras de conduta",
+   "inclui": "Código, canal e registros",
+   "nao": "Certificação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Consórcio entre empresas",
+   "dor": "Sozinha a empresa não alcança o edital",
+   "inclui": "Termo, divisão e responsabilidade",
+   "nao": "Abertura da empresa líder",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Setores, franquias e entidades": [
+  {
+   "nome": "Diagnóstico jurídico de restaurante",
+   "dor": "Equipe, aplicativo e aluguel no mesmo problema",
+   "inclui": "Contratos, jornada e preço",
+   "nao": "Vigilância sanitária",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Diagnóstico jurídico de clínica",
+   "dor": "Sócios médicos e repasses sem contrato",
+   "inclui": "Sociedade, repasse, dados e imposto",
+   "nao": "Licença sanitária",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Repasse a profissionais de saúde e beleza",
+   "dor": "O valor do parceiro entra como receita da empresa",
+   "inclui": "Contrato, divisão e imposto",
+   "nao": "Folha",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Diagnóstico jurídico de loja virtual",
+   "dor": "Venda em vários canais sem regra fiscal",
+   "inclui": "Marketplaces, trocas, dados e imposto",
+   "nao": "Integração de sistemas",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Revenda de veículos usados",
+   "dor": "Compra de pessoa física e imposto na margem",
+   "inclui": "Documentos, conta e contratos",
+   "nao": "Vistoria",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Postos de combustível",
+   "dor": "Margem baixa e muitas regras",
+   "inclui": "Contratos com distribuidora, equipe e imposto",
+   "nao": "Licença ambiental",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": "consultor ambiental"
+  },
+  {
+   "nome": "Transportadora",
+   "dor": "Motorista, frete e crédito do combustível",
+   "inclui": "Contratos, jornada e crédito",
+   "nao": "Rastreamento",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Escola particular",
+   "dor": "Mensalidade, inadimplência e bolsas",
+   "inclui": "Contrato, cobrança e reajuste",
+   "nao": "Autorização de ensino",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Leitura de circular de franquia",
+   "dor": "O cliente vai investir sem ler o anexo",
+   "inclui": "Riscos, custos e perguntas",
+   "nao": "Escolha da marca",
+   "entrega": "Nota técnica",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Formatação jurídica de franquia",
+   "dor": "Rede cresce com contrato informal",
+   "inclui": "Circular, contrato e marca",
+   "nao": "Manual de operação",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Conflito entre franqueado e franqueador",
+   "dor": "Taxas cobradas sem apoio",
+   "inclui": "Leitura, notificação e acordo",
+   "nao": "Arbitragem",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Estatuto de associação",
+   "dor": "Entidade com estatuto que trava o banco",
+   "inclui": "Revisão, ata e registro",
+   "nao": "Registro em cartório",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Imunidade e isenção de entidades",
+   "dor": "Receita de venda põe a isenção em dúvida",
+   "inclui": "Requisitos, separação de receitas e prova",
+   "nao": "Certificação oficial",
+   "entrega": "Parecer",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Prestação de contas de parceria pública",
+   "dor": "Entidade com repasse e notas faltando",
+   "inclui": "Lista, justificativas e resposta",
+   "nao": "Refazer notas",
+   "entrega": "Revisão escrita",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Igrejas e organizações religiosas",
+   "dor": "Imóvel, dirigente e doação sem registro",
+   "inclui": "Estatuto, remuneração e documentos",
+   "nao": "Contabilidade",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Condomínios",
+   "dor": "Síndico cobra e contrata sem regra",
+   "inclui": "Contratos, inadimplência e assembleia",
+   "nao": "Administração",
+   "entrega": "Minuta ou documento",
+   "quem": "O cliente do escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "O escritório contábil como empresa": [
+  {
+   "nome": "Contrato de honorários do escritório",
+   "dor": "Cliente pede tudo dentro da mesma mensalidade",
+   "inclui": "Escopo, prazos do cliente, limites e extras",
+   "nao": "Definição do valor",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Aditivo de honorários da reforma",
+   "dor": "Trabalho novo pelo mesmo contrato",
+   "inclui": "Texto do aditivo, justificativa e carta ao cliente",
+   "nao": "Negociação com o cliente",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Matriz de responsabilidade com o cliente",
+   "dor": "O erro do cliente vira multa do escritório",
+   "inclui": "Quem entrega, quando e o que acontece no atraso",
+   "nao": "Controle diário",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Resposta a cliente que culpa o escritório",
+   "dor": "Cliente cobra a multa do contador",
+   "inclui": "Análise da causa, prova e resposta",
+   "nao": "Defesa judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": "advogado do processo"
+  },
+  {
+   "nome": "Encerramento de contrato com cliente",
+   "dor": "O cliente sai sem buscar documentos",
+   "inclui": "Distrato, entrega e recibos",
+   "nao": "Transferência no conselho",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Cobrança de honorários atrasados",
+   "dor": "O escritório trabalha sem receber",
+   "inclui": "Régua, notificação e acordo",
+   "nao": "Ação judicial",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Sinais de risco em cliente novo",
+   "dor": "O contador assina por quem não conhece",
+   "inclui": "Lista de verificação e critérios de recusa",
+   "nao": "Consulta paga a cadastros",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Dúvida sobre assinar ou recusar",
+   "dor": "O cliente pede lançamento sem documento",
+   "inclui": "Orientação escrita e registro da recusa",
+   "nao": "Defesa criminal",
+   "entrega": "Resposta curta",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Sociedade entre contadores",
+   "dor": "Sócios sem regra de carteira e saída",
+   "inclui": "Acordo, divisão e cláusula de clientes",
+   "nao": "Registro no conselho",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Compra e venda de carteira contábil",
+   "dor": "A carteira muda de dono e clientes saem",
+   "inclui": "Preço por permanência, transição e minuta",
+   "nao": "Busca de comprador",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Estrutura para a redução de 30% da reforma",
+   "dor": "Sócio ou atividade pode tirar a redução",
+   "inclui": "Verificação das condições e ajustes",
+   "nao": "Alteração no conselho",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "BPO financeiro: contrato e limites",
+   "dor": "O escritório movimenta a conta do cliente",
+   "inclui": "Poderes, dupla conferência e responsabilidade",
+   "nao": "Operação do BPO",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Contrato com a equipe do escritório",
+   "dor": "Funcionário sai e leva clientes",
+   "inclui": "Sigilo, acesso, jornada e contato com clientes",
+   "nao": "Folha",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Seguro de responsabilidade: leitura da apólice",
+   "dor": "A apólice exclui o que mais acontece",
+   "inclui": "Coberturas, exclusões e perguntas à seguradora",
+   "nao": "Venda do seguro",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": "corretor de seguros"
+  },
+  {
+   "nome": "Desenho de serviço consultivo",
+   "dor": "O escritório orienta de graça",
+   "inclui": "Escopo, entrega, contrato e roteiro de oferta",
+   "nao": "Definição do valor",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Processo no conselho profissional",
+   "dor": "Contador notificado e sem saber responder",
+   "inclui": "Análise, defesa escrita e prazos",
+   "nao": "Sustentação presencial",
+   "entrega": "Minuta ou documento",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  }
+ ],
+ "Formação e relacionamento": [
+  {
+   "nome": "Aula para os clientes do escritório",
+   "dor": "O escritório quer encher a sala sem preparar a aula",
+   "inclui": "Tema, material com as duas marcas e aula de 60 minutos",
+   "nao": "Convites",
+   "entrega": "Aula ou treinamento",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Treinamento da equipe fiscal",
+   "dor": "A equipe lê a norma e não aplica",
+   "inclui": "Casos da carteira, exercícios e guia",
+   "nao": "Prova de certificação",
+   "entrega": "Aula ou treinamento",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Treinamento da equipe de pessoal",
+   "dor": "Erros em rescisão e jornada",
+   "inclui": "Casos, prazos e lista de conferência",
+   "nao": "Folha",
+   "entrega": "Aula ou treinamento",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Treinamento de atendimento consultivo",
+   "dor": "A equipe responde guia e não vê oportunidade",
+   "inclui": "Perguntas, roteiro e registro da dúvida",
+   "nao": "Gestão comercial",
+   "entrega": "Aula ou treinamento",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Canal de respostas curtas",
+   "dor": "Dúvida pequena que interrompe o trabalho",
+   "inclui": "Resposta escrita em um dia útil com a norma",
+   "nao": "Parecer",
+   "entrega": "Plantão",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Reunião mensal da carteira",
+   "dor": "Casos se acumulam sem decisão",
+   "inclui": "Pauta, casos, mudanças e ata",
+   "nao": "Execução das tarefas",
+   "entrega": "Reunião",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Reunião com o cliente do contador",
+   "dor": "O cliente quer ouvir a parte jurídica",
+   "inclui": "Pauta prévia, 50 minutos e resumo escrito",
+   "nao": "Reunião presencial",
+   "entrega": "Reunião",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Segunda opinião",
+   "dor": "O cliente trouxe parecer de terceiro",
+   "inclui": "Leitura crítica e pontos a confirmar",
+   "nao": "Novo parecer",
+   "entrega": "Nota técnica",
+   "quem": "O escritório",
+   "nivel": "Por caso",
+   "fora": ""
+  },
+  {
+   "nome": "Radar de mudanças por setor",
+   "dor": "Norma nova passa despercebida",
+   "inclui": "Resumo mensal por setor da carteira",
+   "nao": "Implantação",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Relatório anual do cliente",
+   "dor": "O escritório não mostra o que fez",
+   "inclui": "Modelo com decisões, riscos e plano do ano",
+   "nao": "Fechamento contábil",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Grupo de estudo entre escritórios",
+   "dor": "Cada um resolve sozinho a mesma dúvida",
+   "inclui": "Encontro trimestral com casos sem nomes",
+   "nao": "Consultoria individual",
+   "entrega": "Aula ou treinamento",
+   "quem": "O escritório",
+   "nivel": "Aberto",
+   "fora": ""
+  },
+  {
+   "nome": "Biblioteca de modelos comentados",
+   "dor": "Modelos da internet sem revisão",
+   "inclui": "Contratos, notificações e listas atualizadas",
+   "nao": "Adaptação ao caso",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Retaguarda",
+   "fora": ""
+  },
+  {
+   "nome": "Boletim com a marca do escritório",
+   "dor": "O cliente só recebe guia",
+   "inclui": "Texto mensal pronto para envio",
+   "nao": "Disparo",
+   "entrega": "Material",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  },
+  {
+   "nome": "Diagnóstico jurídico da carteira",
+   "dor": "Ninguém sabe onde estão os riscos",
+   "inclui": "Questionário por cliente e lista de prioridades",
+   "nao": "Solução de cada caso",
+   "entrega": "Diagnóstico com plano",
+   "quem": "O escritório",
+   "nivel": "Carteira",
+   "fora": ""
+  }
+ ]
+}

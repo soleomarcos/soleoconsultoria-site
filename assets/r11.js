@@ -212,7 +212,7 @@
      Artigos, setores, serviços, áreas e problemas, em português. Quatro saídas (WhatsApp, agenda, material do tema, boletim
      por e-mail), cada uma medida em convite_fim (method = saída). Aparece quando as perguntas frequentes (ou a caixa de contato final) entram na tela.
      Fechou: 7 dias sem repetir. Já chamou no WhatsApp ou na agenda: nunca mais. */
-  var fim = lg === "pt" && pag && /^\/(artigos\/.|reforma-tributaria-por-setor\/|servicos\/|areas-de-atuacao\/|problemas-da-empresa\/)/.test(P) && ($("main .faq") || $("main .cta6") || $("main").lastElementChild), cf = null;
+  var fim = lg === "pt" && pag && /^\/(artigos\/.|reforma-tributaria-por-setor\/|servicos\/|areas-de-atuacao\/|problemas-da-empresa\/|para-contadores\/)/.test(P) && ($("main .faq") || $("main .cta6") || $("main").lastElementChild), cf = null;
   /* material pelo assunto do endereço; link para um material dentro do texto tem preferência */
   var MAT = [
     [/5x2|6x1|escala|domingo|feriado|hora-extra|jornada/, "planilha-escala-5x2", "Planilha de escala"],

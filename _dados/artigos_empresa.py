@@ -327,3 +327,7 @@ ARTIGOS += _B
 from artigos_empresa3 import ARTIGOS as _C  # noqa: E402
 
 ARTIGOS += _C
+
+from novos_artigos import junta_artigos  # noqa: E402
+
+junta_artigos(ARTIGOS)

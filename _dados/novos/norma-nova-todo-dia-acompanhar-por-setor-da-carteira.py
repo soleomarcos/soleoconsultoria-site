@@ -13,7 +13,7 @@ ARTIGO = dict(slug="norma-nova-todo-dia-acompanhar-por-setor-da-carteira", data=
 Que fontes ler, quem lê, e como transformar norma em aviso ao cliente atingido? A pergunta interessa ao escritório que tem mais de um setor na carteira, ou seja, a quase todos. O texto traz um levantamento nosso, um método pequeno e um modelo de aviso comentado linha por linha.
 
 ## Fonte, triagem e aviso
-**Fonte** é o lugar onde a norma nasce: diário oficial, página do órgão, comitê. Jornal, vídeo e boletim de fornecedor são **comentário**. Servem para entender, e não para saber primeiro nem para ter certeza.
+**Fonte** é o lugar onde a norma nasce: diário oficial, página do órgão, comitê. Jornal, vídeo e boletim de fornecedor são **comentário**. Servem para entender a norma depois de lida.
 
 **Triagem** é decidir se a norma toca algum cliente. **Aviso** é a mensagem que diz a ele o que fazer. O escritório costuma pular a do meio: recebe a fonte e repassa. O cliente, sem saber se é com ele, aprende a ignorar.
 
@@ -47,7 +47,7 @@ O recorte tem limite: é um órgão, um mês e uma classificação feita por nó
 ## O custo de todos lerem tudo
 Suponha cinco pessoas e quatro minutos por notícia. Se todas lerem as 93, são 5 × 93 × 4 = 1.860 minutos, ou 31 horas por mês. Se uma pessoa gastar meio minuto na triagem de cada título e seis minutos nas 44 úteis, são 46,5 + 264 = 310 minutos, ou pouco mais de 5 horas. A diferença, 26 horas, é o que o escritório gasta para ter menos certeza.
 
-O problema tem escala em qualquer país. Nos Estados Unidos, Kalmenovitz (2023) reuniu 36.702 normas federais de 1980 a 2020 e calculou que preencher os formulários exigidos toma cerca de 3,2% das horas de trabalho. O mais útil para nós é outro achado: a carga varia muito de empresa para empresa. O número de lá não vale aqui. A ideia de que a exposição é de cada empresa, e não do país, vale.
+O problema tem escala em qualquer país. Nos Estados Unidos, Kalmenovitz (2023) reuniu 36.702 normas federais de 1980 a 2020 e calculou que preencher os formulários exigidos toma cerca de 3,2% das horas de trabalho. O mais útil para nós é outro achado: a carga varia muito de empresa para empresa. O número de lá não vale aqui. A ideia de medir a exposição empresa por empresa vale.
 
 ## O método em quatro peças
 **A lista de setores.** Marque cada cliente com até três etiquetas: atividade, regime e uma situação, como exporta, tem obra, tem produtor rural entre os sócios. Sem etiqueta, não há a quem avisar.
@@ -61,7 +61,7 @@ O problema tem escala em qualquer país. Nos Estados Unidos, Kalmenovitz (2023) 
 Isso funciona porque separa a leitura, que uma pessoa faz, do conhecimento do cliente, que está em outra.
 
 ## Um aviso real, comentado
-Em 31 de dezembro, às 10h31, a Receita publicou que acabou o fator de ajuste nas obras de pessoa física, com efeito no dia seguinte (Brasil, 2026b). O mecanismo dispensava parte da contribuição previdenciária quando a mão de obra registrada atingia certo percentual. Quem tem cliente pessoa física construindo precisava saber naquela manhã. Os demais, não.
+Em 31 de dezembro, às 10h31, a Receita publicou que acabou o fator de ajuste nas obras de pessoa física, com efeito no dia seguinte (Brasil, 2026b). O mecanismo dispensava parte da contribuição previdenciária quando a mão de obra registrada atingia certo percentual. Quem tem cliente pessoa física construindo precisava saber naquela manhã.
 
 - **"Assunto: a sua obra na Rua das Acácias."** O assunto fala do bem dele. "Informativo 47/2026" não é aberto.
 - **"A partir de 1º de janeiro, acabou a regra que dispensava parte do INSS da obra para quem registrava os trabalhadores (IN RFB 2.349/2026)."** Uma frase, com data e ato, sem história da norma.

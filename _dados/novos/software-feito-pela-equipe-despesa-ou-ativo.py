@@ -44,7 +44,7 @@ TAB|O mesmo projeto em duas normas, em R$|elaboração própria, com base em Com
 | Lucro depois dos gastos | | 445.000 | 825.000 |
 | Ativo no balanço | | 0 | 380.000 |
 
-O treinamento fica fora nos dois casos, porque melhora a equipe, e não o programa. Na norma completa, os R$ 380.000 são divididos pela vida útil a partir do uso. Em cinco anos, R$ 76.000 por ano.
+O treinamento fica fora nos dois casos, porque melhora a equipe e deixa o programa como estava. Na norma completa, os R$ 380.000 são divididos pela vida útil a partir do uso. Em cinco anos, R$ 76.000 por ano.
 
 GRAF|Gráfico 1 – A diferença do primeiro ano se desfaz nos seguintes|Efeito do ativo no lucro de cada ano, em relação à despesa imediata, em R$|elaboração própria; uso a partir do ano 2
 : Ano 1 = 380000 | + R$ 380.000 | *

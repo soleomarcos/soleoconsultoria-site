@@ -5,7 +5,7 @@ ARTIGO = dict(slug="venda-para-comercial-exportadora-180-dias-prova", data="2027
  desc="Nota de 10 de março vence em 6 de setembro. Veja quem paga se a mercadoria não embarca, o que a exportadora precisa para suspender a CBS e que prova guardar.",
  alt="Nota fiscal, prazo de 180 dias e empresa compradora",
  llms="venda com fim específico de exportação a comercial exportadora: 180 dias da nota fiscal (Lei 10.833, art. 9º; LC 214, art. 82, § 5º); suspensão de CBS/IBS exige exportadora certificada OEA, patrimônio de R$ 1 milhão e habilitação (Ato Conjunto RFB/CGIBS 24/2026); prova: memorando, DU-E e nota citando a nota do remetente (CCMG 25.293/26, TIT-SP).",
- curta="o prazo é de 180 dias a partir da emissão da nota do vendedor. Se a mercadoria não sair do país, a exportadora responde pelos tributos federais, e o fisco estadual costuma cobrar o ICMS do próprio vendedor. A prova é a declaração de exportação que cite a nota dele, e deve ser pedida antes do prazo, e não depois da intimação.",
+ curta="o prazo é de 180 dias a partir da emissão da nota do vendedor. Se a mercadoria não sair do país, a exportadora responde pelos tributos federais, e o fisco estadual costuma cobrar o ICMS do próprio vendedor. A prova é a declaração de exportação que cite a nota dele, e deve ser pedida antes de o prazo acabar.",
  corpo="""
 ## Dia 0: a nota sai sem imposto
 O cliente fabrica peças e nunca exportou. Uma empresa de Santos compra R$ 500 mil para revender ao Chile e pede a nota "com fim específico de exportação", sem ICMS, sem CBS. O vendedor emite, recebe e comemora a venda sem burocracia.
@@ -35,7 +35,7 @@ TAB|Uma nota de 10/03/2027, do faturamento à cobrança|elaboração própria, c
 | 150 | 07/08/2027 | notifica por escrito e avisa o cliente |
 | 180 | 06/09/2027 | último dia para a mercadoria ter saído |
 
-A cobrança começa no dia 120, e não perto do fim, porque ainda há 60 dias para trocar de navio, refazer a declaração ou trazer a mercadoria de volta. No dia 175, só resta calcular o imposto.
+A cobrança começa no dia 120 porque ainda há 60 dias para trocar de navio, refazer a declaração ou trazer a mercadoria de volta. No dia 175, só resta calcular o imposto e avisar o cliente.
 
 Passado o dia 180 sem embarque, a exportadora deve a CBS e o IBS como se a venda tivesse sido interna desde o início, com multa de 0,33% ao dia, limitada a 20%, e juros (Brasil, 2025, arts. 29 e 82, §§ 5º a 7º). Na nota do exemplo, o vencimento original ficou meses atrás, e a multa já bate no teto: 20% de R$ 52.500, ou R$ 10.500. Somados, são R$ 63.000.
 

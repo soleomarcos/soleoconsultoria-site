@@ -55,7 +55,7 @@ Faça antes de protocolar, com o cliente ao lado ou em tela gravada:
 
 1. Pesquise no INPI a palavra exata e duas variações de som e de escrita.
 2. Olhe as classes da atividade dele e as vizinhas. Loja de roupa conflita com confecção.
-3. Anote os pedidos em andamento, e não só os registros.
+3. Anote também os pedidos em andamento.
 4. Veja domínio na internet e perfis nas redes, que mostram uso sem registro.
 5. Salve o resultado com data.
 

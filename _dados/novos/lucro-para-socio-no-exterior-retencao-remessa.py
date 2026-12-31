@@ -34,7 +34,7 @@ TAB|O caminho de R$ 200.000 até a conta no exterior|elaboração própria, com 
 
 A guia usa o código 1841, variação 02, própria do não residente, e vence no dia do fato gerador. A do residente tem variação 01 e prazo mais folgado, até o segundo decêndio do mês seguinte. O valor vai também à EFD-Reinf, no evento R-4010, e dali à DCTFWeb (Brasil, 2026).
 
-O prazo curto tem preço. Se a guia de R$ 20.000 atrasar sete dias, a multa é de 0,33% ao dia (Brasil, 1996, art. 61), ou 2,31%: R$ 462, fora os juros. Por isso a guia deve ser emitida antes de o financeiro liberar o crédito, e não depois que o banco confirmar o câmbio.
+O prazo curto tem preço. Se a guia de R$ 20.000 atrasar sete dias, a multa é de 0,33% ao dia (Brasil, 1996, art. 61), ou 2,31%: R$ 462, fora os juros. Por isso a guia deve ser emitida antes de o financeiro liberar o crédito na conta do sócio.
 
 Agora a comparação que o cliente não espera. Se a empresa paga R$ 45.000 por mês a cada sócio, o de Campinas não sofre desconto e o de Miami perde R$ 4.500. Se paga R$ 100.000, os dois perdem R$ 10.000.
 

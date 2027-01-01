@@ -50,12 +50,32 @@
     if (tp && h.split("#")[0] !== location.href.split("#")[0]) ev("chamada", { method: tp, section: lugar(a), link_text: a.textContent.trim().slice(0, 40), page_path: P });
   });
   function lugar(a) {
-    var r = { ".caso": "caso", ".vend": "topico", ".ctam": "meio", ".fim17": "fim", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
+    var r = { ".caso": "caso", ".vend": "topico", ".rs11": "resultado", ".ctam": "meio", ".fim17": "fim", ".lat11": "lateral", "header": "topo", "main": "texto" }, k;
     for (k in r) if (a.closest(k)) return r[k];
     return "fixo";
   }
   $$(".caso details").forEach(function (x) {
     x.addEventListener("toggle", function () { if (x.open) ev("chamada", { method: "caso", section: "caso", link_text: $("summary", x).textContent.slice(0, 40), page_path: P }); });
+  });
+
+  /* ---- calculadoras: botão ao lado do resultado, com o valor calculado na mensagem ---- */
+  var RS = lg === "en" ? { q: "Would you like to check this result with people who handle both the numbers and the contract? Send us the figures and we tell you what to adjust. The first meeting has no cost.", b: "Contact us", o: "Hello! I used the CBS and IBS simulator. ", v: "Sales of ", c: " and purchases of ", m: " in the month. ", f: " I would like to check the result with you.", s: "en-US" }
+    : lg === "es" ? { q: "¿Quiere revisar este resultado con quien hace la cuenta y el contrato? Envíenos los valores y le decimos qué ajustar. La primera reunión no tiene costo.", b: "Contáctenos", o: "¡Hola! Usé el simulador de CBS e IBS. ", v: "Ventas de ", c: " y compras de ", m: " en el mes. ", f: " Quiero revisar el resultado con ustedes.", s: "es" }
+    : { q: "Quer conferir este resultado com quem faz a conta e o contrato? Envie os valores e dizemos o que ajustar. A primeira reunião não tem custo.", b: "Fale conosco", v: "Vendas de ", c: " e compras de ", m: " no mês. ", f: " Quero conferir o resultado com vocês.", s: "pt-BR" };
+  if (lg !== "pt-pt") [["form.sim #out", "o simulador de CBS e IBS"], ['form[data-calc="clt"] .r', "a calculadora de custo de um funcionário"], ['form[data-calc="cet"] .r', "a calculadora de custo do crédito"], ['form[data-calc="das"] .r', "a calculadora do Simples"]].forEach(function (x) {
+    var o = $(x[0]); if (!o) return;
+    var b = d.createElement("div"); b.className = "ctam rs11"; b.hidden = true;
+    b.innerHTML = '<p>' + RS.q + '</p><a target="_blank" rel="noopener">' + RS.b + '</a>';
+    o.after(b);
+    var f = o.closest("form"), monta = function () {
+      var l = $("tr.hl", o), v = $(".v", o), c = l && $$("td", l), t = "", R = function (n) { return "R$ " + (+n || 0).toLocaleString(RS.s); };
+      if (c && x[0].indexOf("#out") > -1) t = +$("#rev").value > 0 ? RS.v + R($("#rev").value) + RS.c + R($("#pur").value) + RS.m + c[0].textContent + ": " + c[1].textContent + "." : "";
+      else if (c && x[0].indexOf("clt") > -1) t = "Salário de " + R(f.elements.sal.value) + ". Custo médio por mês: " + c[1].textContent + ".";
+      else if (c && v) t = v.textContent.split(". ")[0].replace(/\.$/, "") + ".";
+      b.hidden = !t;
+      if (t) $("a", b).href = "https://wa.me/5543991560185?text=" + encodeURIComponent((RS.o || "Olá! Usei " + x[1] + " do site. ") + t.replace(/\u00a0/g, " ") + RS.f);
+    };
+    new MutationObserver(monta).observe(o, { childList: true }); monta();
   });
 
   /* ---- anúncio bloqueado pelo navegador: não deixa espaço vazio ---- */
@@ -92,6 +112,32 @@
   } catch (e) {}
   d.addEventListener("click", function (e) { var a = e.target.closest("[data-c11]"); if (a) ev("continuar_lendo", { origem: a.getAttribute("data-c11"), destino: a.getAttribute("href") }); });
 
+  /* ---- listas longas: 6 itens e o botão "Mostrar mais" ---- */
+  var velhos = { reforma: "reforma-tributaria-2027", contratos: "contratos", gestao: "caixa-credito-e-dividas", imoveis: "imoveis" };
+  if (location.pathname === "/artigos/" && velhos[location.hash.slice(1)]) location.replace("/temas/" + velhos[location.hash.slice(1)] + "/");
+  $$("main.idx .cards").forEach(function (c) { c.dataset.mais = 6; }); /* a lista de /artigos/ é marcada aqui: os geradores inserem artigo pelo texto exato da abertura dela */
+  $$("[data-mais]").forEach(function (cx) {
+    var ini = +cx.dataset.mais, lim = ini, its = [].slice.call(cx.children), nome = cx.dataset.nome || "artigos";
+    var capa = $$(".cp14 a").map(function (a) { return a.pathname; }), busca = false;
+    var pe = d.createElement("div"), st = d.createElement("p"), bt = d.createElement("button");
+    pe.className = ini < 6 ? "mm11 cur" : "mm11"; bt.type = "button"; bt.textContent = "Mostrar mais"; st.setAttribute("role", "status"); pe.append(bt, st); cx.after(pe); cx.classList.add("pr11");
+    var ap = function () {
+      var n = 0, v = 0;
+      its.forEach(function (i, x) {
+        var ok = !i._fora && (busca || capa.indexOf(i.pathname) < 0); /* o que já está nos destaques não se repete */
+        if (ok) n++; i.hidden = !ok || n > lim; if (!i.hidden) v++;
+      });
+      bt.hidden = v >= n; pe.hidden = n <= ini; st.textContent = "Mostrando " + v + " de " + n + " " + nome;
+    };
+    bt.addEventListener("click", function () {
+      var at = its.filter(function (i) { return !i.hidden; }).length; lim += 12; ap();
+      var p = its.filter(function (i) { return !i.hidden; })[at]; if (p) p.focus({ preventScroll: true });
+      ev("mostrar_mais", { visiveis: Math.min(lim, its.length) });
+    });
+    cx.filtra = function (b, tudo) { busca = b; lim = tudo ? 1e9 : ini; ap(); };
+    ap();
+  });
+
   /* ---- filtros (problemas e artigos) ---- */
   $$(".flt11").forEach(function (b) {
     var cx = $(b.dataset.lista), inp = $("input", b), bs = $$("button", b), st = $(".ct11", b), vz = $(".vz11"), f = "";
@@ -102,8 +148,10 @@
       its.forEach(function (i, x) {
         var g = i.dataset.r11m != null ? i.dataset.r11m.split(" ") : [i.closest("[data-g]").dataset.g];
         var ok = (!f || g.indexOf(f) > -1) && q.every(function (t) { return tx[x].indexOf(t) > -1; });
-        i.hidden = !ok; if (ok) n++;
+        i._fora = !ok; if (ok) n++;
       });
+      if (cx.filtra) cx.filtra(!!q.length); /* lista única: segue com 6 e o botão */
+      $$("[data-mais]", cx).forEach(function (l) { l.filtra(!!q.length, !!f || q.length > 0); }); /* várias listas: o filtro mostra tudo o que casa */
       $$("[data-g]", cx).forEach(function (s) { s.hidden = !$("[data-i]:not([hidden])", s); });
       st.textContent = f || q.length ? n + (n === 1 ? " resultado" : " resultados") : (cx.id === "prob11" ? its.length + " respostas" : "");
       if (vz) vz.hidden = n > 0;
@@ -192,7 +240,7 @@
      Artigos, setores, serviços, áreas e problemas, em português. Quatro saídas (WhatsApp, agenda, material do tema, boletim
      por e-mail), cada uma medida em convite_fim (method = saída). Aparece quando as perguntas frequentes (ou a caixa de contato final) entram na tela.
      Fechou: 7 dias sem repetir. Já chamou no WhatsApp ou na agenda: nunca mais. */
-  var fim = lg === "pt" && pag && /^\/(artigos\/.|reforma-tributaria-por-setor\/|servicos\/|areas-de-atuacao\/|problemas-da-empresa\/)/.test(P) && ($("main .faq") || $("main .cta6") || $("main").lastElementChild), cf = null;
+  var fim = lg === "pt" && pag && /^\/(artigos\/.|reforma-tributaria-por-setor\/|servicos\/|areas-de-atuacao\/|problemas-da-empresa\/|para-contadores\/)/.test(P) && ($("main .faq") || $("main .cta6") || $("main").lastElementChild), cf = null;
   /* material pelo assunto do endereço; link para um material dentro do texto tem preferência */
   var MAT = [
     [/5x2|6x1|escala|domingo|feriado|hora-extra|jornada/, "planilha-escala-5x2", "Planilha de escala"],

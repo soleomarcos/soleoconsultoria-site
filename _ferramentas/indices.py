@@ -420,7 +420,7 @@ def pg_licitacoes():
     grava("/licitacoes-abertas/", "Licitações abertas por setor e estado", "Editais de pregão e concorrência com proposta aberta em todo o Brasil, separados por setor e estado, com prazo, valor estimado e link do edital oficial.",
           "Licitações abertas por setor", "Editais de prefeituras, estados e União para quem quer vender ao governo, com prazo, valor estimado e o link oficial.", c, [
               ("De onde vêm os editais?", "Do Portal Nacional de Contratações Públicas (PNCP), onde os órgãos publicam as compras feitas pela Lei 14.133/2021. A lista reúne pregões e concorrências eletrônicos e é atualizada uma vez por dia."),
-              ("Pequena empresa tem vantagem em licitação?", "Tem. A Lei Complementar 123/2006 prevê desempate a favor da micro e pequena empresa, prazo maior para regularizar certidão fiscal e itens de até R$ 80 mil exclusivos para elas. O edital mostra o que vale em cada caso."),
+              ("Pequena empresa tem vantagem em licitação?", "Tem. A Lei Complementar 123/2006 prevê desempate a favor da micro e pequena empresa, prazo maior para regularizar certidão fiscal e licitação exclusiva para elas em itens de até R$ 137.634,36 em 2027. O edital mostra o que vale em cada caso."),
               ("Quanto custa participar?", "Consultar e enviar proposta no PNCP e no Compras.gov.br não custa nada. Algumas plataformas privadas usadas por prefeituras cobram taxa do fornecedor; o edital informa qual é o sistema."),
           ])
 

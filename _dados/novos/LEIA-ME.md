@@ -5,7 +5,9 @@ Crie só `_dados/novos/<slug>.py` e as três capas. Nenhum outro arquivo do site
 ```python
 ARTIGO = dict(slug="<slug>", data="2026-12-31", ...)   # mesmos campos de _dados/artigos_empresa3.py,
                                    # mais casos e venda, obrigatórios (ver _dados/chamadas.py)
-TEMA = "contratos"                 # slug em _dados/temas_site.py
+TEMA = "contratos"                 # seção principal: lista e regras em _dados/PROTOCOLO-TEMAS.md
+OUTROS_TEMAS = []                  # até dois temas secundários
+SUBTEMA = "clausulas"              # subassunto do TEMA principal
 AREA = "contratos-empresariais"    # slug em _dados/areas.py
 ANCORA = "Texto do link na página da área"
 CONVITE = ("Pergunta e oferta no meio do texto", None)   # como em _dados/convite_meio.py

@@ -75,9 +75,9 @@ SETORES_CH = {
 "industria-de-bebidas": dict(
   meio="Quer ver o peso do Seletivo em cada rótulo? Fazemos a conta produto por produto.",
   casos=[
-    ("Produzo cerveja, vinho ou destilado", "O Seletivo das bebidas alcoólicas combina percentual sobre o preço e valor por teor alcoólico. Calculamos o efeito por rótulo, embalagem e graduação, com a sua tabela de preços.", "Produzo bebida alcoólica e quero calcular o Seletivo por rótulo."),
-    ("Produzo refrigerante ou bebida açucarada", "A cobrança alcança o código 2202.10.00 da NCM. Conferimos a classificação de cada produto e comparamos o custo de manter a fórmula com o de reformular.", "Produzo bebida açucarada e quero conferir a classificação."),
-    ("Sou pequeno produtor", "A lei permite alíquota diferente para o pequeno produtor de bebida alcoólica. Verificamos se a sua empresa se enquadra e quais registros precisam estar em dia.", "Sou pequeno produtor e quero saber se tenho alíquota diferente."),
+    ("Produzo cerveja, vinho ou destilado", "Em 2027, o Seletivo é um percentual sobre o preço: 4,2% na cerveja, 8% na maior parte dos vinhos e até 24% nos destilados. Calculamos o efeito por rótulo, com a sua tabela de preços.", "Produzo bebida alcoólica e quero calcular o Seletivo por rótulo."),
+    ("Produzo refrigerante ou bebida açucarada", "A alíquota de 2027 é de 2,6% e alcança o código 2202.10.00 da NCM. Conferimos a classificação de cada produto e comparamos o custo de manter a fórmula com o de reformular.", "Produzo bebida açucarada e quero conferir a classificação."),
+    ("Sou pequeno produtor", "Em 2027, o Seletivo do pequeno produtor de bebida alcoólica tem redução de 10%, 20% ou 40%, conforme o volume de álcool do ano anterior. Calculamos a sua faixa e conferimos o que comprova o volume.", "Sou pequeno produtor e quero saber a minha redução do Seletivo."),
   ],
   venda=dict(
     h="Cada ponto do Seletivo tira R$ 10 mil por mês desta fábrica",
@@ -619,7 +619,7 @@ SETORES_CH = {
   meio="Vende para construtora, prefeitura ou exterior? O preço muda em cada caso. Calculamos com você.",
   casos=[
     ("Extraio areia, brita, argila ou calcário", "Esses minerais estão fora da lista do Imposto Seletivo. A conta é de CBS e IBS, com crédito de diesel, explosivo, energia e máquina. Calculamos o preço por tonelada.", "Extraio areia, brita ou similar e quero calcular o preço."),
-    ("Trabalho com minério de ferro ou carvão", "Os dois estão entre os alcançados pelo Seletivo, com teto de 0,25%. Calculamos o custo por contrato e conferimos a cláusula que define quem o suporta.", "Trabalho com minério de ferro ou carvão e quero calcular o Seletivo."),
+    ("Trabalho com minério de ferro ou carvão", "Os dois estão na lista do Seletivo, com alíquota zero em 2027 e teto de 0,25% depois. Calculamos o custo por contrato e conferimos a cláusula que define quem o suporta.", "Trabalho com minério de ferro ou carvão e quero calcular o Seletivo."),
     ("Exporto rocha ou minério", "A exportação é imune a CBS e IBS e mantém os créditos das compras. Calculamos o saldo e organizamos o pedido de ressarcimento.", "Exporto e quero aproveitar os créditos."),
   ],
   venda=dict(

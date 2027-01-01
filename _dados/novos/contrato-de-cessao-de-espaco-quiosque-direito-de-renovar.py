@@ -1,0 +1,89 @@
+# -*- coding: utf-8 -*-
+# contas: B099/contas.py, bloco 3
+ARTIGO = dict(slug="contrato-de-cessao-de-espaco-quiosque-direito-de-renovar", data="2027-03-08", chip=("contratos", "Contratos"), crumb="Cessão de espaço",
+ title="Contrato de cessão de espaço: quiosque pode renovar?",
+ h1="Contrato de cessão de espaço: quiosque e loja dentro de loja têm direito de renovar?",
+ desc="O nome no contrato não decide. Veja quando a cessão de espaço vira aluguel, o que pedir antes de montar o quiosque e em quantos meses ele se paga.",
+ alt="Quiosque com toldo ao lado de um contrato e do número 40",
+ llms="Contrato de cessão de espaço, quiosque e loja dentro de loja no Brasil: Lei 8.245/1991, arts. 1º, 45, 51 e 54; TJRJ (2017) tratou comodato oneroso como locação; TJBA (2026) admitiu renovatória de loja em aeroporto; há corrente contrária. Sem decisão de tribunal superior localizada sobre quiosque puro. Renovação exige contrato escrito, cinco anos e três no mesmo ramo. Conta: quiosque de R$ 60 mil que rende R$ 1.500 por mês se paga em 40 meses. Comparação com a França. CBS e IBS com redução de 70%.",
+ curta="depende do que acontece no espaço, e pouco do nome do contrato. Ponto fixo, delimitado, pago por mês e usado para vender ao público se parece com aluguel, e então a lei de locações entra na conversa. Para exigir a renovação, porém, é preciso contrato escrito, cinco anos somados e três no mesmo ramo. A maior parte dos quiosques, com contratos de um ou dois anos, não chega lá. A proteção deles está na cláusula.",
+ corpo="""
+## O que existe no metro quadrado
+Quem monta um quiosque quer saber se poderá continuar ali quando o contrato acabar. Antes de ler o papel, olhe para o lugar. Cinco perguntas mostram o que ele é:
+
+O espaço é sempre o mesmo, ou o dono pode mudar você de lugar? Tem limites claros, com piso, balcão ou parede? Você tem a chave e decide o horário? Paga um valor pelo lugar, fixo ou com percentual das vendas? A clientela vem por causa da sua marca?
+
+Cinco respostas “sim” descrevem um aluguel, ainda que o papel se chame cessão. Cinco “não” descrevem uma prateleira: sua mercadoria está na loja de outro, que vende, recebe e controla. Entre as duas pontas fica o quiosque de café na livraria, a ótica dentro do supermercado e a marca de cosméticos com vendedora própria na farmácia.
+
+## Por que o nome perde para o fato
+**Cessão de espaço** é o contrato em que uma empresa permite que outra use parte do seu imóvel para trabalhar. Não há um capítulo sobre ele na lei, e as partes podem criá-lo livremente. O limite é não usar o nome para escapar da lei que se aplicaria ao fato.
+
+Foi o que o Tribunal de Justiça do Rio de Janeiro examinou em 2017. Um restaurante de shopping usava uma varanda e um balcão externo por um papel chamado “comodato”, que é empréstimo gratuito. O tribunal entendeu que o uso era pago e que aquilo era locação (Mazzola; Souza, 2017). A consequência foi sobre o aluguel, que aumentou na proporção da área.
+
+A Lei do Inquilinato também exclui alguns espaços: vagas de garagem e áreas destinadas à publicidade seguem outras regras (Brasil, 1991, art. 1º). Um totem de propaganda no corredor não vira loja. Nos shoppings, o contrato entre lojista e empreendedor prevalece, somado às regras de processo dessa lei (art. 54). Gomide ([2020]) vê nesses contratos uma figura mista, diferente do aluguel comum, e a divergência continua.
+
+TAB|Três espaços, três respostas prováveis|elaboração própria, com base em Brasil (1991), Cerveira (2026), Gomide ([2020]) e Mazzola e Souza (2017)
+| Espaço | Parece | Chance de exigir renovação |
+| Loja fechada em shopping ou aeroporto | Aluguel | Boa, se cumprir o art. 51; há decisões contrárias em aeroporto |
+| Quiosque fixo, com contrato próprio | Aluguel ou contrato misto | Incerta; depende do prazo e das cláusulas |
+| Prateleira, corredor promocional, estande por temporada | Cessão ou serviço | Pequena |
+
+Procuramos decisão de tribunal superior sobre quiosque puro, com direito de renovar, e não encontramos. Na loja de aeroporto, o Tribunal de Justiça da Bahia admitiu em 2026 a ação de renovação, por entender que a relação entre concessionária e lojista é privada. O de São Paulo tem seguido o caminho oposto (Cerveira, 2026).
+
+## O que a lei pede para renovar
+Mesmo que o quiosque seja aluguel, o direito de exigir outro período tem três condições somadas: contrato escrito e com prazo; cinco anos, em um contrato ou na soma de contratos sem intervalo; e três anos no mesmo ramo (Brasil, 1991, art. 51). A ação precisa entrar entre um ano e seis meses antes do fim.
+
+Um contrato de 24 meses, sozinho, não passa no segundo teste. Três contratos seguidos de 24 meses passam. É por isso que alguns donos deixam trinta dias de vazio entre um papel e outro. Se o quiosque nunca fechou nesse mês, guarde as notas de venda: elas mostram que o intervalo só existiu no papel.
+
+Há ainda uma trava a favor de quem ocupa. Em contrato de locação, é nula a cláusula que afasta a renovação ou cobra por ela (art. 45). A frase “o cessionário renuncia à renovatória” perde o efeito quando se prova que havia aluguel.
+
+AD
+
+## Quanto tempo o quiosque precisa
+O dono de uma cafeteria vai gastar R$ 60 mil em balcão, máquina e instalação dentro de uma livraria. Depois de pagar produto, equipe e o espaço, espera que sobrem R$ 1.500 por mês. O contrato oferecido é de 24 meses.
+
+{grafico}
+
+No Gráfico 1, a linha de cima chega a zero no mês 40. No fim do contrato, no mês 24, ainda faltam R$ 24 mil. A livraria pode dispensar o café justamente quando ele começaria a dar lucro. A segunda linha mostra um quiosque modular de R$ 30 mil, que se paga no mês 20 e pode ser levado embora.
+
+O leitor consegue refazer a conta: divida o investimento pela sobra mensal. Se o resultado for maior que o prazo do contrato, faltam três opções: prazo maior, investimento menor ou indenização pela saída antecipada.
+
+O risco aparece antes até da inauguração. Em Guarulhos, um lojista assinou uma franquia de R$ 15 mil e comprou R$ 38 mil em móveis. Dois dias antes de abrir, o shopping mandou reduzir o quiosque. O Tribunal de Justiça de São Paulo manteve a condenação do shopping a devolver os R$ 53 mil e a pagar multa de R$ 9,7 mil (Migalhas, 2023). O projeto aprovado e anexado ao contrato foi o que decidiu.
+
+## Por que uma loja aceita outra dentro dela
+Jerath e Zhang (2009) montaram um modelo para explicar por que lojas de departamentos entregam áreas inteiras a marcas. O arranjo compensa quando a marca é difícil de substituir e o atendimento dela faz diferença na venda. É um modelo teórico, sem dados de lojas brasileiras, e ajuda na negociação. Se a sua marca traz público que a livraria não teria, peça prazo. Se o dono pode trocar você pela máquina de café ao lado, invista pouco.
+
+## Na França, o nome também não basta
+A lei francesa admite a ocupação precária, fora do regime do aluguel comercial, quando existe um motivo concreto e alheio à vontade das partes, como uma obra marcada, e a taxa é baixa. Sem isso, o juiz converte o contrato em aluguel de no mínimo nove anos, com indenização se o dono recusar a renovação. Em agosto de 2026, um tribunal fez essa conversão em um acordo de 2007, porque a obra que o justificava não saiu (Kohen, 2026).
+
+O Brasil não exige motivo para o prazo curto. A pergunta de fundo é a mesma: a precariedade é real ou só está escrita?
+
+## Oito linhas antes de montar o balcão
+Escreva no contrato: a planta do espaço, com medidas; o direito de mudança de lugar, com quem paga a obra; o prazo, igual ou maior que o da sua conta; a preferência para continuar, com resposta 180 dias antes do fim; a indenização pelo que ainda não se pagou; quem responde por furto e energia; se pode haver concorrente ao lado; e o percentual sobre vendas, com a forma de conferir.
+
+Sobre imposto, a cessão onerosa de espaço em imóvel segue a regra do aluguel: a CBS e o IBS têm redução de 70% na alíquota (Brasil, 2025, arts. 252 e 261). O dono do espaço emite o documento, e o quiosque no regime regular usa o crédito.
+
+Se o seu espaço é uma loja completa, leia [prazo e renovação na locação comercial](/artigos/locacao-comercial-prazo-renovacao-multa/). Se você só deixa mercadoria para outro vender, o contrato é de [consignação](/artigos/consignacao-de-mercadorias-nota-prazo-e-peca-que-sumiu/). Para mudar o prazo de um contrato em curso, use um [aditivo](/artigos/aditivo-contratual-o-que-corrige-e-quando-fazer-contrato-novo/) antes de gastar com a reforma.
+""",
+ graficos=[{'titulo': 'O contrato acaba antes de o quiosque se pagar', 'sub': 'Investimento ainda não recuperado, em reais', 'x': 'Meses de funcionamento', 'esq': 58, 'eixo_x': [0, 12, 24, 36, 48], 'eixo_y': [0, 15000, 30000, 45000, 60000], 'rot': ('mês {}', 'R$ {}'), 'fonte': 'elaboração própria. Sobra de R$ 1.500 por mês nos dois casos.', 'linhas': [('Quiosque de R$ 60 mil', 'l', [(0, 60000), (40, 0)], [(24, 24000, (8, -8, 'start')), (40, 0, (6, -10, 'start'))]), ('Modular de R$ 30 mil', 'r', [(0, 30000), (20, 0)], [(20, 0, (8, -8, 'start'))])]}],
+ refs=["BRASIL. **Lei nº 8.245, de 18 de outubro de 1991**. Dispõe sobre as locações dos imóveis urbanos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8245.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Institui o IBS, a CBS e o Imposto Seletivo. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm>. Acesso em: 1 jan. 2027.","CERVEIRA, D. Nova decisão admite o ajuizamento da ação renovatória de contrato de locação por lojista situada em aeroporto (TJBA, AI nº 8044866-68.2025.8.05.0000). **Central do Varejo**, 4 nov. 2026. Disponível em: <https://centraldovarejo.com.br/nova-decisao-admite-o-ajuizamento-da-acao-renovatoria-de-contrato-de-locacao-por-lojista-situada-em-aeroporto/>. Acesso em: 1 jan. 2027.","GOMIDE, A. J. **Contrato de cessão de uso de espaço em shopping center**. Migalhas, [2020]. Disponível em: <https://www.migalhas.com.br/arquivos/2020/2/0C05E61EFDEDF4_Contratodecessaodeusodeespacoe.pdf>. Acesso em: 1 jan. 2027.","JERATH, K.; ZHANG, Z. J. The economic incentives of the store-within-a-store retail model. **Knowledge at Wharton**, Filadélfia, 2 set. 2009. Disponível em: <https://knowledge.wharton.upenn.edu/article/the-economic-incentives-of-the-store-within-a-store-retail-model/>. Acesso em: 1 jan. 2027.","KOHEN, R. **Convention d'occupation précaire**: les 2 conditions qui évitent la requalification en bail commercial. Paris, 27 out. 2026. Disponível em: <https://kohenavocats.fr/2026/10/27/convention-occupation-precaire-local-commercial-requalification-bail-commercial/>. Acesso em: 1 jan. 2027.","MAZZOLA, M.; SOUZA, S. C. de. Shopping center: TJ/RJ reconhece que comodato era locação disfarçada. **Migalhas**, 30 jun. 2017. Disponível em: <https://www.migalhas.com.br/depeso/261262/shopping-center--tj-rj-reconhece-que-comodato-era-locacao-disfarcada>. Acesso em: 1 jan. 2027.","MIGALHAS. **Shopping indenizará lojista em R$ 53 mil por mudar projeto de quiosque** (TJSP, processo nº 1008295-50.2022.8.26.0224). 27 mar. 2023. Disponível em: <https://www.migalhas.com.br/quentes/383708/shopping-indenizara-lojista-em-r-53-mil-por-mudar-projeto-de-quiosque>. Acesso em: 1 jan. 2027."], pitch="Vai montar um quiosque ou abrir sua loja para outra marca? Fazemos a conta do prazo e escrevemos o contrato que combina com ela.",
+ msg="Olá! Li o artigo sobre cessão de espaço e quero revisar o contrato de um quiosque.",
+ chamada="Você envia a proposta, a planta e o valor do investimento. Recebe a conta do prazo e as cláusulas a negociar.",
+ faq=[("Qual a diferença entre cessão de espaço e locação?", "Na locação, a empresa recebe um imóvel ou parte dele para usar como seu por um tempo, paga aluguel e tem a proteção da Lei do Inquilinato. Na cessão de espaço, o dono permite um uso mais limitado, dentro do negócio dele, com regras criadas no contrato. A fronteira é de fato: lugar fixo, acesso próprio, pagamento mensal e clientela da marca aproximam a cessão do aluguel. O nome no título ajuda pouco. O Tribunal de Justiça do Rio já tratou como locação um “comodato” que era pago (Mazzola; Souza, 2017). Descreva no contrato como o espaço será usado, porque é isso que o juiz vai examinar."),
+      ("O shopping pode tirar meu quiosque no fim do contrato?", "Em geral, sim, quando o contrato é curto e não há direito de preferência. A renovação forçada depende de prova de que existia locação e das condições do artigo 51: contrato escrito, cinco anos somados e três no mesmo ramo (Brasil, 1991). Se você completa esse tempo, anote a janela: a ação entra entre um ano e seis meses antes do vencimento. Fora dela, resta negociar. Para isso, leve números de venda, fluxo de público e uma proposta de valor. Se a saída for certa, combine o prazo de retirada, a devolução da caução e a liquidação do estoque antes de desmontar."),
+      ("Podem mudar meu quiosque de lugar?", "Só nas condições que o contrato permitir. Muitos textos dão esse poder ao shopping, e convém limitá-lo: aviso com trinta dias, local de fluxo parecido, obra paga por quem pediu a mudança, e direito de sair sem multa se as vendas caírem além de certo ponto. Sem cláusula, a mudança unilateral pode gerar indenização. Foi o que ocorreu com um lojista de Guarulhos que teve o projeto reduzido dois dias antes de abrir e recebeu de volta os R$ 53 mil investidos, mais a multa do contrato (Migalhas, 2023). Anexe a planta aprovada e peça que qualquer alteração seja assinada."),
+      ("Loja dentro de loja: quem emite a nota para o cliente?", "Quem vende. Se a marca tem CNPJ, caixa e equipe próprios no espaço, ela emite o documento fiscal e o dono do imóvel emite outro, pela cessão do espaço. Se a mercadoria passa pelo caixa da loja que recebe, então ela é a vendedora, e a marca vende para ela ou entrega em consignação. Misturar os dois modelos cria problema de imposto e de garantia ao consumidor, que não sabe a quem reclamar. Defina o modelo antes de abrir, verifique se o endereço aceita duas inscrições e coloque na parede ou no balcão o nome de quem está vendendo."),
+      ("Preciso de alvará próprio para um quiosque?", "Na maior parte das cidades, sim, porque o quiosque é um estabelecimento com CNPJ próprio, e a licença da loja ou do shopping não o cobre. Alimentação pede ainda licença sanitária, e instalação elétrica ou gás pode exigir vistoria. As regras são municipais, e o prazo varia bastante. Coloque no contrato que o pagamento do espaço só começa quando a licença sair, e que o dono do imóvel entrega em poucos dias os documentos que dependem dele, como planta, habite-se e certificado dos bombeiros. Consulte a prefeitura antes de encomendar o móvel, porque a medida autorizada pode ser menor que a do projeto.")],
+ fontes=[], leia=["locacao-comercial-prazo-renovacao-multa","consignacao-de-mercadorias-nota-prazo-e-peca-que-sumiu","aditivo-contratual-o-que-corrige-e-quando-fazer-contrato-novo"],
+ casos=[("Vou montar um quiosque e o contrato é curto", "Calculamos em quantos meses o investimento se paga e negociamos com o shopping prazo, preferência para continuar e indenização pelo que faltar.", "Olá! Li o artigo sobre cessão de espaço. Vou montar um quiosque e quero avaliar o prazo."),
+        ("Querem me tirar do ponto depois de anos", "Somamos os contratos, verificamos se havia locação de fato e se a janela da ação de renovação ainda está aberta, e preparamos a resposta.", "Olá! Li o artigo sobre cessão de espaço. Querem encerrar meu contrato depois de anos no ponto."),
+        ("Vou receber outra marca na minha loja", "Definimos o modelo, cessão ou consignação, e escrevemos limites de uso, caixa, licença, seguro e saída, para que o espaço continue sob seu controle.", "Olá! Li o artigo sobre cessão de espaço. Quero receber outra marca na minha loja.")],
+ venda=dict(h="Faltavam R$ 24 mil para o quiosque se pagar quando o contrato acabou", abre="O café do exemplo precisava de quarenta meses e tinha vinte e quatro. Essa diferença aparece antes da assinatura, quando ainda dá para pedir prazo ou gastar menos no balcão. Entramos nesse momento:", faz=["comparamos o investimento, a sobra mensal e o prazo oferecido;","dizemos se o espaço tende a ser tratado como locação e o que isso muda para cada lado;","escrevemos as cláusulas de mudança de lugar, preferência, indenização e concorrência."], manda="Você envia a minuta, a planta e o orçamento do quiosque. Devolvemos a conta e o contrato comentado, com o que pedir primeiro.", prazo=None, msg="Olá! Li o artigo sobre cessão de espaço e quero revisar a minuta do meu quiosque."),
+)
+TEMA = "contratos"
+OUTROS_TEMAS = ["imoveis"]
+SUBTEMA = "clausulas"
+AREA = "contratos-empresariais"
+ANCORA = "Quiosque e loja dentro de loja: quando dá para exigir a renovação"
+CONVITE = ("Vai investir em um quiosque? Conferimos se o prazo do contrato paga o balcão.", None)
+CAPA = ("consult", lambda c: f'<g filter="url(#sh)"><g transform="translate(150 500)"><rect x="0" y="-150" width="340" height="150" rx="8" fill="url(#cream)"/><rect x="16" y="-330" width="14" height="190" fill="#c9a24b"/><rect x="310" y="-330" width="14" height="190" fill="#c9a24b"/><path d="M-20 -350 h76 v50 a38 30 0 0 1 -76 0 z" fill="#f4ead6"/><path d="M56 -350 h76 v50 a38 30 0 0 1 -76 0 z" fill="#8a0e22"/><path d="M132 -350 h76 v50 a38 30 0 0 1 -76 0 z" fill="#f4ead6"/><path d="M208 -350 h76 v50 a38 30 0 0 1 -76 0 z" fill="#8a0e22"/><path d="M284 -350 h76 v50 a38 30 0 0 1 -76 0 z" fill="#f4ead6"/><path d="M30 -100 H310 M30 -60 H220" stroke="#0d1f45" stroke-width="12" stroke-linecap="round"/></g></g>{c.doc(600, 150, 240, 340, 7)}{c.coin(1000, 340, 112, "40", fs=100)}<text x="1000" y="505" text-anchor="middle" font-family="Georgia" font-size="42" fill="#f4ead6">meses</text>')

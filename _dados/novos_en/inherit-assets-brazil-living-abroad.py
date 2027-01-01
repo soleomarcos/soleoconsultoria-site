@@ -39,7 +39,7 @@ GRAF|The same R$ 1.9 million pays twice as much from one state to another|ITCMD 
 : Minas Gerais, 5% = 95000 | R$ 95,000 | *
 : National ceiling, 8% = 152000 | R$ 152,000
 
-In Minas Gerais, the calculation is R$ 75,000 for the apartment and R$ 20,000 for the account. The rate that counts is the one in force on the date of death (Brazil, 2026, art. 156), so a later increase does not reach Helena. States with progressive tables, such as Rio de Janeiro, Santa Catarina and Bahia, require a calculation by brackets.
+In Minas Gerais, the total of R$ 95,000 is R$ 75,000 for the apartment and R$ 20,000 for the account. The rate that counts is the one in force on the date of death (Brazil, 2026, art. 156), so a later increase does not reach Helena. States with progressive tables, such as Rio de Janeiro, Santa Catarina and Bahia, require a calculation by brackets.
 
 São Paulo still used a flat 4% at the end of 2026, with bills under discussion in the state assembly (Barbieri Advogados, 2026). The 2026 law requires all states to adopt progressive rates.
 
@@ -55,7 +55,7 @@ Do rules that reserve a part for the family have an economic cost? A study with 
 ## The income tax that a wrong number creates
 The estate can transfer assets to the heirs at the value in the deceased's last tax return or at market value. The difference, if any, is a capital gain (Brazil, 1997, art. 23).
 
-Suppose the father bought the apartment for R$ 500,000 and that is the value on record. Transferring it at R$ 1,500,000 creates a gain of R$ 1,000,000 and a tax of R$ 150,000, more than the entire ITCMD. Keeping the R$ 500,000 creates none today, and the Superior Court of Justice has confirmed that a transfer at the historical value is not taxed (Consultor Jurídico, 2025).
+Suppose the father bought the apartment for R$ 500,000 and that is the value on record. Transferring it at R$ 1,500,000 creates a gain of R$ 1,000,000 and a tax of R$ 150,000, more than the entire ITCMD. Together, the two taxes reach R$ 245,000. Keeping the R$ 500,000 creates none today, and the Superior Court of Justice has confirmed that a transfer at the historical value is not taxed (Consultor Jurídico, 2025).
 
 The conclusion flips if Helena intends to sell next month. The gain will appear on the sale, at a rate that depends on her status, so the choice is about when to pay and who pays. Our text on [selling property as a non-resident](/en/insights/nonresident-sell-property-brazil-capital-gains-tax/) shows the calculation.
 

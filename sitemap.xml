@@ -357,9 +357,15 @@
 <url><loc>https://www.soleoconsultoria.com.br/artigos/cortar-custos-fixos-aluguel-energia-folha-por-onde-comecar/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.soleoconsultoria.com.br/img/capas/cortar-custos-fixos-aluguel-energia-folha-por-onde-comecar.jpg</image:loc></image:image></url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.soleoconsultoria.com.br/boletim/2027-01-01-mei-110-mil-microempresa-voltar-janeiro/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.soleoconsultoria.com.br/boletim/2026-12-31-dolar-573-quanto-custa-travar-cambio-importacao/</loc>
@@ -575,7 +581,7 @@
 <url><loc>https://www.soleoconsultoria.com.br/areas-de-atuacao/licitacoes-e-contratos-publicos/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/areas-de-atuacao/marcas-e-propriedade-intelectual/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/negocios-em-dados/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://www.soleoconsultoria.com.br/decisoes-e-economia/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://www.soleoconsultoria.com.br/decisoes-e-economia/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/problemas-da-empresa/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/reforma-tributaria-2027/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -602,7 +608,7 @@
 <url><loc>https://www.soleoconsultoria.com.br/temas/licitacoes/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/campo-e-agronegocio/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/temas/comercio-exterior/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://www.soleoconsultoria.com.br/mapa-do-site/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+<url><loc>https://www.soleoconsultoria.com.br/mapa-do-site/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/window-tax-thresholds-brazil-business/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/price-or-volume-1-percent-operating-profit/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.soleoconsultoria.com.br/en/insights/time-to-enforce-contract-brazil-by-state/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

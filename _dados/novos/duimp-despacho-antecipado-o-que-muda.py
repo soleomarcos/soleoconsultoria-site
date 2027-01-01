@@ -35,7 +35,7 @@ Duas linhas da Tabela 1 são recentes. Em 16 de março de 2026, a liberação �
 ## R$ 4.800 por dia parado
 O governo estima que cada dia de carga parada custa 0,8% do valor dela, e que a migração completa reduziria a espera média de nove para cinco dias (Governo..., 2024). Na carga da importadora de peças, 0,8% são R$ 4.800 por dia. Nove dias custam R$ 43.200, e cinco custam R$ 24.000. A diferença é de R$ 19.200 por contêiner.
 
-Trate o número como estimativa oficial feita antes da mudança, e não como resultado. Ele serve para decidir quanto vale pagar por um cadastro bem feito. Se organizar o catálogo custa menos do que um mês dessa diferença, a conta fecha no segundo contêiner.
+O número é uma estimativa oficial, feita antes da mudança. Ele serve para decidir quanto vale pagar por um cadastro bem feito. Se organizar o catálogo custa menos do que um mês dessa diferença, a conta fecha no segundo contêiner.
 
 AD
 
@@ -48,14 +48,14 @@ Pelo Gráfico 1, a empresa certificada libera vinte vezes mais rápido. No marí
 
 O que se pode dizer é que a liberação em si já era curta. Um dia de Receita não explica nove dias de porto. O resto se perde em documento que falta, licença que demora e agenda de retirada, e é nessa parte que a antecipação rende.
 
-## Quando antecipar sai pela culatra
-Registrar cedo com dado errado piora tudo. Corrigir a declaração depois pode gerar multa e nova análise. Se o fornecedor costuma trocar a quantidade na última hora, registre quando tiver a lista final de volumes, mesmo que isso custe dois dias.
+## Quando antecipar atrapalha
+Registrar cedo com dado errado custa mais do que esperar. Corrigir a declaração depois pode gerar multa e nova análise. Se o fornecedor costuma trocar a quantidade na última hora, registre quando tiver a lista final de volumes, mesmo que isso custe dois dias.
 
 Antecipar também fecha uma porta. Antes do registro, ainda é possível [devolver a mercadoria sem imposto](/artigos/carga-parada-reexportar-destruir-ou-abandonar/). Depois, a devolução fica restrita. Para um produto novo, sem certificação confirmada, a pressa pode sair mais cara do que a espera.
 
 Há exceções de calendário. As declarações antigas já registradas seguem até o fim no sistema velho, e a internação na Zona Franca de Manaus tem prazo próprio, até 27 de março de 2027 (Brasil, 2026b). A regra geral do despacho ainda é de 2006. A Receita abriu consulta pública em 2026 para substituí-la, e até o fechamento deste texto a nova norma não havia saído.
 
-O vizinho que fez antes dá uma pista. Na Costa Rica, a janela única eletrônica entrou aos poucos entre 2007 e 2013, e pesquisadores compararam quem já estava nela com quem ainda não estava. O número de empresas que exportavam cresceu, e as que exportavam passaram a embarcar mais vezes e para mais clientes (Carballo et al., 2016). O estudo trata de exportação e de outro país. Ainda assim, sugere que o ganho aparece na frequência, e não só na pressa.
+O vizinho que fez antes dá uma pista. Na Costa Rica, a janela única eletrônica entrou aos poucos entre 2007 e 2013, e pesquisadores compararam quem já estava nela com quem ainda não estava. O número de empresas que exportavam cresceu, e as que exportavam passaram a embarcar mais vezes e para mais clientes (Carballo et al., 2016). O estudo trata de exportação e de outro país. Ainda assim, sugere que o ganho aparece também na frequência dos embarques.
 
 ## Março traz outra conta para a mesma tela
 A partir de 1º de março de 2027 começam a ser cobrados a CBS e o IBS, e saem o PIS e a Cofins da importação (CBS..., 2026). Os novos tributos devem ser pagos até a entrega da carga, e o importador pode escolher antecipar o pagamento para o registro (Brasil, 2025, art. 76). Sem pagamento não há entrega, salvo prazo maior que o regulamento der às empresas certificadas.

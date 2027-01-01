@@ -27,7 +27,7 @@ GRAF|O tamanho de cada pena no lote de US$ 120 mil|Em reais|Cálculo nosso, pelo
 : Perder a carga, ou multa se já vendida = 681216 | R$ 681.216 | *
 : Multa por emprestar o nome = 68122 | R$ 68.122
 
-Pelo dólar de 31 de dezembro de 2026, de R$ 5,6768 (Banco Central do Brasil, 2026), o lote vale R$ 681.216. O Gráfico 1 mostra por que a resposta ao primeiro termo importa tanto. A pena principal é dez vezes a outra, e para uma empresa de dois anos pode ser o fim do negócio.
+Pelo dólar de 31 de dezembro de 2026, de R$ 5,6768 (Banco Central do Brasil, 2026), o lote vale R$ 681.216. O Gráfico 1 mostra por que a resposta ao primeiro termo importa tanto. A pena principal é dez vezes a outra, e equivale à carga inteira.
 
 ## O calendário da defesa
 Desde 2023, o perdimento tem duas instâncias dentro da Receita. Antes havia uma só. A primeira decisão é de um julgador, e a segunda é de uma câmara com três a cinco (Brasil, 2023). Duek (2024), que foi auditora-fiscal, liga a mudança a compromissos internacionais do Brasil e defende que as decisões das câmaras virem precedentes, para que casos iguais tenham respostas iguais.

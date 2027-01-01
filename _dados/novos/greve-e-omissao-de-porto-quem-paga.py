@@ -19,7 +19,7 @@ GRAF|Navios que pularam o porto previsto|Omissões de escala informadas à Antaq
 : 2024 = 1450 | 1.450
 : 2025 = 1685 | 1.685 | *
 
-O Gráfico 1 conta avisos, e não contêineres. Um único aviso pode deixar centenas de cargas no pátio. Por isso, vale saber de antemão a quem devolver a conta.
+O Gráfico 1 conta avisos. Um único aviso pode deixar centenas de cargas no pátio. Por isso, vale saber de antemão a quem devolver a conta.
 
 ## Três nomes para a mesma espera
 Omissão de escala é a decisão de não parar em um porto anunciado. Janela de atracação é o horário reservado para o navio encostar, e fila é o que se forma quando ela não é cumprida. Armazenagem adicional é a diária cobrada pelo terminal depois do período contratado.
@@ -44,7 +44,7 @@ Suponha armazenagem de R$ 600 por dia e sobre-estadia de US$ 150, com o dólar d
 
 Em 2026, a Justiça Federal de Limeira julgou um caso parecido e mandou a União pagar armazenagem e sobre-estadia de uma importadora. A juíza tratou a greve como risco do próprio serviço público, e não como força maior. Usou como referência o prazo de oito dias previsto na regra do processo fiscal (União..., 2026). A decisão é de primeiro grau.
 
-Com esse raciocínio, os oito primeiros dias são espera normal, e os seis seguintes entram no pedido. São R$ 8.709, e não os R$ 20.321. Quem pede o valor cheio enfraquece a própria conta.
+Com esse raciocínio, os oito primeiros dias são espera normal, e os seis seguintes entram no pedido. São R$ 8.709, menos da metade dos R$ 20.321. Quem pede o valor cheio enfraquece a própria conta.
 
 AD
 
@@ -58,7 +58,7 @@ Mude um fato. A exportadora de móveis entregou o contêiner um dia depois do li
 
 O contrato de frete também pode pesar. Muitos conhecimentos dão ao armador liberdade de mudar a rota e o porto. Essa cláusula pode afastar uma multa por atraso, mas não transfere ao exportador, por si só, a diária que a resolução pôs na conta do transportador. Em caso de impedimento ou longa interrupção, o transportador ainda deve pedir instruções e cuidar da mercadoria (Brasil, 2002, art. 753). Se ela é perecível, cobre essa resposta por escrito no mesmo dia.
 
-Lá fora o problema é igual. Com relatórios de uma grande companhia, pesquisadores da Croácia listaram 76 causas de atraso e apontaram o congestionamento dos portos como a principal. A pontualidade mundial ficou entre 50% e 55% em 2024 (Karmelić et al., 2025). Notteboom (2006) já mostrava por que pular um porto é uma ferramenta do armador: recupera o horário da linha e passa a espera para quem ficou. Planejar como se o navio chegasse sempre no dia é apostar contra a metade das viagens.
+Lá fora o problema é igual. Com relatórios de uma grande companhia, pesquisadores da Croácia listaram 76 causas de atraso e apontaram o congestionamento dos portos como a principal. A pontualidade mundial ficou entre 50% e 55% em 2024 (Karmelić et al., 2025). Notteboom (2006) já mostrava por que pular um porto é uma ferramenta do armador: recupera o horário da linha e passa a espera para quem ficou. Quem planeja como se o navio chegasse sempre no dia erra em quase metade das viagens.
 
 ## A pasta que derruba o boleto
 Abra uma pasta por embarque e guarde a confirmação da reserva, cada aviso de mudança, o comprovante de entrada no terminal e a data de liberação dos documentos. Ao receber a cobrança, responda em poucos dias com a causa, a linha da Tabela 1 e o número de dias que não são seus.
@@ -77,7 +77,7 @@ A exportadora de móveis tem bom argumento para devolver a conta ao transportado
  casos=[("Recebi cobrança de armazenagem que não causei", "Reconstituímos dia a dia o que ocorreu, apontamos a causa de cada diária e escrevemos a contestação ao terminal ou ao armador.", "Olá! Li o artigo sobre omissão de porto. Recebi uma cobrança de armazenagem que não causei."),
   ("A greve da fiscalização me deu prejuízo", "Separamos os dias de análise normal dos dias de greve, somamos o que foi pago e avaliamos o pedido de ressarcimento à União.", "Olá! Li o artigo sobre greve e carga parada. Tive prejuízo com a greve e quero avaliar o pedido."),
   ("Meu cliente quer me multar pelo atraso do navio", "Lemos o contrato de venda, organizamos os avisos do armador e preparamos a resposta ao cliente, com nova data e prova da causa.", "Olá! Li o artigo sobre atraso de navio. Meu cliente quer cobrar multa pela demora.")],
- venda=dict(h="Dos R$ 20.321 cobrados, quanto é mesmo da sua empresa?", abre="No exemplo, a resposta muda de linha para linha: parte é espera normal, parte pode voltar. Quem separa os dias e mostra a causa de cada um negocia com número, e não com reclamação. É esse trabalho que fazemos com os documentos do seu embarque:",
+ venda=dict(h="Dos R$ 20.321 cobrados, quanto é mesmo da sua empresa?", abre="No exemplo, a resposta muda de linha para linha: parte é espera normal, parte pode voltar. Quem separa os dias e mostra a causa de cada um negocia com número. É esse trabalho que fazemos com os documentos do seu embarque:",
   faz=["montamos a linha do tempo da carga, com a causa de cada dia parado;", "escrevemos a contestação ao terminal, ao armador ou o pedido à União;", "revisamos a cláusula de prazo dos seus contratos de venda para prever atraso de navio."],
   manda="Envie a cobrança recebida, a confirmação da reserva e os avisos de mudança do navio.",
   prazo=None, msg="Olá! Li o artigo sobre greve e omissão de porto e quero conferir uma cobrança de armazenagem."))

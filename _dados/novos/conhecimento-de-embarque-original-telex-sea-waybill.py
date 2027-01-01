@@ -55,7 +55,7 @@ Há um risco que o papel também não elimina: o transportador que entrega sem e
 E se o comprador desistir no meio do caminho? Até a entrega, quem embarcou pode pedir a carga de volta ou mandar entregar a outro, pagando as despesas (Brasil, 2002, art. 748). Com o original em mãos, isso é uma ordem. Com o documento já entregue ou liberado, vira um pedido.
 
 ## A ordem certa para liberar
-Escreva na fatura: “documentos liberados após a confirmação do saldo”. Peça o pagamento quando o navio sair, e não quando chegar, para que exista uma semana de folga. Confira o crédito no seu banco, porque o comprovante enviado pelo comprador não prova que o dinheiro entrou.
+Escreva na fatura: “documentos liberados após a confirmação do saldo”. Peça o pagamento quando o navio sair, para que a viagem sirva de folga. Confira o crédito no seu banco, porque o comprovante enviado pelo comprador não prova que o dinheiro entrou.
 
 Só então devolva as vias na origem e autorize o telex. Com cliente novo ou valor alto, troque a confiança por carta de crédito ou seguro de crédito. Com cliente antigo, defina um limite em dólares para venda com waybill e respeite-o.
 

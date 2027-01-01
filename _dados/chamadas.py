@@ -448,7 +448,7 @@ CHAMADAS.update({
     ),
     "alteracao-do-contrato-social-prazo-e-registro": dict(
         casos=[
-            ("Um sócio vai entrar ou sair", "A data do registro define até quando cada um responde pelas dívidas. Preparamos a alteração, a quitação entre os sócios e o pedido à junta dentro dos 30 dias.", "Olá! Li o artigo sobre alteração do contrato social. Um sócio vai entrar ou sair da empresa."),
+            ("Um sócio vai entrar ou sair", "A data do registro define até quando cada um responde pelas dívidas. Na venda de quotas, só vale para credores depois dele. Preparamos a alteração, a quitação e o pedido à junta logo após a assinatura.", "Olá! Li o artigo sobre alteração do contrato social. Um sócio vai entrar ou sair da empresa."),
             ("Assinamos e não registramos", "Passados 30 dias da assinatura, a mudança só vale a partir do registro. Conferimos o documento, o que aconteceu nesse intervalo e a melhor forma de regularizar.", "Olá! Li o artigo sobre alteração do contrato social. Assinamos uma alteração e ainda não registramos."),
             ("Vou mudar endereço, atividade ou capital", "Atividade nova pode mexer em imposto e licença, e a redução de capital tem prazo de 90 dias. Verificamos os efeitos antes e incluímos tudo em uma só alteração.", "Olá! Li o artigo sobre alteração do contrato social. Vou mudar endereço, atividade ou capital."),
         ],

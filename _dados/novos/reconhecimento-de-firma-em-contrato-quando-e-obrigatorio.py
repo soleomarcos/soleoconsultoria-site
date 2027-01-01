@@ -1,0 +1,93 @@
+# -*- coding: utf-8 -*-
+# contas: B082/contas.py, bloco 7
+ARTIGO = dict(slug="reconhecimento-de-firma-em-contrato-quando-e-obrigatorio", data="2027-03-01", chip=("contratos", "Contratos"), crumb="Reconhecimento de firma em contrato",
+ title="Reconhecimento de firma em contrato: quando é obrigatório",
+ h1="Reconhecimento de firma em contrato: quando a lei exige e quando é só costume",
+ desc="A maioria dos contratos entre empresas dispensa o cartório. Veja os casos em que a lei pede firma reconhecida, quanto custa o hábito e o que ela não prova.",
+ alt="Contrato assinado, carimbo de cartório e o número 15",
+ llms="Reconhecimento de firma no Brasil: dispensado como regra em contratos entre empresas, na Junta Comercial (Lei 8.934, art. 63), no Registro de Títulos e Documentos (Lei 6.015, art. 130, § 2º) e em órgãos públicos (Lei 13.726). Exigido em documentos particulares para registro de imóveis (Lei 6.015, art. 221, II), carta de anuência para cancelar protesto (Lei 9.492, art. 26, § 1º), quitação física em títulos e documentos e procuração quando o terceiro pedir (CC, art. 654, § 2º). Custo em São Paulo em 2026: R$ 13,67 por semelhança com valor e R$ 22,89 autêntica. Portugal aboliu a semelhança simples em 1996.",
+ curta="na maioria dos contratos entre empresas, a firma reconhecida é costume. O contrato vale sem ela. A lei exige em situações específicas: documento particular que vai ao registro de imóveis, carta para cancelar protesto, quitação em papel levada ao registro de títulos e documentos, e procuração, quando quem a recebe pedir. Fora delas, o dinheiro rende mais se a assinatura for conferida por plataforma ou por testemunhas.",
+ corpo="""
+## O motoboy do cartório
+Toda sexta-feira, uma construtora de médio porte manda um motoboy ao cartório com a pasta da semana. Vão contratos de prestação de serviço, pedidos de material, um recibo, a ficha de um fornecedor. Cada assinatura volta com um selo. Ninguém na empresa sabe dizer quem criou a regra.
+
+O dono resolveu perguntar quais daqueles selos a lei pede e em que contrato a falta deles causaria prejuízo de verdade. A resposta interessa a qualquer empresa que assine em papel, porque o hábito tem dois custos: o dinheiro e os dias que o contrato passa na pasta.
+
+## O que o selo diz, e o que ele cala
+Reconhecer firma é declarar que uma assinatura pertence a certa pessoa. Há duas formas. Na **autêntica**, a pessoa assina diante do tabelião. Na **por semelhança**, o cartório compara a assinatura do papel com a ficha que guarda.
+
+O selo não atesta que o contrato é bom, que o preço é justo ou que quem assinou podia representar a empresa. Atesta a assinatura. Por isso uma firma perfeita não socorre quem contratou com um gerente sem poderes.
+
+O efeito útil está na prova. Documento com firma reconhecida é considerado autêntico (Brasil, 2015, art. 411). Se alguém disser “não fui eu”, terá de derrubar essa presunção. Sem o selo, cabe a quem apresentou o papel provar que a assinatura é verdadeira (art. 429). A lei coloca ao lado do cartório dois outros meios de chegar ao mesmo lugar: a certificação eletrônica e a falta de contestação.
+
+## A regra: o contrato dispensa
+O Código Civil diz que o documento particular, assinado por quem pode dispor dos seus bens, prova obrigações de qualquer valor (Brasil, 2002, art. 221). Não menciona cartório. Para valer contra outras pessoas, pede registro, que é outro serviço.
+
+Nos últimos anos, a exigência também caiu em balcões onde parecia eterna. A Junta Comercial dispensa a firma nos atos de empresa (Brasil, 1994, art. 63). O registro de títulos e documentos deixou de pedi-la em 2022 (Brasil, 1973, art. 130, § 2º). Os órgãos públicos devem comparar a assinatura com o documento de identidade no próprio atendimento (Brasil, 2018, art. 3º). Nas licitações, ela só cabe diante de dúvida ou de imposição legal (Brasil, 2021, art. 12).
+
+## As exceções que dão prejuízo
+TAB|Onde a falta da firma reconhecida trava o negócio|elaboração própria, com base em Brasil (1973; 1997a; 1997b; 2002)
+| Documento | Exigência | O que acontece sem ela |
+| Contrato particular levado ao registro de imóveis | Firmas das partes e testemunhas reconhecidas, com exceção para bancos | O cartório devolve, e o direito não é registrado |
+| Averbação pedida pelo interessado no imóvel | Requerimento com firma | Construção ou mudança de nome fica fora da matrícula |
+| Carta de anuência para cancelar protesto | Identificação e firma do credor | O protesto continua, e o crédito do cliente também trava |
+| Quitação em papel de dívida registrada em títulos e documentos | Firma do credor | O registro da dívida permanece |
+| Procuração particular | Só se o terceiro exigir | Quem recebe pode recusar o ato |
+| Venda de veículo em papel | Conforme o órgão de trânsito; a via eletrônica usa assinatura avançada ou qualificada | O veículo continua em nome do vendedor |
+
+A linha que mais pega empresários é a terceira. O cliente paga a duplicata protestada, e o credor manda uma carta de liberação em papel, assinada, sem selo. O tabelião não pode aceitar (Brasil, 1997a, art. 26). Passam-se dias até a carta correta, com o nome do cliente ainda sujo.
+
+A última também custa caro. Quem vende um veículo e não comunica a venda pode responder junto pelas multas do comprador (Brasil, 1997b, art. 134).
+
+Nos demais contratos da pasta, a falta da firma só causa prejuízo em um caso: quando a assinatura for negada e não houver outra prova. O risco cresce com quem você não conhece e em valores altos.
+
+AD
+
+## A conta do costume
+Em um tabelionato paulistano, a tabela de 2026 cobra R$ 13,67 pela firma por semelhança em documento com valor econômico e R$ 22,89 pela autêntica (26º Tabelionato de Notas de São Paulo, 2026). A construtora assina cerca de 200 contratos por ano, com duas assinaturas em cada um.
+
+GRAF|O que a lei pede custa uma fração do que o hábito gasta|Despesa anual da construtora com firmas, em reais|elaboração própria, com base na tabela do 26º Tabelionato de Notas de São Paulo (2026)
+: Todos os contratos, firma autêntica = 9156 | R$ 9.156
+: Todos os contratos, por semelhança = 5468 | R$ 5.468
+: Só os 15 documentos em que a lei exige = 410.1 | R$ 410 | *
+
+O Gráfico 1 supõe que, dos 200 contratos, 15 vão ao registro de imóveis ou a situação parecida. A economia em selos é de pouco mais de R$ 5 mil por ano. O motoboy e o atraso somam mais: se cada pasta demora três dias, são três dias em que o fornecedor não começa. Em estados com tabela diferente, troque o preço; a proporção se mantém.
+
+## O selo também erra
+Em 1998, um tabelião de Goiás reconheceu uma assinatura falsa. O Superior Tribunal de Justiça manteve em 2025 a condenação dele a pagar R$ 44,5 mil pelo prejuízo e R$ 60 mil por dano moral (Rota Jurídica, 2025). Entre o ato e essa decisão passaram-se mais de vinte e cinco anos.
+
+Em Santa Catarina, um cartório reconheceu a assinatura do filho com o selo em nome do pai. O pai virou réu em uma ação de despejo de um imóvel que nunca alugou. O Estado foi condenado a pagar R$ 14,5 mil ao todo (Santa Catarina, 2025). O dono do imóvel, por seu lado, tinha um contrato com firma reconhecida que não servia contra o réu que escolheu.
+
+Os dois casos mostram o que perguntar antes de confiar: a pessoa esteve presente? Na firma por semelhança, ninguém precisa estar. Se a identidade é a sua preocupação, peça a autêntica, ou uma assinatura eletrônica com documento e foto.
+
+## Portugal acabou com a semelhança em 1996
+Um decreto português aboliu o reconhecimento por semelhança quando ele não trazia outra informação sobre quem assinou. Onde a lei o exigia, passou a bastar o número do documento de identidade ao lado da assinatura (Portugal, 1996). O texto de abertura do decreto fala em erradicar esse ato do sistema legal. O Brasil mantém o serviço e o preço dele.
+
+Há um debate maior por trás. Djankov et al. (2003) compararam 109 países e viram que mais formalidade na cobrança de dívidas vinha acompanhada de processos mais longos e decisões percebidas como menos justas. O estudo trata de tribunais, e não de cartórios, e mostra associação, sem provar causa. Serve como advertência: exigir mais carimbo não traz, sozinho, mais segurança.
+
+## A regra de uma página
+Divida os contratos em três pilhas. Na primeira, os que a Tabela 1 alcança: reconheça a firma, e no caso do imóvel confirme com o cartório de registro o que mais ele pede. Na segunda, os de valor alto com parte desconhecida: use assinatura em plataforma com documento e foto, ou firma autêntica. Na terceira, todo o resto: assine, colha duas testemunhas e arquive.
+
+Comece trocando a pasta de sexta-feira por essa triagem durante um mês e anote se alguém reclamou. Para a segunda pilha, veja [qual assinatura eletrônica usar](/artigos/assinatura-eletronica-validade-qual-tipo-em-cada-contrato/). Para a terceira, entenda [o papel das testemunhas na cobrança](/artigos/contrato-sem-testemunha-tem-validade-e-pode-ser-executado/), que o selo do cartório não substitui. Se o documento for uma mudança de sócios, confira [prazo e registro](/artigos/alteracao-do-contrato-social-prazo-e-registro/).
+""",
+ refs=["26º TABELIONATO DE NOTAS DE SÃO PAULO. **Custas notariais**. São Paulo, 2026. Disponível em: <https://www.26notas.com.br/custas-notariais>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 6.015, de 31 de dezembro de 1973**. Dispõe sobre os registros públicos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 8.934, de 18 de novembro de 1994**. Dispõe sobre o registro público de empresas mercantis. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l8934.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 9.492, de 10 de setembro de 1997**. Regulamenta o protesto de títulos. Texto atualizado. Brasília, DF: Presidência da República, 1997a. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9492.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 9.503, de 23 de setembro de 1997**. Institui o Código de Trânsito Brasileiro. Texto atualizado. Brasília, DF: Presidência da República, 1997b. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Institui o Código Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 13.105, de 16 de março de 2015**. Código de Processo Civil. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 13.726, de 8 de outubro de 2018**. Racionaliza atos e procedimentos administrativos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13726.htm>. Acesso em: 1 jan. 2027.","BRASIL. **Lei nº 14.133, de 1º de abril de 2021**. Lei de Licitações e Contratos Administrativos. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm>. Acesso em: 1 jan. 2027.","DJANKOV, S. et al. Courts. **Quarterly Journal of Economics**, v. 118, n. 2, p. 453-517, 2003. Resumo. Disponível em: <https://shleifer.scholars.harvard.edu/publications/courts>. Acesso em: 1 jan. 2027.","PORTUGAL. **Decreto-Lei nº 250/96, de 24 de dezembro de 1996**. Artigos 1º e 2º. Lisboa, 1996. Disponível em: <https://vlex.pt/vid/decreto-lei-dezembro-33195461>. Acesso em: 1 jan. 2027.","ROTA JURÍDICA. **STJ mantém condenação por reconhecimento de firma falsa** (AREsp nº 2.881.196). Goiânia, 7 maio 2025. Disponível em: <https://www.rotajuridica.com.br/?p=159207>. Acesso em: 1 jan. 2027.","SANTA CATARINA. Tribunal de Justiça. **Morador processado por contrato que nunca assinou deve ser indenizado pelo Estado** (processo nº 5030156-46.2024.8.24.0018). Florianópolis, 10 dez. 2025. Disponível em: <https://www.tjsc.jus.br/web/imprensa/-/morador-processado-por-contrato-que-nunca-assinou-deve-ser-indenizado-pelo-estado>. Acesso em: 1 jan. 2027."], pitch="Sua empresa reconhece firma em tudo ou esqueceu de reconhecer onde era preciso? Montamos a regra de uma página e acertamos os documentos.",
+ msg="Olá! Li o artigo sobre reconhecimento de firma e quero uma regra para os contratos da empresa.",
+ chamada="Você envia a lista dos documentos que assina no mês, e recebe a divisão entre os que pedem firma, plataforma ou só testemunhas.",
+ faq=[("Contrato de prestação de serviços precisa de firma reconhecida?", "Não. O documento assinado pelas partes prova a obrigação, seja qual for o valor (Brasil, 2002, art. 221). O reconhecimento pode ajudar se alguém negar a assinatura, porque o documento passa a ser considerado autêntico (Brasil, 2015, art. 411). Para cobrar direto na Justiça, o que conta são duas testemunhas no papel ou a assinatura em plataforma que confira a integridade do arquivo. Se você tem verba para um cuidado só, escolha esse. A firma faz mais sentido quando a outra parte é desconhecida, o valor é alto e não há como usar assinatura eletrônica com foto e documento."),
+      ("Contrato de aluguel comercial precisa passar no cartório?", "Para valer entre dono e inquilino, não. O cartório que importa nesse caso é o de registro de imóveis. Com o contrato registrado ou averbado na matrícula, o inquilino pode se proteger se o imóvel for vendido e exercer a preferência de compra, conforme as condições da lei de locações. Como o registro de imóveis pede firma reconhecida em documentos particulares (Brasil, 1973, art. 221), quem pretende registrar já deve colher as assinaturas assim. Em ponto comercial com reforma cara, esse registro costuma valer a despesa. Em uma sala pequena com contrato curto, a maioria das empresas dispensa."),
+      ("O banco ou o cliente exige firma reconhecida. Posso recusar?", "Pode perguntar em que lei ou contrato a exigência está. Órgão público tem dever de dispensar e de conferir a assinatura com o documento de identidade (Brasil, 2018, art. 3º). Uma empresa privada é livre para pedir, e você é livre para oferecer outra forma: certificado digital, plataforma com foto ou assinatura na presença do funcionário. Na procuração, a lei permite que o terceiro exija a firma (Brasil, 2002, art. 654, § 2º), e discutir atrasa mais do que atender. Nos demais casos, mostre que a assinatura eletrônica prova a autoria e ainda indica se o arquivo foi alterado."),
+      ("Firma reconhecida substitui as duas testemunhas?", "Não. A lei trata os dois cuidados em lugares diferentes. A firma ajuda a provar que a assinatura é verdadeira. As duas testemunhas, no papel, são requisito para que o contrato particular sirva de título e permita a penhora sem discussão prévia (Brasil, 2015, art. 784, III). Um contrato com firma reconhecida e sem testemunhas é mais fácil de provar, e ainda assim precisa, em regra, de outro tipo de ação para virar cobrança com penhora. Há documentos que dispensam as testemunhas, como a duplicata, o aluguel escrito e o contrato assinado em plataforma com conferência de integridade."),
+      ("Dá para reconhecer firma sem ir ao cartório?", "Há serviços eletrônicos dos próprios cartórios de notas, em que a pessoa assina com certificado e o tabelião confirma. Antes de usar, confirme com quem vai receber o documento se ele aceita esse formato, porque alguns balcões de registro têm sistema próprio. Para a maior parte dos contratos entre empresas, a pergunta pode ser outra: se é possível assinar por via eletrônica, a própria assinatura já pode trazer a identificação e a verificação do arquivo, sem a etapa do cartório. Reserve o reconhecimento, em papel ou eletrônico, para os documentos da Tabela 1, em que a lei o pede.")],
+ fontes=[], leia=["assinatura-eletronica-validade-qual-tipo-em-cada-contrato","contrato-sem-testemunha-tem-validade-e-pode-ser-executado","alteracao-do-contrato-social-prazo-e-registro"],
+ casos=[("O cartório devolveu o meu contrato", "Lemos a exigência, dizemos se ela tem base na lei, corrigimos o documento e acompanhamos a nova entrada no registro.", "Olá! Li o artigo sobre reconhecimento de firma. O cartório devolveu o meu contrato."),
+        ("Alguém usou a assinatura da minha empresa", "Pedimos a ficha e o registro do ato ao cartório, contestamos o documento dentro do prazo e avaliamos a cobrança do prejuízo.", "Olá! Li o artigo sobre reconhecimento de firma. Apareceu um contrato que a minha empresa não assinou."),
+        ("Quero parar de mandar tudo ao cartório", "Lemos os documentos de um mês, separamos os que a lei alcança e escrevemos a regra de uma página, com a alternativa eletrônica para os demais.", "Olá! Li o artigo sobre reconhecimento de firma. Quero reduzir o uso do cartório nos meus contratos.")],
+ venda=dict(h="Dos 200 contratos da construtora, 15 precisavam do cartório", abre="A pasta de sexta-feira existia porque ninguém havia separado a exigência do hábito. Essa triagem leva pouco tempo e evita também o erro inverso, o documento que volta do registro por falta de firma. Fazemos com você:", faz=["separamos os documentos do mês entre exigência legal, cuidado útil e hábito;","escrevemos a regra de assinatura da empresa, com a alternativa para cada tipo;","corrigimos os documentos devolvidos ou contestados por causa da assinatura."], manda="Você envia a lista do que a empresa assina em um mês e os documentos que já voltaram. Devolvemos a divisão e a regra pronta.", prazo=None, msg="Olá! Li o artigo sobre reconhecimento de firma e quero saber quais contratos meus precisam de cartório."),
+)
+TEMA = "contratos"
+OUTROS_TEMAS = []
+SUBTEMA = "validade-e-assinatura"
+AREA = "contratos-empresariais"
+ANCORA = "Firma reconhecida: os documentos em que a lei exige"
+CONVITE = ("Sua empresa manda todo contrato ao cartório? Separamos os que precisam.", None)
+CAPA = ("consult", lambda c: f'{c.doc(180, 130, 290, 390, 8)}<path d="M225 465 q30 -60 52 -8 q16 36 44 -14 q22 -40 40 6 q14 30 60 -6" fill="none" stroke="#1d3a7a" stroke-width="10" stroke-linecap="round"/><g filter="url(#sh)"><g transform="translate(690 480)"><circle cy="-250" r="52" fill="url(#gold)"/><path d="M-26 -210 h52 l18 110 h-88 z" fill="url(#gold)"/><rect x="-110" y="-104" width="220" height="62" rx="10" fill="url(#cream)"/><rect x="-96" y="-42" width="192" height="18" fill="#8a0e22"/></g></g>{c.coin(980, 330, 120, "15", fs=100)}')

@@ -55,7 +55,7 @@ Els et al. (2020) procuraram estudos sobre o efeito do teste aleatório em acide
 
 A Suprema Corte do Canadá usou dúvida parecida para decidir. Uma fábrica de papel sorteava 10% dos ocupantes de cargos de risco para o bafômetro. Por seis votos a três, a Corte derrubou a política, porque a empresa não demonstrou problema de álcool no local que justificasse a invasão (Bennett Jones, 2013). Lá, risco da função não bastou: foi preciso indício concreto. No Brasil, os tribunais têm aceitado o risco da função, mas guardar o histórico de incidentes reforça a defesa.
 
-Há quem sustente que esperar o indício é esperar o acidente. O argumento tem força em operação de alto risco, e ali o teste para todos, todos os dias, é mais fácil de defender do que o sorteio, que levanta suspeita sobre quem foi escolhido.
+Esperar o indício pode significar esperar o acidente. O argumento tem força em operação de alto risco, e ali o teste para todos, todos os dias, é mais fácil de defender do que o sorteio, que levanta suspeita sobre quem foi escolhido.
 
 ## A política em uma página
 1. Liste as funções de risco, com a razão de cada uma, conforme o programa de gerenciamento de riscos.

@@ -7,7 +7,7 @@ ARTIGO = dict(slug="trabalho-no-calor-e-no-frio-que-pausa-a-norma-manda-dar", da
  llms="trabalho no calor e no frio: em câmara fria, 20 minutos de pausa a cada 1h40, contados como trabalho (CLT, art. 253; NR-36, item 36.13); no calor, a NR-15 não fixa pausa desde 09/12/2019 (Tema 161 do TST), mas a NR-9, Anexo III, exige medidas quando o IBUTG passa do nível de ação ou do limite; exemplo de jardinagem com IBUTG de 27 e três tarefas; exemplo de câmara fria com R$ 13.487,04 por ano de pausas e adicional; estudo de Park, Pankratz e Behrer na Califórnia; regra da Espanha de 2023.",
  curta="no frio artificial, 20 minutos de repouso a cada 1h40 de trabalho contínuo, pagos como trabalho. No calor, nenhuma norma geral fixa hoje um número de minutos. A empresa deve medir ou estimar o calor e, passado o limite da tarefa, reorganizar o serviço e permitir pausas em local ameno. Quem não mede fica sem como mostrar que a pausa dada era suficiente.",
  corpo="""
-## Duas perguntas iguais, duas respostas
+## De quanto em quanto tempo parar a equipe
 “De quanto em quanto tempo eu paro a equipe?” A dona de um frigorífico de bairro e o dono de uma empresa de jardinagem fazem a mesma pergunta ao contador. Para a primeira existe um número na lei. Para o segundo, não.
 
 A diferença vem da forma como cada risco foi regulado. O frio artificial é constante, e a lei pôde fixar um relógio. O calor ao ar livre muda com a hora, a umidade, a sombra e o esforço, e a norma preferiu exigir medição e medidas proporcionais.

@@ -52,7 +52,7 @@ GRAF|Gráfico 1 – Custo esperado do processo conforme a chance de perda|R$|ela
 : 50% de chance = 16000 | 16.000
 : 70% de chance = 20800 | 20.800
 
-O ponto de equilíbrio está em 33,3%, ou um terço. Abaixo disso, com cartão de ponto correto e testemunhas, o processo sai mais barato que esse acordo, e a proposta deveria cair. Acima, o acordo protege. O cálculo obriga a empresa a olhar a prova antes de negociar, e não depois.
+O ponto de equilíbrio está em 33,3%, ou um terço. Abaixo disso, com cartão de ponto correto e testemunhas, o processo sai mais barato que esse acordo, e a proposta deveria cair. Acima, o acordo protege. Por isso a empresa precisa avaliar a prova antes de abrir a negociação.
 
 Somem-se as custas de 2% sobre o valor, R$ 240, divididas ao meio se nada for combinado (Brasil, 1943, art. 789, § 3º), e a contribuição previdenciária sobre as parcelas de natureza salarial. Chamar tudo de dano moral para não recolher já custou caro: em Minas Gerais, o tribunal homologou o acordo de um posto de combustível, mas declarou salarial o valor inteiro (Associação dos Advogados de São Paulo, 2018). Discrimine cada parcela conforme o que ela realmente paga.
 
@@ -64,9 +64,9 @@ O resultado recomenda mostrar a conta ao empregado, com o advogado dele ao lado,
 Na França, a saída combinada passa por um caminho parecido, com uma diferença útil. Depois de assinar, cada lado tem quinze dias corridos para desistir, sem explicar. Só então o pedido vai à administração, que tem quinze dias úteis para responder, e o silêncio vale como aprovação (França, 2026). A lei brasileira não prevê arrependimento. Uma empresa pode, mesmo assim, conceder alguns dias entre a minuta e a assinatura, e registrar isso no texto. O gesto enfraquece a alegação futura de pressão.
 
 ## Quando o acordo não é o caminho
-Há quem use o procedimento para toda rescisão, como se fosse um carimbo. Se não existe divergência, falta o que transacionar, e o juiz pode recusar. Também não serve para pagar a rescisão em parcelas com desconto, nem para encerrar o contrato de quem está afastado por doença ou tem estabilidade sem que isso apareça no texto.
+O procedimento não serve para carimbar toda rescisão. Se não existe divergência, falta o que transacionar, e o juiz pode recusar. Também não serve para pagar a rescisão em parcelas com desconto, nem para encerrar o contrato de quem está afastado por doença ou tem estabilidade sem que isso apareça no texto.
 
-Quando os dois querem apenas encerrar o contrato, a lei oferece a saída por acordo, com metade do aviso indenizado e da multa do FGTS, sem juiz (Brasil, 1943, art. 484-A). Ela não dá quitação geral. O acordo homologado serve para a dúvida que sobra.
+Quando os dois querem apenas encerrar o contrato, a lei oferece a saída por acordo, com metade do aviso indenizado e da multa do FGTS, sem juiz (Brasil, 1943, art. 484-A). Ela não dá quitação geral. Quem precisa encerrar uma divergência continua dependendo do acordo homologado.
 
 ## A minuta que passa pelo juiz
 1. Histórico: datas, função, salário, motivo do fim do contrato.

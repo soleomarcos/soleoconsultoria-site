@@ -12,7 +12,7 @@ A indústria precisa reduzir a folha. Na reunião de diretoria, alguém sugere: 
 
 Plano de demissão voluntária, ou PDV, é a oferta de um incentivo a quem aceita sair. A dispensa comum é decisão da empresa. No PDV, quem decide é o empregado, diante de um preço. Por isso a validade depende de dois elementos ligados entre si: uma negociação que equilibre as partes e uma escolha livre de cada pessoa.
 
-## Três documentos, três alcances
+## O documento que decide o alcance da quitação
 A regra geral é restritiva: o recibo de rescisão quita só as parcelas que descreve (Brasil, 1943, art. 477, § 2º). O PDV é exceção. Previsto em convenção ou acordo coletivo, ele gera quitação plena e irrevogável dos direitos do contrato, salvo se as partes combinarem o contrário (Brasil, 1943, art. 477-B).
 
 A lei consolidou uma decisão anterior do Supremo Tribunal Federal (STF), que validou a quitação ampla sob a condição de constar expressamente do acordo coletivo que aprovou o plano e dos demais documentos assinados pelo empregado (Supremo Tribunal Federal, 2015, Tema 152). A razão é o equilíbrio: sozinho, o empregado negocia em desvantagem; com o sindicato, a renúncia tem contrapartida discutida.
@@ -48,7 +48,7 @@ Pencavel (2000) estudou três rodadas de incentivo oferecidas a professores da U
 
 Leve o número ao exemplo. Oito pessoas aderem a R$ 36.000, e o plano custa R$ 288.000. Com R$ 39.600, a adesão subiria para algo como 8,6, e o custo, para R$ 340.560. A empresa gastaria R$ 52.560 a mais para obter pouco mais da metade de uma saída. Aumentar o prêmio para todos é a forma mais cara de atrair o último. Costuma render mais oferecer o que pesa na decisão de quem está em dúvida, como plano de saúde por alguns meses ou curso.
 
-Os professores americanos eram mais velhos e tinham aposentadoria próxima, e a resposta de operários pode ser outra. O estudo serve para indicar a ordem de grandeza e a dúvida, que também vale aqui: os melhores profissionais, com mais chance no mercado, podem ser os primeiros a aceitar. Há quem veja nisso motivo para não fazer o plano. A solução intermediária é reservar no regulamento o direito de recusar adesão em funções definidas, com critério objetivo publicado antes.
+Os professores americanos eram mais velhos e tinham aposentadoria próxima, e a resposta de operários pode ser outra. O estudo serve para indicar a ordem de grandeza e a dúvida, que também vale aqui: os melhores profissionais, com mais chance no mercado, podem ser os primeiros a aceitar. Esse risco pode levar a empresa a desistir do plano. A solução intermediária é reservar no regulamento o direito de recusar adesão em funções definidas, com critério objetivo publicado antes.
 
 ## O que o empregado perde e precisa saber
 - **Seguro-desemprego.** O TST entende que quem adere não tem direito, porque o desemprego não foi involuntário (Consultor Jurídico, 2007).

@@ -62,7 +62,7 @@ A economia tem uma explicação para o adicional: o trabalho pior precisa pagar 
 
 A França escolheu outro caminho. Lá, quem trabalha acima de limites de ruído, frio, calor, turno noturno e repetição acumula até quatro pontos por ano e por fator em uma conta pessoal. Os primeiros vinte pontos vão para cursos que levem a pessoa a um posto menos exposto, e o restante pode virar meio período ou aposentadoria antecipada (França, 2026). O limite é medido depois da proteção, e o de ruído é de 81 decibéis, mais rigoroso que o nosso. O adicional brasileiro põe dinheiro no salário de hoje; o sistema francês paga a saída do risco.
 
-Há quem defenda, aqui, pagar a todos para evitar discussão. O pagamento espontâneo de periculosidade, porém, dispensa a perícia e faz presumir o perigo (Tribunal Regional do Trabalho da 3ª Região, 2026, Tema 266). O empregador que paga por cautela, portanto, perde a chance de discutir a exposição daquele período.
+Pagar a todos para evitar discussão parece mais simples, mas o pagamento espontâneo de periculosidade dispensa a perícia e faz presumir o perigo (Tribunal Regional do Trabalho da 3ª Região, 2026, Tema 266). O empregador que paga por cautela, portanto, perde a chance de discutir a exposição daquele período.
 
 ## Por onde começar
 1. Liste funções, agentes e quantas pessoas estão expostas.

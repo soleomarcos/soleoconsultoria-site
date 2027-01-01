@@ -12,7 +12,7 @@ Uma distribuidora vai encerrar um contrato em 10 de março de 2027. O empregado 
 
 Entre uma data e outra passaram 129 dias. Se a distribuidora tem grau de risco 1 ou 2, o limite é de 135 dias, e o exame anterior basta. Se tem grau 3 ou 4, o limite cai para 90, e o demissional é obrigatório (Ministério do Trabalho e Emprego, 2022, item 7.5.11). Grau de risco é a classificação de um a quatro que a norma atribui a cada atividade econômica, conforme o perigo habitual. Escritório e comércio ficam, em geral, nos primeiros; indústria e construção, nos últimos.
 
-O mesmo periódico feito doze dias antes, em 20 de outubro, teria 141 dias e não serviria para ninguém. Por isso vale consultar a data antes de marcar o aviso, e não depois.
+O mesmo periódico feito doze dias antes, em 20 de outubro, teria 141 dias e não serviria para ninguém. Por isso vale consultar a data antes de marcar o aviso.
 
 ## Os cinco exames e o momento de cada um
 A Consolidação das Leis do Trabalho (CLT) obriga o empregador a custear exame médico na admissão, na demissão e periodicamente (Brasil, 1943, art. 168). A Norma Regulamentadora nº 7 (NR-7), que detalha a obrigação, acrescenta dois: o de retorno e o de mudança de risco.
@@ -49,7 +49,7 @@ Começa pelo que não acontece. A falta do exame não desfaz a dispensa por si s
 
 O risco aparece quando o ex-empregado alega doença causada pelo trabalho. Com o ASO, a empresa mostra que, naquele dia, um médico o considerou apto. Sem ele, a perícia trabalha com a memória das partes e com o histórico do posto médico. Uma indenização por doença ocupacional, com estabilidade de doze meses, custa muitas vezes o salário, e o exame de R$ 90 era a prova mais barata disponível.
 
-O exame também protege no sentido inverso. Se o médico conclui pela inaptidão, a empresa descobre o problema antes de encerrar o contrato. Há quem defenda que a dispensa do inapto é nula e que ele deve ser encaminhado ao INSS (Bahia Junior, 2025). A norma não usa a palavra nulidade, e a consequência depende da causa da doença. A conduta prudente é suspender a saída, pedir avaliação da relação com o trabalho e decidir com o laudo na mão.
+O exame também protege no sentido inverso. Se o médico conclui pela inaptidão, a empresa descobre o problema antes de encerrar o contrato. Para Bahia Junior (2025), a dispensa do inapto é nula, e ele deve ser encaminhado ao INSS. A norma não usa a palavra nulidade, e a consequência depende da causa da doença. A conduta prudente é suspender a saída, pedir avaliação da relação com o trabalho e decidir com o laudo na mão.
 
 ## Exame na entrada seleciona bem? A evidência é fraca
 Algumas empresas pedem uma bateria extensa na admissão, esperando contratar só quem não vai adoecer. Schaafsma et al. (2016) reuniram onze estudos sobre o tema. Exame geral para trabalho leve talvez não reduza afastamento, e em seis estudos a proporção de rejeitados subiu, em média, de 2% para 35%. Exame ligado ao risco da função mostrou resultado melhor em alguns casos, como o teste respiratório para asma ocupacional. Os autores consideram a evidência muito fraca.

@@ -20,7 +20,7 @@ TAB|O que trocar no anúncio da recepção|elaboração própria, com base em Br
 | Boa aparência | Critério subjetivo | Uso de uniforme e contato com o público |
 | Dois anos de experiência | Acima do limite de seis meses | Experiência de até seis meses em recepção |
 
-A última linha surpreende: a lei impede exigir do candidato mais de seis meses de experiência no mesmo tipo de atividade (Brasil, 1943, art. 442-A). Preferir quem tem mais é possível na comparação entre candidatos. Eliminar quem não comprova dois anos, não.
+A última linha surpreende: a lei impede exigir do candidato mais de seis meses de experiência no mesmo tipo de atividade (Brasil, 1943, art. 442-A). Preferir quem tem mais é possível na comparação entre candidatos. Já eliminar quem não comprova dois anos contraria a regra.
 
 ## Que pergunta de entrevista gera processo?
 A que apura a pessoa em vez do trabalho. A Lei nº 9.029 proíbe prática discriminatória no acesso ao emprego por sexo, origem, raça, cor, estado civil, situação familiar, deficiência, reabilitação profissional, idade, “entre outros” (Brasil, 1995, art. 1º). Essas duas últimas palavras deixam a lista aberta, e por isso religião, opinião política e doença também entram.
@@ -54,7 +54,7 @@ Por isso a dispensa sem justa causa, que não exige explicação, merece um regi
 ## Perguntar só às mães: o que um experimento mediu
 Correll, Benard e Paik (2007) enviaram a empregadores reais dos Estados Unidos pares de currículos equivalentes, em que um indicava filhos e o outro não. As mulheres sem filhos receberam 2,1 vezes mais retornos que as mães com a mesma qualificação. No experimento de laboratório, os avaliadores ainda sugeriram às mães salário inicial 7,9% menor. Entre os homens, ter filhos não prejudicou.
 
-O estudo é americano e de 2007, e por isso não mede o Brasil de hoje. Serve para explicar por que a boa intenção do entrevistador não resolve: a informação, depois de conhecida, pesa na decisão sem que ele perceba. Há quem defenda que perguntar sobre filhos ajuda a oferecer horário flexível. O argumento vale para depois da contratação, quando a resposta já não pode eliminar ninguém.
+O estudo é americano e de 2007, e por isso não mede o Brasil de hoje. Serve para explicar por que a boa intenção do entrevistador não resolve: a informação, depois de conhecida, pesa na decisão sem que ele perceba. Perguntar sobre filhos pode ajudar a empresa a oferecer horário flexível. O argumento vale para depois da contratação, quando a resposta já não pode eliminar ninguém.
 
 O Reino Unido levou essa lógica para a lei. O empregador não pode perguntar sobre saúde ou deficiência antes de oferecer a vaga, exceto para verificar função indispensável ao trabalho, adaptar a própria seleção ou medir diversidade (Reino Unido, 2010, s. 60). No Brasil, a empresa não encontra uma proibição tão detalhada sobre o momento, mas pode adotar a mesma ordem: primeiro a escolha, depois o exame.
 

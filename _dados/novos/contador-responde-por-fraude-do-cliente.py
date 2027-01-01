@@ -23,7 +23,7 @@ A profissão era a mesma, e as acusações eram parecidas. O que separou os caso
 
 **O condenado.** A busca no escritório achou recibos médicos falsos e dados de mais de mil declarantes beneficiados. A defesa disse que ele nada ganhou com isso. Para o tribunal federal de São Paulo, o crime não depende de vantagem própria (Brasil, 2021). O cliente também foi condenado, a 2 anos e 6 meses.
 
-O padrão aparece na comparação. Assinar não basta, e não ganhar não salva. Decide a prova de que ele sabia e ajudou.
+O padrão aparece na comparação. Assinar a declaração não bastou para condenar, e não ter ganho nada com ela não bastou para absolver. Decidiu a prova de que ele sabia e ajudou.
 
 ## Quatro responsabilidades diferentes
 "Responder" significa coisas distintas conforme quem cobra.

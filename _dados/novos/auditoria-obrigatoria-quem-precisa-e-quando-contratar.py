@@ -38,13 +38,13 @@ O motivo da regra explica a diferença. A auditoria protege quem contrata com um
 ## Três serviços com nomes parecidos
 "Auditoria" virou palavra para tudo. A norma separa três trabalhos, com perguntas e respostas diferentes.
 
-**Auditoria.** O profissional testa saldos, confirma contas com bancos e clientes, acompanha a contagem do estoque e avalia controles. No fim, opina se o balanço está correto em tudo o que é relevante. A segurança é alta, e não absoluta.
+**Auditoria.** O profissional testa saldos, confirma contas com bancos e clientes, acompanha a contagem do estoque e avalia controles. No fim, opina se o balanço está correto em tudo o que é relevante. A segurança é alta, sem chegar a ser absoluta.
 
 **Revisão.** O profissional faz perguntas à administração e compara números, sem confirmar com terceiros como regra. A conclusão vem em forma negativa: nada chegou ao seu conhecimento que indique erro relevante (Conselho Federal de Contabilidade, 2013). A segurança é limitada, e o trabalho, menor.
 
 **Procedimentos previamente acordados.** Você escolhe o que será verificado, por exemplo "confirme os vinte maiores saldos de clientes e conte o estoque de cinco produtos". O relatório descreve o que foi feito e o que se achou. Não há opinião nem segurança sobre o conjunto (Conselho Federal de Contabilidade, 2021). Quem lê tira a conclusão.
 
-A diferença de preço acompanha a de trabalho. Na pesquisa paulista de 2024, a hora de auditoria de um gerente custava R$ 250 na mediana, com apenas quinze escritórios respondendo (Sescon-SP, 2024). É uma base pequena para servir de tabela. Peça a proposta em horas por fase, e não só o total.
+A diferença de preço acompanha a de trabalho. Na pesquisa paulista de 2024, a hora de auditoria de um gerente custava R$ 250 na mediana, com apenas quinze escritórios respondendo (Sescon-SP, 2024). É uma base pequena para servir de tabela. Peça a proposta com as horas de cada fase.
 
 ## Qual deles serve à empresa média
 Comece por quem vai ler.

@@ -12,7 +12,7 @@ ARTIGO = dict(
     curta='caem primeiro as despesas que ninguém defende: telefonia, material e copa, e logo depois licenças de software e serviços de terceiros. Em dinheiro, porém, o corte vem de três pacotes: terceiros, viagens e tecnologia. No exemplo deste texto, eles deram 73% da economia. O método toma tempo da gerência. Com menos de R$ 840 mil por ano em despesas a revisar, uma boa renegociação de contratos rende o mesmo com menos esforço.',
     corpo='''
 ## "Ano passado mais 6%"
-Toda empresa tem uma planilha de orçamento que começa igual: a despesa do ano anterior, com um aumento. A licença contratada para um funcionário que saiu continua lá. O plano de telefonia de 2022 também. Nada disso foi decidido de novo. Apenas passou.
+Toda empresa tem uma planilha de orçamento que começa igual: a despesa do ano anterior, com um aumento. A licença contratada para um funcionário que saiu continua lá. O plano de telefonia de 2022 também. Ninguém decidiu de novo sobre nada disso.
 
 O **orçamento base zero** parte do lado contrário. Cada despesa começa em zero e só entra se alguém explicar para que serve, qual é o mínimo para funcionar e o que se perde sem ela. A ideia ficou conhecida nos anos 1970, passou pelo governo americano e voltou às empresas na última década. A dúvida do dono de empresa média é prática: que despesa vai cair, e o trabalho compensa?
 

@@ -34,7 +34,7 @@ TAB|Mensalidade mediana em São Paulo, em R$ de 2024|Sescon-SP (2024, p. 14-28).
 
 Duas coisas movem o preço. O **regime de tributação** pesa mais do que o ramo: passar do Simples ao Lucro Real triplica a mensalidade do comércio de dez empregados, porque há mais livros a fechar e mais declarações a entregar. O volume vem depois. Um escritório que atende por regime e volume está na regra do mercado: em 2026, 87% disseram usar o primeiro critério e 83% o segundo (Omie, 2026).
 
-Os valores têm dois anos e meio. De julho de 2024 a novembro de 2026, o índice oficial de preços subiu 11,4% (Banco Central do Brasil, 2026). Corrigidos, R$ 1.000 viram R$ 1.110, e R$ 3.200 viram R$ 3.570. Nem todo contrato acompanhou o índice. Use a faixa como referência, e não como tabela.
+Os valores têm dois anos e meio. De julho de 2024 a novembro de 2026, o índice oficial de preços subiu 11,4% (Banco Central do Brasil, 2026). Corrigidos, R$ 1.000 viram R$ 1.110, e R$ 3.200 viram R$ 3.570. Nem todo contrato acompanhou o índice. Use a faixa como ponto de partida da negociação.
 
 ## O que costuma vir à parte
 A pesquisa mostra três grupos.

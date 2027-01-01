@@ -76,7 +76,7 @@ O cliente também erra ao estimar sozinho. Ao usar médias por valor comprado, e
 ## Quando não vale o esforço
 Se o cliente representa 2% da receita e pede verificação externa e sistema pago, responda com a folha simples e pare ali. Se compra 15% ou mais, ou se é um de três concorrentes disputando o contrato, a resposta completa vira argumento de venda.
 
-Há quem diga que a exigência vai sumir com o recuo das regras. Pode ocorrer com o relatório. A informação sobre energia e combustível, porém, serve ao dono antes de servir ao cliente, porque são duas contas que ele paga. O trabalho não se perde.
+Há quem diga que a exigência vai sumir com o recuo das regras. Pode ocorrer com o relatório. A informação sobre energia e combustível, porém, serve ao dono antes de servir ao cliente, porque são duas contas que ele paga.
 
 O alcance do nosso exemplo é estreito. Ele não inclui gás de solda, refrigerante, frete contratado nem a fabricação do aço, que provavelmente pesa mais do que tudo o que foi calculado. Esse é o Escopo 3 da metalúrgica, e a resposta correta ao cliente é "ainda não medimos".
 

@@ -16,12 +16,12 @@ Pegamos 177.763 pagamentos reais de uma divisão de companhia de serviços públ
 
 A pergunta era simples. O teste mais famoso contra fraude em números, a lei de Benford, encontraria as notas que nós mesmos plantamos? Repetimos o sorteio quatrocentas vezes.
 
-Com doze notas falsas, não. E o que fazer no lugar dele custa uma tarde de planilha.
+Com doze notas falsas, o teste não as encontrou. O que fazer no lugar dele custa uma tarde de planilha.
 
 ## O que diz a lei de Benford
 Em muitas listas de valores, o primeiro algarismo não se distribui por igual. O 1 abre perto de 30% dos números, o 2 abre 18%, e assim por diante até o 9, com menos de 5%. Isso ocorre porque os valores crescem por proporção: uma conta que sobe 10% ao ano passa muito mais tempo entre 1.000 e 2.000 do que entre 8.000 e 9.000.
 
-Quem inventa números tende a espalhá-los ou a repetir os que lhe convêm. No Arizona, em 1993, um gerente público desviou cerca de US$ 2 milhões em 23 cheques, e mais de 90% dos valores começavam por 7, 8 ou 9 (Nigrini, 1999). Os valores se amontoavam pouco antes da casa seguinte. O padrão o denunciou.
+Quem inventa números tende a espalhá-los ou a repetir os que lhe convêm. No Arizona, em 1993, um gerente público desviou cerca de US$ 2 milhões em 23 cheques, e mais de 90% dos valores começavam por 7, 8 ou 9 (Nigrini, 1999). Os valores se amontoavam pouco antes da casa seguinte.
 
 O teste compara a sua lista com a esperada. A diferença média entre as duas se chama **desvio médio absoluto**. Acima de 0,015, a convenção diz que a lista não segue a lei (Cerqueti; Lupi, 2022).
 
@@ -39,7 +39,7 @@ GRAF|Gráfico 1 – Doze notas falsas em três mil não mudam o teste de Benford
 : 150 notas falsas = 67 | 67
 : 300 notas falsas = 100 | 100
 
-O resultado tem duas leituras ruins. Sem nenhuma fraude, o teste soou em 47% dos sorteios, porque três mil números são poucos para um limite criado com bases grandes. Com doze ou sessenta notas falsas, soou menos, e não mais: as notas começadas por 4 preencheram um algarismo que nessa base aparecia pouco. Ele só acertou sempre com trezentas notas, uma em cada onze pagamentos.
+O resultado tem duas leituras ruins. Sem nenhuma fraude, o teste soou em 47% dos sorteios, porque três mil números são poucos para um limite criado com bases grandes. Com doze ou sessenta notas falsas, soou ainda menos vezes, porque as notas começadas por 4 preencheram um algarismo que nessa base aparecia pouco. Ele só acertou sempre com trezentas notas, uma em cada onze pagamentos.
 
 Cerqueti e Lupi (2022) chegaram à mesma crítica por outro caminho: o limite fixo rejeita demais em listas pequenas. Com cem pagamentos do nosso conjunto, 97% dos sorteios limpos dão alarme.
 

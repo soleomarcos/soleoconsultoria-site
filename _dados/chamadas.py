@@ -1239,7 +1239,7 @@ CHAMADAS.update({
         ],
         venda=dict(
             h="R$ 100 mil a receber podem custar R$ 32 mil de espera",
-            abre="São 32 meses a 1% ao mês, no exemplo, e uma margem de 10% exigiria R$ 320 mil em vendas para cobrir. O tribunal tem o ritmo dele. O documento que você leva até lá pode dispensar a fase de 2 anos e 5 meses. Nós cuidamos do antes e do depois:",
+            abre="São 32 meses a 1% ao mês, no exemplo, e uma margem de 10% exigiria R$ 320 mil em vendas para cobrir. O tribunal tem o ritmo dele. O documento que você leva até lá pode dispensar a fase de conhecimento, que leva em média 1 ano e 3 meses até a sentença. Nós cuidamos do antes e do depois:",
             faz=["revisamos o contrato para que ele sirva de título executivo;", "incluímos aceite, garantia e etapa de acordo com prazo;", "cobramos o que já venceu pelo caminho mais curto que os documentos permitirem."],
             manda="Você manda o modelo de contrato ou os documentos da dívida, com valor e data.",
             prazo=None,

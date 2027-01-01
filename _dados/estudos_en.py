@@ -179,9 +179,11 @@ FICHA
 : Limits = A standard case estimated with local specialists, with 2021 data
 
 ## The latest national figures
-The 2021 picture helps compare states. For the current situation, the data comes from Brazil's National Council of Justice. According to its Justice in Numbers 2026 report, the country has 75.5 million pending cases and received 40.9 million new ones. The phase in which the judge decides who is right lasts 2 years and 5 months on average. The phase of collecting lasts 4 years and 9 months.
+The 2021 picture helps compare states. For the current situation, the data comes from Brazil's National Council of Justice. According to its Justice in Numbers 2026 report, the country has 75.5 million pending cases and received 40.9 million new ones. In the trial courts, the first phase, in which the judge decides who is right, takes 1 year and 3 months on average to reach a judgment. In enforcement, the phase of collecting, the average time to judgment rises to 4 years and 11 months.
 
-Winning takes half as long as getting paid. So the more useful question before signing is what this customer owns that you could reach.
+The report also measures how long the cases still open have been in court: 2 years and 5 months in the first phase and 4 years and 9 months in enforcement. That is the age of pending cases and does not show how long they still have to run. The averages cover every branch of the courts, and the enforcement figure includes tax collection. They are a national reference and do not predict how long one case will take.
+
+Getting paid takes almost four times as long as getting a judgment. So the more useful question before signing is what this customer owns that you could reach.
 
 ## The cost of waiting
 Court expenses ranged from 3.7% of the claim in Rio Grande do Norte to 13.4% in Piauí, before lawyers' fees.
@@ -191,7 +193,7 @@ Then there is the idle money. A R$ 100,000 invoice that takes 32 months costs R$
 CTAM|Hello! I read the article on contract enforcement and would like to review our contracts in Brazil.|Does your contract let you enforce directly, without first arguing that the debt exists? Send us a template and we will check.
 
 ## What to write before you sign
-You do not control the court's schedule. You do control the starting point. A contract that qualifies as an enforceable instrument skips the first phase of 2 years and 5 months.
+You do not control the court's schedule. You do control the starting point. A contract that qualifies as an enforceable instrument skips the first phase, which takes 1 year and 3 months on average to reach a judgment, and starts at enforcement.
 
 | Problem in court | What solves it in the contract |
 | Arguing whether the debt exists | Signature of the debtor and two witnesses, or an electronic signature whose integrity a provider verifies |

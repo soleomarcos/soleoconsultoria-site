@@ -151,7 +151,7 @@ AREAS = [
   h1="Trabalhista preventivo: menos passivo, NR-1 em dia",
   lead="A Justiça do Trabalho recebeu 5,2 milhões de novas ações em 2025. Desde maio de 2026, a NR-1 também exige que a empresa avalie riscos psicossociais. As multas estão suspensas pelo STF até março de 2027.",
   nota=dict(demanda=10, urgencia=8, espaco=4, aderencia=7, recorrencia=9),
-  kpis=[("5,2 mi", "novas ações trabalhistas em 2025 (+6,5%)", "judit"), ("2 a 7 m", "duração média de uma ação trabalhista", "judit"), ("26/5/2026", "vigência da NR-1 com riscos psicossociais", "nr1")],
+  kpis=[("5,2 mi", "novas ações trabalhistas em 2025 (+6,5%)", "judit"), ("2 a 7 m", "tempo médio, até aqui, dos processos trabalhistas em andamento", "judit"), ("26/5/2026", "vigência da NR-1 com riscos psicossociais", "nr1")],
   contexto=["A conta trabalhista se forma no dia a dia, sem ninguém notar. É a hora extra paga por fora, o ponto que ninguém confere, o terceirizado que recebe ordem direta. Quando a ação chega, ela cobra o que já aconteceu.",
    "A NR-1 atualizada passou a exigir que o Programa de Gerenciamento de Riscos inclua fatores psicossociais, como metas excessivas, assédio e falta de suporte. Em 2026 o TST também limitou o que a empresa pode pagar ao sindicato dos empregados (Tema 112)."],
   sinais=["A empresa já perdeu ou fez acordo em ação trabalhista.", "O controle de jornada é manual ou não existe.", "Há terceirizados, PJs ou autônomos em funções do dia a dia.", "O PGR não fala de riscos psicossociais.", "A convenção coletiva prevê contribuição da empresa ao sindicato."],

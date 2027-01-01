@@ -86,4 +86,4 @@ TEMA = "comercio-exterior"; OUTROS_TEMAS = ["credito-e-nota-fiscal"]; SUBTEMA = 
 AREA = "consultoria-tributaria"
 ANCORA = "Liberar carga retida com garantia"
 CONVITE = ("Carga retida por diferença de imposto? Mande a exigência, e calculamos o valor da garantia.", None)
-CAPA = ("contratos", lambda c: f'{c.doc(230, 150, 250, 330)}{c.arrow(540, 320, 680, 320)}{c._pilha(820, 480, 4, 'url(#gold)')}{c.coin(1010, 250, 70, "R$", fs=50)}')
+CAPA = ("contratos", lambda c: f'{c.doc(230, 150, 250, 330)}{c.arrow(540, 320, 680, 320)}{c._pilha(820, 480, 4, "url(#gold)")}{c.coin(1010, 250, 70, "R$", fs=50)}')

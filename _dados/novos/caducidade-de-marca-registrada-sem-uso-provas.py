@@ -18,7 +18,7 @@ Depois de quanto tempo sem uso uma marca se perde, e que provas a mantêm? A que
 
 **Período de investigação** são os cinco anos anteriores ao pedido. É nessa janela que o dono precisa mostrar uso. Se o requerimento entrar em 15 de março de 2027, interessa o que foi vendido desde 15 de março de 2022.
 
-**Uso efetivo** é o uso público, no mercado, para vender. Reunião interna, projeto de embalagem e pedido de orçamento ficam de fora (INPI, 2022). E há uma armadilha: usar a marca com mudança que altere o seu caráter distintivo conta como não usar.
+**Uso efetivo** é o uso público, no mercado, para vender. Reunião interna, projeto de embalagem e pedido de orçamento ficam de fora (INPI, 2022). Usar a marca com uma mudança que altere o seu caráter distintivo também conta como não usar, e muita empresa descobre isso depois de trocar o logotipo.
 
 ## O que a lei pergunta ao dono
 A regra inverte o que muitos esperam. Quem pede a caducidade não precisa provar a falta de uso. O titular é que recebe 60 dias para provar o uso ou justificar a parada por razões legítimas (Brasil, 1996, art. 143, §§ 1º e 2º).
@@ -46,7 +46,7 @@ GRAF|Gráfico 1 – De 500 defesas, 51 usaram rede social e uma funcionou|Quanti
 
 A queda do Gráfico 1 tem explicação simples. Das 62 tentativas feitas com redes, já que algumas defesas usaram mais de uma, 58 não mostravam quem era o titular do registro. A publicação dizia a marca, mas não a ligava à empresa do certificado, ao produto vendido nem ao Brasil.
 
-O antídoto cabe em uma rotina. Guarde um documento bom por trimestre, para cada produto do certificado. Em cinco anos, são 20 por produto, e um registro com três produtos pede uma pasta de 60 arquivos. Ela leva minutos por trimestre, e refazê-la às pressas, em 60 dias, pode ser impossível.
+A prevenção é simples. Guarde um documento bom por trimestre, para cada produto do certificado. Em cinco anos, são 20 por produto, e um registro com três produtos pede uma pasta de 60 arquivos. Ela leva minutos por trimestre, e refazê-la às pressas, em 60 dias, pode ser impossível.
 
 AD
 
@@ -55,9 +55,9 @@ Nem todo desuso derruba o registro. Um laboratório passou cinco anos sem vender
 
 Mude a premissa: a empresa parou por queda nas vendas ou por decisão de portfólio. A explicação é verdadeira, mas a escolha foi dela, e o registro fica exposto. A diferença está em quem criou o impedimento.
 
-Retomar o uso muda o jogo. A interrupção precisa ter passado de cinco anos seguidos na data do pedido. Se você volta a vender antes disso, de verdade e com nota, a contagem recomeça. Volume pequeno pode bastar, porque a nota técnica admite que uma utilização mínima seja suficiente, conforme o produto e o mercado (INPI, 2022). Uma venda de fachada, feita só para gerar papel, é outra coisa e tende a ser discutida.
+Dá tempo de retomar o uso, se for antes do pedido. A interrupção precisa ter passado de cinco anos seguidos na data do pedido. Se você volta a vender antes disso, de verdade e com nota, a contagem recomeça. Volume pequeno pode bastar, porque a nota técnica admite que uma utilização mínima seja suficiente, conforme o produto e o mercado (INPI, 2022). Uma venda de fachada, feita só para gerar papel, é outra coisa e tende a ser discutida.
 
-Os Estados Unidos conferem o uso de outro jeito. Lá, o órgão de marcas sorteia registros para auditoria, e em 49,5% dos casos auditados entre novembro de 2017 e dezembro de 2023 o dono retirou produtos ou serviços da lista (USPTO, 2023). Aqui ninguém sorteia, mas a lição é igual: listas longas, pedidas “por segurança”, escondem itens que nunca foram vendidos.
+Os Estados Unidos conferem o uso de outro jeito. Lá, o órgão de marcas sorteia registros para auditoria, e em 49,5% dos casos auditados entre novembro de 2017 e dezembro de 2023 o dono retirou produtos ou serviços da lista (USPTO, 2023). Aqui ninguém sorteia, mas o problema se repete. A lista longa, pedida “por segurança”, esconde itens que a empresa nunca vendeu.
 
 ## O que fazer com a marca parada
 Abra o certificado e compare três pontos com a realidade: o desenho, a lista de produtos e o titular. Se o logotipo mudou muito, peça o registro do novo e continue a usar o antigo enquanto isso. Se outra empresa do grupo é quem vende, escreva uma [licença de uso](/artigos/licenca-de-uso-de-marca-royalties-prazo-e-controle/), porque o uso do licenciado conta a seu favor.
@@ -81,7 +81,7 @@ Se recebeu a intimação, conte os 60 dias e monte a defesa com a janela de cinc
  faq=[
   ("Nota fiscal sem o nome da marca serve?", "Sozinha, dificilmente. A prova precisa mostrar a marca como registrada e o produto ou serviço, com data dentro dos cinco anos (INPI, 2022). Se a sua nota traz só um código, junte o catálogo ou a tabela de preços do mesmo período que ligue o código à marca. A correção para o futuro é fácil: inclua a marca na descrição do item ou no cabeçalho do documento fiscal. O INPI já aceitou a marca em qualquer posição da nota (INPI, 2021), o que torna essa mudança barata e útil."),
   ("Mudei o logotipo. Perco o registro antigo?", "Depende do tamanho da mudança. Alterações mínimas, que não mexem no que distingue a marca, não prejudicam. Se a modificação altera o caráter distintivo que consta do certificado, o uso do desenho novo não conta para o antigo (Brasil, 1996, art. 143, II). Compare os dois lado a lado e pergunte se o cliente reconheceria como o mesmo sinal. Na dúvida, peça o registro da versão nova e mantenha a antiga em algum rótulo ou catálogo vendido de verdade, até o novo certificado sair."),
-  ("Só exporto. Preciso usar a marca no Brasil?", "A lei fala em uso iniciado no Brasil, e a nota técnica do INPI considera os produtos feitos aqui e destinados à exportação como uso para esse fim (INPI, 2022). O cuidado está nos papéis: a fatura comercial, o romaneio e a nota fiscal de saída devem trazer a marca como está no certificado, e não só o nome do comprador estrangeiro. Se o rótulo lá fora é outro, a prova não serve para o registro brasileiro. Guarde também a foto da embalagem ligada ao lote exportado."),
+  ("Só exporto. Preciso usar a marca no Brasil?", "A lei fala em uso iniciado no Brasil, e a nota técnica do INPI considera os produtos feitos aqui e destinados à exportação como uso para esse fim (INPI, 2022). O cuidado está nos papéis: a fatura comercial, o romaneio e a nota fiscal de saída devem trazer a marca como está no certificado, além do nome do comprador estrangeiro. Se o rótulo lá fora é outro, a prova não serve para o registro brasileiro. Guarde também a foto da embalagem ligada ao lote exportado."),
   ("Ganhei um processo de caducidade. Podem pedir de novo?", "Podem, mas não logo. Se o uso foi provado ou o desuso foi justificado em processo anterior, requerido há menos de cinco anos, o novo pedido não é examinado (Brasil, 1996, art. 145). Depois disso, a janela passa a ser outra, e a prova antiga já não alcança o período. Aproveite a defesa vencedora como modelo: o INPI mostrou quais documentos aceitou. Continue a guardar um bom documento por trimestre para cada produto, e a próxima resposta estará pronta antes de a intimação chegar."),
  ],
  fontes=[], leia=["licenca-de-uso-de-marca-royalties-prazo-e-controle", "nulidade-de-marca-registrada-prazo-inpi-e-justica", "registro-de-marca-no-inpi-passo-a-passo"])

@@ -49,7 +49,7 @@ GRAF|Gráfico 1 – O modelo mais caro só compensa com escala|Sobra mensal da d
 : 20 lojas, franquia = 56 | 56,0 | *
 : 20 parceiros, licença = 48 | 48,0
 
-O Gráfico 1 mostra o empate em doze unidades. Ele nasce da diferença de estrutura, R$ 12 mil, dividida pela diferença de sobra por unidade, R$ 1 mil. Abaixo disso, a equipe da franquia come o royalty maior. Acima, a franquia ganha mais, desde que o apoio seja mesmo entregue.
+O Gráfico 1 mostra o empate em doze unidades. Para achá-lo, a diferença de estrutura, R$ 12 mil, é dividida pela diferença de sobra por unidade, R$ 1 mil. Abaixo disso, a equipe da franquia come o royalty maior. Acima, a franquia ganha mais, desde que o apoio seja mesmo entregue.
 
 AD
 

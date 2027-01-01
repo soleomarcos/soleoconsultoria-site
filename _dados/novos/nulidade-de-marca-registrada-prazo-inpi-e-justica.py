@@ -53,7 +53,7 @@ AD
 ## Para quem é o dono do registro
 Receber um PAN assusta mais do que deveria. O silêncio não produz derrota automática, e o processo é decidido com ou sem defesa (Brasil, 1996, art. 171; INPI, 2026b). Mesmo assim, responda nos 60 dias: é a chance de mostrar que as marcas convivem, que os ramos são distintos ou que o outro já conhecia o seu uso. O registro continua em vigor enquanto isso.
 
-Vencer no INPI ajuda na Justiça. Nas ações da amostra que já tinham sentença definitiva, 70% acompanharam a posição técnica do órgão (Guimarães, 2021). São 80 processos de um só tipo de conflito, o que pede cautela na generalização, mas a mensagem serve para os dois lados: o argumento fraco no INPI dificilmente melhora no tribunal.
+Vencer no INPI ajuda na Justiça. Nas ações da amostra que já tinham sentença definitiva, 70% acompanharam a posição técnica do órgão (Guimarães, 2021). São 80 processos de um só tipo de conflito, o que pede cautela na generalização. Ainda assim, quem tem argumento fraco no INPI não deve contar com um resultado melhor no tribunal.
 
 ## Depois dos cinco anos
 A exceção existe e é estreita. No caso Speedo, os donos estrangeiros atacaram em 2010 um registro brasileiro de 1985. O Superior Tribunal de Justiça aplicou o prazo de cinco anos, porque a falta de limite exige má-fé de quem registrou e notoriedade da marca naquela época, e faltava a segunda. Os trinta anos de contratos entre as partes também pesaram (Lex Editora, 2024). O registro não foi anulado, mas o tribunal manteve a ordem de não renová-lo. Uma marca conhecida só na região não cumpre o segundo requisito.

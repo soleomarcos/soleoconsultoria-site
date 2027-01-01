@@ -16,7 +16,7 @@ Essa compra é concorrência desleal? O assunto interessa a quem tem nome conhec
 ## Como o anúncio entra no lugar da sua página
 **Link patrocinado** é o resultado pago, exibido perto dos resultados comuns. **Palavra-chave** é o termo que o anunciante escolhe para que o anúncio apareça. O cliente não vê essa palavra: vê apenas o anúncio que ela acionou.
 
-Daí vêm duas condutas diferentes. Na primeira, o concorrente compra a sua marca e escreve um anúncio com o nome dele. Na segunda, coloca a sua marca também no texto. **Concorrência desleal** é o desvio de clientela por meio fraudulento ou por confusão, e não qualquer disputa por clientes (Brasil, 1996, art. 195).
+Daí vêm duas condutas diferentes. Na primeira, o concorrente compra a sua marca e escreve um anúncio com o nome dele. Na segunda, coloca a sua marca também no texto. **Concorrência desleal** é o desvio de clientela por meio fraudulento ou por confusão. Disputar clientes com preço e qualidade continua livre (Brasil, 1996, art. 195).
 
 A política do Google separa as duas. A empresa não restringe o uso de marcas como palavras-chave; analisa reclamação contra o uso no texto do anúncio, feita pelo dono da marca e contra anunciantes identificados pelo endereço do site (Google, 2026). Por isso a reclamação na plataforma costuma resolver a segunda conduta e deixar a primeira intacta.
 
@@ -45,7 +45,7 @@ GRAF|Gráfico 1 – Vendas perdidas por mês para o concorrente, em R$|Loja do e
 : Sem anúncio próprio, menor perda = 1800 | 1.800
 : Sem anúncio próprio, maior perda = 4200 | 4.200 | *
 
-O Gráfico 1 parece mandar anunciar sempre, e aqui entra a margem. A diferença entre anunciar e não anunciar fica entre R$ 1.700 e R$ 3.700 de vendas. Com margem de 30%, são R$ 510 a R$ 1.110 de lucro. Se os cliques no seu próprio nome custarem R$ 600 por mês, o anúncio pode nem se pagar na ponta de baixo. A defesa pela publicidade é um remédio contínuo e pago, e a jurídica busca encerrar a causa.
+O Gráfico 1 parece mandar anunciar sempre, e aqui entra a margem. A diferença entre anunciar e não anunciar fica entre R$ 1.700 e R$ 3.700 de vendas. Com margem de 30%, são R$ 510 a R$ 1.110 de lucro. Se os cliques no seu próprio nome custarem R$ 600 por mês, o anúncio pode nem se pagar na ponta de baixo. Anunciar o próprio nome custa todo mês. A notificação e a ação tentam fazer o concorrente parar.
 
 AD
 

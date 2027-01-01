@@ -18,14 +18,14 @@ O assunto interessa a quem recebeu uma notificação, teve o pedido negado por c
 ## Ser o primeiro a usar e ser o dono
 No Brasil, a marca pertence a quem obtém o registro. O **direito de precedência** abre uma exceção a favor de quem usava antes: toda pessoa que, de boa-fé, na data do pedido alheio, usava no país há pelo menos seis meses marca igual ou parecida, para produto ou serviço igual, parecido ou próximo, tem preferência para registrar (Brasil, 1996, art. 129, § 1º).
 
-Repare que a preferência é para **registrar**. Quem a tem e nunca pede o registro continua sem ser dono. **Depósito** é o nome do pedido no INPI, e a data dele é a régua da conta: interessa o que você fazia seis meses antes daquele dia.
+Repare que a preferência é para **registrar**. Quem a tem e nunca pede o registro continua sem ser dono. **Depósito** é o nome do pedido no INPI, e é da data dele que se conta para trás. Interessa o que você fazia seis meses antes daquele dia.
 
 **Boa-fé**, aqui, significa usar sem saber que o sinal era de outro e sem querer pegar carona. Os três elementos andam juntos. Uso sem data não prova precedência, e data sem uso também não.
 
 ## O que a regra pede e onde ela pode ser usada
 Por muito tempo o INPI só aceitou a alegação antes da concessão. Em 2021, um parecer com efeito normativo passou a admiti-la também no processo de nulidade (INPI, 2021; Baiocchi, 2021). Na Justiça, o Superior Tribunal de Justiça já reconhecia o direito depois do registro, no caso da Padrão Grafia.
 
-A norma tem uma explicação simples: o registro premia quem foi diligente, e a exceção evita que alguém se aproprie de um nome que já tinha freguesia. Por isso ela pede prova do mercado, e não só do papel.
+A norma tem uma explicação simples: o registro premia quem foi diligente, e a exceção evita que alguém se aproprie de um nome que já tinha freguesia. Por isso ela pede prova de que a marca estava no mercado.
 
 Há uma trava para quem pensa em vender esse direito. A precedência só pode ser cedida com o negócio, ou com a parte dele ligada à marca (Brasil, 1996, art. 129, § 2º).
 
@@ -41,7 +41,7 @@ A Tabela 1 separa dois grupos. Nos casos vencidos, havia atividade no mercado an
 
 Nos casos perdidos, o problema foi outro. A hamburgueria apoiou-se na data de constituição, e o juiz ainda entendeu que a precedência só vale antes do registro, posição que contraria a do Superior Tribunal de Justiça e que podia ser discutida em recurso. A escola já tinha sido dona da marca, deixou o registro acabar em 2011 e ouviu da maioria que quem perde o próprio registro não entra na exceção (Tribunal Regional Federal da 3ª Região, 2021). Houve voto contrário, sinal de que o ponto segue em debate.
 
-Agora aplique a régua a um caso inventado. O Ateliê Pimenta Rosa descobre que um terceiro pediu o nome em 10 de junho de 2026. Para ter preferência, precisa provar uso desde 10 de dezembro de 2025, ou antes.
+Agora faça a conta em um caso inventado. O Ateliê Pimenta Rosa descobre que um terceiro pediu o nome em 10 de junho de 2026. Para ter preferência, precisa provar uso desde 10 de dezembro de 2025, ou antes.
 
 GRAF|Gráfico 1 – Papel antigo nem sempre prova uso antigo|Meses de uso que cada documento demonstra antes de 10/06/2026 (a lei pede 6)|elaboração própria, com os dados do exemplo.
 : Nota fiscal com a marca, de 10/05/2024 = 25 | 25 meses | *
@@ -76,7 +76,7 @@ Protocole a oposição em até 60 dias da publicação e, no mesmo dia, [o seu p
  ],
  venda=dict(h="Uma nota de 25 meses vale mais que um contrato social de quatro anos",
   abre="Quase toda empresa antiga tem a prova de que precisa, espalhada entre o contador, a gráfica e o celular de alguém. O trabalho é encontrar o documento certo, com a data certa, e apresentá-lo na fase certa do processo.",
-  faz=["régua do caso: data do pedido alheio, início dos seis meses e prazo para agir;", "dossiê de uso em ordem de data, com a força de cada documento;", "oposição ou nulidade, com o pedido de registro da sua empresa e o requerimento de prioridade quando couber."],
+  faz=["linha de datas do caso, com o pedido alheio, o início dos seis meses e o prazo para agir;", "dossiê de uso em ordem de data, com a força de cada documento;", "oposição ou nulidade, com o pedido de registro da sua empresa e o requerimento de prioridade quando couber."],
   manda="Envie o nome da marca, o ramo e a nota ou o anúncio mais antigo que encontrar.",
   prazo="A oposição termina 60 dias depois da publicação do pedido na revista do INPI.",
   msg="Olá! Li o artigo sobre direito de precedência. Uso uma marca sem registro e outra empresa pediu o nome."),

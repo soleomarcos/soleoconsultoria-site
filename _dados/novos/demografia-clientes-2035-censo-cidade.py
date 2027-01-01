@@ -45,7 +45,7 @@ TAB|Duas comparações de idade em oito cidades, Censo 2022|cálculo próprio, c
 | Sinop (MT) | 22,8% | 8,7% | 7% menor |
 | Manaus (AM) | 23,5% | 9,7% | 3% maior |
 
-A última coluna pede cautela em Florianópolis. A cidade atrai adultos de fora, e por isso tem muitos moradores de 25 a 39 que não cresceram ali. Se a atração continuar, a falta será coberta por quem chega. A coluna mostra a dependência dessa chegada, e não uma queda certa.
+A última coluna pede cautela em Florianópolis. A cidade atrai adultos de fora, e por isso tem muitos moradores de 25 a 39 que não cresceram ali. Se a atração continuar, a falta será coberta por quem chega. A coluna mostra o quanto a cidade depende dessa chegada.
 
 ## A projeção para Londrina
 Para a escola de inglês, o caderno censitário da prefeitura traz os dois censos em faixas de cinco anos. Isso permite medir a razão de sobrevivência da própria cidade (Londrina, 2025).
@@ -77,7 +77,7 @@ Nos Estados Unidos, um estudo mostrou que essa informação costuma ser subestim
 ## Onde a projeção erra
 Uma fábrica ou uma universidade nova muda a chegada de gente, e a razão entre 2010 e 2022 deixa de valer. Cidade pequena também engana: com 3 mil moradores, vinte famílias alteram o resultado.
 
-O comportamento de cada idade pode mudar. Quem terá 60 anos em 2034 usa celular desde os 30 e não compra como o idoso de hoje. A conta prevê quantas pessoas haverá, e não o que elas vão querer.
+O comportamento de cada idade pode mudar. Quem terá 60 anos em 2034 usa celular desde os 30 e não compra como o idoso de hoje. A conta prevê quantas pessoas haverá. O que elas vão querer é outra pergunta.
 
 Há ainda o bairro. A média da cidade esconde regiões novas, cheias de crianças, e centros envelhecidos. Para ponto comercial, repita a comparação com os dados do bairro, quando existirem.
 

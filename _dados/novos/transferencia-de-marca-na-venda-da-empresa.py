@@ -54,7 +54,7 @@ GRAF|Gráfico 1 – Um ponto de royalty muda o valor em R$ 72 mil|Valor hoje de 
 : Royalty de 3% = 215 | R$ 215 mil | *
 : Royalty de 4% = 287 | R$ 287 mil
 
-O Gráfico 1 mostra por que os dois lados discutem a porcentagem e não a planilha. Peça contratos de licença do mesmo ramo para sustentar o número. A conta é antes de impostos e para em cinco anos de propósito: o comprador não deve pagar pelo que ele mesmo vai construir depois. O restante do negócio segue outro método, explicado em [quanto vale uma empresa](/artigos/como-calcular-o-valor-de-uma-empresa-para-venda/).
+O Gráfico 1 mostra por que comprador e vendedor brigam pela porcentagem. Peça contratos de licença do mesmo ramo para sustentar o número. A conta é antes de impostos e para em cinco anos de propósito: o comprador não deve pagar pelo que ele mesmo vai construir depois. O restante do negócio segue outro método, explicado em [quanto vale uma empresa](/artigos/como-calcular-o-valor-de-uma-empresa-para-venda/).
 
 Agora inclua uma penhora de R$ 90 mil. O valor útil cai para R$ 125 mil, e a transferência fica parada até a quitação. A conclusão se inverte se a marca não for usada há cinco anos: o método daria zero de venda, e o preço passa a ser o de um nome livre, que o próprio comprador talvez peça do início.
 

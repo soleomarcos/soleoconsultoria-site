@@ -59,7 +59,7 @@ Mude a economia para R$ 1.500 por mês. O ganho do primeiro ano cai para R$ 2 mi
 A conclusão se inverte quando o percentual é simbólico. Um prêmio de R$ 200 para quem poupou R$ 1 milhão pode ser lido como cessão gratuita com outro nome, e o juiz volta a calcular.
 
 ## Perder a patente também sai caro
-Uma siderúrgica pediu a patente de um invento de seus empregados em 2006 e deixou de pagar as anuidades. O pedido foi arquivado em 2016. O TST manteve a indenização: um terço do último salário por 240 meses, reduzido à metade porque a patente era uma chance, e não uma certeza (Migalhas, 2026). Dá 40 salários para cada um.
+Uma siderúrgica pediu a patente de um invento de seus empregados em 2006 e deixou de pagar as anuidades. O pedido foi arquivado em 2016. O TST manteve a indenização: um terço do último salário por 240 meses, reduzido à metade porque a concessão da patente ainda era incerta (Migalhas, 2026). Dá 40 salários para cada um.
 
 O terreno ainda se move. Em maio de 2026, a Segunda Turma do Supremo Tribunal Federal mandou o tribunal do Espírito Santo refazer uma decisão que pagava pelo invento apesar da opinião negativa do INPI. No voto que acompanhou o relator, lembrou-se que a remuneração supõe um ato inventivo (Barbosa; Dibe, 2026). Ainda não dá para dizer até onde isso alcança as melhorias sem patente. Até lá, o contrato pode pagar um prêmio próprio por melhoria, separado da invenção.
 

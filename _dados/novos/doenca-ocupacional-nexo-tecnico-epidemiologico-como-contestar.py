@@ -12,7 +12,7 @@ A repositora de um supermercado está afastada por uma lesão no ombro. Não hou
 
 O dono entende aquilo como acusação de culpa. O INSS, porém, não examinou se a empresa errou. Ele cruzou duas informações, a doença e o ramo do supermercado, e a lei autoriza presumir o resto.
 
-Essa presunção pode ser derrubada. O prazo para tentar é de quinze dias, e a maior parte das empresas descobre isso depois que ele passou.
+Essa presunção pode ser derrubada. O prazo para tentar é de 15 dias, e a maior parte das empresas descobre isso depois que ele passou.
 
 ## De onde vem a presunção
 A perícia do INSS considera acidentária a incapacidade quando encontra relação estatística entre a atividade da empresa e a doença (Brasil, 1991, art. 21-A). A relação está em uma tabela do regulamento, a Lista C, que associa grupos de doenças a códigos de atividade econômica. O grupo das lesões de ombro, por exemplo, aparece ligado ao comércio varejista com predominância de alimentos, e o das lesões de nervos do braço e do punho, a restaurantes (Brasil, 1999, Anexo II).

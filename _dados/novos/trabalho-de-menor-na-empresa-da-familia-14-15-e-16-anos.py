@@ -50,7 +50,7 @@ GRAF|Gráfico 1 – Multa administrativa e condenação em um caso real|R$|elabo
 : teto da multa na primeira autuação = 2081 | 2.081
 : indenização a um empacotador = 15000 | 15.000 | *
 
-A multa do Gráfico 1 é baixa, e por isso engana. O valor alto vem da ação do próprio jovem, às vezes anos depois.
+A multa do Gráfico 1, de R$ 416 por adolescente, é baixa, e por isso engana. O valor alto vem da ação do próprio jovem, às vezes anos depois.
 
 ## O que os juízes decidiram
 Um mercado de Curitiba admitiu um empacotador pouco depois de ele completar 14 anos, sem contrato de aprendizagem, e só registrou a carteira três anos mais tarde. O tribunal do Paraná mandou corrigir a data de admissão para dezembro de 2015 e pagar **R$ 15 mil** por dano moral, sem exigir prova do sofrimento (Lex, 2024). A proibição protege o adolescente. Quem contratou contra a lei não pode usá-la para negar o salário e os direitos do período.

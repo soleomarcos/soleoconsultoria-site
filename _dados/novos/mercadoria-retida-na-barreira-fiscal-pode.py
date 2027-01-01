@@ -28,7 +28,7 @@ TAB|O que os tribunais decidiram sobre carga parada pelo fisco|elaboração pró
 | TJMT, agravo (2025) | Indícios de origem disfarçada | Razão parcial ao Estado |
 | TJBA, reexame (2026) | ICMS antecipado não pago | Liberação mantida |
 
-A primeira linha da Tabela 1 proíbe o meio, e não a cobrança. Usar a mercadoria como refém para receber é inadmissível (Supremo Tribunal Federal, 1963). O Estado tem outros caminhos para receber: o auto, a inscrição em dívida e a execução. A segunda trata de outra situação, a falta de documento. O Supremo examinou uma regra paulista que mantém retida a mercadoria sem documento fiscal até que o proprietário comprove a posse. Considerou-a exercício do poder de polícia, que é a autoridade de fiscalizar e impedir irregularidades (Supremo Tribunal Federal, 2007). O que destrava a carga, nesse caso, é prova, e não pagamento.
+A primeira linha da Tabela 1 proíbe um meio de cobrança. Usar a mercadoria como refém para receber é inadmissível (Supremo Tribunal Federal, 1963). O Estado tem outros caminhos para receber: o auto, a inscrição em dívida e a execução. A segunda trata de outra situação, a falta de documento. O Supremo examinou uma regra paulista que mantém retida a mercadoria sem documento fiscal até que o proprietário comprove a posse. Considerou-a exercício do poder de polícia, que é a autoridade de fiscalizar e impedir irregularidades (Supremo Tribunal Federal, 2007). Nesse caso, a prova da posse libera a carga, e pagar o imposto não a substitui.
 
 O STJ acrescentou o limite de tempo. Mesmo com mercadoria sem nota, a apreensão é indevida quando o auto já foi lavrado e o imposto, calculado (Superior Tribunal de Justiça, 2009).
 

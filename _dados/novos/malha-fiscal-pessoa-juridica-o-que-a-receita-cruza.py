@@ -30,7 +30,7 @@ TAB|Cruzamentos de declarações da pessoa jurídica|elaboração própria, com 
 | Meses da ECF | Meses de opção pelo Simples | Período errado após exclusão |
 | PIS e Cofins da EFD-Contribuições | DCTF | Apuração retificada sem retificar o débito |
 
-A palavra "maior", nas duas primeiras linhas, tem efeito prático. O sistema pega o maior valor entre o declarado na DCTF e o compensado em DCOMP, e não a soma. Quem pagou uma parte e compensou a outra, sem declarar o total na DCTF, aparece com diferença que talvez não exista. A última coluna da Tabela 1 traz causas prováveis, na nossa leitura; o manual aponta o campo, e não o motivo.
+A palavra "maior", nas duas primeiras linhas, tem efeito prático. O sistema pega o maior valor entre o declarado na DCTF e o compensado em DCOMP, e não a soma. Quem pagou uma parte e compensou a outra, sem declarar o total na DCTF, aparece com diferença que talvez não exista. A última coluna da Tabela 1 traz causas prováveis, na nossa leitura, porque o manual aponta só o campo.
 
 Os cruzamentos de receita trazem a pergunta mais séria. O manual pede que a empresa verifique se houve omissão. Ali, corrigir pode significar pagar mais do que o aviso informa.
 

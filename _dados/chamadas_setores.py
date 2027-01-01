@@ -115,12 +115,12 @@ SETORES_CH = {
   meio="A mídia do cliente passa pelo CNPJ da agência? Conferimos o contrato e a nota com você.",
   casos=[
     ("Compro mídia para os clientes", "Só fica fora da base o que é pago por conta e em nome do cliente, com nota no nome dele. Revisamos o contrato, a autorização e o caminho da nota.", "Compro mídia para clientes e quero conferir contrato e nota."),
-    ("Atendo órgão público", "Comunicação institucional vendida à administração tem redução de 60%. Conferimos quais serviços do contrato se enquadram e preparamos o pedido de reequilíbrio, quando houver base.", "Atendo órgão público e quero conferir a redução de 60%."),
+    ("Atendo órgão público", "Sites, redes sociais e relações com a imprensa vendidos à administração têm redução de 60%. Conferimos quais serviços do contrato se enquadram e preparamos o pedido de reequilíbrio, quando houver base.", "Atendo órgão público e quero conferir a redução de 60%."),
     ("Trabalho com freelancers e influenciadores", "Quem emite nota com imposto gera crédito, e quem não emite encarece o projeto. Comparamos os custos e revisamos os contratos de cessão de direitos e de publicidade.", "Trabalho com freelancers e influenciadores e quero rever contratos."),
   ],
   venda=dict(
-    h="R$ 150 mil de mídia no CNPJ da agência: o que isso custa?",
-    abre="No exemplo, são R$ 15.750 a mais de débito no mês, em uma agência que fatura R$ 100.000. Basta a verba do cliente passar pela conta sem documento no nome dele. O contrato e a nota resolvem isso antes da campanha. Nós ajustamos os dois:",
+    h="R$ 50 mil de mídia no CNPJ da agência: o que isso custa?",
+    abre="No exemplo, são R$ 16.295 a mais no DAS do mês, em uma agência do Simples que cobra R$ 100.000 pelos serviços. O contrato e a nota em nome do cliente evitam esse custo quando são acertados antes da campanha. Nós ajustamos os dois:",
     faz=["revisamos o contrato de agenciamento e a autorização de compra de mídia;", "separamos fee, produção, mídia e comunicação para governo na nota;", "calculamos o imposto do mês com e sem a verba dos clientes."],
     manda="Você manda o faturamento do mês e quanto de mídia passa pela agência.", prazo=SIMPLES,
     msg="Quero saber se a mídia dos meus clientes entra na minha base.")),

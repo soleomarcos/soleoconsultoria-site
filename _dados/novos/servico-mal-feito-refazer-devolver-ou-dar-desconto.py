@@ -101,6 +101,8 @@ O cliente tem noventa dias para reclamar de serviço durável, e a contagem para
  ],
  fontes=[], leia=["prazo-para-reclamar-30-dias-90-dias-cinco-anos", "produto-com-defeito-quem-responde-loja-ou-fabricante", "contrato-de-prestacao-de-servicos-modelo-e-clausulas"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = ['contratos']
+SUBTEMA = "troca-garantia-e-entrega"
 AREA = "responsabilidade-civil"
 ANCORA = "Serviço mal feito: refazer, devolver ou dar desconto"
 CONVITE = ("Tem um serviço contestado na mesa? Com o custo e as fotos, calculamos qual proposta sai mais barata.", None)

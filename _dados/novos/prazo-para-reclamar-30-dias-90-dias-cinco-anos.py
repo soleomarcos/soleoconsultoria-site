@@ -104,6 +104,8 @@ Para saber o que oferecer, veja [refazer, devolver ou dar desconto](/artigos/ser
  ],
  fontes=[], leia=["servico-mal-feito-refazer-devolver-ou-dar-desconto", "produto-com-defeito-quem-responde-loja-ou-fabricante", "prazo-para-cliente-processar-a-empresa"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = []
+SUBTEMA = "troca-garantia-e-entrega"
 AREA = "responsabilidade-civil"
 ANCORA = "Prazo para reclamar de defeito: 30 dias, 90 dias ou 5 anos"
 CONVITE = ("Há reclamações sem resposta na sua caixa de entrada? Envie a lista, e dizemos quais ainda estão no prazo.", None)

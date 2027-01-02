@@ -107,6 +107,8 @@ Mande a mensagem antes de o cliente perguntar. Guarde o rastreio, a nota e a con
  ],
  fontes=[], leia=["prazo-para-reclamar-30-dias-90-dias-cinco-anos", "multa-contratual-quanto-pode-cobrar", "prazo-para-cliente-processar-a-empresa"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = ['contratos']
+SUBTEMA = "troca-garantia-e-entrega"
 AREA = "responsabilidade-civil"
 ANCORA = "Atraso na entrega: loja ou transportadora"
 CONVITE = ("Seu contrato de transporte prevê desconto por atraso? Envie a cláusula, e dizemos o que dá para cobrar.", None)

@@ -102,6 +102,8 @@ A cláusula de [multa contratual](/artigos/multa-contratual-quanto-pode-cobrar/)
  ],
  fontes=[], leia=["prazo-para-cliente-processar-a-empresa", "multa-contratual-quanto-pode-cobrar", "produto-com-defeito-quem-responde-loja-ou-fabricante"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = ['contratos']
+SUBTEMA = "acidentes-e-indenizacao"
 AREA = "responsabilidade-civil"
 ANCORA = "CDC entre empresas: quando a compradora é consumidora"
 CONVITE = ("Seu contrato com outra empresa limita a indenização? Envie a cláusula, e dizemos se ela resiste.", None)

@@ -106,6 +106,8 @@ Se você está do outro lado, cobrando, veja [quanto demora uma cobrança em cad
  ],
  fontes=[], leia=["prazo-para-reclamar-30-dias-90-dias-cinco-anos", "cdc-entre-empresas-quando-se-aplica", "tempo-para-cobrar-contrato-na-justica-por-estado"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = ['processos-e-cobranca']
+SUBTEMA = "acidentes-e-indenizacao"
 AREA = "responsabilidade-civil"
 ANCORA = "Prazo para o cliente processar a empresa"
 CONVITE = ("Chegou uma cobrança antiga? Antes de responder, envie a data do fato e a última mensagem trocada.", None)

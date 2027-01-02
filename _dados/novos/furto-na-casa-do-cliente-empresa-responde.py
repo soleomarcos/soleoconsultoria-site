@@ -104,6 +104,8 @@ Depois, ajuste a contratação. No contrato com a terceirizada, preveja a lista 
  ],
  fontes=[], leia=["prazo-para-cliente-processar-a-empresa", "contrato-de-prestacao-de-servicos-modelo-e-clausulas", "servico-mal-feito-refazer-devolver-ou-dar-desconto"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = []
+SUBTEMA = "acidentes-e-indenizacao"
 AREA = "responsabilidade-civil"
 ANCORA = "Furto na casa do cliente: quando a empresa responde"
 CONVITE = ("Um cliente relatou um sumiço? Conte o que há de registro, e orientamos a resposta antes que ela seja enviada.", None)

@@ -102,6 +102,8 @@ O prazo de cinco anos é diferente do prazo de contrato, e [comparamos todos aqu
  ],
  fontes=[], leia=["assumir-o-erro-reduz-processos-estudo-michigan", "prazo-para-cliente-processar-a-empresa", "cliente-passou-mal-comida-contaminada-restaurante"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = []
+SUBTEMA = "acidentes-e-indenizacao"
 AREA = "responsabilidade-civil"
 ANCORA = "Cliente caiu na loja: quando a empresa paga"
 CONVITE = ("Houve uma queda recente? Separe as imagens hoje e envie o relato: dizemos o que falta para a prova ficar completa.", None)

@@ -110,6 +110,8 @@ O cuidado com a prova é o mesmo da [queda de cliente na loja](/artigos/queda-de
  ],
  fontes=[], leia=["queda-de-cliente-na-loja-indenizacao", "assumir-o-erro-reduz-processos-estudo-michigan", "produto-com-defeito-quem-responde-loja-ou-fabricante"])
 TEMA = "clientes-e-responsabilidade"
+OUTROS_TEMAS = []
+SUBTEMA = "acidentes-e-indenizacao"
 AREA = "responsabilidade-civil"
 ANCORA = "Cliente passou mal com a comida: quando o restaurante responde"
 CONVITE = ("Alguém reclamou de mal-estar? Separe a amostra e a planilha do dia e conte o caso antes de responder.", None)

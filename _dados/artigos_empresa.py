@@ -204,7 +204,7 @@ Guarde notas, livros e comprovantes de tributos por pelo menos cinco anos, conta
  fontes=[LC123, CC, ("https://mistrelloassessoria.com.br/insights/como-dar-baixa-no-cnpj-encerrar-empresa/", "Como dar baixa no CNPJ em 2026, prazos e declarações (Mistrello)"), (P + "leis/l8934.htm", "Lei 8.934/1994 (Registro de Empresas)"), ("https://fenacon.org.br/noticias/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-microempreendedor-individual/", "Perdão de dívidas do MEI, Portaria RFB/PGFN 740/2026 (Fenacon)")],
  leia=["recuperacao-judicial-o-que-e-como-funciona", "saida-de-socio-como-calcular-haveres", "reforma-tributaria-simples-nacional-o-que-muda"]),
 
-dict(slug="como-participar-de-licitacao-mei-pequena-empresa", chip=("tool", "Licitações"), crumb="Como participar de licitação",
+dict(slug="como-participar-de-licitacao-mei-pequena-empresa", atual="31/12/2026", chip=("tool", "Licitações"), crumb="Como participar de licitação",
  title="Como participar de licitação: guia para MEI e ME",
  h1="Como participar de licitação: guia para MEI, micro e pequena empresa em 2027",
  desc="Como participar de licitação de prefeitura e do governo federal: cadastro, documentos, vantagens da pequena empresa e o novo limite exclusivo de 2027.",
@@ -216,13 +216,13 @@ Em 2025, o poder público comprou cerca de R$ 1 trilhão, em mais de um milhão 
 ## O que muda em 2027
 A LC 238/2026 aumentou a faixa reservada às pequenas. A partir de 1º de janeiro de 2027:
 
-- A licitação exclusiva para micro e pequenas empresas deixa de parar em R$ 80 mil por item. Passa a acompanhar o limite de dispensa para obras, que em 2026 é de R$ 130.984,20 e sobe todo ano.
-- O órgão pode abrir licitação só para MEI em itens de até metade do limite de dispensa das compras comuns. Pelo valor de 2026, até R$ 32.746,05.
+- A licitação exclusiva para micro e pequenas empresas deixa de parar em R$ 80 mil por item. Passa a acompanhar o limite de dispensa para obras, que em 2027 é de R$ 137.634,36 e é corrigido todo ano.
+- O órgão pode abrir licitação só para MEI em itens de até metade do limite de dispensa das compras comuns. Pelo valor de 2027, até R$ 34.408,59.
 - O teto de faturamento do MEI vai a R$ 110 mil em 2027, se o Orçamento comportar a renúncia, o que abre espaço para contratos maiores.
 
 ## Dispensa, pregão e concorrência
 | Forma | Quando se usa | Para quem está começando |
-| Dispensa de licitação | Até R$ 65.492,11 em compras e serviços e até R$ 130.984,20 em obras e engenharia (2026) | Melhor porta de entrada |
+| Dispensa de licitação | Abaixo de R$ 68.817,19 em compras e serviços e de R$ 137.634,36 em obras e engenharia (2027) | Melhor porta de entrada |
 | Pregão eletrônico | Bens e serviços comuns, de qualquer valor | Bom depois das primeiras entregas |
 | Concorrência | Obras e serviços especiais | Exige atestados e balanço mais fortes |
 
@@ -257,7 +257,7 @@ Vencer e não assinar, entregar fora do prazo ou apresentar declaração falsa g
   ("Precisa pagar para participar?", "O SICAF e o PNCP são gratuitos. Alguns portais privados usados por prefeituras cobram pelo acesso ou pela disputa: confira no edital."),
   ("Quem não pode participar?", "Empresa punida com impedimento ou inidoneidade, quem elaborou o projeto da contratação e quem tem vínculo com o agente que atua na licitação ou na fiscalização, entre outros casos da lei."),
   ("Preciso de atestado de capacidade técnica?", "Só se o edital pedir. Um atestado de cliente particular, com descrição do que foi entregue, costuma servir.")],
- fontes=[LIC, LC123, ("https://zenite.blog.br/lei-complementar-no-123-2006-o-que-mudou-com-a-lc-no-238-2026/", "O que mudou com a LC 238/2026 (Zênite)"), (P + "_ato2023-2026/2025/decreto/d12807.htm", "Decreto 12.807/2025, valores de 2026"), ("https://convergenciadigital.com.br/governo/compras-governamentais-ultrapassam-r-1-trilhao-em-2025/", "Compras públicas em 2025 (Convergência Digital)")],
+ fontes=[LIC, LC123, ("https://zenite.blog.br/lei-complementar-no-123-2006-o-que-mudou-com-a-lc-no-238-2026/", "O que mudou com a LC 238/2026 (Zênite)"), ("https://atlaspublico.com.br/noticias/ministerio-da-gestao-atualiza-valores-da-lei-de-licitacoes-116454", "Portaria MGI 10.379/2026, valores de 2027 (Atlas Público)"), ("https://convergenciadigital.com.br/governo/compras-governamentais-ultrapassam-r-1-trilhao-em-2025/", "Compras públicas em 2025 (Convergência Digital)")],
  leia=["como-precificar-com-cbs-e-ibs", "contratos-longo-prazo-reforma-tributaria-clausulas", "financiamento-ou-capital-de-giro-custo-total"]),
 
 dict(slug="contrato-de-arrendamento-rural-modelo-e-regras", chip=("contratos", "Rural"), crumb="Arrendamento rural",

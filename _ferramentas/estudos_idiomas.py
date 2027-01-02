@@ -20,6 +20,7 @@ es_pt = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(es_pt)
 from estudos_en import EN  # noqa: E402
 from estudos_es import ES  # noqa: E402
+from chamadas_idiomas import EN_CH, ES_CH, casos, passos  # noqa: E402
 
 ROOT, SITE, r8, r11, esc = en.ROOT, en.SITE, en.r8, en.r11, en.esc
 PT = {a["slug"]: a for a in es_pt.ESTUDOS}
@@ -153,6 +154,7 @@ def artigo(lang, a, todos, base, alt):
         n += 1
         return f'<h2 id="s{n}">{m[1]}</h2>'
     corpo = re.sub(r"<h2>(.*?)</h2>", h2, tabelas(a["html"], L["item"]))
+    corpo = corpo.replace("<h2 ", casos(lang, a["h1"], (ES_CH if lang == "es" else EN_CH)[a["pt"]]) + "<h2 ", 1)
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>" for q, r in a["faq"])
     i = 1 if lang == "es" else 0
     src = "".join(f'<li><a href="{v}" target="_blank" rel="noopener">{esc(FONTES[v][i])}</a></li>' for v, _ in o["fontes"])
@@ -160,7 +162,7 @@ def artigo(lang, a, todos, base, alt):
     leia = [x for x in ordem if x is not a][:4]
     ou = {"en": "es", "es": "en"}[lang]
     col = (f'<div class="resp"><p><b>{L["curta"]}:</b> {esc(a["curta"])}</p></div>{corpo}'
-           + es_pt.ctam(a["msg"], a["pitch"] + " " + a["chamada"], L["bt"])
+           + es_pt.ctam(a["msg"], a["pitch"] + " " + a["chamada"], L["bt"]) + passos(lang)
            + f'<section class="fq"><h2 id="faq">{L["faq"]}</h2>{faq}</section><h2 id="src">{L["fontes"]}</h2><ul class="fts">{src}</ul>'
            + f'<h2 id="next">{L["leia"]}</h2>{cartoes(lang, leia)}'
            + f'<p class="sec"><a href="{alt["pt-BR"]}" hreflang="pt-BR" lang="pt-BR">{L["outro"]}</a> · <a href="{alt[ou]}" hreflang="{ou}" lang="{ou}">{L["outro2"]}</a></p>')

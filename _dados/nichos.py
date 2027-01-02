@@ -72,7 +72,7 @@ REGIMES = {
     ),
     "seletivo": dict(
         rotulo="Alíquota padrão + Imposto Seletivo",
-        artigos="LC 214/2025, regra geral e Imposto Seletivo (art. 409 e seguintes)",
+        artigos="Lei 15.588/2026 (alíquotas do Seletivo em 2027) e LC 214/2025, regra geral e Imposto Seletivo (art. 409 e seguintes)",
         resumo="Além de CBS e IBS pela alíquota padrão, parte dos produtos passa a pagar o Imposto Seletivo a partir de 2027.",
     ),
     "agro": dict(
@@ -1418,7 +1418,7 @@ N = [
         0.95,
         9,
         "imposto seletivo mineração",
-        "A extração de bens minerais paga Imposto Seletivo de até 0,25%, inclusive quando exportada, além do novo modelo de CBS e IBS. Areia, brita e pedra para construção têm efeito direto no preço das obras.",
+        "A extração de minério de ferro, petróleo, gás e carvão está na lista do Imposto Seletivo, com alíquota zero em 2027 e teto de 0,25% depois, além do novo modelo de CBS e IBS. Areia, brita e pedra para construção têm efeito direto no preço das obras.",
         "O Imposto Seletivo pega minha extração de areia e brita?",
     ),
     (

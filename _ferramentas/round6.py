@@ -33,11 +33,13 @@ RELEASE = "dezembro de 2026"
 # data da última revisão de conteúdo dos setores: mudar só quando o texto for revisado de verdade
 REV, PUB = "2026-12-25", "2026-12-22"
 REV_BR = "25/12/2026"
+# setores sem texto completo, revisados depois da data geral
+REVS = {s: "2026-12-31" for s in ("industria-de-bebidas", "distribuidoras-de-bebidas", "industria-automotiva", "mineracao")}
 
 
 def rev(n):
     """Data da última revisão do setor: campo rev de texto_setor.py ou a data geral."""
-    return TEXTO.get(n["slug"], {}).get("rev", REV)
+    return TEXTO.get(n["slug"], {}).get("rev", REVS.get(n["slug"], REV))
 ALIQ = 0.105  # CBS 10,4% + IBS 0,1% em 2027
 UF_NOME = {
     "AC": "Acre",
@@ -958,7 +960,7 @@ def page_hub():
         f"Dos 100, {ncat('cheia')} pagam a alíquota padrão, {ncat('esp')} têm regime específico, {ncat('red')} têm redução de alíquota e {ncat('zero')} vendem itens com alíquota zero. "
         f'<a href="#metodo">Método</a> · <a href="{HUB_URL}{CSV_PUB}" download>Baixar a tabela em CSV</a> · <a href="#citar">Como citar</a></p>'
         f'<ul class="grp" aria-label="Grupos de setores">{chips}</ul>'
-        '<h2>Top 10 em detalhe</h2><ol class="top10">'
+        '<h2>Top 10 em detalhe</h2><ol class="top10" data-mais="3" data-nome="setores">'
         + "".join(top_item(n) for n in RANK[:10])
         + "</ol>"
         + r5.ad("2386684593")

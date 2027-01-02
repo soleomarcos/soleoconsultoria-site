@@ -1,0 +1,450 @@
+{
+ "tipo": "noticiario",
+ "data": "2027-01-01",
+ "slug": "2027-01-01-mei-110-mil-microempresa-voltar-janeiro",
+ "tema": "MEI e Simples Nacional",
+ "title_seo": "MEI de R$ 110 mil: quanto a microempresa economiza?",
+ "titulo": "MEI pode faturar R$ 110 mil desde hoje: quanto economiza a microempresa que mudar",
+ "descricao": "A conta de quem fatura R$ 100 mil por ano e pode pedir a volta ao MEI até 29 de janeiro. E mais: petróleo, cobre, Bolsa, STJ e insumos do campo.",
+ "assunto": "MEI vai a R$ 110 mil: vale voltar em janeiro?",
+ "preheader": "A conta para comércio e serviço, e o prazo de 29 de janeiro. E mais: petróleo, cobre, Bolsa, bloqueio de conta e insumos do campo.",
+ "numeros": [
+  {
+   "nome": "Dólar comercial",
+   "valor": "R$ 5,73",
+   "variacao": "+0,89% no dia",
+   "data": "30/12/2026",
+   "fonte_nome": "O Tempo"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "168.104 pontos",
+   "variacao": "-0,07% no dia",
+   "data": "30/12/2026",
+   "fonte_nome": "SpaceMoney"
+  },
+  {
+   "nome": "Selic",
+   "valor": "13,75% ao ano",
+   "variacao": "-0,25 p.p. na última mudança",
+   "data": "01/01/2027",
+   "fonte_nome": "Banco Central"
+  },
+  {
+   "nome": "IPCA em 12 meses",
+   "valor": "4,82%",
+   "variacao": "+0,19 p.p. sobre o mês anterior",
+   "data": "11/2026",
+   "fonte_nome": "IBGE"
+  },
+  {
+   "nome": "IGP-M em 12 meses",
+   "valor": "6,73%",
+   "variacao": "+0,47 p.p. sobre o mês anterior",
+   "data": "12/2026",
+   "fonte_nome": "FGV IBRE"
+  },
+  {
+   "nome": "Petróleo Brent",
+   "valor": "US$ 90,33",
+   "variacao": "+7,13% no dia",
+   "data": "31/12/2026",
+   "fonte_nome": "Gazeta do Povo"
+  },
+  {
+   "nome": "Gasolina",
+   "valor": "R$ 6,44 o litro",
+   "variacao": "-0,16% na semana",
+   "data": "26/12/2026",
+   "fonte_nome": "ANP"
+  },
+  {
+   "nome": "Soja",
+   "valor": "R$ 137,40 a saca",
+   "variacao": "-0,87% na semana",
+   "data": "25/12/2026",
+   "fonte_nome": "Conab"
+  },
+  {
+   "nome": "Boi gordo",
+   "valor": "R$ 386,40 a arroba",
+   "variacao": "-1,19% na semana",
+   "data": "25/12/2026",
+   "fonte_nome": "Conab"
+  }
+ ],
+ "o_que_muda": [
+  "Microempresa de serviço que fatura R$ 100 mil e não tem empregado pode pagar cerca de R$ 7,2 mil a menos por ano como MEI.",
+  "O pedido abre em 4 de janeiro e termina no dia 29. Quem perder o prazo só volta a pedir em janeiro de 2028.",
+  "Quem vende para empresas precisa perguntar antes se o comprador quer crédito de CBS e IBS. A nota do MEI gera quase nenhum."
+ ],
+ "artigo": {
+  "titulo": "Voltar a ser MEI em janeiro: quanto a microempresa economiza",
+  "lead": "O limite de faturamento do MEI, o microempreendedor individual, passou hoje de R$ 81 mil para R$ 110 mil por ano. Microempresas que cabem no novo limite têm de 4 a 29 de janeiro para pedir a mudança. Em nosso exemplo, com R$ 100 mil de receita e nenhum empregado, a economia é de R$ 5,2 mil por ano no comércio e de R$ 7,2 mil nos serviços, desde que o negócio cumpra as condições da lei.",
+  "secoes": [
+   {
+    "h2": "Uma economia que só se pede em janeiro",
+    "html": "<p>Quem vendeu um pouco mais de R$ 81 mil em um ano teve de deixar o MEI. Virou microempresa e passou a pagar imposto sobre cada venda. Com o limite de R$ 110 mil, parte desses negócios pode voltar.</p><p>A decisão interessa a quem é empresário individual, fatura até R$ 110 mil por ano e tem no máximo dois empregados. Quanto sobra a mais no caixa, e em que situação a troca deixa de compensar? A escolha vale para o ano inteiro.</p>"
+   },
+   {
+    "h2": "Por que o MEI paga menos",
+    "html": "<p>Microempresa é, em regra, o negócio com receita de até R$ 360 mil por ano. A maioria usa o Simples Nacional, que reúne os tributos em uma guia mensal, o DAS. O valor é um percentual da receita. Na primeira faixa, são 4% no comércio e 6% em boa parte dos serviços (Brasil, 2006, anexos I e III).</p><p>O MEI também está no Simples, mas paga um valor fixo por mês. Em 2027, são R$ 88,15 no comércio e R$ 92,15 nos serviços (Agência Sebrae, 2026). Quase tudo é a contribuição do dono ao INSS, de 5% do salário mínimo. Na microempresa, o dono contribui à parte, com 11% do que retira pelo trabalho, o pró-labore.</p><p>A guia do MEI não cresce com a venda. Por isso, a vantagem aumenta com a receita, até o limite.</p>"
+   },
+   {
+    "h2": "Quem pode pedir até 29 de janeiro",
+    "html": "<p>O limite de R$ 110 mil vale para 2027. Quem abre a empresa durante o ano usa R$ 9.166,67 por mês de atividade (Brasil, 2026, art. 2º). Para quem já funciona, a Secretaria da Fazenda do Paraná informa que a receita de 2026 será comparada com o novo limite (RoyNews, 2026).</p><p>A lei exige que o dono seja empresário individual, sem outro estabelecimento e sem participação em outra empresa. A atividade precisa estar na lista permitida (Brasil, 2006, art. 18-A). Sociedade limitada fica de fora, mesmo com um único sócio. Nesse caso, seria preciso antes mudar o tipo de empresa.</p><p>O pedido se chama enquadramento no Simei, o sistema de valores fixos do MEI, e é feito no Portal do Simples Nacional. Débitos e falhas de cadastro precisam ser resolvidos até o mesmo dia 29 (RoyNews, 2026). O MEI pode ter até dois empregados, cada um com um salário mínimo ou o piso da categoria (Brasil, 2006, art. 18-C). Em nossa leitura, a lei reserva o valor fixo ao negócio que depende do trabalho do dono, e por isso limita receita e equipe.</p>"
+   },
+   {
+    "h2": "A conta de quem fatura R$ 100 mil",
+    "html": "<p>O exemplo é de uma empresa que já está no Simples, com receita de R$ 100 mil no ano, nenhum empregado e pró-labore de um salário mínimo, R$ 1.743. Primeiro, o imposto da microempresa: 4% no comércio, R$ 4.000, ou 6% nos serviços, R$ 6.000. Depois, o INSS do dono: 11% de R$ 1.743 são R$ 191,73 por mês, ou R$ 2.300,76 no ano. No MEI, basta multiplicar a guia por 12.</p>[[tabela 1]]<p>A Tabela 1 mostra que o comércio economiza R$ 5.242,96 e o serviço, R$ 7.194,96. Nos serviços, 83% vêm do imposto sobre a venda, e o restante vem do INSS. O custo do contador ficou de fora porque varia, e a parcela de CBS e IBS da guia do MEI, de até R$ 1 por mês a partir de março, não altera o resultado.</p><p>Empregado reduz a vantagem. O MEI recolhe 3% sobre o salário, parcela que a microempresa do exemplo não paga à parte. Com um empregado de salário mínimo, 13º e férias, são R$ 697,20 por ano. Com dois, a economia nos serviços cai para R$ 5.800,56.</p>"
+   },
+   {
+    "h2": "O que acontece se a venda passar de R$ 110 mil",
+    "html": "[[grafico 1]]<p>O Gráfico 1 altera a premissa principal, a receita. A economia sobe R$ 600 a cada R$ 10 mil vendidos e para em R$ 110 mil. Daí em diante, o excesso paga os mesmos 6% da microempresa.</p><p>O ponto de atenção é R$ 132 mil, 20% acima do limite. Até esse valor, o dono paga a diferença e sai do MEI em janeiro seguinte. Acima dele, a saída retroage a 1º de janeiro, e o ano inteiro é recalculado como microempresa (Brasil, 2006, art. 18-A, § 7º). Com R$ 140 mil, a economia desaparece, e ainda há acréscimos pelo atraso. Quem espera crescer mais de 32% sobre R$ 100 mil deve ficar onde está.</p>"
+   },
+   {
+    "h2": "Quando pagar mais pode valer a pena",
+    "html": "<p>O primeiro caso é o de quem vende para empresas. A cobrança da CBS e do IBS, os novos tributos sobre o consumo, começa em 1º de março. O comprador desconta do próprio imposto o que foi pago na etapa anterior, e no MEI essa parcela soma R$ 1 por mês (Brasil, 2025, anexo VII). Em nossa leitura, o crédito será quase nulo, e o cliente pode pedir desconto.</p><p>O segundo é o da aposentadoria. A contribuição de 5% não dá direito à aposentadoria por tempo de contribuição, salvo complemento (Brasil, 1991, art. 21). O terceiro é o do lucro. A empresa com contabilidade retira sem imposto de renda o lucro apurado nela. O MEI de serviços sem contabilidade tem isentos só 32% da receita, menos a guia: no exemplo, R$ 30.894,20 (Brasil, 2006, art. 14).</p><p>A Itália fez ajuste parecido. Seu regime simplificado para autônomos passou hoje a aceitar receita de até € 100 mil, contra € 85 mil, mas só no imposto de renda. No IVA, o imposto sobre o consumo, continuam os € 85 mil (Partitaiva.it, 2026). Entre um valor e outro, o profissional passa a cobrar IVA. No Brasil, um único limite vale para a guia inteira.</p><p>Rocha, Ulyssea e Rachter (2018) mediram o que aconteceu em 2011, quando a contribuição do MEI caiu de 11% para 5%. O número de empresas formais nos setores alcançados subiu cerca de 4,3%, por registro de negócios que já existiam, e o efeito perdeu força em menos de um ano. Os autores não acharam ganho de renda significativo no curto prazo, sinal de que guia menor, sozinha, não aumenta a venda.</p><p>Há ainda uma incerteza. A lei prevê R$ 140 mil em 2028, e o aumento depende de a perda de receita entrar no orçamento (Brasil, 2026, arts. 1º e 3º).</p>"
+   },
+   {
+    "h2": "O que decidir até 29 de janeiro",
+    "html": "<p>Peça a mudança se você é empresário individual, faturou até R$ 110 mil em 2026, espera continuar abaixo disso e vende principalmente ao consumidor. Nesse caso, a economia do exemplo vai de R$ 5,2 mil a R$ 7,2 mil por ano. Fique como microempresa se a receita pode passar de R$ 132 mil ou se os seus clientes pedem crédito de imposto.</p><p>Na primeira semana, reúna o extrato do Simples de 2026, o requerimento de empresário e a consulta de débitos. Projete a receita mês a mês. Se o pedido for recusado por pendência, sobra tempo para corrigir. Nós ajudamos a comparar os regimes na <a href=\"/areas-de-atuacao/consultoria-tributaria/\">consultoria tributária</a>, e o artigo sobre <a href=\"/artigos/pro-labore-o-que-e-como-calcular/\">pró-labore</a> explica a retirada do dono.</p>"
+   }
+  ],
+  "tabelas": [
+   {
+    "titulo": "Custo anual com receita de R$ 100 mil e nenhum empregado, em R$",
+    "cabecalho": [
+     "Item",
+     "Comércio",
+     "Serviço"
+    ],
+    "linhas": [
+     [
+      "Microempresa: imposto do Simples",
+      "4.000,00",
+      "6.000,00"
+     ],
+     [
+      "Microempresa: INSS do dono",
+      "2.300,76",
+      "2.300,76"
+     ],
+     [
+      "Microempresa: total",
+      "6.300,76",
+      "8.300,76"
+     ],
+     [
+      "MEI: 12 guias",
+      "1.057,80",
+      "1.105,80"
+     ],
+     [
+      "Economia como MEI",
+      "5.242,96",
+      "7.194,96"
+     ]
+    ],
+    "fonte": "elaboração própria, com base em Brasil (2006) e Agência Sebrae (2026). Não inclui contador nem a parcela de CBS e IBS"
+   }
+  ],
+  "graficos": [
+   {
+    "titulo": "Economia anual do prestador de serviço como MEI, conforme a receita",
+    "unidade": "Em R$ por ano, sem empregado",
+    "fonte": "elaboração própria, com base em Brasil (2006; 2026) e Agência Sebrae (2026)",
+    "barras": [
+     [
+      "R$ 50 mil",
+      4194.96,
+      "4.195"
+     ],
+     [
+      "R$ 80 mil",
+      5994.96,
+      "5.995"
+     ],
+     [
+      "R$ 110 mil",
+      7794.96,
+      "7.795",
+      true
+     ],
+     [
+      "R$ 130 mil",
+      7794.96,
+      "7.795"
+     ],
+     [
+      "R$ 140 mil",
+      0,
+      "0"
+     ]
+    ]
+   }
+  ]
+ },
+ "noticias": [
+  {
+   "editoria": "brasil",
+   "data": "2026-12-31",
+   "titulo": "MEI pode faturar R$ 110 mil por ano e contratar até duas pessoas",
+   "resumo": "O limite anual de faturamento do microempreendedor individual, o MEI, subiu de R$ 81 mil para R$ 110 mil nesta sexta-feira, 1º de janeiro, conforme a Lei Complementar 238, de outubro de 2026 (Azevedo, 2026).",
+   "texto": "<p>O MEI é o negócio de uma pessoa só que paga tributos e INSS em uma guia de valor fixo. Até ontem, ele podia ter um empregado. Agora pode ter dois, cada um com salário mínimo ou piso da categoria (Brasil, 2026). A mudança interessa a quem estava perto de sair do regime e a quem saiu por pouco.</p><p>Quem faturou até R$ 97,2 mil em 2026 continua no MEI sem fazer nada. Quem faturou acima disso, até R$ 110 mil, precisa pedir para ficar (Receita Federal do Brasil, 2026). O prazo vai de 4 a 29 de janeiro, no Portal do Simples Nacional.</p><p>A guia também muda. Com o salário mínimo de R$ 1.743, a parte do INSS passa de R$ 81,05 para R$ 87,15. O total fica em R$ 88,15 no comércio, R$ 92,15 nos serviços e R$ 93,15 para quem faz as duas coisas (Agência Sebrae, 2026). O valor novo aparece na guia que vence em fevereiro.</p><p>A lei prevê limite de R$ 140 mil em 2028. Esse aumento depende de a perda de arrecadação constar do orçamento, e por isso ainda não deve entrar no seu planejamento.</p>",
+   "impacto": "Some as notas de 2026 e veja em qual faixa você está. Se passou de R$ 97,2 mil, faça o pedido já na primeira semana, para ter tempo de corrigir pendências. Se é microempresa, leia a conta da matéria principal.",
+   "fonte": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "fonte_nome": "Portal Contábeis"
+  },
+  {
+   "editoria": "energia",
+   "data": "2026-12-31",
+   "titulo": "Petróleo sobe 7% no último pregão e fecha 2026 a US$ 90,33",
+   "resumo": "O barril do petróleo Brent, referência internacional, subiu 7,13% na quinta-feira, 31 de dezembro, para US$ 90,33, com a informação de que o presidente Donald Trump avalia novos ataques ao Irã, segundo a Gazeta do Povo.",
+   "texto": "<p>No ano, a alta foi de 48,4%. O barril valia US$ 60,85 no fim de 2025 e chegou a US$ 126,41 em abril (Gazeta do Povo, 2026). A variação do dia compara contratos para março. Por isso ela não bate com os US$ 87,03 que publicamos ontem, preço do contrato de fevereiro, já encerrado.</p><p>O mercado teme pela passagem de navios no estreito de Ormuz, por onde circula cerca de um quinto do petróleo mundial. A notícia interessa a quem paga diesel, frete, plástico e fertilizante.</p><p>O barril equivale a R$ 512,73, ou R$ 3,22 por litro de óleo cru. A alta de quinta-feira soma cerca de R$ 0,21 por litro, em nossa conta com a mesma cotação do dólar, R$ 5,6762. Esse valor não chega de imediato à bomba, porque a Petrobras não repassa a variação diária (Peres, 2026).</p><p>O repasse pode vir depois. Um aumento de 10% no Brent acrescenta 0,2 ponto percentual à inflação, pelo cálculo da Instituição Fiscal Independente, órgão do Senado (TV Sim Brasil, 2026). Trump não tomou decisão final sobre o ataque, e o preço pode recuar se ele desistir.</p>",
+   "impacto": "Calcule quanto o combustível pesa no seu custo de entrega. Se você tem contrato de frete ou de fornecimento que vence no trimestre, negocie agora uma regra de reajuste pelo preço do diesel, com data e fonte do índice.",
+   "fonte": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+   "fonte_nome": "Gazeta do Povo"
+  },
+  {
+   "editoria": "mundo",
+   "data": "2026-12-31",
+   "titulo": "Estados Unidos cobram 15% sobre cobre refinado a partir de hoje",
+   "resumo": "Os Estados Unidos passam a cobrar nesta sexta-feira, 1º de janeiro, tarifa de 15% sobre o cobre refinado importado, por ato que o presidente Donald Trump assinou na quarta-feira, 30 de dezembro.",
+   "texto": "<p>Os Estados Unidos já taxavam produtos semiacabados de cobre desde agosto de 2025, e o metal refinado havia ficado de fora. A tarifa sobe para 30% em 2028. Ela usa a Seção 232, regra que permite taxar importações por segurança nacional, e não cita país isento (24/7 Wall St., 2026). O cobre está em fios, motores, ar-condicionado e instalações elétricas.</p><p>O preço reagiu antes da cobrança. Na Bolsa de Metais de Londres, saltou 9% e depois recuou para US$ 12.124 por tonelada, alta de 1% na quinta-feira. Ewa Manthey, do banco ING, avalia que a tarifa maior de 2028 estimula a levar metal para os Estados Unidos (Reuters, 2026).</p><p>O Brasil compra de fora boa parte do que usa: foram US$ 3,06 bilhões em cobre refinado e ligas de janeiro a novembro de 2026 (Economic News Brasil, 2026). Uma fábrica que consome 500 quilos por mês gasta R$ 34.735, com a tonelada a US$ 12.124 e o dólar a R$ 5,73. Com a tonelada a US$ 12.972, preço atingido na noite do anúncio, gastaria R$ 37.165, ou R$ 2.430 a mais.</p><p>Acordos comerciais fechados até 1º de janeiro de 2028 podem suspender ou alterar a tarifa. O efeito no preço brasileiro depende também do câmbio e do prêmio do fornecedor, a parcela cobrada acima da bolsa.</p>",
+   "impacto": "Se você compra fio, motor ou equipamento elétrico, peça ao fornecedor a data e a cotação usadas no orçamento. Em obra já contratada, confira se a proposta tem prazo de validade e cláusula de reajuste do material.",
+   "fonte": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
+   "fonte_nome": "Reuters, no Business Recorder"
+  },
+  {
+   "editoria": "mercados",
+   "data": "2026-12-30",
+   "titulo": "Bolsa sobe 4,33% em 2026, mas 109 de 153 ações caem",
+   "resumo": "O Ibovespa, índice das ações mais negociadas da B3, a Bolsa brasileira, fechou 2026 com alta de 4,33%, aos 168.104 pontos, no pregão de quarta-feira, 30 de dezembro, o último do ano, segundo o Jornal do Comércio.",
+   "texto": "<p>A média esconde a maioria. Entre 153 ações que negociam pelo menos R$ 5 milhões por dia, 109 perderam valor e 44 subiram, de 30 de dezembro de 2025 a 29 de dezembro de 2026 (BPMoney, 2026). O índice dá mais peso às empresas maiores, e por isso pode subir quando a maioria cai. Ele também ficou longe da Selic, o juro básico, de 13,75% ao ano.</p><p>A distância entre os extremos foi grande. Quem aplicou R$ 10 mil na Azevedo & Travassos, de engenharia e infraestrutura, a maior alta, terminou com R$ 20.100. Na Oncoclínicas, de tratamento de câncer, a maior queda, restaram R$ 1.660.</p><p>Casas Bahia caiu 82,9%, e Braskem, 79,2%. As duas e a Oncoclínicas renegociam o que devem. A varejista está em recuperação judicial, em que a Justiça acompanha o acordo com os credores. Oncoclínicas e Braskem usam a via extrajudicial, em que o acordo é negociado antes e depois levado ao juiz.</p><p>O levantamento olha o passado e não indica o resultado de 2027. Para a empresa fora da Bolsa, ele mostra que cliente grande também pode atrasar o pagamento.</p>",
+   "impacto": "Liste os clientes que respondem por mais de 10% da sua receita e veja se algum está em recuperação. Para eles, reduza o limite de venda a prazo ou peça garantia. Reserva de caixa da empresa deve ficar fora de ações.",
+   "fonte": "https://bpmoney.com.br/mercado/acoes/bolsa-2026-maiores-altas-baixas-acoes-b3/",
+   "fonte_nome": "BPMoney"
+  },
+  {
+   "editoria": "tribunais",
+   "tribunal": "STJ",
+   "tema": "Bloqueio de conta",
+   "data": "2026-12-31",
+   "titulo": "STJ pode decidir em 2027 se empresa tem até R$ 69.720 protegidos de bloqueio",
+   "resumo": "O Superior Tribunal de Justiça, o STJ, volta a julgar em 1º de fevereiro e tem na pauta de 2027 a proteção de até 40 salários mínimos de empresas contra bloqueio judicial, informou a ConJur em 31 de dezembro (Vital, 2026).",
+   "texto": "<p>A lei protege de bloqueio até 40 salários mínimos guardados em poupança (Brasil, 2015, art. 833, X). Em outubro, o tribunal aplicou a regra a outras reservas de pessoas físicas. Falta saber se ela alcança a empresa que tem o saldo bloqueado em cobrança judicial.</p><p>O caso é o de uma prestadora de serviços odontológicos. A decisão caberá à Corte Especial, que reúne 15 ministros do tribunal, com relatoria da ministra Maria Thereza de Assis Moura. O resultado do Tema 1.484 orientará os demais tribunais, e os recursos sobre o assunto estão suspensos até lá (Superior Tribunal de Justiça, 2026).</p><p>Com o salário mínimo de R$ 1.743, a proteção vale R$ 69.720, contra R$ 64.840 em 2026. Uma empresa com R$ 50 mil na conta poderia manter todo o saldo se a tese for aceita. Se for recusada, o bloqueio pode alcançar o valor inteiro.</p><p>O fornecedor que cobra um cliente pequeno teria mais dificuldade para receber. O julgamento ainda não tem data, e o próprio STJ já decidiu nos dois sentidos.</p>",
+   "impacto": "Se a sua empresa teve saldo bloqueado, separe extratos e folha de pagamento do período, para mostrar o que o dinheiro pagaria. Se você vende a prazo, peça garantia no contrato e não conte apenas com o bloqueio da conta do cliente.",
+   "fonte": "https://conjur.com.br/2026-dez-31/stj-julga-fracking-modelo-airbnb-e-cessao-de-precatorios-em-2027/",
+   "fonte_nome": "ConJur"
+  },
+  {
+   "editoria": "campo",
+   "data": "2026-12-31",
+   "titulo": "Governo revisa lista de 116 insumos de defensivos com imposto reduzido",
+   "resumo": "O Ministério da Fazenda e o Comitê Gestor do IBS publicaram na quinta-feira, 31 de dezembro, a lista revisada de 116 insumos usados na fabricação de defensivos agrícolas que terão redução de 60% nos novos tributos.",
+   "texto": "<p>Os tributos são a CBS, federal, e o IBS, de estados e municípios. Eles substituem aos poucos os atuais impostos sobre o consumo, e a cobrança começa em 1º de março. A lista traz substâncias como glifosato, atrazina e mancozebe (Brasil; Comitê Gestor do IBS, 2026). Interessa à indústria de defensivos, à revenda e ao produtor que compra o produto final.</p><p>A redução vem da lei que criou os tributos (Brasil, 2025, art. 138). Sem ela, a alíquota somada de 2027 é de 10,5%. Com ela, cai para 4,2%. Em uma compra de R$ 100 mil de insumo, são R$ 4.200 no lugar de R$ 10.500.</p><p>Quando comprador e vendedor pagam CBS e IBS pelo regime regular, há outro benefício: o diferimento, que adia a cobrança para a etapa seguinte (Brasil, 2025, art. 138, § 2º). Nesse caso, a compra não gera crédito, porque nada foi cobrado. Quem contar com os R$ 4.200 de crédito errará o custo.</p><p>O regulamento prevê revisão a cada 120 dias, e um item pode entrar ou sair. Quem formou preço para a próxima safra precisa acompanhar cada versão.</p>",
+   "impacto": "Peça ao fornecedor o código fiscal de cada insumo, a NCM, e compare com a lista. Até o fim de fevereiro, ajuste o cadastro de produtos e confirme com o contador se a compra terá o imposto adiado ou apenas reduzido.",
+   "fonte": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535",
+   "fonte_nome": "Atlas Público"
+  }
+ ],
+ "opinioes": [
+  {
+   "nome": "Leonardo Porto",
+   "cargo": "economista-chefe do Citi",
+   "texto": "Projeta crescimento de 0,8% em 2027, de 1,5% em 2028 e de 1,8% depois. Para ele, o ano fraco não reduz a capacidade de crescer no longo prazo, porque a expansão de 2021 a 2025 foi passageira e veio sem ganho de produtividade.",
+   "fonte": "https://www.dgabc.com.br/Noticia/4377314/pib-fraco-em-2027-e-consenso-mas-mercado-diverge-se-freio-e-estrutural-ou-ciclico",
+   "fonte_nome": "Diário do Grande ABC"
+  },
+  {
+   "nome": "Henrique Danyi",
+   "cargo": "economista do Santander",
+   "texto": "Calcula que cerca de 2 dos 3 pontos de crescimento anual de 2022 a 2025 vieram de mais gente trabalhando. Com o desemprego no piso, ele vê esse caminho esgotado e estima em 1,5% ao ano o que a economia consegue crescer.",
+   "fonte": "https://www.dgabc.com.br/Noticia/4377314/pib-fraco-em-2027-e-consenso-mas-mercado-diverge-se-freio-e-estrutural-ou-ciclico",
+   "fonte_nome": "Diário do Grande ABC"
+  }
+ ],
+ "historia": {
+  "rotulo": "Hoje na história dos negócios",
+  "titulo": "Em 1º de janeiro de 1914, a primeira linha aérea regular vendeu uma passagem por US$ 400",
+  "html": "<p>Na manhã de 1º de janeiro de 1914, o piloto Tony Jannus decolou de St. Petersburg, na Flórida, com um único passageiro ao lado. Era o primeiro voo comercial com horário marcado de que se tem registro. Abram Pheil, ex-prefeito da cidade, pagou US$ 400 em leilão pelo lugar. Chegou a Tampa em 23 minutos.</p><p>A ideia era de Percival Fansler, que convenceu o fabricante Thomas Benoist a fornecer os hidroaviões. A tarifa normal era de US$ 5, e cabia um passageiro por voo. Como a conta não fechava só com passagens, a cidade assinou em dezembro de 1913 um contrato que cobria parte do custo: US$ 40 por dia em janeiro e US$ 25 por dia em fevereiro e março.</p><p>A linha levou cerca de 1.200 pessoas. O contrato terminou em 31 de março, os turistas de inverno voltaram para casa, e o último voo saiu em 5 de maio. Benoist reconheceu que não tinham ganhado muito dinheiro. O serviço funcionou, mas a receita dependia de uma estação do ano e de um contrato de três meses.</p>",
+  "fontes": [
+   {
+    "nome": "IATA",
+    "url": "https://www.iata.org/en/about/history/flying-100-years/firstairline-story"
+   },
+   {
+    "nome": "HistoryNet",
+    "url": "https://www.historynet.com/st-petersburgtampa-airboat-line-worlds-first-scheduled-airline-using-winged-aircraft.htm"
+   },
+   {
+    "nome": "Smithsonian",
+    "url": "https://airandspace.si.edu/stories/editorial/early-airlines-you-might-not-have-heard"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "quando": "1º/1, sexta",
+   "o_que": "Feriado. Começam a valer o salário mínimo de R$ 1.743, a licença-paternidade de 10 dias, o limite de R$ 110 mil do MEI e R$ 0,10 de PIS e Cofins por litro de gasolina"
+  },
+  {
+   "quando": "4/1, segunda",
+   "o_que": "Bancos e Bolsa reabrem. Começa o prazo para pedir o enquadramento como MEI"
+  },
+  {
+   "quando": "7/1, quinta",
+   "o_que": "Produção industrial de novembro, às 9h"
+  },
+  {
+   "quando": "12/1, terça",
+   "o_que": "IPCA de dezembro, que fecha a inflação oficial de 2026, às 9h"
+  },
+  {
+   "quando": "20/1, quarta",
+   "o_que": "Vencimento da guia do Simples e do MEI de dezembro, ainda com os valores de 2026"
+  },
+  {
+   "quando": "27/1, quarta",
+   "o_que": "Decisões de juros no Brasil, às 18h30, e nos Estados Unidos"
+  },
+  {
+   "quando": "29/1, sexta",
+   "o_que": "Último dia para pedir o enquadramento como MEI e resolver pendências"
+  },
+  {
+   "quando": "31/1, domingo",
+   "o_que": "Fim da redução de PIS e Cofins sobre a gasolina"
+  },
+  {
+   "quando": "1º/2, segunda",
+   "o_que": "ICMS da gasolina passa de R$ 1,57 para R$ 1,64 por litro, e o do diesel, de R$ 1,17 para R$ 1,30. STJ volta do recesso"
+  },
+  {
+   "quando": "1º/3, segunda",
+   "o_que": "Começa a cobrança de CBS e IBS"
+  }
+ ],
+ "chamada": {
+  "pergunta": "Sua microempresa cabe no novo MEI?",
+  "texto": "Envie a receita de 2026 e a atividade. Nós comparamos os dois regimes antes de 29 de janeiro."
+ },
+ "referencias": [
+  {
+   "texto": "24/7 WALL ST. Trump's tariff flipped copper's whole year in one night. 31 dez. 2026.",
+   "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "AGÊNCIA SEBRAE. Contribuição previdenciária do MEI será de R$ 87,15 em 2027. 24 dez. 2026.",
+   "url": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "AZEVEDO, Sâmara. MEI em 2027: confira as mudanças antes de começar o ano. Portal Contábeis, 31 dez. 2026.",
+   "url": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BPMONEY. Bolsa em 2026: maiores altas e baixas das ações da B3. 30 dez. 2026.",
+   "url": "https://bpmoney.com.br/mercado/acoes/bolsa-2026-maiores-altas-baixas-acoes-b3/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Lei Complementar nº 123, de 14 de dezembro de 2006. Brasília, DF: Câmara dos Deputados. Texto atualizado.",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Lei Complementar nº 214, de 16 de janeiro de 2025. Brasília, DF: Câmara dos Deputados. Texto atualizado.",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Lei Complementar nº 238, de 21 de outubro de 2026. Brasília, DF: Presidência da República.",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Lei nº 13.105, de 16 de março de 2015. Código de Processo Civil. Brasília, DF: Câmara dos Deputados. Texto atualizado.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Lei nº 8.212, de 24 de julho de 1991. Brasília, DF: Câmara dos Deputados. Texto atualizado.",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/1991/lei-8212-24-julho-1991-363647-normaatualizada-pl.html",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "BRASIL. Ministério da Fazenda; COMITÊ GESTOR DO IBS. Portaria Conjunta nº 19, de 2026. Divulgada por Atlas Público, 31 dez. 2026.",
+   "url": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "DIÁRIO DO GRANDE ABC. PIB fraco em 2027 é consenso, mas mercado diverge se freio é estrutural ou cíclico. 31 dez. 2026.",
+   "url": "https://www.dgabc.com.br/Noticia/4377314/pib-fraco-em-2027-e-consenso-mas-mercado-diverge-se-freio-e-estrutural-ou-ciclico",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "ECONOMIC NEWS BRASIL. Tarifa dos EUA sobre cobre. 31 dez. 2026.",
+   "url": "https://economicnewsbrasil.com.br/2026/12/31/tarifa-dos-eua-sobre-cobre/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "GAZETA DO POVO. Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33. 31 dez. 2026.",
+   "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "JORNAL DO COMÉRCIO. Ibovespa fecha último pregão de 2026 em queda e acumula alta de 4,33% no ano. Porto Alegre, 30 dez. 2026.",
+   "url": "https://www.jornaldocomercio.com/economia/2026/12/1275878-ibovespa-fecha-ultimo-pregao-de-2026-em-queda-e-acumula-alta-de-433-no-ano.html",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "PARTITAIVA.IT. Manovra 2027 e partite IVA. 31 dez. 2026.",
+   "url": "https://www.partitaiva.it/manovra-2027-partite-iva/",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "PERES, Julia. Petróleo Brent fecha 2026 com alta de 48%. Melhor Investimento, 31 dez. 2026.",
+   "url": "https://melhorinvestimento.net/noticias/petroleo-brent-fecha-2026-alta-48",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "RECEITA FEDERAL DO BRASIL. Comunicado do Portal do Simples Nacional sobre o limite do MEI. 18 dez. 2026.",
+   "url": "https://www8.receita.fazenda.gov.br/simplesnacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "REUTERS. Copper surges on Trump tariffs as more metal due to move to US. Business Recorder, 31 dez. 2026.",
+   "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "ROCHA, Rudi; ULYSSEA, Gabriel; RACHTER, Laísa. Do lower taxes reduce informality? Evidence from Brazil. Journal of Development Economics, v. 134, p. 28-49, 2018.",
+   "url": "https://discovery-pp.ucl.ac.uk/10131615/1/MEI_main.pdf",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "ROYNEWS. Fazenda orienta que opção ao Simei para 2027 deverá ser solicitada entre 4 e 29 de janeiro. 15 dez. 2026.",
+   "url": "https://roynews.com.br/noticia/13530/fazenda-orienta-que-opcao-ao-simei-para-2027-devera-ser-solicitada-entre-4-e-29-de-janeiro",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "SUPERIOR TRIBUNAL DE JUSTIÇA. Regime da relevância: Corte Especial decidirá se impenhorabilidade de 40 salários mínimos abrange pessoas jurídicas. 30 nov. 2026.",
+   "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-Regime-da-relevancia-Corte-Especial-decidira-se-impenhorabilidade-de-40-salarios-minimos-abrange-pessoas-juridicas.aspx",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "TV SIM BRASIL. Petróleo deve cair em 2027, e gasolina no Brasil não acompanha. 26 dez. 2026.",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/26/petroleo-deve-cair-2027-gasolina-brasil-nao-acompanha",
+   "acesso": "1 jan. 2027"
+  },
+  {
+   "texto": "VITAL, Danilo. STJ julga fracking, modelo Airbnb e cessão de precatórios em 2027. ConJur, 31 dez. 2026.",
+   "url": "https://conjur.com.br/2026-dez-31/stj-julga-fracking-modelo-airbnb-e-cessao-de-precatorios-em-2027/",
+   "acesso": "1 jan. 2027"
+  }
+ ]
+}

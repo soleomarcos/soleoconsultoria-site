@@ -219,9 +219,11 @@ FICHA
 : Limite = É um caso padrão estimado com especialistas locais, e os dados são de 2021
 
 ## O número mais recente do país
-O retrato de 2021 ajuda a comparar estados. Para saber como está hoje, o dado é do Conselho Nacional de Justiça. Segundo o relatório Justiça em Números 2026, o país tem 75,5 milhões de processos em andamento e recebeu 40,9 milhões de casos novos. A fase em que o juiz decide quem tem razão dura, em média, 2 anos e 5 meses. A fase de receber dura 4 anos e 9 meses.
+O retrato de 2021 ajuda a comparar estados. Para saber como está hoje, o dado é do Conselho Nacional de Justiça. Segundo o relatório Justiça em Números 2026, o país tem 75,5 milhões de processos em andamento e recebeu 40,9 milhões de casos novos. No primeiro grau, a fase de conhecimento, em que o juiz decide quem tem razão, leva em média 1 ano e 3 meses até a sentença. Na execução, que é a fase de receber, a média até a sentença sobe para 4 anos e 11 meses.
 
-Vencer a causa leva metade do tempo de receber o dinheiro. Por isso a pergunta mais útil antes de assinar é outra: se der errado, o que esse cliente tem que eu possa alcançar?
+O relatório também mede há quanto tempo os processos ainda abertos estão na Justiça: 2 anos e 5 meses na fase de conhecimento e 4 anos e 9 meses na de execução. Essa é a idade dos processos em andamento, que não indica quanto falta para terminar. As médias reúnem todos os ramos da Justiça, e a de execução inclui a cobrança de impostos. Servem como referência do país, sem prever a duração de um caso.
+
+Receber o dinheiro leva quase quatro vezes o tempo de obter a sentença. Por isso a pergunta mais útil antes de assinar é outra: se der errado, o que esse cliente tem que eu possa alcançar?
 
 ## Quanto custa esperar
 O relatório do Banco Mundial também mediu custos. As despesas com o processo equivaliam a 3,7% do valor cobrado no Rio Grande do Norte e a 13,4% no Piauí, sem contar os honorários do advogado.
@@ -231,7 +233,7 @@ Falta somar o dinheiro parado. Uma nota de R$ 100 mil que demora 32 meses custa 
 CTAM|Olá! Li o artigo sobre o tempo de cobrança e quero revisar os contratos da minha empresa.|Seus contratos permitem cobrar direto, sem discutir primeiro se a dívida existe? Envie um modelo e verificamos.
 
 ## O que escrever antes de assinar
-O tempo do tribunal você não controla. O ponto de partida, sim. O contrato que já nasce como título executivo pula a fase de 2 anos e 5 meses.
+O tempo do tribunal você não controla. O ponto de partida, sim. O contrato que já nasce como título executivo dispensa a fase de conhecimento, que leva em média 1 ano e 3 meses até a sentença, e começa pela execução.
 
 | Problema no processo | O que resolve no contrato |
 | Discutir se a dívida existe | Assinatura do devedor e de duas testemunhas, ou assinatura eletrônica com integridade conferida por provedor |
@@ -273,7 +275,7 @@ Se a dívida já existe, comece pela [notificação e pelo protesto](/artigos/cl
  faq=[("Posso escolher qualquer cidade como foro do contrato?", "Não. Desde a Lei 14.879/2024, o foro escolhido precisa ter ligação com o domicílio ou a residência de uma das partes, ou com o local da obrigação."),
       ("Contrato assinado eletronicamente precisa de testemunhas?", "Para valer como título executivo, o Código de Processo Civil dispensa as testemunhas quando a integridade da assinatura é conferida pelo provedor."),
       ("Os prazos de 2021 continuam iguais?", "Não necessariamente. Eles servem para comparar estados no mesmo caso. Para o quadro atual do país, use o relatório anual Justiça em Números, do CNJ.")],
- fontes=[("https://chinese.doingbusiness.org/content/dam/doingBusiness/media/Subnational/DB2021_SNDB_Brazil_Full-report_Portuguese.pdf", "Banco Mundial, Doing Business Subnacional Brasil 2021"), ("https://judit.io/blog/noticias/justica-numeros-2026-recorde-processos/", "Judit, dados do Justiça em Números 2026 (CNJ)"), CPC],
+ fontes=[("https://chinese.doingbusiness.org/content/dam/doingBusiness/media/Subnational/DB2021_SNDB_Brazil_Full-report_Portuguese.pdf", "Banco Mundial, Doing Business Subnacional Brasil 2021"), ("https://judit.io/blog/noticias/justica-numeros-2026-recorde-processos/", "Judit, dados do Justiça em Números 2026 (CNJ)"), ("https://www.cnj.jus.br/wp-content/uploads/2026/06/relatorio-justica-em-numeros2026-1.pdf", "CNJ, Justiça em Números 2026 (PDF), p. 24, 243 e 246"), CPC],
  leia=["cliente-nao-pagou-como-cobrar-notificacao-extrajudicial", "contratos-longo-prazo-reforma-tributaria-clausulas", "lei-de-falencias-justica-lenta-custo-do-credito"]),
 
 dict(slug="produtividade-agropecuaria-brasil-por-bioma", area="direito-rural-e-agronegocio", tema="imoveis", chip=("credito", "Agronegócio"), crumb="Produtividade no agro",

@@ -206,6 +206,11 @@ def crumbs_ld(*items):
     }
 
 
+def faq_link(a):
+    """Link em marcação simples, [texto](endereço), nas respostas."""
+    return re.sub(r"\[([^\]]+)\]\(((?:/|https?://)[^\s)]+)\)", r'<a href="\2">\1</a>', a)
+
+
 def faq_ld(faq):
     return {
         "@type": "FAQPage",
@@ -213,7 +218,7 @@ def faq_ld(faq):
             {
                 "@type": "Question",
                 "name": q,
-                "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)},
+                "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", faq_link(a))},
             }
             for q, a in faq
         ],
@@ -224,7 +229,7 @@ def faq_html(faq):
     return (
         '<section class="faq"><h2>Perguntas frequentes</h2>'
         + "".join(
-            f"<details><summary>{esc(q)}</summary><p>{a}</p></details>" for q, a in faq
+            f"<details><summary>{esc(q)}</summary><p>{faq_link(a)}</p></details>" for q, a in faq
         )
         + "</section>"
     )
@@ -1112,7 +1117,7 @@ def page_pacote():
         f'<label class="op"><input type="checkbox" name="formato" value="{esc(t)}" id="f-{k}"><span><b>{esc(t)}</b><small>{esc(d)}</small></span></label>'
         for k, t, d in FORMATOS
     )
-    css = """<style id="pacote">
+    css = """<style id="pacote-css">
 .pb fieldset{border:1px solid var(--line);border-radius:6px;background:#fff;margin:0 0 18px;padding:16px 18px}
 .pb legend{font-family:"Playfair Display",Georgia,serif;font-size:21px;color:var(--navy);padding:0 6px}
 .pb .ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}

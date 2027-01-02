@@ -53,7 +53,7 @@ def pagina():
         '<h2 id="contadores">Você é contador?</h2>'
         "<p>O cliente é seu e continua sendo. Entramos quando você chama, nos bastidores ou ao seu lado na reunião.</p>"
         "<p>Podemos responder por escrito às dúvidas dos seus clientes, participar de um planejamento ou revisar um contrato. Uma vez por mês, conversamos sobre o que mudou na legislação.</p>"
-        f'<p>{botao(MSG_CONT, "Falar sobre a minha carteira")}</p>'
+        f'<p>{botao(MSG_CONT, "Falar sobre a minha carteira")} <a href="{SITE}/para-contadores/">Veja a área para escritórios de contabilidade</a></p>'
         + r5.faq_html(FAQ)
         + f'<p>Ainda em dúvida sobre quem chamar? Veja <a href="{ART}">o que o contador resolve e o que fica com o advogado tributarista</a>.</p>'
         f'<div class="cta"><h2>Conte o que está acontecendo</h2><p>Não precisa preparar nada. Escreva com as suas palavras qual é o problema e se você já tem contador.</p>{botao(MSG, "Fale conosco")}</div></main>'

@@ -27,11 +27,20 @@ def junta_artigos(lista):
     lista += [d["ARTIGO"] for d in NOVOS]
 
 
-def junta_temas(principal, temas):
-    ok = {t["slug"] for t in temas}
+def junta_temas(principal, secundarios, ok):
+    """Protocolo de classificação: _dados/PROTOCOLO-TEMAS.md. Tema fora da lista, repetido ou em excesso para a geração."""
+    from arvore import EXIGE_DESDE, SUB_FIXO, SUBS
     for d in NOVOS:
-        assert d["TEMA"] in ok, (d["ARTIGO"]["slug"], d["TEMA"])
-        principal[f"/artigos/{d['ARTIGO']['slug']}/"] = d["TEMA"]
+        s, t, out, sub = d["ARTIGO"]["slug"], d["TEMA"], d.get("OUTROS_TEMAS"), d.get("SUBTEMA")
+        assert t in ok, f"{s}: TEMA '{t}' não existe em _dados/arvore.py"
+        if d["ARTIGO"]["data"] >= EXIGE_DESDE:
+            assert out is not None and (sub or not SUBS.get(t)), f"{s}: faltam OUTROS_TEMAS e SUBTEMA (ver _dados/PROTOCOLO-TEMAS.md)"
+        out = list(out or [])
+        assert len(out) <= 2 and len({t, *out}) == len(out) + 1 and set(out) <= set(ok), f"{s}: OUTROS_TEMAS leva até dois temas da lista, sem repetir o principal: {out}"
+        if sub:
+            assert sub in [x for x, _, _ in SUBS.get(t, [])], f"{s}: SUBTEMA '{sub}' não existe no tema {t}"
+            SUB_FIXO[s] = sub
+        principal[f"/artigos/{s}/"], secundarios[f"/artigos/{s}/"] = t, out
 
 
 def junta_areas(areas):

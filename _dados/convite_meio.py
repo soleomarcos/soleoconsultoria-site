@@ -3,6 +3,15 @@
 Mensagem None: usa a do botão do fim do próprio artigo. Os artigos de Negócios em Dados têm a deles em estudos.py (CTAM)."""
 _O = "Olá! Li o artigo sobre "
 CONVITES = {
+    "cursos-gratuitos-reforma-tributaria-gestao": ("Já estudou o assunto e a dúvida é sobre a sua empresa? Conte o caso, e vemos com você o que decidir primeiro.", _O + "os cursos gratuitos e tenho uma dúvida sobre a minha empresa."),
+    "aval-e-fianca-o-que-o-socio-poe-em-risco": ("O banco pediu a sua assinatura como garantia? Envie o contrato antes de assinar e mostramos o que você coloca em risco.", None),
+    "contrato-com-distribuidora-multa-galonagem-e-saida-do-posto": ("Quer trocar de bandeira ou não atinge a galonagem? Envie o contrato e calculamos o custo da saída.", None),
+    "emolumentos-de-cartorio-credito-para-a-empresa": ("Sua empresa paga cartório todo mês? Verificamos quais atos vão gerar crédito e em nome de quem a nota deve sair.", None),
+    "empresa-que-vende-imovel-quanto-paga-de-imposto": ("Tem proposta por um imóvel da empresa? Calculamos o imposto antes da sua resposta ao comprador.", None),
+    "multa-contratual-quanto-pode-cobrar": ("Está cobrando ou sendo cobrado por uma multa? Envie a cláusula e calculamos o valor que se sustenta.", None),
+    "renegociar-divida-com-banco-como-ler-a-proposta": ("Recebeu uma proposta de renegociação? Envie antes de assinar, e lemos o documento com você.", None),
+    "usado-na-troca-pelo-novo-conta-da-concessionaria": ("Quer testar essa conta em uma troca da sua loja? Traga os valores do novo e do usado, e refazemos com você.", None),
+    "venda-de-carro-em-consignacao-contrato-nota-e-responsabilidade": ("Sua loja vende carro de terceiros? Envie o contrato que usa hoje e apontamos o que falta.", None),
     "acordo-de-socios-o-que-incluir": ("Os sócios já discordaram sobre retirada, trabalho ou venda da parte de alguém? Colocamos essas regras por escrito com vocês.", None),
     "adiamento-reforma-tributaria-cbs-ibs-marco-2027": ("Tem preço, contrato ou estoque que depende de 1º de março? Vemos com você o que decidir antes dessa data.", None),
     "aliquota-cbs-ibs-2026-2027": ("Quer saber quanto essa alíquota representa nas vendas da sua empresa? Fazemos a conta com os seus números.", _O + "a alíquota da CBS e do IBS e quero fazer a conta da minha empresa."),

@@ -171,7 +171,7 @@ def hero(rel, m):
             "/reforma-tributaria-por-setor/": "Índice de impacto · dados da Receita Federal",
             "/artigos/": "Artigos",
             "/problemas-da-empresa/": "Central de respostas · 14 áreas",
-            "/temas/": "Tema · trilha de leitura",
+            "/temas/": "Artigos por assunto",
             "/mapa-do-site/": "Busca e navegação",
             "/glossario-reforma-tributaria/": "Glossário",
             "/simulador-cbs-ibs/": "Ferramenta gratuita",

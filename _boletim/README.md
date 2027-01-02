@@ -103,4 +103,6 @@ De segunda a sexta sai a edição do dia. No sábado sai o resumo da semana, com
 5. Conferir no ar (SHA-256 e render 390/1440 px). O Apps Script envia em até 30 min.
 
 ## Edição superada
+Toda edição leva `"chamada": {"pergunta": "…?", "texto": "…"}`: uma pergunta sobre o assunto da matéria principal, com o que calculamos ou conferimos para a empresa (até 30 palavras no total). Sai logo depois da matéria, com o botão Fale conosco. Sem o campo, entra a pergunta padrão de `_dados/chamadas_boletim.py`.
+
 Quando uma notícia posterior muda a orientação de uma edição, inclua no JSON dela o campo `"aviso"` (HTML curto, com link para a edição nova). A página mostra o aviso logo abaixo do lead.

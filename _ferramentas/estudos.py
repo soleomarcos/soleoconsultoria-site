@@ -104,7 +104,7 @@ def secao():
     body = (f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › {NOME}</nav><h1>{NOME}: o que as pesquisas dizem a quem administra empresa</h1>'
             '<p class="lead">Cada artigo parte de um estudo ou de um fato documentado, mostra o número com a fonte e termina em uma decisão que você pode tomar na sua empresa.</p>'
             '<p>Preço, contrato, sucessão, equipe, crédito. Muita decisão nessas áreas é tomada por costume, embora alguém já tenha medido o resultado. Lemos o estudo original, dizemos onde ele vale e onde não vale e refazemos a conta em reais.</p>'
-            f'<div class="ests">{cards}</div>'
+            f'<div class="ests" data-mais="6">{cards}</div>'
             + ctam(msg, "Leu um estudo e quer saber quanto ele representa nos números da sua empresa? Fazemos essa conta com você.")
             + f'<h2>Decisões da Justiça que afetam a economia</h2><p>Reunimos em uma só página as decisões que mudam custo, preço, crédito ou folha, com o efeito para a empresa e a fonte. <a href="{DEC}">Ver decisões e economia</a>.</p>'
             '<h2 id="criterios">Como escolhemos e revisamos</h2><ul>'
@@ -146,9 +146,9 @@ def decisoes():
         grupos[next(g for g, r in EFEITOS if re.search(r, t))].append((d, n))
     for g, xs in grupos.items():
         if xs:
-            blocos += f"<h2>{g}</h2>" + "".join(
+            blocos += f'<h2>{g}</h2><div data-mais="3" data-nome="decisões">' + "".join(
                 f'<article class="dec"><p class="mt"><b>{esc(n.get("tribunal") or "Tribunais")}</b> {br(n.get("data") or d["data"])}</p><h3>{esc(n["titulo"])}</h3><p>{esc(n["resumo"])}</p>'
-                f'<p class="ef"><b>O que muda para a empresa</b> {esc(n["impacto"])}</p><p class="fn"><a href="{n["fonte"]}" target="_blank" rel="noopener">{esc(n["fonte_nome"])}</a> · <a href="{SITE}/boletim/{d["slug"]}/">edição de {br(d["data"])}</a></p></article>' for d, n in xs)
+                f'<p class="ef"><b>O que muda para a empresa</b> {esc(n["impacto"])}</p><p class="fn"><a href="{n["fonte"]}" target="_blank" rel="noopener">{esc(n["fonte_nome"])}</a> · <a href="{SITE}/boletim/{d["slug"]}/">edição de {br(d["data"])}</a></p></article>' for d, n in xs) + "</div>"
     msg = "Olá! Vi uma decisão no site e quero saber se ela afeta a minha empresa."
     body = (f'<main><nav class="crumbs"><a href="{SITE}/">Início</a> › Decisões e economia</nav><h1>Decisões da Justiça que afetam o custo da sua empresa</h1>'
             '<p class="lead">Uma decisão muda o preço, a folha ou o crédito antes de virar notícia de economia. Aqui estão as mais recentes, separadas pelo efeito que têm na empresa.</p>'

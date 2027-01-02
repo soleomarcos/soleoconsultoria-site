@@ -179,9 +179,11 @@ FICHA
 : Límites = Caso estándar estimado con especialistas locales, con datos de 2021
 
 ## Las cifras más recientes del país
-El retrato de 2021 ayuda a comparar estados. Para la situación actual, el dato es del Consejo Nacional de Justicia. Según el informe Justicia en Números 2026, el país tiene 75,5 millones de procesos en curso y recibió 40,9 millones de casos nuevos. La fase en que el juez decide quién tiene razón dura en promedio 2 años y 5 meses. La fase de cobrar dura 4 años y 9 meses.
+El retrato de 2021 ayuda a comparar estados. Para la situación actual, el dato es del Consejo Nacional de Justicia. Según el informe Justicia en Números 2026, el país tiene 75,5 millones de procesos en curso y recibió 40,9 millones de casos nuevos. En primera instancia, la fase en que el juez decide quién tiene razón tarda en promedio 1 año y 3 meses hasta la sentencia. En la ejecución, que es la fase de cobrar, el promedio hasta la sentencia sube a 4 años y 11 meses.
 
-Ganar lleva la mitad del tiempo que recibir. Por eso, la pregunta más útil antes de firmar es qué bienes de ese cliente podría alcanzar usted.
+El informe también mide cuánto tiempo llevan en la Justicia los procesos aún abiertos: 2 años y 5 meses en la primera fase y 4 años y 9 meses en la ejecución. Esa es la edad de los procesos en curso y no indica cuánto falta para que terminen. Los promedios reúnen todas las ramas de la Justicia, y el de ejecución incluye el cobro de impuestos. Sirven como referencia del país, sin predecir la duración de un caso.
+
+Cobrar lleva casi cuatro veces el tiempo de obtener la sentencia. Por eso, la pregunta más útil antes de firmar es qué bienes de ese cliente podría alcanzar usted.
 
 ## Cuánto cuesta esperar
 Los gastos del proceso iban del 3,7% del valor cobrado en Rio Grande do Norte al 13,4% en Piauí, sin contar los honorarios del abogado.
@@ -191,7 +193,7 @@ Falta sumar el dinero parado. Una factura de R$ 100.000 que tarda 32 meses le cu
 CTAM|¡Hola! Leí el artículo sobre el tiempo de cobro y quiero revisar nuestros contratos en Brasil.|¿Su contrato permite cobrar directamente, sin discutir primero si la deuda existe? Envíenos un modelo y lo verificamos.
 
 ## Qué escribir antes de firmar
-Usted no controla los plazos del tribunal. El punto de partida, sí. Un contrato que ya nace como título ejecutivo se salta la primera fase, de 2 años y 5 meses.
+Usted no controla los plazos del tribunal. El punto de partida, sí. Un contrato que ya nace como título ejecutivo se salta la primera fase, que tarda en promedio 1 año y 3 meses hasta la sentencia, y empieza por la ejecución.
 
 | Problema en el proceso | Qué lo resuelve en el contrato |
 | Discutir si la deuda existe | Firma del deudor y de dos testigos, o firma electrónica con integridad verificada por un proveedor |

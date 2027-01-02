@@ -11,7 +11,7 @@ cada uma com nome, classe (l = cheia, r = tracejada), pontos da reta e pontos ro
 
 TEXTO = {
     "bares": {
-        "rev": "2026-12-28",
+        "rev": "2026-12-31",
         "resumo": "Em 2027, o bar que está fora do Simples paga 10,5% de CBS e IBS no chope e 6,3% na porção feita na casa. No nosso exemplo, quem vende R$ 100.000 por mês recolhe R$ 4.557, porque desconta o imposto que veio nas compras. Entre os fatores testados, o que mais altera esse valor é a distância entre o custo e o preço da bebida alcoólica. A conta supõe compra com nota e imposto somado ao preço, e você pode refazê-la com os seus números.",
         "partes": [
             ("Quanto o seu bar vai pagar em 2027", [
@@ -39,7 +39,7 @@ TEXTO = {
                 "{grafico}",
                 "O preço é a segunda premissa. Se o cliente continuar pagando R$ 100.000 com o imposto incluído, o recolhimento cai para R$ 3.747, mas a receita do bar cai para R$ 91.570. O imposto menor, nesse caso, acompanha uma margem menor.",
                 "A regra brasileira tem paralelo no exterior. Em janeiro de 2026, Portugal cobrava 13% sobre a comida de restaurante e 23% sobre a bebida alcoólica; na França, eram 10% e 20%. A Itália aparece na mesma tabela com 10% para as duas (Hotrec, 2026). São impostos sobre o valor acrescentado, como a CBS e o IBS, embora com alíquotas e transição próprias. A experiência francesa ajuda na decisão de preço: quando o imposto dos restaurantes caiu de 19,6% para 5,5%, em 2009, os donos ficaram com 41% do benefício, e os preços recuaram pouco (Benzarti; Carloni, 2019). O estudo trata de uma redução, em outro país, e por isso indica apenas que o repasse ao preço não é automático.",
-                "Há exceções. O aluguel só gera crédito se o locador for contribuinte, e o fornecedor do Simples transfere crédito limitado ao que pagou nesse regime (Brasil, 2025, art. 47, § 9º). As alíquotas do Imposto Seletivo dependem de lei ordinária (Brasil, 2025, art. 422) e podem alterar o custo da bebida.",
+                "Há exceções. O aluguel só gera crédito se o locador for contribuinte, e o fornecedor do Simples transfere crédito limitado ao que pagou nesse regime (Brasil, 2025, art. 47, § 9º). O Imposto Seletivo, pago pela indústria ou pelo importador, também chega no custo: em 2027, no produto nacional, é de 4,2% na cerveja de malte, 8% na maior parte dos vinhos e até 24% nos destilados (Brasil, 2026, art. 19 e Anexo IV). As alíquotas de 2028 dependem de nova lei (Brasil, 2026, art. 31).",
             ]),
             ("O que decidir antes de 1º de março", [
                 "No exemplo, o bar recolhe R$ 4.557 por mês, e, entre os fatores testados, o que mais altera esse valor é a diferença entre o custo e o preço da bebida alcoólica. A alíquota define o débito, e o crédito das compras determina quanto dele será recolhido.",
@@ -59,6 +59,7 @@ TEXTO = {
             "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
             "BRASIL. **Lei nº 10.406, de 10 de janeiro de 2002**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html>. Acesso em: 28 dez. 2026.",
             "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 25 dez. 2026.",
+            "BRASIL. **Lei nº 15.588, de 15 de dezembro de 2026**. Brasília, DF: Senado Federal. Disponível em: <https://legis.senado.leg.br/norma/44661902/publicacao/44668630>. Acesso em: 31 dez. 2026.",
             "HOTREC. **VAT rates in the hospitality sector**. [Tabela de alíquotas em 1º jan. 2026]. Disponível em: <https://www.wko.at/tourismus-freizeitwirtschaft/gastronomie/hotrec-table-rates.pdf>. Acesso em: 25 dez. 2026.",
         ],
     },
@@ -690,6 +691,88 @@ TEXTO = {
             "REINO UNIDO. **Register for VAT**: voluntary registration. Londres, 2026. Disponível em: <https://www.gov.uk/vat-registration/voluntary-registration>. Acesso em: 31 dez. 2026.",
             "SÃO PAULO (Estado). **Portaria SRE nº 34, de 29 de junho de 2026**. São Paulo, 2026. Disponível em: <https://www.legisweb.com.br/legislacao/?id=497430>. Acesso em: 31 dez. 2026.",
             "SILVA et al. Custos dos serviços prestados em uma oficina mecânica de veículos leves. In: CONGRESSO BRASILEIRO DE CUSTOS, 30., 2023, Natal. **Anais** [...]. Disponível em: <https://anaiscbc.emnuvens.com.br/anais/article/download/5037/5049/5188>. Acesso em: 31 dez. 2026.",
+        ],
+    },
+    "marketing-e-publicidade": {
+        "rev": "2027-01-01",
+        "resumo": "Em 2027, o nome que aparece na nota da mídia define quanto a agência paga e quanto o anunciante desconta. No nosso exemplo, uma agência do Simples que fatura R$ 100 mil por mês paga R$ 13.030 quando o veículo emite a nota para o cliente. Se os mesmos R$ 50 mil de mídia saírem na nota da agência, paga R$ 29.325. Recolher a CBS e o IBS fora do Simples compensa quando mais de 54% da receita vem de clientes que aproveitam crédito.",
+        "partes": [
+            ("Sua agência vende a ideia, e o veículo vende o espaço", [
+                "Uma campanha reúne dois negócios. A agência vende criação, planejamento e gestão. A emissora, o portal ou a plataforma vende o espaço do anúncio. Pela comissão tradicional, de cada R$ 100 em mídia, R$ 20 ficam com a agência e R$ 80 seguem para o veículo (Perossi, 2020). Quando a verba inteira passa pela conta da agência, porém, o extrato mostra um valor só, e a nota fiscal passa a dizer de quem é cada parte.",
+                "Essa separação já vale dinheiro hoje. Em 2027, ela também define quanto imposto o anunciante poderá descontar. Quanto custa deixar a mídia no nome da agência, e compensa pagar os tributos novos fora do Simples? A resposta interessa sobretudo à agência optante pelo Simples, regime de 89% das empresas do setor.",
+            ]),
+            ("DAS, CBS, IBS e crédito, na linguagem da agência", [
+                "O DAS é a guia única do Simples Nacional. A CBS é a contribuição federal que substitui o PIS e a Cofins. O IBS é o imposto de estados e municípios que substitui, aos poucos, o ICMS e o ISS. Fora do Simples, os dois somam 10,5% em 2027.",
+                "Crédito é o imposto da compra, que a empresa do regime regular desconta do imposto da venda. O salário não gera crédito. Como cerca de 80% das despesas das agências pequenas e médias estão na equipe, segundo a Fenapro (Cabral, 2026), sobra pouco para descontar.",
+                "Operação em conta alheia é a compra feita para o cliente, com dinheiro e risco dele. Fator R é a folha dos últimos doze meses dividida pela receita do mesmo período. Os dois conceitos se encontram na mídia: a verba lançada como receita da agência diminui o fator R e pode levar a empresa a uma tabela mais cara do Simples.",
+            ]),
+            ("Por que o nome na nota muda a conta", [
+                "No Simples, a receita é o preço do serviço e, na operação em conta alheia, apenas o resultado, como a comissão (Brasil, 2006, art. 3º, § 1º). A Receita Federal aplicou essa regra às agências. O repasse ao veículo fica fora do cálculo quando o gasto é feito por conta e em nome do anunciante, e entra quando a agência paga em nome próprio (Brasil, 2016).",
+                "A CBS e o IBS seguem a mesma lógica. O reembolso não é tributado se o pagamento foi feito por conta do cliente e se a nota do veículo saiu em nome dele (Brasil, 2025, art. 12, § 2º, IV). Nossa leitura do motivo é que cada empresa deve pagar sobre o que vende, e o espaço é venda do veículo.",
+                "O fator R completa o efeito. A publicidade usa o Anexo III, mais barato, quando a folha alcança 28% da receita, e o Anexo V quando fica abaixo disso (Brasil, 2006, art. 18, §§ 5º-I, 5º-J e 5º-M). Já o cliente do regime regular desconta, na nota de uma agência do Simples, só o valor recolhido no DAS (Brasil, 2025, art. 47, § 9º, II).",
+            ]),
+            ("A conta de um mês, com R$ 50 mil de mídia", [
+                "No exemplo, a agência cobra R$ 100 mil por mês e tem folha de R$ 30 mil. Compra R$ 25 mil em ferramentas e serviços de fornecedores do regime regular e paga R$ 5 mil de aluguel, sem o imposto. O aluguel leva 3,15%, porque a locação tem redução de 70% (Brasil, 2025, art. 261). O cliente investe R$ 50 mil em mídia e aproveita crédito. Os valores se repetem há doze meses.",
+                "{tabela}",
+                "Com a nota do veículo em nome do cliente, a receita anual é de R$ 1,2 milhão, e a alíquota efetiva do Anexo III fica em 13,03%. Com a mídia na nota da agência, a receita sobe para R$ 1,8 milhão, a folha cai de 30% para 20% dela e a empresa passa ao Anexo V, com 19,55%. O DAS aumenta R$ 16.295. A própria mídia responde por R$ 9.775, e os outros R$ 6.520 vêm da alíquota maior sobre o serviço.",
+                "O anunciante também perde, porque o crédito dele cai de R$ 7.413 para R$ 5.616. Na terceira coluna, a agência paga a CBS e o IBS fora do DAS e cobra 10,5% a mais na nota, que o cliente desconta. Somadas as duas empresas, o custo cai de R$ 5.617 para R$ 2.835. A diferença é o crédito das compras da agência, que não existe dentro do DAS.",
+            ]),
+            ("A partir de quanto a mídia pesa no seu Simples?", [
+                "O Gráfico 1 repete a conta para outras verbas. Com folha de R$ 30 mil, o DAS dá um salto quando a mídia passa de R$ 7.143 por mês, pois nesse ponto a folha fica abaixo de 28% da receita. Com folha de R$ 40 mil, o salto só acontece em R$ 42.857.",
+                "{grafico}",
+                "A saída do DAS tem outro ponto de virada, que depende do cliente. Para quem não desconta imposto, como o consumidor ou a empresa que paga tudo no DAS, os 10,5% são aumento. Se a agência mantiver o preço final, perde R$ 3.524 por mês. Com o cliente que desconta, ganha R$ 3.018. Os dois efeitos se igualam quando 54% da receita vem do segundo grupo.",
+                "Fora do Simples, a mídia na nota da agência gera débito e crédito iguais se o veículo destacar o imposto, e a CBS e o IBS se anulam. Os demais tributos ainda dependem de provar o repasse. No ISS, a prefeitura de São Paulo já reconheceu que a base é só a comissão (São Paulo, 2026).",
+                "Na venda a órgãos públicos, autarquias e fundações, a redução de 60% alcança sites, redes sociais, relações com a imprensa e relações públicas (Brasil, 2025, art. 140). Campanha publicitária e compra de mídia não estão nessa lista.",
+                "O Reino Unido separa as situações de modo parecido. O valor fica fora do IVA quando a empresa pagou como agente do cliente, com autorização e sem acréscimo (Reino Unido, 2026). Lá são oito condições, e aqui a lei pede a conta de terceiro e a nota no nome dele. Nos dois países, a taxa sobre a mídia é serviço da agência e deve aparecer separada.",
+            ]),
+            ("O que acertar com cada cliente até 31 de março", [
+                "A mídia na nota da agência custa R$ 16.295 por mês no exemplo e ainda reduz o crédito do anunciante. Com a nota no nome do cliente, o imposto acompanha só o serviço. Pagar a CBS e o IBS por fora é a segunda decisão, e favorece a agência que atende, na maioria, empresas do regime regular.",
+                "Reúna os contratos, as autorizações de mídia e as faturas das plataformas. Confira o CNPJ de cada nota e a cláusula de pagamento por conta do cliente. A opção é feita de 1º a 31 de março, vale a partir de 1º de julho e pode ser cancelada em maio (Barbieri, 2026). A CBS começa em 1º de março, por acordo que ainda passa pelo plenário do STF (Advocacia-Geral da União, 2026).",
+            ]),
+        ],
+        "alem_h": "Dois contratos que protegem a campanha",
+        "tabela": {
+            "titulo": "Tributos de uma agência do Simples em um mês de 2027, conforme a nota da mídia (em R$)",
+            "cab": ["Etapa", "Nota no nome do cliente", "Nota no nome da agência", "Nota do cliente, CBS e IBS fora do DAS"],
+            "linhas": [
+                ["Receita da agência", "100.000", "150.000", "100.000"],
+                ["DAS, sem a CBS e o IBS", "10.867", "23.709", "10.867"],
+                ["Débito de CBS e IBS, ou parcela no DAS", "2.163", "5.616", "10.500"],
+                ["Crédito das compras", "0", "0", "2.783"],
+                ["Imposto a recolher, CBS e IBS", "2.163", "5.616", "7.718"],
+                ["Total pago pela agência", "13.030", "29.325", "18.585"],
+                ["Desconto do cliente, em serviço e mídia", "7.413", "5.616", "15.750"],
+            ],
+            "total": ["Custo para as duas empresas juntas", "5.617", "23.709", "2.835"],
+            "fonte": "elaboração própria, com valores hipotéticos e alíquotas de Brasil (2025, Anexos XX e XXII). Veículo do regime regular. Diferenças de R$ 1 vêm do arredondamento.",
+        },
+        "grafico": {
+            "titulo": "DAS da agência conforme a mídia que sai na nota dela",
+            "sub": "Em R$ por mês, com R$ 100 mil de serviços",
+            "x": "Mídia na nota da agência, em R$ mil por mês",
+            "eixo_x": [0, 25, 50, 75, 100],
+            "eixo_y": [0, 10000, 20000, 30000, 40000, 50000],
+            "rot": ("mídia de R$ {} mil na nota da agência", "DAS de R$ {} no mês"),
+            "linhas": [
+                ("Folha de R$ 30 mil", "l", [(0.0, 13030), (7.14284714285714, 14173), (7.14286714285714, 20539), (50.0, 29325), (75.0, 35075), (100.0, 40825)], [(0, 13030, (6, 20, "start")), (50, 29325, (8, 18, "start")), (100, 40825, (-4, -10, "end"))]),
+                ("Folha de R$ 40 mil", "r", [(0.0, 13030), (42.85713285714284, 19887), (42.85715285714284, 27861), (50.0, 29325), (75.0, 35075), (100.0, 40825)], []),
+            ],
+        },
+        "refs": [
+            "ADVOCACIA-GERAL DA UNIÃO. **Ministro Toffoli homologa acordo e adia início da reforma tributária**. Brasília, DF, 21 dez. 2026. Disponível em: <https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1>. Acesso em: 25 dez. 2026.",
+            "BARBIERI, Maurício Lindenmeyer. **Regime regular do IBS e da CBS no Simples**: prazos e efeitos. Barbieri Advogados, 25 nov. 2026. Disponível em: <https://www.barbieriadvogados.com/regime-regular-ibs-cbs-simples-nacional/>. Acesso em: 31 dez. 2026.",
+            "BRASIL. **Lei nº 5.768, de 20 de dezembro de 1971**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-5768-20-dezembro-1971-357812-normaatualizada-pl.html>. Acesso em: 1 jan. 2027.",
+            "BRASIL. **Lei nº 8.078, de 11 de setembro de 1990**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html>. Acesso em: 1 jan. 2027.",
+            "BRASIL. **Lei nº 9.610, de 19 de fevereiro de 1998**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html>. Acesso em: 1 jan. 2027.",
+            "BRASIL. **Lei Complementar nº 123, de 14 de dezembro de 2006**. Texto atualizado. Brasília, DF: Presidência da República. Disponível em: <https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm>. Acesso em: 28 dez. 2026.",
+            "BRASIL. **Lei nº 12.232, de 29 de abril de 2010**. Brasília, DF, 2010. Disponível em: <https://rondonia.ro.gov.br/wp-content/uploads/2021/10/L12232.pdf>. Acesso em: 1 jan. 2027.",
+            "BRASIL. Receita Federal. **Solução de Consulta Cosit nº 70, de 24 de maio de 2016**. Disponível em: <https://www.normaslegais.com.br/legislacao/solucao-de-consulta-cosit-70-2016.htm>. Acesso em: 1 jan. 2027.",
+            "BRASIL. **Lei Complementar nº 214, de 16 de janeiro de 2025**. Texto atualizado. Brasília, DF: Câmara dos Deputados. Disponível em: <https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html>. Acesso em: 1 jan. 2027.",
+            "CABRAL, Marcelo. **Fenapro alerta para desafios às agências de publicidade com a reforma tributária**. Portal IN, 15 set. 2026. Disponível em: <https://www.portalin.com.br/in-loco/fenapro-alerta-para-desafios-as-agencias-de-publicidade-com-a-reforma-tributaria/>. Acesso em: 1 jan. 2027.",
+            "CAPEZ, Fernando. **Agentes da publicidade e responsabilidade de reparar dano ao consumidor**. Consultor Jurídico, 29 jun. 2023. Disponível em: <https://www.conjur.com.br/2023-jun-29/controversias-juridicas-agentes-publicidade-responsabilidade-reparar-dano/>. Acesso em: 1 jan. 2027.",
+            "PEROSSI, Gustavo Pedrotti. **A doença silenciosa das agências de publicidade**. 2020. Trabalho de conclusão de curso (Publicidade e Propaganda) – Escola de Comunicações e Artes, Universidade de São Paulo, São Paulo, 2020. Disponível em: <https://bdta.abcd.usp.br/directbitstream/b36bf174-8532-498b-a718-17748a019342/tc4410-gustavo-perossi-do...>. Acesso em: 1 jan. 2027.",
+            "REINO UNIDO. HM Revenue and Customs. **VAT**: costs or disbursements passed to customers. Londres, 2026. Disponível em: <https://www.gov.uk/guidance/vat-costs-or-disbursements-passed-to-customers>. Acesso em: 1 jan. 2027.",
+            "SÃO PAULO (Município). **Solução de Consulta SF/DEJUG nº 27, de 20 de outubro de 2026**. São Paulo, 2026. Disponível em: <https://prefeitura.sp.gov.br/documents/d/fazenda/sc-27-2026-1-pdf>. Acesso em: 1 jan. 2027.",
         ],
     },
 }

@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import round8 as r8  # noqa: E402
 import round11 as r11  # noqa: E402
+from chamadas_idiomas import SERV_CH, casos  # noqa: E402
 
 ROOT, SITE = r8.ROOT, r8.SITE
 DATA, DATA_TXT = "2026-12-23", "December 23, 2026"
@@ -269,6 +270,8 @@ FOOT = ('<footer class="ft8"><div class="w8 g"><div><div class="b8"><img src="/b
 
 def pagina(u, p, base):
     url = SITE + u
+    k = u.strip("/").split("/")[-1]
+    corpo = (casos("en", p["h1"], SERV_CH[k]) if k in SERV_CH else "") + p["body"]
     crumbs = [("Home", "/en/")] + ([] if u == HUB else [("Foreign companies", HUB)]) + [(p["nav"], u)]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "@id": url + "#service", "name": p["h1"], "url": url, "description": p["desc"], "serviceType": p["eb"],
@@ -295,7 +298,7 @@ def pagina(u, p, base):
          + header(u) + f'<section class="hero8"><div class="w8"><div class="txt8"><nav class="crumbs" aria-label="Breadcrumb">{cr}</nav><p class="eb8">{p["eb"]}</p><h1>{p["h1"]}</h1><p class="lead">{p["lead"]}</p>'
          f'<div class="ctas8"><a class="btn8" href="#contact">Tell us about your case</a><a class="btn8 wa" href="{WA}{quote("Hello! I would like to talk about a case in Brazil.")}" target="_blank" rel="noopener">{r8.WA_ICO}WhatsApp</a></div></div>'
          '<div class="side8"><img class="seal8" src="/selo-soleo-360.webp" alt="" width="360" height="360"></div></div></section>'
-         f'<main class="m8 wide"><div class="lay"><div class="col">{p["body"]}{faq}{FORM}<p class="srcn">Updated on {DATA_TXT}. General information on Brazilian rules; deadlines depend on how and when each company was notified.</p></div>'
+         f'<main class="m8 wide"><div class="lay"><div class="col">{corpo}{faq}{FORM}<p class="srcn">Updated on {DATA_TXT}. General information on Brazilian rules; deadlines depend on how and when each company was notified.</p></div>'
          f'<aside><nav class="tocx" aria-label="On this page"><b>On this page</b>{toc}<hr><b>Other services</b>{outros}</nav></aside></div></main>'
          + FOOT + r8.JS.replace("Fechar menu", "Close menu").replace("Abrir menu", "Open menu") + JS + "</body></html>\n")
     return r11.comum(t, "en", "")

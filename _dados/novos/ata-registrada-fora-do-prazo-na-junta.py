@@ -18,7 +18,7 @@ Em 20 de maio, Lia assina um financiamento de R$ 180 mil. O banco consulta a Jun
 O primeiro público da ata são os sócios. Eles estavam na sala, conhecem a decisão e se vinculam a ela desde a assinatura. O segundo são os **terceiros**: banco, fornecedor, empregado, Fisco. Eles não estavam na sala e só têm o registro para consultar. Por isso a lei usa uma régua para cada público. O ato sujeito a registro não pode ser oposto a terceiro antes de cumpridas as formalidades, a menos que se prove que ele já o conhecia (Brasil, 2002, art. 1.154). Opor, aqui, significa usar a decisão contra alguém.
 
 ## Três prazos que correm juntos
-Quase todos conhecem o prazo de 30 dias. O documento apresentado à Junta em até 30 dias da assinatura tem efeito desde a assinatura. Depois disso, só a partir do despacho que concede o registro (Brasil, 1994, art. 36).
+Quase todos conhecem o prazo de 30 dias. O documento apresentado à Junta em até 30 dias da assinatura tem efeito desde a assinatura. Depois disso, só a partir do despacho que concede o registro (Brasil, 1994, art. 36). Na venda de quotas, o efeito para terceiros começa só na averbação, mesmo dentro dos 30 dias (Brasil, 2002, art. 1.057).
 
 Há outros dois, menores. O administrador escolhido em documento separado do contrato deve pedir a averbação da nomeação nos **dez dias** seguintes à posse (Brasil, 2002, art. 1.062, § 2º), e o mesmo prazo vale para comunicar a saída do anterior (art. 1.063, § 2º). A cópia da ata da assembleia de sócios deve ser apresentada em **vinte dias** (art. 1.075, § 2º).
 
